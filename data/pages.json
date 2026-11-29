@@ -759,5 +759,117 @@
     "<b>Grupo misto:</b> junte uma criança menor com uma maior. A maior conta em voz alta e a menor toca em cada coisa."
    ]
   }
+ },
+ {
+  "id": "countdown-game-for-preschoolers",
+  "episode": "ian-s-new-year-countdown",
+  "ytid": "6GWbhQzhfSY",
+  "ep_title": "Ian's New Year Countdown",
+  "game_title": {
+   "en": "New Year Countdown",
+   "es": "New Year Countdown",
+   "pt": "New Year Countdown"
+  },
+  "live_from": "2026-11-29",
+  "written_by": "robot",
+  "en": {
+   "slug": "countdown-game-for-preschoolers",
+   "topic": "Countdown",
+   "title": "Countdown Game for Preschoolers: Free 15-Minute Rocket Activity | Learn with Ian",
+   "h1": "Countdown Game for Preschoolers: a 15-Minute Rocket Count",
+   "desc": "A free countdown game for preschoolers, ages 2 to 6. Build a cushion rocket, count down from 10 to 1 in English and jump up to shout Happy New Year. Free printables.",
+   "learns": "Children count down from 10 to 1 in English, taking one cushion away each time, and then jump and shout &ldquo;Happy New Year!&rdquo;",
+   "words": [
+    "ten",
+    "nine",
+    "eight",
+    "seven",
+    "six",
+    "Happy New Year"
+   ],
+   "need": [
+    "10 cushions, flat paper squares or plastic cups (no small parts)",
+    "A clear, soft space on the floor, away from furniture",
+    "The episode Ian&rsquo;s New Year Countdown (free on YouTube), if you want to start with a story"
+   ],
+   "steps": [
+    "Watch Ian&rsquo;s New Year Countdown together first, or just hold up all ten fingers and count to ten: &ldquo;One, two, three&hellip; <b>ten</b>!&rdquo;",
+    "Lay the ten cushions in a long row on the floor. Say: &ldquo;This is our rocket. Let&rsquo;s count: <b>ten</b> cushions!&rdquo; Point to each one as you count.",
+    "Ask: &ldquo;Can we count down?&rdquo; Everyone says &ldquo;<b>Ten</b>!&rdquo; and a child takes one cushion away. Then &ldquo;Nine!&rdquo;, and another one goes. Keep going down.",
+    "Say the numbers slowly and quietly as the row gets shorter: &ldquo;Three&hellip; two&hellip; <b>one</b>&hellip;&rdquo; Let the children whisper to build the surprise.",
+    "At 1, everyone jumps up and shouts: &ldquo;<b>Happy New Year</b>!&rdquo; Put the cushions back in a row and play again, with a different child taking them away."
+   ],
+   "easy": [
+    "<b>Younger children:</b> use only five cushions, count down from 5, and let them take away a cushion without having to say the number.",
+    "<b>Older children:</b> let them lead the countdown and say it all by themselves, or ask: &ldquo;What number comes after seven?&rdquo;",
+    "<b>Mixed group:</b> the older child says the number and the younger child takes the cushion away. Then swap."
+   ]
+  },
+  "es": {
+   "slug": "juego-cuenta-regresiva-ninos-preescolar-ingles",
+   "topic": "Cuenta regresiva",
+   "title": "Juego de Cuenta Regresiva para Niños de Preescolar en Inglés: Actividad Gratis | Learn with Ian",
+   "h1": "Juego de Cuenta Regresiva en Inglés para Niños de Preescolar",
+   "desc": "Un juego gratis de cuenta regresiva en inglés, de 2 a 6 años. Los niños arman un cohete, cuentan de 10 a 1 y saltan gritando Happy New Year. Con imprimibles gratis.",
+   "learns": "Los niños cuentan de 10 a 1 en inglés, quitando un cojín cada vez, y luego saltan y gritan &ldquo;Happy New Year!&rdquo;",
+   "words": [
+    "ten &middot; diez",
+    "nine &middot; nueve",
+    "eight &middot; ocho",
+    "seven &middot; siete",
+    "six &middot; seis",
+    "Happy New Year &middot; Feliz Año Nuevo"
+   ],
+   "need": [
+    "10 cojines, cuadrados de papel planos o vasos de plástico (sin piezas pequeñas)",
+    "Un espacio libre y blando en el suelo, lejos de los muebles",
+    "El episodio Ian&rsquo;s New Year Countdown (gratis en YouTube), si quieres empezar con una historia"
+   ],
+   "steps": [
+    "Miren primero Ian&rsquo;s New Year Countdown juntos, o simplemente levanta los diez dedos y cuenten hasta diez: &ldquo;One, two, three&hellip; <b>ten</b>!&rdquo;",
+    "Pon los diez cojines en una fila larga en el suelo. Di: &ldquo;This is our rocket. Let&rsquo;s count: <b>ten</b> cushions!&rdquo; Señala cada uno mientras cuentan.",
+    "Pregunta: &ldquo;Can we count down?&rdquo; Todos dicen &ldquo;<b>Ten</b>!&rdquo; y un niño quita un cojín. Luego &ldquo;Nine!&rdquo; y se quita otro. Sigan bajando.",
+    "Digan los números despacio y en voz baja mientras la fila se acorta: &ldquo;Three&hellip; two&hellip; <b>one</b>&hellip;&rdquo; Deja que los niños susurren para crear la sorpresa.",
+    "Al llegar al 1, todos saltan y gritan: &ldquo;<b>Happy New Year</b>!&rdquo; Vuelvan a poner los cojines en fila y jueguen otra vez, con otro niño quitándolos."
+   ],
+   "easy": [
+    "<b>Más pequeños:</b> usa solo cinco cojines, cuenten desde 5 y deja que quiten el cojín sin tener que decir el número.",
+    "<b>Mayores:</b> deja que dirijan la cuenta regresiva y la digan solos, o pregunta: &ldquo;What number comes after seven?&rdquo;",
+    "<b>Grupo mixto:</b> el niño mayor dice el número y el pequeño quita el cojín. Luego cambian."
+   ]
+  },
+  "pt": {
+   "slug": "brincadeira-contagem-regressiva-criancas-ingles",
+   "topic": "Contagem regressiva",
+   "title": "Brincadeira de Contagem Regressiva para Crianças em Inglês: Atividade Grátis | Learn with Ian",
+   "h1": "Brincadeira de Contagem Regressiva em Inglês para Crianças",
+   "desc": "Uma brincadeira grátis de contagem regressiva em inglês, de 2 a 6 anos. As crianças montam um foguete, contam de 10 a 1 e pulam gritando Happy New Year.",
+   "learns": "As crianças contam de 10 a 1 em inglês, tirando uma almofada de cada vez, e depois pulam e gritam &ldquo;Happy New Year!&rdquo;",
+   "words": [
+    "ten &middot; dez",
+    "nine &middot; nove",
+    "eight &middot; oito",
+    "seven &middot; sete",
+    "six &middot; seis",
+    "Happy New Year &middot; Feliz Ano Novo"
+   ],
+   "need": [
+    "10 almofadas, quadrados de papel planos ou copos de plástico (sem peças pequenas)",
+    "Um espaço livre e macio no chão, longe dos móveis",
+    "O episódio Ian&rsquo;s New Year Countdown (grátis no YouTube), se quiser começar com uma história"
+   ],
+   "steps": [
+    "Assistam primeiro a Ian&rsquo;s New Year Countdown juntos, ou simplesmente levante os dez dedos e contem até dez: &ldquo;One, two, three&hellip; <b>ten</b>!&rdquo;",
+    "Coloque as dez almofadas em uma fila longa no chão. Diga: &ldquo;This is our rocket. Let&rsquo;s count: <b>ten</b> cushions!&rdquo; Aponte para cada uma enquanto contam.",
+    "Pergunte: &ldquo;Can we count down?&rdquo; Todos dizem &ldquo;<b>Ten</b>!&rdquo; e uma criança tira uma almofada. Depois &ldquo;Nine!&rdquo; e sai outra. Continuem descendo.",
+    "Digam os números devagar e baixinho enquanto a fila diminui: &ldquo;Three&hellip; two&hellip; <b>one</b>&hellip;&rdquo; Deixe as crianças sussurrarem para criar a surpresa.",
+    "Ao chegar no 1, todos pulam e gritam: &ldquo;<b>Happy New Year</b>!&rdquo; Coloquem as almofadas em fila de novo e brinquem outra vez, com outra criança tirando."
+   ],
+   "easy": [
+    "<b>Menores:</b> use só cinco almofadas, contem a partir do 5 e deixe tirar a almofada sem precisar dizer o número.",
+    "<b>Maiores:</b> deixe liderar a contagem regressiva e dizer tudo sozinhas, ou pergunte: &ldquo;What number comes after seven?&rdquo;",
+    "<b>Grupo misto:</b> a criança maior diz o número e a menor tira a almofada. Depois trocam."
+   ]
+  }
  }
 ]

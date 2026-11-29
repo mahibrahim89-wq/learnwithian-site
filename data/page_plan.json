@@ -174,6 +174,23 @@
     "es": "figuras geometricas en ingles para niños de preescolar",
     "pt": "formas geométricas em inglês para educação infantil"
    }
+  },
+  {
+   "id": "countdown-game-for-preschoolers",
+   "episode": "ian-s-new-year-countdown",
+   "idea": "Children make a countdown rocket from 10 to 1 using a row of ten cushions, cups or paper squares (no small parts). Together they say the numbers in English, taking one away each time, then jump up and shout \"Happy New Year!\" when they reach 1.",
+   "slugs": {
+    "en": "countdown-game-for-preschoolers",
+    "es": "juego-cuenta-regresiva-ninos-preescolar-ingles",
+    "pt": "brincadeira-contagem-regressiva-criancas-ingles"
+   },
+   "phrases": {
+    "en": "countdown game for preschoolers",
+    "es": "juego de cuenta regresiva para niños de preescolar en inglés",
+    "pt": "brincadeira de contagem regressiva para crianças em inglês"
+   },
+   "added_by": "robot",
+   "added": "2026-11-29"
   }
  ]
 }

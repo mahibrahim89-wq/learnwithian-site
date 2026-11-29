@@ -1,10 +1,10 @@
 {
  "months": {
   "2026-11": {
-   "usd": 0.9437,
-   "calls": 14,
-   "in": 65061,
-   "out": 49901
+   "usd": 1.1797,
+   "calls": 19,
+   "in": 77959,
+   "out": 63055
   }
  },
  "runs": [
@@ -39,6 +39,16 @@
    "written": [],
    "skipped": [],
    "planned": []
+  },
+  {
+   "date": "2026-11-29",
+   "written": [
+    "countdown-game-for-preschoolers"
+   ],
+   "skipped": [],
+   "planned": [
+    "countdown-game-for-preschoolers"
+   ]
   }
  ]
 }

@@ -901,5 +901,281 @@
     "Não corrija a pronúncia. Repita a palavra com calma e continue brincando."
    ]
   }
+ },
+ {
+  "episode": "ian-s-new-year-countdown",
+  "live_from": "2026-11-29",
+  "written_by": "robot",
+  "es": {
+   "slug": "cuenta-regresiva-en-ingles",
+   "topic": "Cuenta regresiva",
+   "title": "La cuenta regresiva en inglés para niños: 7 palabras con pronunciación | Learn with Ian",
+   "h1": "La cuenta regresiva en inglés para niños",
+   "desc": "Contar del 6 al 10 y la cuenta regresiva en inglés para niños de 2 a 6 años: 7 palabras con significado y pronunciación, y un dibujo animado gratis.",
+   "lead": "Siete palabras para contar del 6 al 10 y hacer la cuenta regresiva en inglés. Lee la lista con tu hijo, mira el episodio y repitan juntos.",
+   "words": [
+    {
+     "en": "star",
+     "tr": "estrella",
+     "say": "star"
+    },
+    {
+     "en": "six",
+     "tr": "seis",
+     "say": "sics"
+    },
+    {
+     "en": "seven",
+     "tr": "siete",
+     "say": "SÉ-ven"
+    },
+    {
+     "en": "eight",
+     "tr": "ocho",
+     "say": "eit"
+    },
+    {
+     "en": "nine",
+     "tr": "nueve",
+     "say": "nain"
+    },
+    {
+     "en": "ten",
+     "tr": "diez",
+     "say": "ten"
+    },
+    {
+     "en": "count down",
+     "tr": "cuenta regresiva",
+     "say": "kaunt daun"
+    }
+   ],
+   "phrases": [
+    [
+     "I see six stars.",
+     "Veo seis estrellas."
+    ],
+    [
+     "Ten, nine, eight!",
+     "¡Diez, nueve, ocho!"
+    ],
+    [
+     "Count down with me.",
+     "Cuenta hacia atrás conmigo."
+    ]
+   ],
+   "tips": [
+    "Muestra los dedos de tus manos y di <b>six</b>, <b>seven</b>, <b>eight</b>. Tu hijo los cuenta contigo.",
+    "Haz la cuenta regresiva desde <b>ten</b> hasta uno y al final salten juntos.",
+    "No corrijas la pronunciación. Repite tú el número con calma y sigue jugando."
+   ]
+  },
+  "pt": {
+   "slug": "contagem-regressiva-em-ingles",
+   "topic": "Contagem regressiva",
+   "title": "A contagem regressiva em inglês para crianças: 7 palavras com pronúncia | Learn with Ian",
+   "h1": "A contagem regressiva em inglês para crianças",
+   "desc": "Contar de 6 a 10 e a contagem regressiva em inglês para crianças de 2 a 6 anos: 7 palavras com significado e pronúncia, e um desenho animado grátis.",
+   "lead": "Sete palavras para contar de 6 a 10 e fazer a contagem regressiva em inglês. Leia a lista com seu filho, assistam ao episódio e repitam juntos.",
+   "words": [
+    {
+     "en": "star",
+     "tr": "estrela",
+     "say": "stár"
+    },
+    {
+     "en": "six",
+     "tr": "seis",
+     "say": "síks"
+    },
+    {
+     "en": "seven",
+     "tr": "sete",
+     "say": "SÉ-ven"
+    },
+    {
+     "en": "eight",
+     "tr": "oito",
+     "say": "êit"
+    },
+    {
+     "en": "nine",
+     "tr": "nove",
+     "say": "nain"
+    },
+    {
+     "en": "ten",
+     "tr": "dez",
+     "say": "tén"
+    },
+    {
+     "en": "count down",
+     "tr": "contagem regressiva",
+     "say": "káunt dáun"
+    }
+   ],
+   "phrases": [
+    [
+     "I see six stars.",
+     "Eu vejo seis estrelas."
+    ],
+    [
+     "Ten, nine, eight!",
+     "Dez, nove, oito!"
+    ],
+    [
+     "Count down with me.",
+     "Conte de trás para a frente comigo."
+    ]
+   ],
+   "tips": [
+    "Mostre os dedos das mãos e diga <b>six</b>, <b>seven</b>, <b>eight</b>. Seu filho conta com você.",
+    "Faça a contagem regressiva de <b>ten</b> até um e, no final, pulem juntos.",
+    "Não corrija a pronúncia. Repita o número com calma e continue brincando."
+   ]
+  }
+ },
+ {
+  "episode": "ian-s-supermarket-trip",
+  "live_from": "2026-11-29",
+  "written_by": "robot",
+  "es": {
+   "slug": "supermercado-en-ingles",
+   "topic": "Supermercado",
+   "title": "El supermercado en inglés para niños: 8 palabras con pronunciación | Learn with Ian",
+   "h1": "El supermercado en inglés para niños",
+   "desc": "Palabras del supermercado en inglés para niños de 2 a 6 años: 8 palabras con su significado y cómo se pronuncian, frases fáciles y un dibujo animado gratis.",
+   "lead": "Ocho palabras del supermercado en inglés, con lo que significan y cómo se dicen. Lee la lista con tu hijo, mira el episodio y repitan juntos.",
+   "words": [
+    {
+     "en": "egg",
+     "tr": "huevo",
+     "say": "eg"
+    },
+    {
+     "en": "milk",
+     "tr": "leche",
+     "say": "milk"
+    },
+    {
+     "en": "bag",
+     "tr": "bolsa",
+     "say": "bag"
+    },
+    {
+     "en": "cart",
+     "tr": "carrito",
+     "say": "kart"
+    },
+    {
+     "en": "apple",
+     "tr": "manzana",
+     "say": "Á-pol"
+    },
+    {
+     "en": "bread",
+     "tr": "pan",
+     "say": "bred"
+    },
+    {
+     "en": "juice",
+     "tr": "jugo",
+     "say": "yus"
+    },
+    {
+     "en": "banana",
+     "tr": "plátano, banana",
+     "say": "ba-NÁ-na"
+    }
+   ],
+   "phrases": [
+    [
+     "I want an apple.",
+     "Quiero una manzana."
+    ],
+    [
+     "The milk is in the cart.",
+     "La leche está en el carrito."
+    ],
+    [
+     "The bread is in the bag.",
+     "El pan está en la bolsa."
+    ]
+   ],
+   "tips": [
+    "A la hora de comer, di el nombre en inglés: <b>apple</b>, <b>bread</b>. Tu hijo lo repite.",
+    "Si van al supermercado, pídele que te diga una fruta en inglés antes de ponerla en el carrito.",
+    "No corrijas la pronunciación. Repite tú la palabra con calma y sigue jugando."
+   ]
+  },
+  "pt": {
+   "slug": "supermercado-em-ingles",
+   "topic": "Supermercado",
+   "title": "O supermercado em inglês para crianças: 8 palavras com pronúncia | Learn with Ian",
+   "h1": "O supermercado em inglês para crianças",
+   "desc": "Palavras do supermercado em inglês para crianças de 2 a 6 anos: 8 palavras com o significado e como se pronunciam, frases fáceis e um desenho animado grátis.",
+   "lead": "Oito palavras do supermercado em inglês, com o que significam e como se falam. Leia a lista com seu filho, assistam ao episódio e repitam juntos.",
+   "words": [
+    {
+     "en": "egg",
+     "tr": "ovo",
+     "say": "ég"
+    },
+    {
+     "en": "milk",
+     "tr": "leite",
+     "say": "mílk"
+    },
+    {
+     "en": "bag",
+     "tr": "sacola",
+     "say": "bég"
+    },
+    {
+     "en": "cart",
+     "tr": "carrinho",
+     "say": "kárt"
+    },
+    {
+     "en": "apple",
+     "tr": "maçã",
+     "say": "É-pou"
+    },
+    {
+     "en": "bread",
+     "tr": "pão",
+     "say": "bréd"
+    },
+    {
+     "en": "juice",
+     "tr": "suco",
+     "say": "djus"
+    },
+    {
+     "en": "banana",
+     "tr": "banana",
+     "say": "ba-NÉ-na"
+    }
+   ],
+   "phrases": [
+    [
+     "I want an apple.",
+     "Eu quero uma maçã."
+    ],
+    [
+     "The milk is in the cart.",
+     "O leite está no carrinho."
+    ],
+    [
+     "The bread is in the bag.",
+     "O pão está na sacola."
+    ]
+   ],
+   "tips": [
+    "Na hora de comer, fale o nome em inglês: <b>apple</b>, <b>bread</b>. Seu filho repete.",
+    "Se forem ao supermercado, peça que ele diga uma fruta em inglês antes de pôr no carrinho.",
+    "Não corrija a pronúncia. Repita a palavra com calma e continue brincando."
+   ]
+  }
  }
 ]
