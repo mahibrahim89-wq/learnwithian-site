@@ -39,7 +39,6 @@ ROBOTS = [  # workflow file, Arabic name, max hours since last successful run
     ("search.yml", "دكتور البحث", 8 * 24 + 6),
     ("translations.yml", "سفير اللغات", 30),
     ("scout.yml", "الكشّاف", 8 * 24 + 6),
-    ("planner.yml", "مخطّط الحلقات", 30),
 ]
 PAGES = ["/", "/free.html", "/episodes.html", "/sitemap.xml", "/es/", "/pt/", "/play/color-hunt-game.html"]
 ENGLISH_BOARDS = ["christmas", "winter", "basics", "zoo-garden", "videos"]
