@@ -1,3 +1,5 @@
+> OUTDATED (29 Nov 2026, Mahmoud): this copy is no longer used. The Grok bot "ian youtube master" owns the episode plan and the scripts. The live plan is the Google Doc "EPISODE PLAN - for ian youtube master" on Drive (no more A/B/C, 10 new words per episode). Claude does not edit it.
+
 EPISODE PLAN — THE LEARN WITH IAN PROGRAM — for the bot "ian youtube master"
 UPDATED 27 Nov 2026 (approved by Mahmoud): this program REPLACES the old list of 18 episodes. It follows American preschool (Pre-K) learning: see section 1b. Sections 5 to 11 (Shorts, compilations, bedtime stories, seasons) are kept, with small changes marked CHANGED.
 
