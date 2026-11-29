@@ -1,10 +1,10 @@
 {
  "months": {
   "2026-11": {
-   "usd": 1.1797,
-   "calls": 19,
-   "in": 77959,
-   "out": 63055
+   "usd": 1.3107,
+   "calls": 21,
+   "in": 83837,
+   "out": 70611
   }
  },
  "runs": [
@@ -48,6 +48,16 @@
    "skipped": [],
    "planned": [
     "countdown-game-for-preschoolers"
+   ]
+  },
+  {
+   "date": "2026-11-29",
+   "written": [
+    "food-vocabulary-activities-for-toddlers"
+   ],
+   "skipped": [],
+   "planned": [
+    "food-vocabulary-activities-for-toddlers"
    ]
   }
  ]

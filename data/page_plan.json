@@ -191,6 +191,23 @@
    },
    "added_by": "robot",
    "added": "2026-11-29"
+  },
+  {
+   "id": "food-vocabulary-activities-for-toddlers",
+   "episode": "ian-s-supermarket-trip",
+   "idea": "Children name foods from the episode, such as apple, banana, bread, milk and egg, using paper drawings or play food. They take turns choosing two foods, say the names, put them in a basket and then in a bag, saying &ldquo;in the basket&rdquo; and &ldquo;in the bag&rdquo;.",
+   "slugs": {
+    "en": "food-vocabulary-activities-for-toddlers",
+    "es": "juego-vocabulario-comida-en-ingles-para-ninos",
+    "pt": "jogo-vocabulario-comida-em-ingles-para-criancas"
+   },
+   "phrases": {
+    "en": "food vocabulary activities for toddlers",
+    "es": "juego de vocabulario de comida en inglés para niños",
+    "pt": "jogo de vocabulário de comida em inglês para crianças"
+   },
+   "added_by": "robot",
+   "added": "2026-11-29"
   }
  ]
 }
