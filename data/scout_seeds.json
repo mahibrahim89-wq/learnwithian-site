@@ -89,5 +89,33 @@
   "pt": [
    "natal"
   ]
+ },
+ "ian-s-new-year-countdown": {
+  "en": [
+   "counting",
+   "countdown"
+  ],
+  "es": [
+   "contar",
+   "cuenta regresiva"
+  ],
+  "pt": [
+   "contar",
+   "contagem regressiva"
+  ]
+ },
+ "ian-s-supermarket-trip": {
+  "en": [
+   "supermarket",
+   "food"
+  ],
+  "es": [
+   "supermercado",
+   "comida"
+  ],
+  "pt": [
+   "supermercado",
+   "comida"
+  ]
  }
 }

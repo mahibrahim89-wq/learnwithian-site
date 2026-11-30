@@ -208,6 +208,28 @@
    },
    "added_by": "robot",
    "added": "2026-11-29"
+  },
+  {
+   "id": "supermarket-activities-for-preschoolers",
+   "episode": "ian-s-supermarket-trip",
+   "idea": "Set up a pretend supermarket with real foods or toy foods from the kitchen, a basket as the cart and a bag. Children find each food, say its name in English (apple, banana, bread, milk), and say 'in the cart' or 'in the bag' as they put it away.",
+   "slugs": {
+    "en": "supermarket-activities-for-preschoolers",
+    "es": "actividades-de-supermercado-en-ingles",
+    "pt": "atividades-de-supermercado-em-ingles"
+   },
+   "phrases": {
+    "en": "supermarket activities for preschoolers",
+    "es": "actividades de supermercado en inglés para niños",
+    "pt": "atividades de supermercado em inglês para crianças"
+   },
+   "added_by": "scout",
+   "added": "2026-11-30",
+   "from_suggestions": {
+    "en": "supermarket activities for preschoolers",
+    "es": "actividades de supermercado en ingles para niños",
+    "pt": "atividades de supermercado em inglês"
+   }
   }
  ]
 }
