@@ -6,7 +6,8 @@
   "little-garden": "zoo-garden",
   "number-walk": "basics",
   "ian-s-color-day": "basics",
-  "zoo-day": "zoo-garden"
+  "zoo-day": "zoo-garden",
+  "ian-s-new-year-countdown": "basics"
  },
  "pins": [
   {
@@ -260,6 +261,78 @@
    "description": "Uma atividade grátis para contar até 5 em inglês, para crianças de 2 a 6 anos. Procuram 1, 2, 3, 4 e 5 coisas pela casa ou jardim. Inclui jogos para imprimir grátis.",
    "link": "https://learnwithian.com/pt/play/contar-ate-5-em-ingles.html?pin=pt",
    "img": "/img/pins/play-counting-walk-activity-pt.jpg"
+  },
+  {
+   "id": "play-countdown-game-for-preschoolers-en",
+   "lang": "en",
+   "date": "2026-12-05",
+   "topic": "countdown-game-for-preschoolers",
+   "episode": "ian-s-new-year-countdown",
+   "board": "basics",
+   "title": "Countdown Game for Preschoolers: a 15-Minute Rocket Count",
+   "description": "A free countdown game for preschoolers, ages 2 to 6. Build a cushion rocket, count down from 10 to 1 in English and jump up to shout Happy New Year. Free printables.",
+   "link": "https://learnwithian.com/play/countdown-game-for-preschoolers.html?pin=en",
+   "img": "/img/pins/play-countdown-game-for-preschoolers-en.jpg"
+  },
+  {
+   "id": "play-countdown-game-for-preschoolers-es",
+   "lang": "es",
+   "date": "2026-12-05",
+   "topic": "countdown-game-for-preschoolers",
+   "episode": "ian-s-new-year-countdown",
+   "board": "es-ingles",
+   "title": "Juego de Cuenta Regresiva en Inglés para Niños de Preescolar",
+   "description": "Un juego gratis de cuenta regresiva en inglés, de 2 a 6 años. Los niños arman un cohete, cuentan de 10 a 1 y saltan gritando Happy New Year. Con imprimibles gratis.",
+   "link": "https://learnwithian.com/es/play/juego-cuenta-regresiva-ninos-preescolar-ingles.html?pin=es",
+   "img": "/img/pins/play-countdown-game-for-preschoolers-es.jpg"
+  },
+  {
+   "id": "play-countdown-game-for-preschoolers-pt",
+   "lang": "pt",
+   "date": "2026-12-05",
+   "topic": "countdown-game-for-preschoolers",
+   "episode": "ian-s-new-year-countdown",
+   "board": "pt-ingles",
+   "title": "Brincadeira de Contagem Regressiva em Inglês para Crianças",
+   "description": "Uma brincadeira grátis de contagem regressiva em inglês, de 2 a 6 anos. As crianças montam um foguete, contam de 10 a 1 e pulam gritando Happy New Year.",
+   "link": "https://learnwithian.com/pt/play/brincadeira-contagem-regressiva-criancas-ingles.html?pin=pt",
+   "img": "/img/pins/play-countdown-game-for-preschoolers-pt.jpg"
+  },
+  {
+   "id": "play-food-vocabulary-activities-for-toddlers-en",
+   "lang": "en",
+   "date": "2026-12-06",
+   "topic": "food-vocabulary-activities-for-toddlers",
+   "episode": "ian-s-supermarket-trip",
+   "board": "general",
+   "title": "Food Vocabulary Activities for Toddlers: a 15-Minute Basket and Bag Game",
+   "description": "Free food vocabulary activities for toddlers and preschoolers, ages 2 to 6. Name apple, banana, bread, milk and egg, then pack them in the basket and the bag.",
+   "link": "https://learnwithian.com/play/food-vocabulary-activities-for-toddlers.html?pin=en",
+   "img": "/img/pins/play-food-vocabulary-activities-for-toddlers-en.jpg"
+  },
+  {
+   "id": "play-food-vocabulary-activities-for-toddlers-es",
+   "lang": "es",
+   "date": "2026-12-06",
+   "topic": "food-vocabulary-activities-for-toddlers",
+   "episode": "ian-s-supermarket-trip",
+   "board": "es-ingles",
+   "title": "Juego de Vocabulario de Comida en Inglés para Niños con Cesta y Bolsa",
+   "description": "Un juego gratis de vocabulario de comida en inglés para niños de 2 a 6 años. Dicen apple, banana, bread, milk y egg, y los guardan in the basket y in the bag.",
+   "link": "https://learnwithian.com/es/play/juego-vocabulario-comida-en-ingles-para-ninos.html?pin=es",
+   "img": "/img/pins/play-food-vocabulary-activities-for-toddlers-es.jpg"
+  },
+  {
+   "id": "play-food-vocabulary-activities-for-toddlers-pt",
+   "lang": "pt",
+   "date": "2026-12-06",
+   "topic": "food-vocabulary-activities-for-toddlers",
+   "episode": "ian-s-supermarket-trip",
+   "board": "pt-ingles",
+   "title": "Jogo de Vocabulário de Comida em Inglês para Crianças com Cesta e Sacola",
+   "description": "Um jogo grátis de vocabulário de comida em inglês para crianças de 2 a 6 anos. Elas dizem apple, banana, bread, milk e egg e guardam in the basket e in the bag.",
+   "link": "https://learnwithian.com/pt/play/jogo-vocabulario-comida-em-ingles-para-criancas.html?pin=pt",
+   "img": "/img/pins/play-food-vocabulary-activities-for-toddlers-pt.jpg"
   }
  ]
 }
