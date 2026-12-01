@@ -88,15 +88,6 @@
   <url><loc>https://learnwithian.com/pt/palavras/contagem-regressiva-em-ingles.html</loc><priority>0.7</priority></url>
   <url><loc>https://learnwithian.com/es/palabras/supermercado-en-ingles.html</loc><priority>0.7</priority></url>
   <url><loc>https://learnwithian.com/pt/palavras/supermercado-em-ingles.html</loc><priority>0.7</priority></url>
-  <url><loc>https://learnwithian.com/first-100-english-words.html</loc><priority>0.8</priority></url>
-  <url><loc>https://learnwithian.com/es/primeras-100-palabras-en-ingles.html</loc><priority>0.8</priority></url>
-  <url><loc>https://learnwithian.com/pt/primeiras-100-palavras-em-ingles.html</loc><priority>0.8</priority></url>
-  <url><loc>https://learnwithian.com/play/</loc><priority>0.8</priority></url>
-  <url><loc>https://learnwithian.com/es/play/</loc><priority>0.8</priority></url>
-  <url><loc>https://learnwithian.com/pt/play/</loc><priority>0.8</priority></url>
-  <url><loc>https://learnwithian.com/about.html</loc><priority>0.5</priority></url>
-  <url><loc>https://learnwithian.com/es/sobre.html</loc><priority>0.5</priority></url>
-  <url><loc>https://learnwithian.com/pt/sobre.html</loc><priority>0.5</priority></url>
   <url><loc>https://learnwithian.com/guides/teach-toddler-colors-in-english.html</loc><priority>0.7</priority></url>
   <url><loc>https://learnwithian.com/guides/teach-toddler-count-english.html</loc><priority>0.7</priority></url>
   <url><loc>https://learnwithian.com/guides/teach-shapes-3-year-old-english.html</loc><priority>0.7</priority></url>
@@ -106,4 +97,13 @@
   <url><loc>https://learnwithian.com/pt/guias/ensinar-cores-em-ingles-filho-pequeno.html</loc><priority>0.7</priority></url>
   <url><loc>https://learnwithian.com/pt/guias/ensinar-crianca-contar-ingles.html</loc><priority>0.7</priority></url>
   <url><loc>https://learnwithian.com/pt/guias/ensinar-formas-ingles-crianca-3-anos.html</loc><priority>0.7</priority></url>
+  <url><loc>https://learnwithian.com/first-100-english-words.html</loc><priority>0.8</priority></url>
+  <url><loc>https://learnwithian.com/es/primeras-100-palabras-en-ingles.html</loc><priority>0.8</priority></url>
+  <url><loc>https://learnwithian.com/pt/primeiras-100-palavras-em-ingles.html</loc><priority>0.8</priority></url>
+  <url><loc>https://learnwithian.com/play/</loc><priority>0.8</priority></url>
+  <url><loc>https://learnwithian.com/es/play/</loc><priority>0.8</priority></url>
+  <url><loc>https://learnwithian.com/pt/play/</loc><priority>0.8</priority></url>
+  <url><loc>https://learnwithian.com/about.html</loc><priority>0.5</priority></url>
+  <url><loc>https://learnwithian.com/es/sobre.html</loc><priority>0.5</priority></url>
+  <url><loc>https://learnwithian.com/pt/sobre.html</loc><priority>0.5</priority></url>
 </urlset>
