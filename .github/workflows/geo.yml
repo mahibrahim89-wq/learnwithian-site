@@ -1,0 +1,35 @@
+name: GEO radar (are AI assistants naming us?)
+
+# Every Monday: asks Claude with web search the questions parents ask and records whether
+# learnwithian.com is named (data/geo_report.json). Off switch: data/PAUSE_GEO_RADAR.
+on:
+  schedule:
+    - cron: "33 6 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: site-writes
+  cancel-in-progress: false
+
+jobs:
+  radar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Ask the questions
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python3 scripts/geo_radar.py
+      - name: Save the report
+        run: |
+          git config user.name "learnwithian-bot"
+          git config user.email "hello@learnwithian.com"
+          git add data/geo_report.json
+          if git diff --cached --quiet; then echo "Nothing new."; else
+            git commit -m "GEO radar report"
+            for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 20; done
+          fi

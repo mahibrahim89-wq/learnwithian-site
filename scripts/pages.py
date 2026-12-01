@@ -21,15 +21,15 @@ LABEL = {"en": "English", "es": "Español", "pt": "Português"}
 T = {
     "en": dict(home="Home", free="FREE", age="Ages 2 to 6", mins="15 minutes", learns="Your child learns:", kicker="Free lesson plan",
                words="Words to practice", need="What you need", play="How to play", ease="Easier or harder", watch="Watch the episode",
-               watchlink="Watch the full episode free on YouTube", acts_h="Free printable {g} activities",
+               watchlink="Watch the full episode free on YouTube", faq="Questions parents ask", src="Source", acts_h="Free printable {g} activities",
                acts_p="For preschool and toddlers, made from the episode pictures. Watch the episode, then print and play."),
     "es": dict(home="Inicio", free="GRATIS", age="De 2 a 6 años", mins="15 minutos", learns="Tu hijo aprende:", kicker="Plan de clase gratis",
                words="Palabras para practicar", need="Qué necesitas", play="Cómo jugar", ease="Más fácil o más difícil", watch="Mira el episodio",
-               watchlink="Mira el episodio completo gratis en YouTube", acts_h="Juegos imprimibles gratis de {g}",
+               watchlink="Mira el episodio completo gratis en YouTube", faq="Preguntas frecuentes", src="Fuente", acts_h="Juegos imprimibles gratis de {g}",
                acts_p="Para preescolar y niños pequeños, hechos con las imágenes del episodio. Mira el episodio, luego imprime y juega."),
     "pt": dict(home="Início", free="GRÁTIS", age="De 2 a 6 anos", mins="15 minutos", learns="Seu filho aprende:", kicker="Plano de aula grátis",
                words="Palavras para praticar", need="O que você precisa", play="Como brincar", ease="Mais fácil ou mais difícil", watch="Assista ao episódio",
-               watchlink="Assista ao episódio completo grátis no YouTube", acts_h="Jogos para imprimir grátis do {g}",
+               watchlink="Assista ao episódio completo grátis no YouTube", faq="Perguntas frequentes", src="Fonte", acts_h="Jogos para imprimir grátis do {g}",
                acts_p="Para a educação infantil e crianças pequenas, feitos com as imagens do episódio. Assista ao episódio, depois imprima e brinque."),
 }
 GAME = {
@@ -54,6 +54,23 @@ def url(lang, slug):
     return f"{SITE}/{PREFIX[lang]}play/{slug}.html"
 
 
+def strip(x):
+    return html.unescape(re.sub(r"<[^>]+>", "", x or "")).strip()
+
+
+_EPD = None
+
+
+def episode_date(ytid):
+    global _EPD
+    if _EPD is None:
+        try:
+            _EPD = {e["id"]: e.get("published", "") for e in json.loads(rd("data/episodes.json"))}
+        except Exception:
+            _EPD = {}
+    return _EPD.get(ytid, "")
+
+
 def build_page(topic, lang):
     d, t = topic[lang], T[lang]
     ep = topic["episode"]
@@ -76,8 +93,19 @@ def build_page(topic, lang):
     ld = {"@context": "https://schema.org", "@type": "LearningResource", "name": d["h1"], "description": d["desc"],
           "inLanguage": lang, "educationalLevel": "Preschool", "typicalAgeRange": "2-6", "isAccessibleForFree": True,
           "url": me, "provider": {"@type": "Organization", "name": "Learn with Ian", "url": SITE + "/"}}
+    graph = [ld]
+    if d.get("faq"):  # GEO (1 Dec 2026): matches the visible questions word for word
+        graph.append({"@type": "FAQPage", "inLanguage": lang, "mainEntity": [
+            {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in d["faq"]]})
+    up = episode_date(topic["ytid"])
+    if up:
+        graph.append({"@type": "VideoObject", "name": topic["ep_title"], "description": strip(d["learns"]),
+                      "thumbnailUrl": f"https://i.ytimg.com/vi/{topic['ytid']}/hqdefault.jpg", "uploadDate": up,
+                      "embedUrl": f"https://www.youtube-nocookie.com/embed/{topic['ytid']}",
+                      "contentUrl": f"https://www.youtube.com/watch?v={topic['ytid']}"})
+    ld_out = {"@context": "https://schema.org", "@graph": [{k: v for k, v in g.items() if k != "@context"} for g in graph]}
     head = re.sub(r'<script type="application/ld\+json">.*?</script>', "", head, flags=re.S)
-    head += f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>\n'
+    head += f'<script type="application/ld+json">{json.dumps(ld_out, ensure_ascii=False)}</script>\n'
     if "<head>" not in head:
         pass
     # language bar -> the three versions of this page
@@ -105,11 +133,20 @@ def build_page(topic, lang):
     li = lambda xs: "<ul>" + "".join(f"<li>{x}</li>" for x in xs) + "</ul>"
     ol = lambda xs: "<ol>" + "".join(f"<li>{x}</li>" for x in xs) + "</ol>"
     home = f"/{PREFIX[lang]}"
+    answer = f'<p class="lead">{html.escape(d["answer"])}</p>\n  ' if d.get("answer") else ""
+    fact = ""
+    if d.get("fact") and d.get("fact_src"):
+        fact = (f'\n  <p style="margin-top:8px">{html.escape(d["fact"])} '
+                f'({t["src"]}: <a href="{html.escape(d["fact_src"]["url"])}" rel="noopener">{html.escape(d["fact_src"]["name"])}</a>)</p>')
+    faq = ""
+    if d.get("faq"):
+        faq = (f'<section class="sbox"><h2>{t["faq"]}</h2>' +
+               "".join(f"<h3>{html.escape(q)}</h3><p>{html.escape(a)}</p>" for q, a in d["faq"]) + "</section>")
     main = f'''<main class="wrap xpage">
   <p class="crumbs"><a href="{home}">{t["home"]}</a> › {html.escape(d["topic"])}</p>
   <span class="badge-free">{t["free"]}</span>
   <h1>{html.escape(d["h1"])}</h1>
-  <p class="lead"><b>{t["learns"]}</b> {d["learns"]}</p>
+  {answer}<p class="lead"><b>{t["learns"]}</b> {d["learns"]}</p>{fact}
   <p style="margin-top:10px"><span class="badge-free">{t["age"]}</span> <span class="badge-free" style="background:var(--sun);color:var(--ink)">{t["mins"]}</span></p>
   <section class="sbox"><span class="kicker">{t["kicker"]}</span><h2>{t["words"]}</h2>{li(d["words"])}</section>
   <section class="sbox"><h2>{t["need"]}</h2>{li(d["need"])}</section>
@@ -119,6 +156,7 @@ def build_page(topic, lang):
     <div class="player"><iframe src="https://www.youtube-nocookie.com/embed/{topic["ytid"]}?rel=0" title="{html.escape(topic["ep_title"])}" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
     <p style="margin-top:10px"><a href="https://www.youtube.com/watch?v={topic["ytid"]}">{t["watchlink"]}</a></p></section>
   {acts}
+  {faq}
   {signup}
 </main>'''
     return head + main + after
