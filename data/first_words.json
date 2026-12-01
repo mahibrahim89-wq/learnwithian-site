@@ -1,0 +1,622 @@
+[
+ {
+  "id": "colors",
+  "name": {
+   "en": "Colors",
+   "es": "Colores",
+   "pt": "Cores"
+  },
+  "words": [
+   {
+    "en": "red",
+    "es": "rojo",
+    "pt": "vermelho"
+   },
+   {
+    "en": "blue",
+    "es": "azul",
+    "pt": "azul"
+   },
+   {
+    "en": "yellow",
+    "es": "amarillo",
+    "pt": "amarelo"
+   },
+   {
+    "en": "green",
+    "es": "verde",
+    "pt": "verde"
+   },
+   {
+    "en": "orange",
+    "es": "naranja",
+    "pt": "laranja"
+   },
+   {
+    "en": "purple",
+    "es": "morado",
+    "pt": "roxo"
+   },
+   {
+    "en": "pink",
+    "es": "rosa",
+    "pt": "rosa"
+   },
+   {
+    "en": "black",
+    "es": "negro",
+    "pt": "preto"
+   },
+   {
+    "en": "white",
+    "es": "blanco",
+    "pt": "branco"
+   },
+   {
+    "en": "brown",
+    "es": "marrón",
+    "pt": "marrom"
+   }
+  ]
+ },
+ {
+  "id": "numbers",
+  "name": {
+   "en": "Numbers",
+   "es": "Números",
+   "pt": "Números"
+  },
+  "words": [
+   {
+    "en": "one",
+    "es": "uno",
+    "pt": "um"
+   },
+   {
+    "en": "two",
+    "es": "dos",
+    "pt": "dois"
+   },
+   {
+    "en": "three",
+    "es": "tres",
+    "pt": "três"
+   },
+   {
+    "en": "four",
+    "es": "cuatro",
+    "pt": "quatro"
+   },
+   {
+    "en": "five",
+    "es": "cinco",
+    "pt": "cinco"
+   },
+   {
+    "en": "six",
+    "es": "seis",
+    "pt": "seis"
+   },
+   {
+    "en": "seven",
+    "es": "siete",
+    "pt": "sete"
+   },
+   {
+    "en": "eight",
+    "es": "ocho",
+    "pt": "oito"
+   },
+   {
+    "en": "nine",
+    "es": "nueve",
+    "pt": "nove"
+   },
+   {
+    "en": "ten",
+    "es": "diez",
+    "pt": "dez"
+   }
+  ]
+ },
+ {
+  "id": "shapes",
+  "name": {
+   "en": "Shapes",
+   "es": "Formas",
+   "pt": "Formas"
+  },
+  "words": [
+   {
+    "en": "circle",
+    "es": "círculo",
+    "pt": "círculo"
+   },
+   {
+    "en": "square",
+    "es": "cuadrado",
+    "pt": "quadrado"
+   },
+   {
+    "en": "triangle",
+    "es": "triángulo",
+    "pt": "triângulo"
+   },
+   {
+    "en": "star",
+    "es": "estrella",
+    "pt": "estrela"
+   },
+   {
+    "en": "heart",
+    "es": "corazón",
+    "pt": "coração"
+   }
+  ]
+ },
+ {
+  "id": "people",
+  "name": {
+   "en": "Family and people",
+   "es": "Familia y personas",
+   "pt": "Família e pessoas"
+  },
+  "words": [
+   {
+    "en": "mom",
+    "es": "mamá",
+    "pt": "mamãe"
+   },
+   {
+    "en": "dad",
+    "es": "papá",
+    "pt": "papai"
+   },
+   {
+    "en": "baby",
+    "es": "bebé",
+    "pt": "bebê"
+   },
+   {
+    "en": "brother",
+    "es": "hermano",
+    "pt": "irmão"
+   },
+   {
+    "en": "sister",
+    "es": "hermana",
+    "pt": "irmã"
+   },
+   {
+    "en": "friend",
+    "es": "amigo",
+    "pt": "amigo"
+   },
+   {
+    "en": "boy",
+    "es": "niño",
+    "pt": "menino"
+   },
+   {
+    "en": "girl",
+    "es": "niña",
+    "pt": "menina"
+   }
+  ]
+ },
+ {
+  "id": "body",
+  "name": {
+   "en": "My body",
+   "es": "Mi cuerpo",
+   "pt": "Meu corpo"
+  },
+  "words": [
+   {
+    "en": "head",
+    "es": "cabeza",
+    "pt": "cabeça"
+   },
+   {
+    "en": "eyes",
+    "es": "ojos",
+    "pt": "olhos"
+   },
+   {
+    "en": "nose",
+    "es": "nariz",
+    "pt": "nariz"
+   },
+   {
+    "en": "mouth",
+    "es": "boca",
+    "pt": "boca"
+   },
+   {
+    "en": "ears",
+    "es": "orejas",
+    "pt": "orelhas"
+   },
+   {
+    "en": "hands",
+    "es": "manos",
+    "pt": "mãos"
+   },
+   {
+    "en": "feet",
+    "es": "pies",
+    "pt": "pés"
+   },
+   {
+    "en": "tummy",
+    "es": "pancita",
+    "pt": "barriga"
+   }
+  ]
+ },
+ {
+  "id": "animals",
+  "name": {
+   "en": "Animals",
+   "es": "Animales",
+   "pt": "Animais"
+  },
+  "words": [
+   {
+    "en": "dog",
+    "es": "perro",
+    "pt": "cachorro"
+   },
+   {
+    "en": "cat",
+    "es": "gato",
+    "pt": "gato"
+   },
+   {
+    "en": "bird",
+    "es": "pájaro",
+    "pt": "pássaro"
+   },
+   {
+    "en": "fish",
+    "es": "pez",
+    "pt": "peixe"
+   },
+   {
+    "en": "cow",
+    "es": "vaca",
+    "pt": "vaca"
+   },
+   {
+    "en": "duck",
+    "es": "pato",
+    "pt": "pato"
+   },
+   {
+    "en": "lion",
+    "es": "león",
+    "pt": "leão"
+   },
+   {
+    "en": "elephant",
+    "es": "elefante",
+    "pt": "elefante"
+   },
+   {
+    "en": "monkey",
+    "es": "mono",
+    "pt": "macaco"
+   },
+   {
+    "en": "bear",
+    "es": "oso",
+    "pt": "urso"
+   },
+   {
+    "en": "frog",
+    "es": "rana",
+    "pt": "sapo"
+   },
+   {
+    "en": "rabbit",
+    "es": "conejo",
+    "pt": "coelho"
+   }
+  ]
+ },
+ {
+  "id": "food",
+  "name": {
+   "en": "Food",
+   "es": "Comida",
+   "pt": "Comida"
+  },
+  "words": [
+   {
+    "en": "apple",
+    "es": "manzana",
+    "pt": "maçã"
+   },
+   {
+    "en": "banana",
+    "es": "plátano",
+    "pt": "banana"
+   },
+   {
+    "en": "bread",
+    "es": "pan",
+    "pt": "pão"
+   },
+   {
+    "en": "milk",
+    "es": "leche",
+    "pt": "leite"
+   },
+   {
+    "en": "egg",
+    "es": "huevo",
+    "pt": "ovo"
+   },
+   {
+    "en": "juice",
+    "es": "jugo",
+    "pt": "suco"
+   },
+   {
+    "en": "water",
+    "es": "agua",
+    "pt": "água"
+   },
+   {
+    "en": "cookie",
+    "es": "galleta",
+    "pt": "biscoito"
+   },
+   {
+    "en": "rice",
+    "es": "arroz",
+    "pt": "arroz"
+   },
+   {
+    "en": "cheese",
+    "es": "queso",
+    "pt": "queijo"
+   }
+  ]
+ },
+ {
+  "id": "clothes",
+  "name": {
+   "en": "Clothes",
+   "es": "Ropa",
+   "pt": "Roupas"
+  },
+  "words": [
+   {
+    "en": "hat",
+    "es": "gorro",
+    "pt": "gorro"
+   },
+   {
+    "en": "coat",
+    "es": "abrigo",
+    "pt": "casaco"
+   },
+   {
+    "en": "boots",
+    "es": "botas",
+    "pt": "botas"
+   },
+   {
+    "en": "scarf",
+    "es": "bufanda",
+    "pt": "cachecol"
+   },
+   {
+    "en": "gloves",
+    "es": "guantes",
+    "pt": "luvas"
+   },
+   {
+    "en": "shoes",
+    "es": "zapatos",
+    "pt": "sapatos"
+   },
+   {
+    "en": "socks",
+    "es": "calcetines",
+    "pt": "meias"
+   }
+  ]
+ },
+ {
+  "id": "home",
+  "name": {
+   "en": "Home and toys",
+   "es": "Casa y juguetes",
+   "pt": "Casa e brinquedos"
+  },
+  "words": [
+   {
+    "en": "ball",
+    "es": "pelota",
+    "pt": "bola"
+   },
+   {
+    "en": "book",
+    "es": "libro",
+    "pt": "livro"
+   },
+   {
+    "en": "bed",
+    "es": "cama",
+    "pt": "cama"
+   },
+   {
+    "en": "chair",
+    "es": "silla",
+    "pt": "cadeira"
+   },
+   {
+    "en": "cup",
+    "es": "taza",
+    "pt": "copo"
+   },
+   {
+    "en": "car",
+    "es": "carro",
+    "pt": "carro"
+   },
+   {
+    "en": "door",
+    "es": "puerta",
+    "pt": "porta"
+   },
+   {
+    "en": "toy",
+    "es": "juguete",
+    "pt": "brinquedo"
+   }
+  ]
+ },
+ {
+  "id": "nature",
+  "name": {
+   "en": "Nature and weather",
+   "es": "Naturaleza y clima",
+   "pt": "Natureza e tempo"
+  },
+  "words": [
+   {
+    "en": "sun",
+    "es": "sol",
+    "pt": "sol"
+   },
+   {
+    "en": "moon",
+    "es": "luna",
+    "pt": "lua"
+   },
+   {
+    "en": "tree",
+    "es": "árbol",
+    "pt": "árvore"
+   },
+   {
+    "en": "flower",
+    "es": "flor",
+    "pt": "flor"
+   },
+   {
+    "en": "seed",
+    "es": "semilla",
+    "pt": "semente"
+   },
+   {
+    "en": "snow",
+    "es": "nieve",
+    "pt": "neve"
+   },
+   {
+    "en": "rain",
+    "es": "lluvia",
+    "pt": "chuva"
+   },
+   {
+    "en": "cold",
+    "es": "frío",
+    "pt": "frio"
+   }
+  ]
+ },
+ {
+  "id": "actions",
+  "name": {
+   "en": "Action words",
+   "es": "Palabras de acción",
+   "pt": "Palavras de ação"
+  },
+  "words": [
+   {
+    "en": "eat",
+    "es": "comer",
+    "pt": "comer"
+   },
+   {
+    "en": "drink",
+    "es": "beber",
+    "pt": "beber"
+   },
+   {
+    "en": "sleep",
+    "es": "dormir",
+    "pt": "dormir"
+   },
+   {
+    "en": "jump",
+    "es": "saltar",
+    "pt": "pular"
+   },
+   {
+    "en": "run",
+    "es": "correr",
+    "pt": "correr"
+   },
+   {
+    "en": "sit",
+    "es": "sentarse",
+    "pt": "sentar"
+   },
+   {
+    "en": "look",
+    "es": "mirar",
+    "pt": "olhar"
+   },
+   {
+    "en": "clap",
+    "es": "aplaudir",
+    "pt": "bater palmas"
+   }
+  ]
+ },
+ {
+  "id": "little",
+  "name": {
+   "en": "Little words",
+   "es": "Palabras pequeñas",
+   "pt": "Palavras pequenas"
+  },
+  "words": [
+   {
+    "en": "hello",
+    "es": "hola",
+    "pt": "olá"
+   },
+   {
+    "en": "bye",
+    "es": "adiós",
+    "pt": "tchau"
+   },
+   {
+    "en": "yes",
+    "es": "sí",
+    "pt": "sim"
+   },
+   {
+    "en": "no",
+    "es": "no",
+    "pt": "não"
+   },
+   {
+    "en": "please",
+    "es": "por favor",
+    "pt": "por favor"
+   },
+   {
+    "en": "thank you",
+    "es": "gracias",
+    "pt": "obrigado"
+   }
+  ]
+ }
+]

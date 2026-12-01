@@ -42,6 +42,7 @@ T = {
 }
 YT = '<a href="https://www.youtube.com/@LearnWithIanKids">YouTube</a>'
 WORDS_DIR = {"es": "es/palabras", "pt": "pt/palavras"}
+FW_LI = {"es": '<li><a href="/es/primeras-100-palabras-en-ingles.html">Primeras 100 palabras en inglés para niños</a></li>', "pt": '<li><a href="/pt/primeiras-100-palavras-em-ingles.html">Primeiras 100 palavras em inglês para crianças</a></li>'}  # first_words.py
 WORDS_H = {"es": "Palabras en inglés", "pt": "Palavras em inglês"}
 
 
@@ -133,7 +134,7 @@ def build_hub(lang, topics):
     words = word_pages(lang)
     if words:
         boxes = (f'<section class="sbox"><h2>{WORDS_H[lang]}</h2><ul>'
-                 + "".join(f'<li><a href="{path}">{esc(h1)}</a></li>' for _, path, h1 in words) + "</ul></section>\n  ") + boxes
+                 + FW_LI.get(lang, "") + "".join(f'<li><a href="{path}">{esc(h1)}</a></li>' for _, path, h1 in words) + "</ul></section>\n  ") + boxes
     sm = re.search(r'<section class="signup noprint">.*?</section>', base, re.S)
     main = f'''<main class="wrap xpage">
   <p class="crumbs"><a href="/{PREFIX[lang]}">{t["home"]}</a> › {t["hub"]}</p>

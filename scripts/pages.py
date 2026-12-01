@@ -17,6 +17,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 SITE = "https://learnwithian.com"
 PREFIX = {"en": "", "es": "es/", "pt": "pt/"}
+FW = {"en": "/first-100-english-words.html", "es": "/es/primeras-100-palabras-en-ingles.html", "pt": "/pt/primeiras-100-palavras-em-ingles.html"}  # first_words.py
 LABEL = {"en": "English", "es": "Español", "pt": "Português"}
 T = {
     "en": dict(home="Home", free="FREE", age="Ages 2 to 6", mins="15 minutes", learns="Your child learns:", kicker="Free lesson plan",
@@ -148,7 +149,7 @@ def build_page(topic, lang):
   <h1>{html.escape(d["h1"])}</h1>
   {answer}<p class="lead"><b>{t["learns"]}</b> {d["learns"]}</p>{fact}
   <p style="margin-top:10px"><span class="badge-free">{t["age"]}</span> <span class="badge-free" style="background:var(--sun);color:var(--ink)">{t["mins"]}</span></p>
-  <section class="sbox"><span class="kicker">{t["kicker"]}</span><h2>{t["words"]}</h2>{li(d["words"])}</section>
+  <section class="sbox"><span class="kicker">{t["kicker"]}</span><h2><a href="{FW[lang]}">{t["words"]}</a></h2>{li(d["words"])}</section>
   <section class="sbox"><h2>{t["need"]}</h2>{li(d["need"])}</section>
   <section class="sbox"><h2>{t["play"]}</h2>{ol(d["steps"])}</section>
   <section class="sbox"><h2>{t["ease"]}</h2>{li(d["easy"])}</section>

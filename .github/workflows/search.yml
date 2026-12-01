@@ -36,6 +36,8 @@ jobs:
         run: python3 scripts/pages.py || true
       - name: Word pages in Spanish and Portuguese (never stops the site)
         run: python3 scripts/words.py || true
+      - name: First 100 English words page (never stops the site)
+        run: python3 scripts/first_words.py || true
       - name: The Weaver links the pages into the site
         run: python3 scripts/weave.py || true
       - name: Save changes
