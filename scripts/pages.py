@@ -22,15 +22,15 @@ LABEL = {"en": "English", "es": "Español", "pt": "Português"}
 T = {
     "en": dict(home="Home", free="FREE", age="Ages 2 to 6", mins="15 minutes", learns="Your child learns:", kicker="Free lesson plan",
                words="Words to practice", need="What you need", play="How to play", ease="Easier or harder", watch="Watch the episode",
-               watchlink="Watch the full episode free on YouTube", faq="Questions parents ask", src="Source", acts_h="Free printable {g} activities",
+               watchlink="Watch the full episode free on YouTube", faq="Questions parents ask", src="Source", upd="Updated", acts_h="Free printable {g} activities",
                acts_p="For preschool and toddlers, made from the episode pictures. Watch the episode, then print and play."),
     "es": dict(home="Inicio", free="GRATIS", age="De 2 a 6 años", mins="15 minutos", learns="Tu hijo aprende:", kicker="Plan de clase gratis",
                words="Palabras para practicar", need="Qué necesitas", play="Cómo jugar", ease="Más fácil o más difícil", watch="Mira el episodio",
-               watchlink="Mira el episodio completo gratis en YouTube", faq="Preguntas frecuentes", src="Fuente", acts_h="Juegos imprimibles gratis de {g}",
+               watchlink="Mira el episodio completo gratis en YouTube", faq="Preguntas frecuentes", src="Fuente", upd="Actualizado", acts_h="Juegos imprimibles gratis de {g}",
                acts_p="Para preescolar y niños pequeños, hechos con las imágenes del episodio. Mira el episodio, luego imprime y juega."),
     "pt": dict(home="Início", free="GRÁTIS", age="De 2 a 6 anos", mins="15 minutos", learns="Seu filho aprende:", kicker="Plano de aula grátis",
                words="Palavras para praticar", need="O que você precisa", play="Como brincar", ease="Mais fácil ou mais difícil", watch="Assista ao episódio",
-               watchlink="Assista ao episódio completo grátis no YouTube", faq="Perguntas frequentes", src="Fonte", acts_h="Jogos para imprimir grátis do {g}",
+               watchlink="Assista ao episódio completo grátis no YouTube", faq="Perguntas frequentes", src="Fonte", upd="Atualizado", acts_h="Jogos para imprimir grátis do {g}",
                acts_p="Para a educação infantil e crianças pequenas, feitos com as imagens do episódio. Assista ao episódio, depois imprima e brinque."),
 }
 GAME = {
@@ -93,7 +93,8 @@ def build_page(topic, lang):
     head = head.replace("</head>", alts + "</head>", 1) if "</head>" in head else head + alts
     ld = {"@context": "https://schema.org", "@type": "LearningResource", "name": d["h1"], "description": d["desc"],
           "inLanguage": lang, "educationalLevel": "Preschool", "typicalAgeRange": "2-6", "isAccessibleForFree": True,
-          "url": me, "provider": {"@type": "Organization", "name": "Learn with Ian", "url": SITE + "/"}}
+          "url": me, "provider": {"@type": "Organization", "name": "Learn with Ian", "url": SITE + "/"},
+          "datePublished": topic.get("live_from", ""), "dateModified": topic.get("geo") or topic.get("live_from", "")}
     graph = [ld]
     if d.get("faq"):  # GEO (1 Dec 2026): matches the visible questions word for word
         graph.append({"@type": "FAQPage", "inLanguage": lang, "mainEntity": [
@@ -139,6 +140,8 @@ def build_page(topic, lang):
     if d.get("fact") and d.get("fact_src"):
         fact = (f'\n  <p style="margin-top:8px">{html.escape(d["fact"])} '
                 f'({t["src"]}: <a href="{html.escape(d["fact_src"]["url"])}" rel="noopener">{html.escape(d["fact_src"]["name"])}</a>)</p>')
+    upd = topic.get("geo") or topic.get("live_from", "")
+    fact += f'\n  <p style="margin-top:6px;font-size:.85em;opacity:.75">{t["upd"]}: {upd}</p>' if upd else ""
     faq = ""
     if d.get("faq"):
         faq = (f'<section class="sbox"><h2>{t["faq"]}</h2>' +

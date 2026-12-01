@@ -37,6 +37,8 @@ jobs:
         run: python3 scripts/first_words.py || true
       - name: The Weaver links the activity pages into the site (never stops the update)
         run: python3 scripts/weave.py || true
+      - name: GEO about page, footer link, llms files (never stops the site)
+        run: python3 scripts/geo_site.py || true
       - name: Pinterest pictures for the activity pages (never stops the update)
         run: |
           python3 -m pip install --quiet pillow || true
