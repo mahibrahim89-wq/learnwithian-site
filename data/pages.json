@@ -41,7 +41,27 @@
     "<b>Younger children:</b> start with three colors (red, blue, yellow) and let them point instead of speaking.",
     "<b>Older children:</b> ask for two colors at once, or the whole sentence: &ldquo;It is a blue ball.&rdquo;",
     "<b>Mixed group:</b> pair a younger child with an older one and let them hunt together."
-   ]
+   ],
+   "answer": "Color Hunt Game for Toddlers is a free, 15-minute activity for ages 2 to 6. Children learn to say six colors in English (red, blue, yellow, orange, green, purple) and find each one around the room.",
+   "faq": [
+    [
+     "Can a 2-year-old do the Color Hunt game?",
+     "Yes. A 2-year-old can point to or touch a color they find, even without saying the word. Start with two or three colors, say each word aloud, and add the rest on another day."
+    ],
+    [
+     "What if my child does not speak English yet?",
+     "That is fine. The hunt is hands-on, so your child learns by finding, pointing and hearing the color words. Saying the words back can come later, at their own pace."
+    ],
+    [
+     "How can I use it in a class or at home?",
+     "Show the episode \"Ian's Color Day\", then let children hunt for each of the six colors around the room. At home, do it as a short 15-minute game, one color at a time."
+    ]
+   ],
+   "fact": "Young children learn language best through play and warm back-and-forth interaction with adults, such as naming and talking about the things they find and touch.",
+   "fact_src": {
+    "name": "Harvard Center on the Developing Child: Serve and Return",
+    "url": "https://developingchild.harvard.edu/science/key-concepts/serve-and-return/"
+   }
   },
   "es": {
    "slug": "juego-de-colores-en-ingles",
@@ -74,7 +94,27 @@
     "<b>Más pequeños:</b> empieza con tres colores (red, blue, yellow) y deja que señalen en lugar de hablar.",
     "<b>Mayores:</b> pide dos colores a la vez, o la frase completa: &ldquo;It is a blue ball.&rdquo;",
     "<b>Grupo mixto:</b> junta a un niño pequeño con uno mayor para que busquen juntos."
-   ]
+   ],
+   "answer": "El juego Color Hunt para niños pequeños es una actividad gratis de unos 15 minutos, de 2 a 6 años. Los niños aprenden a decir seis colores en inglés (red, blue, yellow, orange, green, purple) y a encontrar cada uno en la sala.",
+   "faq": [
+    [
+     "¿Puede un niño de 2 años hacer el juego Color Hunt?",
+     "Sí. Un niño de 2 años puede señalar o tocar el color que encuentra, aunque todavía no diga la palabra. Empiece con dos o tres colores, diga cada palabra en voz alta y agregue el resto otro día."
+    ],
+    [
+     "¿Y si mi hijo todavía no habla inglés?",
+     "No hay problema. La búsqueda es práctica, así que su hijo aprende encontrando, señalando y escuchando los nombres de los colores. Repetir las palabras puede llegar después, a su propio ritmo."
+    ],
+    [
+     "¿Cómo lo uso en clase o en casa?",
+     "Muestre el episodio \"Ian's Color Day\" y luego pida a los niños que busquen cada uno de los seis colores en la sala. En casa, juéguelo unos 15 minutos, un color a la vez."
+    ]
+   ],
+   "fact": "Los niños pequeños aprenden mejor el lenguaje mediante el juego y la interacción cálida de ida y vuelta con los adultos, como nombrar y comentar lo que encuentran y tocan.",
+   "fact_src": {
+    "name": "Harvard Center on the Developing Child: Serve and Return",
+    "url": "https://developingchild.harvard.edu/science/key-concepts/serve-and-return/"
+   }
   },
   "pt": {
    "slug": "jogo-de-cores-em-ingles",
@@ -107,8 +147,29 @@
     "<b>Menores:</b> comece com três cores (red, blue, yellow) e deixe apontar em vez de falar.",
     "<b>Maiores:</b> peça duas cores ao mesmo tempo, ou a frase completa: &ldquo;It is a blue ball.&rdquo;",
     "<b>Grupo misto:</b> junte uma criança menor com uma maior para procurarem juntas."
-   ]
-  }
+   ],
+   "answer": "O Color Hunt Game para crianças pequenas é uma atividade gratuita de cerca de 15 minutos, de 2 a 6 anos. As crianças aprendem a dizer seis cores em inglês (red, blue, yellow, orange, green, purple) e a encontrar cada uma na sala.",
+   "faq": [
+    [
+     "Uma criança de 2 anos consegue fazer o Color Hunt?",
+     "Sim. Uma criança de 2 anos pode apontar ou tocar na cor que encontrar, mesmo sem dizer a palavra. Comece com duas ou três cores, diga cada palavra em voz alta e deixe o resto para outro dia."
+    ],
+    [
+     "E se meu filho ainda não fala inglês?",
+     "Tudo bem. A busca é prática, então seu filho aprende encontrando, apontando e ouvindo os nomes das cores. Repetir as palavras pode vir depois, no ritmo dele."
+    ],
+    [
+     "Como usar em sala de aula ou em casa?",
+     "Mostre o episódio \"Ian's Color Day\" e depois peça que as crianças procurem cada uma das seis cores pela sala. Em casa, faça uma brincadeira de uns 15 minutos, uma cor por vez."
+    ]
+   ],
+   "fact": "As crianças pequenas aprendem melhor a linguagem por meio de brincadeiras e da interação calorosa de ida e volta com adultos, como nomear e conversar sobre o que encontram e tocam.",
+   "fact_src": {
+    "name": "Harvard Center on the Developing Child: Serve and Return",
+    "url": "https://developingchild.harvard.edu/science/key-concepts/serve-and-return/"
+   }
+  },
+  "geo": "2026-12-01"
  },
  {
   "id": "shape-hunt-activity",
@@ -147,6 +208,21 @@
    "easy": [
     "<b>Younger children:</b> hunt only for circles first.",
     "<b>Older children:</b> count how many of each shape you found, or find a shape that is not on the sheets."
+   ],
+   "answer": "Shape Hunt is a free activity for ages 2 to 6 that takes about 15 minutes. Children learn to recognise and say circle, square and triangle in English, then spot those shapes in everyday things around them.",
+   "faq": [
+    [
+     "Can a 2-year-old do the Shape Hunt?",
+     "Yes. A 2-year-old can point to a circle, square or triangle and copy the word with you. Start with one shape and don't worry about getting every answer right."
+    ],
+    [
+     "What if my child does not speak English yet?",
+     "That is fine. The cartoon and the shapes show the meaning, so your child can point first and repeat circle, square and triangle when ready."
+    ],
+    [
+     "How can I use it at home or in a class?",
+     "Watch the episode, then go on a 15-minute hunt around the room or house. Ask children to find and name a circle, a square and a triangle, and use the free printable games afterwards."
+    ]
    ]
   },
   "es": {
@@ -175,6 +251,21 @@
    "easy": [
     "<b>Más pequeños:</b> busquen solo círculos al principio.",
     "<b>Mayores:</b> cuenten cuántas formas de cada tipo encontraron, o busquen una forma que no esté en las hojas."
+   ],
+   "answer": "La Búsqueda de formas es una actividad gratuita para niños de 2 a 6 años que dura unos 15 minutos. Los niños aprenden a reconocer y decir en inglés circle, square y triangle, y a encontrar esas formas en objetos cotidianos.",
+   "faq": [
+    [
+     "¿Puede hacer la Búsqueda de formas un niño de 2 años?",
+     "Sí. Un niño de 2 años puede señalar un círculo, un cuadrado o un triángulo y repetir la palabra contigo. Empieza con una sola forma y no te preocupes si no acierta todo."
+    ],
+    [
+     "¿Qué pasa si mi hijo aún no habla inglés?",
+     "No hay problema. El dibujo animado y las formas muestran el significado, así que tu hijo puede señalar primero y repetir circle, square y triangle cuando se sienta listo."
+    ],
+    [
+     "¿Cómo la uso en casa o en clase?",
+     "Mira el episodio y luego haz una búsqueda de 15 minutos por el salón o la casa. Pide a los niños que encuentren y nombren un circle, un square y un triangle, y usa después los juegos imprimibles gratuitos."
+    ]
    ]
   },
   "pt": {
@@ -203,8 +294,24 @@
    "easy": [
     "<b>Menores:</b> procurem só círculos no começo.",
     "<b>Maiores:</b> contem quantas formas de cada tipo encontraram, ou procurem uma forma que não esteja nas folhas."
+   ],
+   "answer": "A Caça às formas é uma atividade gratuita para crianças de 2 a 6 anos que leva cerca de 15 minutos. As crianças aprendem a reconhecer e dizer em inglês circle, square e triangle, e a encontrar essas formas em objetos do dia a dia.",
+   "faq": [
+    [
+     "Uma criança de 2 anos consegue fazer a Caça às formas?",
+     "Sim. Uma criança de 2 anos pode apontar um círculo, um quadrado ou um triângulo e repetir a palavra com você. Comece com uma forma só e não se preocupe se nem tudo der certo."
+    ],
+    [
+     "E se meu filho ainda não fala inglês?",
+     "Tudo bem. O desenho animado e as formas mostram o significado, então seu filho pode apontar primeiro e repetir circle, square e triangle quando se sentir pronto."
+    ],
+    [
+     "Como usar em casa ou na sala de aula?",
+     "Assista ao episódio e depois faça uma caça de 15 minutos pela sala ou pela casa. Peça às crianças que encontrem e nomeiem um circle, um square e um triangle, e use depois os jogos imprimíveis gratuitos."
+    ]
    ]
-  }
+  },
+  "geo": "2026-12-01"
  },
  {
   "id": "christmas-words-game",
@@ -249,6 +356,21 @@
     "<b>Younger children:</b> start with three things (tree, star, bell) and let them point instead of speaking.",
     "<b>Older children:</b> hide two things at once, or ask for the whole sentence: &ldquo;The ribbon is missing.&rdquo;",
     "<b>Mixed group:</b> pair a younger child with an older one. The older child hides, and the younger child points."
+   ],
+   "answer": "The Christmas Words Game \"What Is Missing?\" is a free activity for ages 2 to 6, taking about 15 minutes. Children learn to name a tree, star, bell, lights, present and ribbon in English, and say which one is missing.",
+   "faq": [
+    [
+     "Can a 2-year-old do this Christmas words game?",
+     "Yes, with help. A 2-year-old can point to or repeat one or two words, like star or bell, while you do the rest. Older children can name all six items and say which is missing."
+    ],
+    [
+     "What if my child does not speak English yet?",
+     "That is fine, because the game starts with listening. Say each word, point to the picture, and let your child point or copy you. Naming the missing item will come with repeated play."
+    ],
+    [
+     "How can I use it in a class or at home?",
+     "Show the six Christmas pictures and name them together. Then hide one and ask what is missing. It works with a whole class, a small group, or one child at the kitchen table."
+    ]
    ]
   },
   "es": {
@@ -282,6 +404,21 @@
     "<b>Más pequeños:</b> empieza con tres cosas (tree, star, bell) y deja que señalen en lugar de hablar.",
     "<b>Mayores:</b> esconde dos cosas a la vez, o pide la frase completa: &ldquo;The ribbon is missing.&rdquo;",
     "<b>Grupo mixto:</b> junta a un niño pequeño con uno mayor. El mayor esconde y el pequeño señala."
+   ],
+   "answer": "El juego de palabras navideñas \"¿Qué falta?\" es una actividad gratuita de 2 a 6 años, de unos 15 minutos. Los niños aprenden a nombrar en inglés un árbol, una estrella, una campana, luces, un regalo y un lazo, y a decir cuál falta.",
+   "faq": [
+    [
+     "¿Puede un niño de 2 años hacer este juego de palabras navideñas?",
+     "Sí, con ayuda. A los 2 años puede señalar o repetir una o dos palabras, como star o bell, mientras usted hace el resto. Los más grandes pueden nombrar los seis objetos y decir cuál falta."
+    ],
+    [
+     "¿Qué pasa si mi hijo todavía no habla inglés?",
+     "No hay problema, porque el juego empieza escuchando. Diga cada palabra, señale la imagen y deje que su hijo señale o le imite. Nombrar lo que falta llegará jugando varias veces."
+    ],
+    [
+     "¿Cómo lo uso en clase o en casa?",
+     "Muestre las seis imágenes navideñas y nómbrenlas juntos. Luego esconda una y pregunte qué falta. Funciona con toda la clase, con un grupo pequeño o con un solo niño en la mesa de la cocina."
+    ]
    ]
   },
   "pt": {
@@ -315,8 +452,24 @@
     "<b>Menores:</b> comece com três coisas (tree, star, bell) e deixe apontar em vez de falar.",
     "<b>Maiores:</b> esconda duas coisas ao mesmo tempo, ou peça a frase completa: &ldquo;The ribbon is missing.&rdquo;",
     "<b>Grupo misto:</b> junte uma criança menor com uma maior. A maior esconde e a menor aponta."
+   ],
+   "answer": "O jogo de palavras de Natal \"O que está faltando?\" é uma atividade gratuita para crianças de 2 a 6 anos, com cerca de 15 minutos. As crianças aprendem a nomear em inglês árvore, estrela, sino, luzes, presente e fita, e a dizer qual está faltando.",
+   "faq": [
+    [
+     "Uma criança de 2 anos consegue fazer este jogo de palavras de Natal?",
+     "Sim, com ajuda. Aos 2 anos ela pode apontar ou repetir uma ou duas palavras, como star ou bell, enquanto você faz o resto. As maiores podem nomear os seis itens e dizer qual está faltando."
+    ],
+    [
+     "E se meu filho ainda não fala inglês?",
+     "Não tem problema, pois o jogo começa pela escuta. Diga cada palavra, aponte a imagem e deixe a criança apontar ou imitar você. Dizer o que falta virá com a brincadeira repetida."
+    ],
+    [
+     "Como usar em sala de aula ou em casa?",
+     "Mostre as seis imagens de Natal e nomeiem juntos. Depois esconda uma e pergunte o que está faltando. Funciona com a turma toda, com um grupo pequeno ou com uma criança só na mesa da cozinha."
+    ]
    ]
-  }
+  },
+  "geo": "2026-12-01"
  },
  {
   "id": "winter-clothes-game",
@@ -360,7 +513,27 @@
     "<b>Younger children:</b> start with two items (hat and gloves), stay close and let them point instead of speaking.",
     "<b>Older children:</b> ask for the whole sentence: &ldquo;I am wearing a hat and gloves because it is cold.&rdquo;",
     "<b>Mixed group:</b> pair a younger child with an older one. The older child names the clothes and helps to dress."
-   ]
+   ],
+   "answer": "The Winter Clothes Game for Toddlers is a free, 15-minute dress-up activity for ages 2 to 6. Children learn to name a hat, scarf, gloves, coat and boots in English and say why we wear them when it is cold.",
+   "faq": [
+    [
+     "Can a 2-year-old do this winter clothes activity?",
+     "Yes. A 2-year-old can simply point to, touch or put on each item and repeat one word at a time, like hat or boots. Saying full sentences about the cold can wait until they are older."
+    ],
+    [
+     "What if my child does not speak English yet?",
+     "That is fine, because the activity is built for beginners. Hold up or wear each item, say its name slowly, and let your child copy the word or just point. The cartoon episode adds extra practice."
+    ],
+    [
+     "How can I use it in a class or at home?",
+     "At home, dress up with real clothes from your closet. In a class, lay the five items on a table and let children take turns choosing one, naming it, and saying why we wear it."
+    ]
+   ],
+   "fact": "Young children learn language best when adults talk, respond and take turns with them during everyday back-and-forth moments, like naming things together while getting dressed.",
+   "fact_src": {
+    "name": "Harvard Center on the Developing Child: Serve and Return",
+    "url": "https://developingchild.harvard.edu/science/key-concepts/serve-and-return/"
+   }
   },
   "es": {
    "slug": "ropa-de-invierno-en-ingles",
@@ -392,7 +565,27 @@
     "<b>Más pequeños:</b> empieza con dos prendas (hat y gloves), quédate cerca y deja que señalen en lugar de hablar.",
     "<b>Mayores:</b> pide la frase completa: &ldquo;I am wearing a hat and gloves because it is cold.&rdquo;",
     "<b>Grupo mixto:</b> junta a un niño pequeño con uno mayor. El mayor dice los nombres y ayuda a vestirse."
-   ]
+   ],
+   "answer": "El Juego de la ropa de invierno para niños pequeños es una actividad gratis de disfraces, de 2 a 6 años, de unos 15 minutos. Los niños aprenden a decir en inglés hat, scarf, gloves, coat y boots, y por qué los usamos con frío.",
+   "faq": [
+    [
+     "¿Puede hacer esta actividad un niño de 2 años?",
+     "Sí. Un niño de 2 años puede señalar, tocar o ponerse cada prenda y repetir una palabra a la vez, como hat o boots. Las frases completas sobre el frío pueden esperar a que crezca un poco."
+    ],
+    [
+     "¿Qué pasa si mi hijo todavía no habla inglés?",
+     "No hay problema, porque la actividad está pensada para principiantes. Muestra o póntela cada prenda, di su nombre despacio y deja que tu hijo repita la palabra o solo señale. El episodio animado ayuda a practicar más."
+    ],
+    [
+     "¿Cómo la uso en clase o en casa?",
+     "En casa, pueden disfrazarse con ropa real del armario. En clase, pon las cinco prendas sobre una mesa y deja que cada niño elija una, diga su nombre y explique por qué la usamos."
+    ]
+   ],
+   "fact": "Los niños pequeños aprenden mejor el lenguaje cuando los adultos les hablan, responden y se turnan con ellos en momentos cotidianos, como nombrar cosas juntos mientras se visten.",
+   "fact_src": {
+    "name": "Harvard Center on the Developing Child: Serve and Return",
+    "url": "https://developingchild.harvard.edu/science/key-concepts/serve-and-return/"
+   }
   },
   "pt": {
    "slug": "roupas-de-inverno-em-ingles",
@@ -424,8 +617,29 @@
     "<b>Menores:</b> comece com duas peças (hat e gloves), fique por perto e deixe apontar em vez de falar.",
     "<b>Maiores:</b> peça a frase completa: &ldquo;I am wearing a hat and gloves because it is cold.&rdquo;",
     "<b>Grupo misto:</b> junte uma criança menor com uma maior. A maior diz os nomes e ajuda a vestir."
-   ]
-  }
+   ],
+   "answer": "O Jogo das roupas de inverno para crianças pequenas é uma atividade grátis de fantasia, de 2 a 6 anos, de cerca de 15 minutos. As crianças aprendem a dizer em inglês hat, scarf, gloves, coat e boots, e por que usamos quando faz frio.",
+   "faq": [
+    [
+     "Uma criança de 2 anos consegue fazer esta atividade?",
+     "Sim. Aos 2 anos, a criança pode apontar, tocar ou vestir cada peça e repetir uma palavra de cada vez, como hat ou boots. Frases completas sobre o frio podem esperar até ela crescer mais um pouco."
+    ],
+    [
+     "E se meu filho ainda não fala inglês?",
+     "Tudo bem, pois a atividade é feita para iniciantes. Mostre ou vista cada peça, diga o nome devagar e deixe a criança repetir a palavra ou só apontar. O episódio animado ajuda a praticar mais."
+    ],
+    [
+     "Como usar em sala de aula ou em casa?",
+     "Em casa, vocês podem se vestir com roupas de verdade do armário. Na sala, coloque as cinco peças sobre a mesa e deixe cada criança escolher uma, dizer o nome e explicar por que a usamos."
+    ]
+   ],
+   "fact": "As crianças pequenas aprendem melhor a linguagem quando os adultos conversam, respondem e se revezam com elas em momentos do dia a dia, como nomear as coisas juntos na hora de se vestir.",
+   "fact_src": {
+    "name": "Harvard Center on the Developing Child: Serve and Return",
+    "url": "https://developingchild.harvard.edu/science/key-concepts/serve-and-return/"
+   }
+  },
+  "geo": "2026-12-01"
  },
  {
   "id": "animal-sounds-game",
@@ -470,6 +684,21 @@
     "<b>Younger children:</b> use only three animals (lion, elephant, monkey) and let them point to the picture instead of speaking.",
     "<b>Older children:</b> ask for the whole sentence: &ldquo;It is a big elephant.&rdquo; Let them be the sound-maker.",
     "<b>Mixed group:</b> let older children make the sounds and younger children find the matching picture."
+   ],
+   "answer": "Animal Sounds Game for Toddlers is a free, 15-minute zoo guessing game for ages 2 to 6. Children learn to name common zoo animals in English, like lion, elephant and monkey, and say one thing about each.",
+   "faq": [
+    [
+     "Can a 2-year-old play the zoo guessing game?",
+     "Yes. A 2-year-old can join by making the animal sound, pointing to the picture or repeating one word like \"lion\". Older children can add a short sentence about each animal."
+    ],
+    [
+     "What if my child does not speak English yet?",
+     "That is fine. The game uses six simple animal words, pictures and sounds, so children can take part by listening, copying and pointing before they say the words themselves."
+    ],
+    [
+     "How can I use it in a class or at home?",
+     "Show the animals from the episode \"Ian's Zoo Day\", then take turns guessing from sounds and pictures. At home, a parent can play with one child; in class, small groups work well."
+    ]
    ]
   },
   "es": {
@@ -503,6 +732,21 @@
     "<b>Más pequeños:</b> usa solo tres animales (lion, elephant, monkey) y deja que señalen la imagen en lugar de hablar.",
     "<b>Mayores:</b> pide la frase completa: &ldquo;It is a big elephant.&rdquo; Deja que ellos hagan los sonidos.",
     "<b>Grupo mixto:</b> los mayores hacen los sonidos y los más pequeños buscan la imagen que corresponde."
+   ],
+   "answer": "Animal Sounds Game for Toddlers es un juego gratis de adivinanzas del zoológico, de 2 a 6 años y unos 15 minutos. Los niños aprenden a nombrar en inglés animales comunes, como lion, elephant y monkey, y a decir algo de cada uno.",
+   "faq": [
+    [
+     "¿Puede jugar un niño de 2 años al juego de adivinar animales?",
+     "Sí. Un niño de 2 años puede participar haciendo el sonido del animal, señalando la imagen o repitiendo una palabra como \"lion\". Los más grandes pueden añadir una frase corta sobre cada animal."
+    ],
+    [
+     "¿Qué pasa si mi hijo todavía no habla inglés?",
+     "No hay problema. El juego usa seis palabras sencillas de animales, imágenes y sonidos, así que los niños pueden participar escuchando, imitando y señalando antes de decir las palabras."
+    ],
+    [
+     "¿Cómo puedo usarlo en clase o en casa?",
+     "Muestra los animales del episodio \"Ian's Zoo Day\" y luego túrnense para adivinar con sonidos e imágenes. En casa puede jugar un adulto con un niño; en clase funcionan bien los grupos pequeños."
+    ]
    ]
   },
   "pt": {
@@ -536,8 +780,24 @@
     "<b>Menores:</b> use só três animais (lion, elephant, monkey) e deixe apontar para a figura em vez de falar.",
     "<b>Maiores:</b> peça a frase completa: &ldquo;It is a big elephant.&rdquo; Deixe que eles façam os sons.",
     "<b>Grupo misto:</b> os maiores fazem os sons e os menores procuram a figura correspondente."
+   ],
+   "answer": "Animal Sounds Game for Toddlers é um jogo grátis de adivinhação no zoológico, de 2 a 6 anos e cerca de 15 minutos. As crianças aprendem a nomear em inglês animais comuns, como lion, elephant e monkey, e a dizer algo sobre cada um.",
+   "faq": [
+    [
+     "Uma criança de 2 anos consegue brincar de adivinhar os animais?",
+     "Sim. Uma criança de 2 anos pode participar fazendo o som do animal, apontando a imagem ou repetindo uma palavra como \"lion\". As maiores podem acrescentar uma frase curta sobre cada animal."
+    ],
+    [
+     "E se meu filho ainda não fala inglês?",
+     "Tudo bem. O jogo usa seis palavras simples de animais, imagens e sons, então as crianças podem participar ouvindo, imitando e apontando antes de dizer as palavras."
+    ],
+    [
+     "Como posso usar na sala de aula ou em casa?",
+     "Mostre os animais do episódio \"Ian's Zoo Day\" e depois revezem adivinhando com sons e imagens. Em casa, um adulto pode brincar com uma criança; na sala, grupos pequenos funcionam bem."
+    ]
    ]
-  }
+  },
+  "geo": "2026-12-01"
  },
  {
   "id": "plant-a-seed-activity",
@@ -581,7 +841,27 @@
     "<b>Younger children:</b> an adult helps with the bean. Children touch the soil and water, and say just one word at a time, or point.",
     "<b>Older children:</b> tell the steps in order: &ldquo;Seed, soil, water, sun, plant.&rdquo; Draw the cup each morning to show what changed.",
     "<b>Mixed group:</b> pair a younger child with an older one. The older child says the word, and the younger child does the action."
-   ]
+   ],
+   "answer": "The Plant a Seed Activity is a free, 15-minute bean cup garden for ages 2 to 6. Children plant a bean in a cup, say the English words seed, soil, water, sun and plant, and watch it grow.",
+   "faq": [
+    [
+     "Can a 2-year-old do the bean cup activity?",
+     "Yes. A 2-year-old can scoop soil, drop in the seed and pour a little water with help. They only need to point and try one word, like seed or water."
+    ],
+    [
+     "What if my child does not speak English yet?",
+     "That is fine. Show each item as you say its word: seed, soil, water, sun, plant. Children can point, copy and listen first. The cartoon episode repeats the words too."
+    ],
+    [
+     "How can I use it in a class or at home?",
+     "In class, give each child a cup and plant together in about 15 minutes. At home, plant beside your child, then check the cup each day and say the words again."
+    ]
+   ],
+   "fact": "Hands-on play, like planting a seed, helps young children explore their world, practice new words and build early skills through real experiences with adults who talk with them.",
+   "fact_src": {
+    "name": "NAEYC: Play",
+    "url": "https://www.naeyc.org/resources/topics/play"
+   }
   },
   "es": {
    "slug": "actividad-de-plantar-semillas",
@@ -613,7 +893,27 @@
     "<b>Más pequeños:</b> un adulto ayuda con el frijol. Los niños tocan la tierra y el agua, y dicen una sola palabra a la vez, o señalan.",
     "<b>Mayores:</b> cuentan los pasos en orden: &ldquo;Seed, soil, water, sun, plant.&rdquo; Dibujan el vaso cada mañana para mostrar qué cambió.",
     "<b>Grupo mixto:</b> junta a un niño pequeño con uno mayor. El mayor dice la palabra y el pequeño hace la acción."
-   ]
+   ],
+   "answer": "La Actividad de Plantar una Semilla es un jardín de frijol en un vasito, gratis, de 2 a 6 años y de unos 15 minutos. Los niños aprenden en inglés seed, soil, water, sun y plant mientras ven crecer su planta.",
+   "faq": [
+    [
+     "¿Puede un niño de 2 años hacer la actividad del vasito con frijol?",
+     "Sí. Con ayuda, un niño de 2 años puede echar tierra, poner la semilla y verter un poco de agua. Basta con que señale e intente decir una palabra, como seed o water."
+    ],
+    [
+     "¿Qué pasa si mi hijo todavía no habla inglés?",
+     "No hay problema. Muestre cada objeto mientras dice su palabra: seed, soil, water, sun, plant. Los niños pueden señalar, imitar y escuchar primero. El episodio animado también repite las palabras."
+    ],
+    [
+     "¿Cómo puedo usarla en clase o en casa?",
+     "En clase, dé un vasito a cada niño y planten juntos en unos 15 minutos. En casa, planten uno al lado del otro, miren el vasito cada día y repitan las palabras."
+    ]
+   ],
+   "fact": "El juego con las manos, como plantar una semilla, ayuda a los niños pequeños a explorar su mundo, practicar palabras nuevas y desarrollar habilidades con adultos que conversan con ellos.",
+   "fact_src": {
+    "name": "NAEYC: Play",
+    "url": "https://www.naeyc.org/resources/topics/play"
+   }
   },
   "pt": {
    "slug": "atividade-de-plantar-sementes",
@@ -645,8 +945,29 @@
     "<b>Menores:</b> um adulto ajuda com o feijão. As crianças tocam a terra e a água, e dizem uma palavra de cada vez, ou apontam.",
     "<b>Maiores:</b> contam os passos em ordem: &ldquo;Seed, soil, water, sun, plant.&rdquo; Desenham o copo toda manhã para mostrar o que mudou.",
     "<b>Grupo misto:</b> junte uma criança menor com uma maior. A maior diz a palavra e a menor faz a ação."
-   ]
-  }
+   ],
+   "answer": "A Atividade de Plantar uma Semente é um jardim de feijão no copinho, grátis, de 2 a 6 anos e com cerca de 15 minutos. As crianças aprendem em inglês seed, soil, water, sun e plant enquanto veem a planta crescer.",
+   "faq": [
+    [
+     "Uma criança de 2 anos consegue fazer a atividade do copinho com feijão?",
+     "Sim. Com ajuda, uma criança de 2 anos pode colocar terra, soltar a semente e despejar um pouco de água. Basta apontar e tentar dizer uma palavra, como seed ou water."
+    ],
+    [
+     "E se meu filho ainda não fala inglês?",
+     "Tudo bem. Mostre cada item enquanto diz a palavra: seed, soil, water, sun, plant. A criança pode apontar, imitar e ouvir primeiro. O episódio em desenho animado também repete as palavras."
+    ],
+    [
+     "Como usar a atividade na sala de aula ou em casa?",
+     "Na sala, dê um copinho a cada criança e plantem juntos em cerca de 15 minutos. Em casa, plante ao lado do seu filho, olhe o copinho todo dia e repita as palavras."
+    ]
+   ],
+   "fact": "A brincadeira com as mãos, como plantar uma semente, ajuda as crianças pequenas a explorar o mundo, praticar palavras novas e desenvolver habilidades com adultos que conversam com elas.",
+   "fact_src": {
+    "name": "NAEYC: Play",
+    "url": "https://www.naeyc.org/resources/topics/play"
+   }
+  },
+  "geo": "2026-12-01"
  },
  {
   "id": "counting-walk-activity",
@@ -691,7 +1012,27 @@
     "<b>Younger children:</b> walk to only three stops (1, 2 and 3). Let them point and touch while you count with them.",
     "<b>Older children:</b> give a number without the sheet and ask: &ldquo;Can you find <b>four</b> things?&rdquo; Then ask: &ldquo;How many?&rdquo;",
     "<b>Mixed group:</b> pair a younger child with an older one. The older child counts out loud and the younger child touches each thing."
-   ]
+   ],
+   "answer": "Counting Walk Activity for Toddlers is a free activity for ages 2 to 6, taking about 15 minutes. Children count objects from 1 to 5 in English, saying one number for each object.",
+   "faq": [
+    [
+     "Can a 2-year-old do this counting walk?",
+     "Yes. A 2-year-old can join by pointing, copying the words, or counting just one or two objects. Counting to five is the goal for later, so let them take part at their own pace."
+    ],
+    [
+     "What if my child does not speak English yet?",
+     "That is fine. The activity uses only six simple words: one, two, three, four, five and count. Say each number as you touch an object, and your child can listen and copy when ready."
+    ],
+    [
+     "How can I use it at home or in a class?",
+     "Watch the cartoon episode \"Ian's Number Walk\", then go on a short walk and count things you find, like stones or leaves. In a class, children can count toys or books. Printable games are free."
+    ]
+   ],
+   "fact": "Young children learn early math ideas, like counting, best through everyday play and hands-on experiences with real objects, supported by adults who join in and talk with them.",
+   "fact_src": {
+    "name": "NAEYC: Play",
+    "url": "https://www.naeyc.org/resources/topics/play"
+   }
   },
   "es": {
    "slug": "contar-hasta-5-en-ingles",
@@ -724,7 +1065,27 @@
     "<b>Más pequeños:</b> vayan solo a tres paradas (1, 2 y 3). Deja que señalen y toquen mientras cuentas con ellos.",
     "<b>Mayores:</b> di un número sin la hoja y pregunta: &ldquo;Can you find <b>four</b> things?&rdquo; Luego pregunta: &ldquo;How many?&rdquo;",
     "<b>Grupo mixto:</b> junta a un niño pequeño con uno mayor. El mayor cuenta en voz alta y el pequeño toca cada cosa."
-   ]
+   ],
+   "answer": "Counting Walk Activity for Toddlers es una actividad gratuita de 2 a 6 años, de unos 15 minutos. Los niños cuentan objetos del 1 al 5 en inglés, diciendo un número por cada objeto.",
+   "faq": [
+    [
+     "¿Puede hacer este paseo de contar un niño de 2 años?",
+     "Sí. Un niño de 2 años puede participar señalando, repitiendo las palabras o contando solo uno o dos objetos. Llegar a contar hasta cinco es la meta para después, así que déjalo ir a su ritmo."
+    ],
+    [
+     "¿Qué pasa si mi hijo todavía no habla inglés?",
+     "No hay problema. La actividad usa solo seis palabras sencillas: one, two, three, four, five y count. Di cada número al tocar un objeto, y tu hijo puede escuchar y repetir cuando esté listo."
+    ],
+    [
+     "¿Cómo la uso en casa o en el aula?",
+     "Mira el episodio animado \"Ian's Number Walk\", y luego da un paseo corto contando cosas que encuentres, como piedras u hojas. En el aula, los niños pueden contar juguetes o libros. Los juegos imprimibles son gratuitos."
+    ]
+   ],
+   "fact": "Los niños pequeños aprenden mejor las primeras ideas matemáticas, como contar, mediante el juego cotidiano y experiencias con objetos reales, acompañados por adultos que participan y conversan con ellos.",
+   "fact_src": {
+    "name": "NAEYC: Play",
+    "url": "https://www.naeyc.org/resources/topics/play"
+   }
   },
   "pt": {
    "slug": "contar-ate-5-em-ingles",
@@ -757,8 +1118,29 @@
     "<b>Menores:</b> vão a só três paradas (1, 2 e 3). Deixe apontar e tocar enquanto você conta com eles.",
     "<b>Maiores:</b> diga um número sem a folha e pergunte: &ldquo;Can you find <b>four</b> things?&rdquo; Depois pergunte: &ldquo;How many?&rdquo;",
     "<b>Grupo misto:</b> junte uma criança menor com uma maior. A maior conta em voz alta e a menor toca em cada coisa."
-   ]
-  }
+   ],
+   "answer": "Counting Walk Activity for Toddlers é uma atividade gratuita de 2 a 6 anos, de cerca de 15 minutos. As crianças contam objetos de 1 a 5 em inglês, dizendo um número para cada objeto.",
+   "faq": [
+    [
+     "Uma criança de 2 anos consegue fazer esta caminhada de contar?",
+     "Sim. Uma criança de 2 anos pode participar apontando, repetindo as palavras ou contando só um ou dois objetos. Contar até cinco é a meta para depois, então deixe a criança ir no seu ritmo."
+    ],
+    [
+     "E se meu filho ainda não fala inglês?",
+     "Tudo bem. A atividade usa apenas seis palavras simples: one, two, three, four, five e count. Diga cada número ao tocar um objeto, e seu filho pode ouvir e repetir quando estiver pronto."
+    ],
+    [
+     "Como usar em casa ou na sala de aula?",
+     "Assista ao episódio animado \"Ian's Number Walk\" e depois faça uma caminhada curta contando o que encontrar, como pedras ou folhas. Na sala, as crianças podem contar brinquedos ou livros. Os jogos para imprimir são gratuitos."
+    ]
+   ],
+   "fact": "Crianças pequenas aprendem melhor as primeiras ideias de matemática, como contar, por meio de brincadeiras do dia a dia e experiências com objetos reais, com adultos que participam e conversam com elas.",
+   "fact_src": {
+    "name": "NAEYC: Play",
+    "url": "https://www.naeyc.org/resources/topics/play"
+   }
+  },
+  "geo": "2026-12-01"
  },
  {
   "id": "countdown-game-for-preschoolers",
@@ -803,6 +1185,21 @@
     "<b>Younger children:</b> use only five cushions, count down from 5, and let them take away a cushion without having to say the number.",
     "<b>Older children:</b> let them lead the countdown and say it all by themselves, or ask: &ldquo;What number comes after seven?&rdquo;",
     "<b>Mixed group:</b> the older child says the number and the younger child takes the cushion away. Then swap."
+   ],
+   "answer": "Countdown Game for Preschoolers is a free activity for ages 2 to 6, about 15 minutes, where children count down from 10 to 1 in English, take away a cushion each time, then jump and shout \"Happy New Year!\"",
+   "faq": [
+    [
+     "Can a 2-year-old do the countdown game?",
+     "Yes. A 2-year-old can take a cushion away, jump and shout \"Happy New Year!\" without saying every number yet. They hear the numbers in English while the grown-up and older children count along."
+    ],
+    [
+     "What if my child does not speak English yet?",
+     "That is fine. Each number goes with a cushion being taken away, so the action shows the meaning. The child can listen first and join in with words like \"six\" or \"Happy New Year\" when ready."
+    ],
+    [
+     "How do I use the countdown game in class or at home?",
+     "Set out ten cushions, count down together from 10 to 1, and take away one cushion with each number. Finish with a big jump and a \"Happy New Year!\" shout. It takes about 15 minutes."
+    ]
    ]
   },
   "es": {
@@ -836,6 +1233,21 @@
     "<b>Más pequeños:</b> usa solo cinco cojines, cuenten desde 5 y deja que quiten el cojín sin tener que decir el número.",
     "<b>Mayores:</b> deja que dirijan la cuenta regresiva y la digan solos, o pregunta: &ldquo;What number comes after seven?&rdquo;",
     "<b>Grupo mixto:</b> el niño mayor dice el número y el pequeño quita el cojín. Luego cambian."
+   ],
+   "answer": "Countdown Game for Preschoolers es una actividad gratuita para niños de 2 a 6 años, de unos 15 minutos, en la que cuentan hacia atrás de 10 a 1 en inglés, quitan un cojín cada vez y saltan gritando \"Happy New Year!\"",
+   "faq": [
+    [
+     "¿Puede hacer el juego de la cuenta regresiva un niño de 2 años?",
+     "Sí. Un niño de 2 años puede quitar un cojín, saltar y gritar \"Happy New Year!\" sin decir todos los números aún. Escucha los números en inglés mientras el adulto y los más grandes cuentan."
+    ],
+    [
+     "¿Qué pasa si mi hijo todavía no habla inglés?",
+     "No hay problema. Cada número va con un cojín que se quita, así que la acción muestra el significado. El niño puede escuchar primero y unirse con palabras como \"six\" o \"Happy New Year\" cuando quiera."
+    ],
+    [
+     "¿Cómo uso el juego de la cuenta regresiva en clase o en casa?",
+     "Coloquen diez cojines, cuenten juntos de 10 a 1 y quiten un cojín con cada número. Terminen con un gran salto y el grito \"Happy New Year!\". Dura unos 15 minutos."
+    ]
    ]
   },
   "pt": {
@@ -869,8 +1281,24 @@
     "<b>Menores:</b> use só cinco almofadas, contem a partir do 5 e deixe tirar a almofada sem precisar dizer o número.",
     "<b>Maiores:</b> deixe liderar a contagem regressiva e dizer tudo sozinhas, ou pergunte: &ldquo;What number comes after seven?&rdquo;",
     "<b>Grupo misto:</b> a criança maior diz o número e a menor tira a almofada. Depois trocam."
+   ],
+   "answer": "Countdown Game for Preschoolers é uma atividade gratuita para crianças de 2 a 6 anos, de cerca de 15 minutos, em que contam de trás para frente de 10 a 1 em inglês, tiram uma almofada a cada número e pulam gritando \"Happy New Year!\"",
+   "faq": [
+    [
+     "Uma criança de 2 anos consegue fazer o jogo da contagem regressiva?",
+     "Sim. Uma criança de 2 anos pode tirar uma almofada, pular e gritar \"Happy New Year!\" sem dizer todos os números ainda. Ela ouve os números em inglês enquanto o adulto e os maiores contam."
+    ],
+    [
+     "E se meu filho ainda não fala inglês?",
+     "Tudo bem. Cada número vai junto com uma almofada que sai, então a ação mostra o significado. A criança pode ouvir primeiro e entrar com palavras como \"six\" ou \"Happy New Year\" quando quiser."
+    ],
+    [
+     "Como uso o jogo da contagem regressiva na sala de aula ou em casa?",
+     "Coloquem dez almofadas, contem juntos de 10 a 1 e tirem uma almofada a cada número. Terminem com um grande pulo e o grito \"Happy New Year!\". Leva cerca de 15 minutos."
+    ]
    ]
-  }
+  },
+  "geo": "2026-12-01"
  },
  {
   "id": "food-vocabulary-activities-for-toddlers",
@@ -914,7 +1342,27 @@
     "<b>Younger children:</b> use only three foods (apple, banana, milk), pick one food at a time, and let them point instead of speaking.",
     "<b>Older children:</b> ask for two foods in one sentence: &ldquo;An apple and milk, please.&rdquo; Then they say &ldquo;In the basket&rdquo; by themselves.",
     "<b>Mixed group:</b> pair a younger child with an older one. The older child says the names, the younger child packs the bag."
-   ]
+   ],
+   "answer": "The Basket and Bag Game is a free, 15-minute food vocabulary activity for ages 2 to 6. Children name apple, banana, bread, milk and egg in English and say whether each goes in the basket or the bag.",
+   "faq": [
+    [
+     "Can a 2-year-old do this food vocabulary activity?",
+     "Yes. A 2-year-old can simply point to a food, say a word like \"apple\", or drop it in the basket. Short turns work well, and no full sentences are needed."
+    ],
+    [
+     "What if my child does not speak English yet?",
+     "That is fine. The episode shows each food as it is named, so children can listen, point and repeat only the five words: apple, banana, bread, milk and egg."
+    ],
+    [
+     "How can I use it in a class or at home?",
+     "Watch \"Ian's Supermarket Trip\" first, then print the free game pages. Children take turns naming a food and placing it in the basket or the bag. It fits in about 15 minutes."
+    ]
+   ],
+   "fact": "Play is one of the main ways young children learn, and playful games with real objects help them build language and thinking skills.",
+   "fact_src": {
+    "name": "NAEYC: Play",
+    "url": "https://www.naeyc.org/resources/topics/play"
+   }
   },
   "es": {
    "slug": "juego-vocabulario-comida-en-ingles-para-ninos",
@@ -946,7 +1394,27 @@
     "<b>Más pequeños:</b> usa solo tres alimentos (apple, banana, milk), que elijan uno a la vez y deja que señalen en lugar de hablar.",
     "<b>Mayores:</b> pide dos alimentos en una frase: &ldquo;An apple and milk, please.&rdquo; Luego ellos dicen solos &ldquo;In the basket&rdquo;.",
     "<b>Grupo mixto:</b> junta a un niño pequeño con uno mayor. El mayor dice los nombres y el pequeño guarda las cosas en la bolsa."
-   ]
+   ],
+   "answer": "El Juego de la Canasta y la Bolsa es una actividad gratuita de vocabulario de comida, de 2 a 6 años, de unos 15 minutos. Los niños dicen en inglés apple, banana, bread, milk y egg, y si va en la canasta o en la bolsa.",
+   "faq": [
+    [
+     "¿Puede hacer esta actividad un niño de 2 años?",
+     "Sí. Un niño de 2 años puede señalar un alimento, decir una palabra como \"apple\" o ponerlo en la canasta. Los turnos cortos funcionan bien y no se necesitan oraciones completas."
+    ],
+    [
+     "¿Qué pasa si mi hijo todavía no habla inglés?",
+     "No hay problema. El episodio muestra cada alimento mientras se nombra, así que los niños pueden escuchar, señalar y repetir solo cinco palabras: apple, banana, bread, milk y egg."
+    ],
+    [
+     "¿Cómo la uso en clase o en casa?",
+     "Primero vean el episodio \"Ian's Supermarket Trip\" y luego impriman las hojas gratuitas del juego. Por turnos, cada niño nombra un alimento y lo pone en la canasta o en la bolsa. Dura unos 15 minutos."
+    ]
+   ],
+   "fact": "El juego es una de las principales formas en que los niños pequeños aprenden, y los juegos con objetos reales les ayudan a desarrollar el lenguaje y el pensamiento.",
+   "fact_src": {
+    "name": "NAEYC: Play",
+    "url": "https://www.naeyc.org/resources/topics/play"
+   }
   },
   "pt": {
    "slug": "jogo-vocabulario-comida-em-ingles-para-criancas",
@@ -978,7 +1446,28 @@
     "<b>Menores:</b> use só três alimentos (apple, banana, milk), deixe escolher um de cada vez e apontar em vez de falar.",
     "<b>Maiores:</b> peça dois alimentos em uma frase: &ldquo;An apple and milk, please.&rdquo; Depois eles dizem sozinhos &ldquo;In the basket&rdquo;.",
     "<b>Grupo misto:</b> junte uma criança menor com uma maior. A maior diz os nomes e a menor guarda tudo na sacola."
-   ]
-  }
+   ],
+   "answer": "O Jogo da Cesta e da Sacola é uma atividade gratuita de vocabulário de comida, de 2 a 6 anos, de cerca de 15 minutos. As crianças dizem em inglês apple, banana, bread, milk e egg, e se vai na cesta ou na sacola.",
+   "faq": [
+    [
+     "Uma criança de 2 anos consegue fazer esta atividade?",
+     "Sim. Uma criança de 2 anos pode apontar um alimento, dizer uma palavra como \"apple\" ou colocá-lo na cesta. Rodadas curtas funcionam bem e não são necessárias frases completas."
+    ],
+    [
+     "E se meu filho ainda não fala inglês?",
+     "Tudo bem. O episódio mostra cada alimento enquanto ele é nomeado, então a criança pode ouvir, apontar e repetir apenas cinco palavras: apple, banana, bread, milk e egg."
+    ],
+    [
+     "Como usar em sala de aula ou em casa?",
+     "Assistam primeiro ao episódio \"Ian's Supermarket Trip\" e depois imprimam as folhas gratuitas do jogo. Cada criança, na sua vez, nomeia um alimento e o coloca na cesta ou na sacola. Leva cerca de 15 minutos."
+    ]
+   ],
+   "fact": "O brincar é uma das principais formas de as crianças pequenas aprenderem, e jogos com objetos reais as ajudam a desenvolver a linguagem e o pensamento.",
+   "fact_src": {
+    "name": "NAEYC: Play",
+    "url": "https://www.naeyc.org/resources/topics/play"
+   }
+  },
+  "geo": "2026-12-01"
  }
 ]
