@@ -28,6 +28,15 @@ def esc(s):
     return html.escape(html.unescape(s or ""), quote=True)
 
 
+def plain(s):
+    return html.unescape(re.sub(r"<[^>]+>", "", s or ""))
+
+
+def rich(s):
+    """Text with only <b> kept (the writer may bold the English words)."""
+    return esc(s).replace("&lt;b&gt;", "<b>").replace("&lt;/b&gt;", "</b>")
+
+
 def url(lang, g):
     return f"/{GDIR[lang]}/{g[lang]['slug']}.html"
 
@@ -65,7 +74,7 @@ def build(g, lang, base):
               "publisher": {"@type": "Organization", "name": "Learn with Ian", "url": SITE + "/"},
               "audience": {"@type": "Audience", "audienceType": "Parents and preschool teachers of children ages 2 to 6"}},
              {"@type": "FAQPage", "inLanguage": lang, "mainEntity": [
-                 {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in d["faq"]]}]
+                 {"@type": "Question", "name": plain(q), "acceptedAnswer": {"@type": "Answer", "text": plain(a)}} for q, a in d["faq"]]}]
     if g.get("ytid"):
         graph.append({"@type": "VideoObject", "name": g.get("ep_title", ""), "description": d["desc"],
                       "thumbnailUrl": f"https://i.ytimg.com/vi/{g['ytid']}/hqdefault.jpg", "uploadDate": g.get("written", ""),
@@ -76,7 +85,7 @@ def build(g, lang, base):
     head = re.sub(r"<!--X:LANG-->.*?<!--/X:LANG-->", lambda m: bar, head, flags=re.S).replace(' aria-current="page"', "")
     fact = ""
     if d.get("fact") and d.get("fact_src"):
-        fact = f'<p style="margin-top:8px">{esc(d["fact"])} ({t["src"]}: <a href="{esc(d["fact_src"]["url"])}" rel="noopener">{esc(d["fact_src"]["name"])}</a>)</p>'
+        fact = f'<p style="margin-top:8px">{rich(d["fact"])} ({t["src"]}: <a href="{esc(d["fact_src"]["url"])}" rel="noopener">{esc(d["fact_src"]["name"])}</a>)</p>'
     video = ""
     if g.get("ytid"):
         video = (f'<section class="sbox"><h2>{t["watch"]}</h2><div class="player"><iframe src="https://www.youtube-nocookie.com/embed/{g["ytid"]}?rel=0" '
@@ -87,13 +96,13 @@ def build(g, lang, base):
   <p class="crumbs"><a href="/{PREFIX[lang]}">{t["home"]}</a> › <a href="/{PREFIX[lang]}play/">{t["hub"]}</a></p>
   <span class="badge-free">{t["free"]}</span> <span class="badge-free" style="background:var(--sun);color:var(--ink)">{t["age"]}</span>
   <h1>{esc(d["h1"])}</h1>
-  <p class="lead">{esc(d["answer"])}</p>
+  <p class="lead">{rich(d["answer"])}</p>
   {fact}
   <p style="margin-top:6px;font-size:.85em;opacity:.75">{t["upd"]}: {g.get("written", "")}</p>
-  <section class="sbox"><h2>{t["steps"]}</h2><ol>{"".join(f"<li>{esc(x)}</li>" for x in d["steps"])}</ol></section>
-  <section class="sbox"><h2>{t["tips"]}</h2><ul>{"".join(f"<li>{esc(x)}</li>" for x in d["tips"])}</ul></section>
+  <section class="sbox"><h2>{t["steps"]}</h2><ol>{"".join(f"<li>{rich(x)}</li>" for x in d["steps"])}</ol></section>
+  <section class="sbox"><h2>{t["tips"]}</h2><ul>{"".join(f"<li>{rich(x)}</li>" for x in d["tips"])}</ul></section>
   {video}
-  <section class="sbox"><h2>{t["faq"]}</h2>{"".join(f"<h3>{esc(q)}</h3><p>{esc(a)}</p>" for q, a in d["faq"])}</section>
+  <section class="sbox"><h2>{t["faq"]}</h2>{"".join(f"<h3>{rich(q)}</h3><p>{rich(a)}</p>" for q, a in d["faq"])}</section>
   {sm.group(0) if sm else ""}
 </main>'''
     return head + main + after
