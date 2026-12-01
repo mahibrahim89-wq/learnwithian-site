@@ -110,6 +110,17 @@ def ep_title(slug, fallback):
     return fallback
 
 
+def general_guides(lang):
+    """Guides with no episode (scripts/guides.py), linked from this page."""
+    try:
+        gs = json.loads((ROOT / "data" / "guides.json").read_text(encoding="utf-8"))
+    except Exception:
+        return ""
+    gdir = {"en": "guides", "es": "es/guias", "pt": "pt/guias"}[lang]
+    return "".join(f'<li><a href="/{gdir}/{g[lang]["slug"]}.html">{esc(g[lang]["h1"])}</a></li>'
+                   for g in gs if not g.get("episode") and (ROOT / gdir / (g[lang]["slug"] + ".html")).exists())
+
+
 def build(lang, groups, epw, base):
     t = T[lang]
     head, rest = base.split("<main", 1)
@@ -161,7 +172,7 @@ def build(lang, groups, epw, base):
   <h1>{esc(t["h1"])}</h1>
   <p class="lead">{esc(t["answer"])}</p>
   <p style="margin-top:8px">{esc(t["fact"])} ({t["src"]}: <a href="{HARVARD[1]}" rel="noopener">{esc(HARVARD[0])}</a>)</p>
-  <section class="sbox"><h2>{t["how_h"]}</h2><ul>{"".join(f"<li>{esc(x)}</li>" for x in t["how"])}</ul></section>
+  <section class="sbox"><h2>{t["how_h"]}</h2><ul>{"".join(f"<li>{esc(x)}</li>" for x in t["how"])}{general_guides(lang)}</ul></section>
   {boxes}<section class="sbox"><h2>{t["faq_h"]}</h2>{faq}</section>
   {sm.group(0) if sm else ""}
 </main>'''

@@ -32,10 +32,16 @@ jobs:
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: python3 scripts/geo_upgrade.py
+      - name: Write guides that answer real parent questions (never stops the site)
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python3 scripts/guides_write.py
       - name: Build the pages and the sitemap
         run: python3 scripts/pages.py || true
       - name: Word pages in Spanish and Portuguese (never stops the site)
         run: python3 scripts/words.py || true
+      - name: Guide pages (never stops the site)
+        run: python3 scripts/guides.py || true
       - name: First 100 English words page (never stops the site)
         run: python3 scripts/first_words.py || true
       - name: The Weaver links the new pages into the site

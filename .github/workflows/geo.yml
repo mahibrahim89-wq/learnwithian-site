@@ -28,7 +28,7 @@ jobs:
         run: |
           git config user.name "learnwithian-bot"
           git config user.email "hello@learnwithian.com"
-          git add data/geo_report.json
+          git add data/geo_report.json data/guide_plan.json
           if git diff --cached --quiet; then echo "Nothing new."; else
             git commit -m "GEO radar report"
             for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 20; done

@@ -98,6 +98,21 @@ def main():
     OUT.write_text(json.dumps({"date": today(), "named": named, "asked": len(rows), "rows": rows, "history": hist},
                               ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print(f"radar: named in {named}/{len(rows)} answers")
+    # questions where we were not named go to the guide writer's list (once)
+    try:
+        plan_p = ROOT / "data" / "guide_plan.json"
+        plan = json.loads(plan_p.read_text(encoding="utf-8")) if plan_p.exists() else []
+        have = {q.get("radar_q") for q in plan}
+        for r in rows:
+            if r.get("error") or r.get("in_sources") or r.get("in_answer") or r["q"] in have or "learn with ian" in r["q"].lower():
+                continue
+            plan.append({"id": "radar-" + "-".join(r["q"].lower().split()[:6]).replace("'", ""), "radar_q": r["q"], "lang": r["lang"],
+                         "en": r["q"] if r["lang"] == "en" else "(write the English version of the question below)",
+                         "es": r["q"] if r["lang"] == "es" else "(write the Spanish version)",
+                         "pt": r["q"] if r["lang"] == "pt" else "(write the Portuguese version)", "episode": "", "by": "radar"})
+        plan_p.write_text(json.dumps(plan, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    except Exception as e:
+        print("radar: could not update the guide list:", repr(e))
 
 
 if __name__ == "__main__":

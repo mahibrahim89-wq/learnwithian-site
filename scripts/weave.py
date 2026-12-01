@@ -95,6 +95,15 @@ def word_pages(lang):
     return out
 
 
+def guides_for():
+    """Guides (scripts/guides.py) that are built, for the topic lists."""
+    try:
+        gs = json.loads((ROOT / "data" / "guides.json").read_text(encoding="utf-8"))
+    except Exception:
+        return []
+    return [g for g in gs if (ROOT / "guides" / (g["en"]["slug"] + ".html")).exists()]
+
+
 def build_hub(lang, topics):
     """The list page, made from a real activity page so it looks like the rest of the site."""
     t = T[lang]
@@ -127,9 +136,13 @@ def build_hub(lang, topics):
     groups = {}
     for tp in topics:
         groups.setdefault(tp[lang]["topic"], []).append(tp)
+    gds = guides_for()
+    gdir = {"en": "guides", "es": "es/guias", "pt": "pt/guias"}[lang]
     boxes = "".join(
         f'<section class="sbox"><h2>{esc(name)}</h2><ul>' + "".join(
-            f'<li><a href="{play_path(lang, tp)}">{esc(tp[lang]["h1"])}</a></li>' for tp in tps) + "</ul></section>\n  "
+            f'<li><a href="{play_path(lang, tp)}">{esc(tp[lang]["h1"])}</a></li>' for tp in tps) + "".join(
+            f'<li><a href="/{gdir}/{g[lang]["slug"]}.html">{esc(g[lang]["h1"])}</a></li>'
+            for g in gds if g.get("episode") and g["episode"] in {tp["episode"] for tp in tps}) + "</ul></section>\n  "
         for name, tps in groups.items())
     words = word_pages(lang)
     if words:
