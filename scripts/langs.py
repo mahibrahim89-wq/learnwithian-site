@@ -32,7 +32,8 @@ CFG = {
                first="primeiras-100-palavras-em-ingles.html", age="2 a 6 anos", in_english="em inglês"),
     "fr": dict(voice="Address the adult reader (parent or teacher) with vous, never tu. Words that an adult says to the child use tu.",
                short="French", english_name="French (France, also read in Canada, Belgium and French-speaking Africa)", words="mots", guides="guides",
-               cards="cartes", about="a-propos.html", first="100-premiers-mots-en-anglais.html", age="2 à 6 ans", in_english="en anglais"),
+               cards="cartes", about="a-propos.html", first="100-premiers-mots-en-anglais.html", age="2 à 6 ans", in_english="en anglais",
+               board="fr-anglais"),  # board: the Pinterest feed of this language (pins-<board>.xml); set it once the board exists
     "it": dict(voice="Address the adult reader (parent or teacher) with the informal tu, in a warm tone. Words that an adult says to the child use tu.",
                short="Italian", english_name="Italian", words="parole", guides="guide", cards="flashcard", about="chi-siamo.html",
                first="prime-100-parole-in-inglese.html", age="2 a 6 anni", in_english="in inglese"),

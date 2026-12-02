@@ -407,7 +407,8 @@ def plan_pins(sets):
             except Exception as ex:
                 print("flashcards: pin not made", pid, "->", repr(ex))
                 continue
-            day = start if not last.get(lang) else max(start, (datetime.date.fromisoformat(last[lang]) + datetime.timedelta(days=1)).isoformat())
+            first = today() if lang not in LANGS else start  # a new board needs one Pin in its feed to be connected
+            day = first if not last.get(lang) else max(start, (datetime.date.fromisoformat(last[lang]) + datetime.timedelta(days=1)).isoformat())
             last[lang] = day
             doc["pins"].append({"id": pid, "lang": lang, "date": day, "topic": "flashcards-" + st["id"], "episode": st["episode"],
                                 "board": PIN_BOARD.get(lang) or st.get("board", "basics"), "title": plain(st[lang]["h1"])[:100],

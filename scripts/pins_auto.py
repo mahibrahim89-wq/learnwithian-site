@@ -17,6 +17,7 @@ import html
 import io
 import json
 import re
+import sys
 import urllib.request
 from pathlib import Path
 
@@ -39,6 +40,16 @@ T = {
     "es": dict(sub="Actividad gratis de 15 minutos  ·  2 a 6 años", words="Palabras en inglés", btn="ACTIVIDAD GRATIS", foot="Pasos + video gratis  ·  learnwithian.com"),
     "pt": dict(sub="Atividade grátis de 15 minutos  ·  2 a 6 anos", words="Palavras em inglês", btn="ATIVIDADE GRÁTIS", foot="Passo a passo + vídeo grátis  ·  learnwithian.com"),
 }
+
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import langs  # noqa: E402
+
+T = langs.ui("pins_auto", T)
+# a translated language gets Pins once it has its own board (langs.CFG "board") and its words (data/ui/pins_auto.json)
+MORE = [l for l in langs.SHOWN if langs.CFG[l].get("board") and l in T]
+PREFIX.update({l: langs.prefix(l) for l in MORE})
+LANG_BOARD.update({l: langs.CFG[l]["board"] for l in MORE})
 
 
 def B(s):
@@ -243,7 +254,7 @@ def main():
             pid = f'play-{tp["en"]["slug"]}-{lang}'
             if pid in have:
                 continue
-            if not (ROOT / PREFIX[lang] / "play" / (tp[lang]["slug"] + ".html")).exists():
+            if not isinstance(tp.get(lang), dict) or not (ROOT / PREFIX[lang] / "play" / (tp[lang]["slug"] + ".html")).exists():
                 continue
             hero = hero or episode_picture(tp["episode"])
             if hero is None:
@@ -255,7 +266,8 @@ def main():
             except Exception as e:
                 print(f"pins_auto: could not make {pid}: {e!r}")
                 continue
-            day = start if not last.get(lang) else max(start, (datetime.date.fromisoformat(last[lang]) + datetime.timedelta(days=1)).isoformat())
+            first = today().isoformat() if lang in MORE else start  # a new board needs one Pin in its feed to be connected
+            day = first if not last.get(lang) else max(start, (datetime.date.fromisoformat(last[lang]) + datetime.timedelta(days=1)).isoformat())
             last[lang] = day
             doc["pins"].append({
                 "id": pid, "lang": lang, "date": day, "topic": tp["id"], "episode": tp["episode"],

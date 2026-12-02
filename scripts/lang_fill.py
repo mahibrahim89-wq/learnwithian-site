@@ -187,7 +187,13 @@ def ui_sources():
     import words
     import discover
     weave_es = dict(weave.T["es"], words_h=weave.WORDS_H["es"])
-    return {
+    more = {}
+    try:  # the words on the Pinterest pictures (needs Pillow; skipped where it is not installed)
+        import pins_auto
+        more["pins_auto"] = (pins_auto.T["en"], pins_auto.T["es"])
+    except Exception:
+        pass
+    return more | {
         "extras": (None, extras.L10N["es"]), "extras_nav": (extras.NAV["en"], extras.NAV["es"]),
         "extras_signup": (extras.SIGNUP_T["en"], extras.SIGNUP_T["es"]),
         "pages": (pages.T["en"], pages.T["es"]), "pages_game": (None, {"pairs": [list(x) for x in pages.GAME["es"]]}),

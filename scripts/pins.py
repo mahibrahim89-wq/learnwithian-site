@@ -40,6 +40,7 @@ BOARDS = {
     "basics": "Shapes, colors and counting activities for toddlers",
     "zoo-garden": "Zoo and garden activities for preschool",
     "videos": "Learning videos for toddlers",
+    "fr-anglais": "Anglais pour enfants de maternelle : activités gratuites",
 }
 DESC = {
     "story": "Free printable {t} story sequencing cards for preschool and toddlers. Four pictures from the Learn with Ian cartoon {e}: "
