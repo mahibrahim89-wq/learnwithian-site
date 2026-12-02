@@ -364,5 +364,356 @@
     "url": "https://developingchild.harvard.edu/science/key-concepts/serve-and-return/"
    }
   }
+ },
+ {
+  "id": "age-start-english",
+  "by": "seed",
+  "written": "2026-12-02",
+  "episode": "ian-s-color-day",
+  "ytid": "5Cwxl4TWipE",
+  "ep_title": "Ian's Color Day",
+  "en": {
+   "slug": "what-age-can-child-start-learning-english",
+   "title": "At what age can a child start learning English? | Learn with Ian",
+   "h1": "At what age can a child start learning English?",
+   "desc": "Children can start enjoying English from age 2. A free 15-minute colors game for ages 2 to 6, with things you already have at home.",
+   "answer": "Children can start hearing and enjoying English from age 2, and ages 2 to 6 are a lovely time to play with it. At this age, learning is play: colors, songs and short chats with you. A few relaxed minutes a day is enough.",
+   "steps": [
+    "Collect one big, safe thing of each color, for example a red sock, a blue cup and a yellow towel.",
+    "Hold up each thing and say it clearly: <b>&ldquo;Red. This is red.&rdquo;</b>",
+    "Play &ldquo;Show me&rdquo;: say <b>&ldquo;Show me blue!&rdquo;</b> and let your child point to it or bring it to you.",
+    "Watch Ian&rsquo;s Color Day together, then look around the room and name the colors you see.",
+    "Finish while you tidy up: put each thing away and say <b>&ldquo;Bye-bye, red!&rdquo;</b>"
+   ],
+   "tips": [
+    "For 2-year-olds: use just one or two colors and let them only point. They do not need to speak yet.",
+    "For 5-6-year-olds: ask <b>&ldquo;What color is it?&rdquo;</b> and try short phrases like <b>&ldquo;a red cup&rdquo;</b>.",
+    "Common mistake: asking your child to repeat words or correcting them. Keep it playful and just say the word again yourself."
+   ],
+   "faq": [
+    [
+     "Is 2 too early to start English?",
+     "No. Hearing English in songs, play and simple words is gentle and natural at 2. Expect listening and pointing first. Words come in their own time."
+    ],
+    [
+     "Do I need to speak perfect English?",
+     "No. Simple, clear words said with a smile are enough. You can learn the words together with your child and enjoy it."
+    ],
+    [
+     "Will English confuse my child&rsquo;s home language?",
+     "Young children can enjoy more than one language. Keep talking to them in your home language every day and add English in short, happy play moments."
+    ]
+   ],
+   "fact": "Warm back-and-forth moments between a child and an adult, such as talking, smiling and answering each other, help build early language and learning.",
+   "fact_src": {
+    "name": "Harvard Center on the Developing Child: Serve and Return",
+    "url": "https://developingchild.harvard.edu/science/key-concepts/serve-and-return/"
+   }
+  },
+  "es": {
+   "slug": "a-que-edad-puede-nino-empezar-aprender-ingles",
+   "title": "¿A qué edad puede un niño empezar a aprender inglés? | Learn with Ian",
+   "h1": "¿A qué edad puede un niño empezar a aprender inglés?",
+   "desc": "Los niños pueden empezar a disfrutar el inglés desde los 2 años. Juego gratis de colores de 15 minutos para niños de 2 a 6 años, con cosas de casa.",
+   "answer": "Los niños pueden empezar a escuchar y disfrutar el inglés desde los 2 años, y de 2 a 6 años es una edad ideal para jugar con él. A esta edad se aprende jugando: colores, canciones y charlas cortas con usted. Unos minutos tranquilos al día bastan.",
+   "steps": [
+    "Reúna una cosa grande y segura de cada color, por ejemplo un calcetín <b>red</b>, una taza <b>blue</b> y una toalla <b>yellow</b>.",
+    "Muestre cada cosa y dígala con claridad: <b>&ldquo;Red. This is red.&rdquo;</b>",
+    "Jueguen a &ldquo;Show me&rdquo;: diga <b>&ldquo;Show me blue!&rdquo;</b> y deje que su hijo señale o le traiga el objeto.",
+    "Vean juntos Ian&rsquo;s Color Day y después miren la habitación y nombren los colores que ven.",
+    "Terminen mientras ordenan: guarden cada cosa y digan <b>&ldquo;Bye-bye, red!&rdquo;</b>"
+   ],
+   "tips": [
+    "Para niños de 2 años: use solo uno o dos colores y deje que solo señalen. Todavía no tienen que hablar.",
+    "Para niños de 5 a 6 años: pregunte <b>&ldquo;What color is it?&rdquo;</b> y prueben frases cortas como <b>&ldquo;a red cup&rdquo;</b>.",
+    "Error común: pedirle al niño que repita o corregirlo. Mantenga el juego alegre y simplemente repita usted la palabra."
+   ],
+   "faq": [
+    [
+     "¿A los 2 años es muy pronto para empezar inglés?",
+     "No. Escuchar inglés en canciones, juegos y palabras sencillas es suave y natural a los 2 años. Primero vendrán escuchar y señalar. Las palabras llegan a su tiempo."
+    ],
+    [
+     "¿Necesito hablar inglés perfecto?",
+     "No. Palabras simples y claras, dichas con una sonrisa, son suficientes. Puede aprenderlas junto con su hijo y disfrutarlo."
+    ],
+    [
+     "¿El inglés confundirá su idioma de casa?",
+     "Los niños pequeños pueden disfrutar más de un idioma. Siga hablándole en su idioma en casa todos los días y agregue el inglés en ratos cortos de juego."
+    ]
+   ],
+   "fact": "Los momentos cálidos de ida y vuelta entre un niño y un adulto, como hablar, sonreír y responderse, ayudan a construir el lenguaje y el aprendizaje temprano.",
+   "fact_src": {
+    "name": "Harvard Center on the Developing Child: Serve and Return",
+    "url": "https://developingchild.harvard.edu/science/key-concepts/serve-and-return/"
+   }
+  },
+  "pt": {
+   "slug": "com-que-idade-crianca-pode-comecar-aprender-ingles",
+   "title": "Com que idade a criança pode começar a aprender inglês? | Learn with Ian",
+   "h1": "Com que idade a criança pode começar a aprender inglês?",
+   "desc": "As crianças podem começar a curtir o inglês a partir dos 2 anos. Brincadeira grátis de cores de 15 minutos para crianças de 2 a 6 anos, com coisas de casa.",
+   "answer": "As crianças podem começar a ouvir e curtir o inglês a partir dos 2 anos, e de 2 a 6 anos é uma ótima fase para brincar com ele. Nessa idade, aprender é brincar: cores, músicas e conversas curtas com você. Alguns minutos tranquilos por dia bastam.",
+   "steps": [
+    "Separe uma coisa grande e segura de cada cor, por exemplo uma meia <b>red</b>, uma xícara <b>blue</b> e uma toalha <b>yellow</b>.",
+    "Mostre cada coisa e diga com clareza: <b>&ldquo;Red. This is red.&rdquo;</b>",
+    "Brinquem de &ldquo;Show me&rdquo;: diga <b>&ldquo;Show me blue!&rdquo;</b> e deixe seu filho apontar ou trazer o objeto.",
+    "Assistam juntos ao Ian&rsquo;s Color Day e depois olhem a sala e nomeiem as cores que virem.",
+    "Terminem enquanto arrumam: guardem cada coisa e digam <b>&ldquo;Bye-bye, red!&rdquo;</b>"
+   ],
+   "tips": [
+    "Para crianças de 2 anos: use só uma ou duas cores e deixe que apenas apontem. Elas ainda não precisam falar.",
+    "Para crianças de 5 a 6 anos: pergunte <b>&ldquo;What color is it?&rdquo;</b> e tentem frases curtas como <b>&ldquo;a red cup&rdquo;</b>.",
+    "Erro comum: pedir para a criança repetir ou corrigi-la. Mantenha a brincadeira leve e simplesmente repita você a palavra."
+   ],
+   "faq": [
+    [
+     "Aos 2 anos é cedo demais para começar o inglês?",
+     "Não. Ouvir inglês em músicas, brincadeiras e palavras simples é leve e natural aos 2 anos. Primeiro vêm ouvir e apontar. As palavras chegam no tempo da criança."
+    ],
+    [
+     "Preciso falar inglês perfeito?",
+     "Não. Palavras simples e claras, ditas com um sorriso, já bastam. Você pode aprender as palavras junto com seu filho e se divertir."
+    ],
+    [
+     "O inglês vai confundir o idioma de casa?",
+     "Crianças pequenas podem curtir mais de um idioma. Continue falando com ela no seu idioma todos os dias e traga o inglês em momentos curtos e alegres de brincadeira."
+    ]
+   ],
+   "fact": "Momentos calorosos de troca entre a criança e um adulto, como conversar, sorrir e responder um ao outro, ajudam a construir a linguagem e o aprendizado na primeira infância.",
+   "fact_src": {
+    "name": "Harvard Center on the Developing Child: Serve and Return",
+    "url": "https://developingchild.harvard.edu/science/key-concepts/serve-and-return/"
+   }
+  }
+ },
+ {
+  "id": "teach-animal-names",
+  "by": "seed",
+  "written": "2026-12-02",
+  "episode": "zoo-day",
+  "ytid": "baG8fJsSXFg",
+  "ep_title": "Ian's Zoo Day",
+  "en": {
+   "slug": "teach-toddler-animal-names-english",
+   "title": "How do I teach a toddler animal names in English? | Learn with Ian",
+   "h1": "How do I teach a toddler animal names in English?",
+   "desc": "A free 15-minute activity for ages 2 to 6: teach animal names in English with soft toys, simple sounds and play. No special materials needed.",
+   "answer": "Start with just three animals and say each name clearly, with its sound and a movement. Use soft toys or simple drawings, and keep it playful. Short, happy sessions repeated often work best for children aged 2 to 6.",
+   "steps": [
+    "Pick three animals, for example <b>cat</b>, <b>dog</b> and <b>fish</b>, and gather soft toys or draw them on paper.",
+    "Hold up each one and say the name slowly, then add the sound or a movement: &ldquo;Dog! Woof woof!&rdquo;",
+    "Hide the toys under a blanket or cushion and ask, &ldquo;Where is the dog?&rdquo; Let your child find it and say or point.",
+    "Watch Ian&rsquo;s Zoo Day together (a free 15-minute zoo animals cartoon) and point to the animals you already know.",
+    "Finish with an animal walk: &ldquo;Can you hop like a bunny? Can you swim like a fish?&rdquo;"
+   ],
+   "tips": [
+    "For 2-year-olds: use only two or three animals and accept pointing, sounds or a single word as a good answer.",
+    "For 5-6-year-olds: add short sentences like &ldquo;I see a big cat&rdquo; and ask, &ldquo;Which animal says moo?&rdquo;",
+    "Common mistake: quizzing or asking your child to &ldquo;say it again&rdquo;. Keep it a game and say the word yourself."
+   ],
+   "faq": [
+    [
+     "How many animals should I teach at once?",
+     "Two or three is enough for a toddler. Once those feel familiar, add one new animal at a time and keep revisiting the old ones."
+    ],
+    [
+     "My child answers in our home language. Is that okay?",
+     "Yes. Simply say the English word back warmly, for example &ldquo;Yes, a dog!&rdquo; Your child will start using the English word when ready."
+    ],
+    [
+     "How often should we practice?",
+     "A short 15-minute play session a few times a week is plenty. You can also repeat the names briefly during everyday moments, like looking at a picture book."
+    ]
+   ],
+   "fact": "Warm back-and-forth interaction between an adult and a young child, like naming and responding during play, supports healthy language development.",
+   "fact_src": {
+    "name": "Harvard Center on the Developing Child: Serve and Return",
+    "url": "https://developingchild.harvard.edu/science/key-concepts/serve-and-return/"
+   }
+  },
+  "es": {
+   "slug": "ensenar-nombres-animales-ingles-nino-pequeno",
+   "title": "¿Cómo enseñar nombres de animales en inglés a un niño pequeño? | Learn with Ian",
+   "h1": "¿Cómo enseñar los nombres de los animales en inglés a un niño pequeño?",
+   "desc": "Actividad gratis de 15 minutos para niños de 2 a 6 años: enseña los animales en inglés con peluches, sonidos y juego. Sin materiales especiales.",
+   "answer": "Empieza con solo tres animales y di cada nombre en inglés con claridad, junto con su sonido y un movimiento. Usa peluches o dibujos sencillos y mantén todo como un juego. Para niños de 2 a 6 años funcionan mejor las sesiones cortas y alegres, repetidas con frecuencia.",
+   "steps": [
+    "Elige tres animales, por ejemplo <b>cat</b>, <b>dog</b> y <b>fish</b>, y junta peluches o dibújalos en una hoja.",
+    "Muestra cada uno y di el nombre despacio, con su sonido o un movimiento: &ldquo;Dog! Woof woof!&rdquo;",
+    "Esconde los peluches bajo una manta o un cojín y pregunta: &ldquo;Where is the dog?&rdquo; Deja que tu hijo lo encuentre y lo diga o lo señale.",
+    "Vean juntos Ian&rsquo;s Zoo Day (un dibujo animado gratis de 15 minutos sobre animales del zoológico) y señalen los animales que ya conocen.",
+    "Termina con una caminata de animales: &ldquo;Can you hop like a bunny? Can you swim like a fish?&rdquo;"
+   ],
+   "tips": [
+    "Para niños de 2 años: usa solo dos o tres animales y acepta que señalen, hagan el sonido o digan una palabra.",
+    "Para niños de 5 a 6 años: añade frases cortas como &ldquo;I see a big cat&rdquo; y pregunta: &ldquo;Which animal says moo?&rdquo;",
+    "Error común: hacer preguntas tipo examen o pedir &ldquo;repítelo&rdquo;. Mantén el juego y di tú la palabra."
+   ],
+   "faq": [
+    [
+     "¿Cuántos animales enseño a la vez?",
+     "Dos o tres bastan para un niño pequeño. Cuando se sientan familiares, añade un animal nuevo a la vez y repasa los anteriores."
+    ],
+    [
+     "Mi hijo responde en español. ¿Está bien?",
+     "Sí. Repite la palabra en inglés con calidez, por ejemplo &ldquo;Yes, a dog!&rdquo; Tu hijo empezará a usar la palabra en inglés cuando esté listo."
+    ],
+    [
+     "¿Con qué frecuencia practicar?",
+     "Una sesión corta de 15 minutos varias veces por semana es suficiente. También puedes repetir los nombres en momentos cotidianos, como al mirar un cuento."
+    ]
+   ],
+   "fact": "La interacción cariñosa de ida y vuelta entre un adulto y un niño pequeño, como nombrar cosas y responder durante el juego, favorece el desarrollo del lenguaje.",
+   "fact_src": {
+    "name": "Harvard Center on the Developing Child: Serve and Return",
+    "url": "https://developingchild.harvard.edu/science/key-concepts/serve-and-return/"
+   }
+  },
+  "pt": {
+   "slug": "ensinar-nomes-animais-ingles-crianca-pequena",
+   "title": "Como ensinar os nomes dos animais em inglês para uma criança pequena? | Learn with Ian",
+   "h1": "Como ensinar os nomes dos animais em inglês para uma criança pequena?",
+   "desc": "Atividade grátis de 15 minutos para crianças de 2 a 6 anos: ensine os animais em inglês com bichinhos de pelúcia, sons e brincadeira. Sem materiais especiais.",
+   "answer": "Comece com apenas três animais e diga cada nome em inglês com clareza, junto com o som e um movimento. Use bichinhos de pelúcia ou desenhos simples e mantenha tudo como brincadeira. Para crianças de 2 a 6 anos, sessões curtas e alegres, repetidas com frequência, funcionam melhor.",
+   "steps": [
+    "Escolha três animais, por exemplo <b>cat</b>, <b>dog</b> e <b>fish</b>, e separe bichinhos de pelúcia ou desenhe-os em uma folha.",
+    "Mostre cada um e diga o nome devagar, com o som ou um movimento: &ldquo;Dog! Woof woof!&rdquo;",
+    "Esconda os bichinhos embaixo de um cobertor ou almofada e pergunte: &ldquo;Where is the dog?&rdquo; Deixe seu filho encontrar e falar ou apontar.",
+    "Assistam juntos a Ian&rsquo;s Zoo Day (um desenho grátis de 15 minutos sobre animais do zoológico) e apontem os animais que já conhecem.",
+    "Termine com uma caminhada de animais: &ldquo;Can you hop like a bunny? Can you swim like a fish?&rdquo;"
+   ],
+   "tips": [
+    "Para crianças de 2 anos: use só dois ou três animais e aceite apontar, fazer o som ou dizer uma palavra.",
+    "Para crianças de 5 a 6 anos: acrescente frases curtas como &ldquo;I see a big cat&rdquo; e pergunte: &ldquo;Which animal says moo?&rdquo;",
+    "Erro comum: fazer perguntas como em uma prova ou pedir &ldquo;fala de novo&rdquo;. Mantenha o jogo e diga você a palavra."
+   ],
+   "faq": [
+    [
+     "Quantos animais devo ensinar de uma vez?",
+     "Dois ou três bastam para uma criança pequena. Quando ficarem familiares, acrescente um animal novo por vez e revise os anteriores."
+    ],
+    [
+     "Meu filho responde em português. Tudo bem?",
+     "Sim. Repita a palavra em inglês com carinho, por exemplo &ldquo;Yes, a dog!&rdquo; Seu filho vai começar a usar a palavra em inglês quando estiver pronto."
+    ],
+    [
+     "Com que frequência praticar?",
+     "Uma sessão curta de 15 minutos algumas vezes por semana é suficiente. Você também pode repetir os nomes em momentos do dia a dia, como ao olhar um livro."
+    ]
+   ],
+   "fact": "A interação carinhosa de vai e vem entre um adulto e uma criança pequena, como nomear coisas e responder durante a brincadeira, apoia o desenvolvimento da linguagem.",
+   "fact_src": {
+    "name": "Harvard Center on the Developing Child: Serve and Return",
+    "url": "https://developingchild.harvard.edu/science/key-concepts/serve-and-return/"
+   }
+  }
+ },
+ {
+  "id": "winter-activities-toddlers",
+  "by": "seed",
+  "written": "2026-12-02",
+  "episode": "ian-s-snowy-day",
+  "ytid": "g-E2RaXlU0s",
+  "ep_title": "Ian's Snowy Day",
+  "en": {
+   "slug": "easy-winter-activities-toddlers-indoors",
+   "title": "What are easy winter activities for toddlers indoors? | Learn with Ian",
+   "h1": "What are easy winter activities for toddlers indoors?",
+   "desc": "Free 15-minute indoor winter play for ages 2 to 6. Learn snow, cold and warm words in English with things you already have at home.",
+   "answer": "Try a 15-minute indoor snow game: put on a hat and scarf, toss soft &ldquo;snowballs&rdquo; into a basket and tear paper snow. Say a few simple English words as you play, like <b>snow</b>, <b>cold</b> and <b>warm</b>. It is free and works well for ages 2 to 6.",
+   "steps": [
+    "Watch <b>Ian&rsquo;s Snowy Day</b>, a free cartoon about snow and winter, then say <b>snow</b> together.",
+    "Put on a hat, scarf and mittens (or big socks on hands) and say <b>hat</b>, <b>scarf</b>, <b>cold</b>.",
+    "Roll up white socks or scrunch paper into soft &ldquo;snowballs&rdquo; and toss them into a basket, counting <b>one, two, three</b>.",
+    "Tear white paper into small pieces with your hands, drop them like falling snow and say <b>snow, snow, snow!</b>",
+    "Cuddle under a blanket, rub your hands and say <b>I am warm</b>, then name the winter things you used."
+   ],
+   "tips": [
+    "For 2-year-olds: use only two words, <b>snow</b> and <b>warm</b>, and keep paper pieces big so nothing small goes near the mouth.",
+    "For 5-6-year-olds: ask them to say a full sentence, like <b>I have a warm hat</b>, or to sort clothes into <b>cold</b> and <b>warm</b> days.",
+    "Avoid correcting every word. Repeat it back correctly and keep the game light and fun."
+   ],
+   "faq": [
+    [
+     "Do I need to speak English well?",
+     "No. Say the few simple words in the guide, slowly and with actions. Your child learns from your warm voice and from hearing the words many times."
+    ],
+    [
+     "What if my child only wants to throw the snowballs?",
+     "That is fine. Throwing is the game. Just say <b>snow</b> or count each throw and let your child lead the play."
+    ],
+    [
+     "Is the cartoon needed?",
+     "No. It is a nice extra to start or end the activity, but the games work on their own with things you have at home."
+    ]
+   ]
+  },
+  "es": {
+   "slug": "actividades-invierno-ingles-casa-ninos-pequenos",
+   "title": "Actividades de invierno en inglés en casa con niños pequeños | Learn with Ian",
+   "h1": "¿Qué actividades de invierno en inglés puedo hacer en casa con niños pequeños?",
+   "desc": "Actividades de invierno gratis de 15 minutos para niños de 2 a 6 años. Aprendan snow, cold y warm en inglés con cosas que ya tienen en casa.",
+   "answer": "Prueben un juego de nieve de 15 minutos en casa: pónganse gorro y bufanda, lancen &ldquo;bolas de nieve&rdquo; suaves a una canasta y rompan papel como nieve. Digan palabras simples en inglés mientras juegan: <b>snow</b>, <b>cold</b> y <b>warm</b>. Es gratis y sirve para niños de 2 a 6 años.",
+   "steps": [
+    "Vean juntos <b>Ian&rsquo;s Snowy Day</b>, un cartoon gratis sobre la nieve y el invierno, y digan <b>snow</b>.",
+    "Pónganse un gorro, una bufanda y guantes (o calcetines grandes en las manos) y digan <b>hat</b>, <b>scarf</b>, <b>cold</b>.",
+    "Enrollen calcetines blancos o arruguen papel para hacer &ldquo;bolas de nieve&rdquo; suaves, láncenlas a una canasta y cuenten <b>one, two, three</b>.",
+    "Rompan papel blanco en trocitos con las manos, déjenlos caer como nieve y digan <b>snow, snow, snow!</b>",
+    "Abrácense bajo una manta, frótense las manos y digan <b>I am warm</b>; luego nombren las cosas de invierno que usaron."
+   ],
+   "tips": [
+    "Para niños de 2 años: usen solo dos palabras, <b>snow</b> y <b>warm</b>, y hagan los pedazos de papel grandes para que nada pequeño llegue a la boca.",
+    "Para niños de 5 a 6 años: pídanles una frase completa, como <b>I have a warm hat</b>, o que clasifiquen la ropa en días <b>cold</b> y <b>warm</b>.",
+    "Eviten corregir cada palabra. Repitan la palabra bien y mantengan el juego ligero y divertido."
+   ],
+   "faq": [
+    [
+     "¿Necesito hablar bien inglés?",
+     "No. Digan las pocas palabras simples de esta guía, despacio y con gestos. Su hijo aprende de su voz cálida y de escuchar las palabras muchas veces."
+    ],
+    [
+     "¿Y si mi hijo solo quiere lanzar las bolas?",
+     "Está bien. Lanzar es el juego. Digan <b>snow</b> o cuenten cada lanzamiento y dejen que su hijo lleve el juego."
+    ],
+    [
+     "¿Es necesario ver el cartoon?",
+     "No. Es un buen extra para empezar o terminar, pero los juegos funcionan solos con cosas que ya tienen en casa."
+    ]
+   ]
+  },
+  "pt": {
+   "slug": "atividades-inverno-ingles-casa-criancas-pequenas",
+   "title": "Atividades de inverno em inglês em casa com crianças pequenas | Learn with Ian",
+   "h1": "Quais atividades de inverno em inglês posso fazer em casa com crianças pequenas?",
+   "desc": "Atividades de inverno grátis de 15 minutos para crianças de 2 a 6 anos. Aprendam snow, cold e warm em inglês com coisas que já têm em casa.",
+   "answer": "Experimentem uma brincadeira de neve de 15 minutos em casa: coloquem gorro e cachecol, joguem &ldquo;bolas de neve&rdquo; macias numa cesta e rasguem papel como neve. Falem palavras simples em inglês enquanto brincam: <b>snow</b>, <b>cold</b> e <b>warm</b>. É grátis e serve para crianças de 2 a 6 anos.",
+   "steps": [
+    "Assistam juntos a <b>Ian&rsquo;s Snowy Day</b>, um desenho grátis sobre neve e inverno, e digam <b>snow</b>.",
+    "Coloquem um gorro, um cachecol e luvas (ou meias grandes nas mãos) e digam <b>hat</b>, <b>scarf</b>, <b>cold</b>.",
+    "Enrolem meias brancas ou amassem papel para fazer &ldquo;bolas de neve&rdquo; macias, joguem numa cesta e contem <b>one, two, three</b>.",
+    "Rasguem papel branco em pedacinhos com as mãos, deixem cair como neve e digam <b>snow, snow, snow!</b>",
+    "Aconcheguem-se debaixo de um cobertor, esfreguem as mãos e digam <b>I am warm</b>; depois nomeiem as coisas de inverno que usaram."
+   ],
+   "tips": [
+    "Para crianças de 2 anos: usem só duas palavras, <b>snow</b> e <b>warm</b>, e deixem os pedaços de papel grandes para que nada pequeno vá à boca.",
+    "Para crianças de 5 a 6 anos: peçam uma frase completa, como <b>I have a warm hat</b>, ou que separem as roupas em dias <b>cold</b> e <b>warm</b>.",
+    "Evitem corrigir cada palavra. Repitam a palavra certa e mantenham a brincadeira leve e divertida."
+   ],
+   "faq": [
+    [
+     "Preciso falar inglês bem?",
+     "Não. Digam as poucas palavras simples deste guia, devagar e com gestos. A criança aprende com sua voz carinhosa e ouvindo as palavras muitas vezes."
+    ],
+    [
+     "E se meu filho só quiser jogar as bolas?",
+     "Tudo bem. Jogar é a brincadeira. Digam <b>snow</b> ou contem cada lançamento e deixem a criança conduzir."
+    ],
+    [
+     "O desenho é necessário?",
+     "Não. É um bom extra para começar ou terminar, mas as brincadeiras funcionam sozinhas com coisas que vocês já têm em casa."
+    ]
+   ]
+  }
  }
 ]
