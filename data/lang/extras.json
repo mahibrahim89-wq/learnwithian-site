@@ -13,11 +13,11 @@
   "5Cwxl4TWipE": {
    "title": "La journée des couleurs d'Ian",
    "goal": "Les enfants nomment six couleurs : rouge, bleu, jaune, orange, vert et violet.",
-   "before": "Montre un crayon rouge, un bleu et un jaune. Demande : qui connaît ces couleurs ?",
-   "pause": "De quelle couleur est-ce ? | Trouves-tu quelque chose de la même couleur dans la pièce ? | Quelle est ta couleur préférée jusqu'ici ?",
-   "after": "Demande à chaque enfant de dire une couleur de l'épisode et de montrer quelque chose de cette couleur.",
-   "activity": "Trier par couleurs. Place au centre des crayons, des blocs ou de petits papiers. Les enfants les trient en six groupes, un par couleur, puis nomment ensemble chaque groupe.",
-   "tips": "Jouez à « Je vois quelque chose de… » avec les couleurs : je vois quelque chose de rouge. | Triez des chaussettes, des blocs ou des crayons par couleurs. | Au dîner, dites les couleurs des aliments dans l'assiette.",
+   "before": "Montrez un crayon rouge, un bleu et un jaune. Demandez : qui connaît ces couleurs ?",
+   "pause": "De quelle couleur est-ce ? | Tu trouves quelque chose de la même couleur dans la salle ? | Quelle est ta couleur préférée jusqu'ici ?",
+   "after": "Demandez à chaque enfant de dire une couleur de l'épisode et de montrer quelque chose de cette couleur.",
+   "activity": "Trier par couleurs. Placez au centre des crayons, des blocs ou des petits papiers. Les enfants les trient en six groupes, un par couleur, et nomment ensemble chaque groupe.",
+   "tips": "Jouez à « Je vois quelque chose » avec les couleurs : je vois quelque chose de rouge. | Triez des chaussettes, des blocs ou des crayons par couleur. | Au dîner, dites les couleurs des aliments dans l'assiette.",
    "words": "red = rouge | blue = bleu | yellow = jaune"
   },
   "oUq2iLSBxUU": {
@@ -52,22 +52,22 @@
   },
   "TAyFj_YT8KM": {
    "title": "La veille de Noël d'Ian",
-   "goal": "Les enfants nomment des objets de Noël comme le sapin, l'étoile, la cloche, les guirlandes lumineuses, le cadeau, le ruban et le nœud, et disent à quoi ils servent.",
-   "before": "Montre une petite boîte emballée ou un bout de ruban. Demande : « C'est quoi ? Quand donne-t-on des cadeaux ? »",
-   "pause": "Qu'est-ce qu'Ian met dans l'arbre ? | Trouves-tu une étoile ou une cloche ? | Avec quoi emballe-t-on un cadeau ?",
-   "after": "Demande à chaque enfant de dire une chose de l'épisode qu'il mettrait dans un sapin de Noël.",
-   "activity": "Emballer un cadeau. Donne à chaque binôme une petite boîte ou un bloc, une feuille de papier et un morceau de ficelle. Les enfants emballent le cadeau ensemble, font un nœud et disent chaque étape : boîte, papier, ficelle, nœud.",
-   "tips": "Décorez ensemble un sapin en papier et nommez chaque chose que vous ajoutez : étoile, cloche, guirlandes lumineuses. | Emballez ensemble une petite boîte et dites les étapes : boîte, papier, ruban, nœud. | Comptez les guirlandes lumineuses ou les décorations d'un sapin, jusqu'à dix.",
-   "words": "tree = arbre | star = étoile | bell = cloche"
+   "goal": "Les enfants nomment des objets de Noël comme le sapin, l'étoile, la cloche, les lumières, le cadeau, le ruban et le nœud, et disent à quoi ils servent.",
+   "before": "Montrez une petite boîte emballée ou un morceau de ruban. Demandez : « Qu'est-ce que c'est ? Quand donne-t-on des cadeaux ? »",
+   "pause": "Qu'est-ce qu'Ian met sur le sapin ? | Est-ce que tu trouves une étoile ou une cloche ? | Avec quoi emballe-t-on un cadeau ?",
+   "after": "Demandez à chaque enfant de dire une chose de l'épisode qu'il mettrait sur un sapin de Noël.",
+   "activity": "Emballer un cadeau. Donnez à chaque binôme une petite boîte ou un bloc, une feuille de papier et un morceau de ficelle. Les enfants l'emballent ensemble, font un nœud et disent chaque étape : boîte, papier, ficelle, nœud.",
+   "tips": "Décorez un sapin en papier et nommez chaque chose que vous ajoutez : étoile, cloche, lumières. | Emballez ensemble une petite boîte et dites les étapes : boîte, papier, ruban, nœud. | Comptez les lumières ou les décorations d'un sapin, jusqu'à dix.",
+   "words": "tree = sapin | star = étoile | bell = cloche"
   },
   "6GWbhQzhfSY": {
    "title": "Le compte à rebours du Nouvel An d'Ian",
    "goal": "Les enfants comptent des objets de 6 à 10 et font ensemble le compte à rebours de 10 à 1.",
-   "before": "Lève les dix doigts et comptez ensemble jusqu'à dix. Puis demande : qui sait compter à rebours ?",
+   "before": "Levez les dix doigts et comptez ensemble jusqu'à dix. Demandez ensuite : « Qui sait compter à rebours ? »",
    "pause": "Combien d'étoiles vois-tu ? | Quel nombre vient après le 7 ? | Peux-tu compter à rebours avec Ian à partir de 10 ?",
    "after": "Comptez ensemble de 10 à 1, puis tout le monde saute et dit « Bonne année ! »",
-   "activity": "Compter des étoiles. Donne à chaque enfant dix cubes, boutons ou étoiles en papier. Dis un nombre de 6 à 10 ; les enfants comptent cette quantité, puis les remettent un par un en comptant à rebours jusqu'à 1.",
-   "tips": "Comptez de 10 à 1 avant le bain ou le coucher, puis fêtez cela ensemble. | Mettez de 6 à 10 cuillères, chaussettes ou jouets et comptez-les un par un. | Le soir, regardez par la fenêtre et parlez de la lune et des étoiles.",
+   "activity": "Compter les étoiles. Donnez à chaque enfant dix cubes, boutons ou étoiles en papier. Dites un nombre de 6 à 10 ; les enfants comptent cette quantité, puis les rendent un par un en comptant à rebours jusqu'à 1.",
+   "tips": "Comptez de 10 à 1 avant le bain ou le coucher, puis fêtez ensemble. | Disposez de 6 à 10 cuillères, chaussettes ou jouets et comptez-les un par un. | Le soir, regardez par la fenêtre et parlez de la lune et des étoiles.",
    "words": "star = étoile | moon = lune | clock = horloge"
   },
   "_5Jwth51cnc": {
