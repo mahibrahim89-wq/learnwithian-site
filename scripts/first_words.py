@@ -10,14 +10,18 @@ Never stops the site.
 import html
 import json
 import re
+import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = "https://learnwithian.com"
-PREFIX = {"en": "", "es": "es/", "pt": "pt/"}
-LABEL = {"en": "English", "es": "Español", "pt": "Português"}
-PATH = {"en": "/first-100-english-words.html", "es": "/es/primeras-100-palabras-en-ingles.html",
-        "pt": "/pt/primeiras-100-palavras-em-ingles.html"}
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import langs  # noqa: E402
+
+PREFIX = {l: langs.prefix(l) for l in langs.ALL}
+LABEL = langs.NAME
+PATH = {l: langs.first_path(l) for l in langs.ALL}
+LIVE = ["en", "es", "pt"]  # main() adds each translated language that is ready
 HARVARD = ("Harvard Center on the Developing Child: Serve and Return", "https://developingchild.harvard.edu/science/key-concepts/serve-and-return/")
 T = {
     "en": dict(
@@ -71,6 +75,9 @@ T = {
 }
 
 
+T = langs.ui("first_words", T)
+
+
 def esc(s):
     return html.escape(s, quote=True)
 
@@ -116,9 +123,9 @@ def general_guides(lang):
         gs = json.loads((ROOT / "data" / "guides.json").read_text(encoding="utf-8"))
     except Exception:
         return ""
-    gdir = {"en": "guides", "es": "es/guias", "pt": "pt/guias"}[lang]
+    gdir = langs.guides_dir(lang)
     return "".join(f'<li><a href="/{gdir}/{g[lang]["slug"]}.html">{esc(g[lang]["h1"])}</a></li>'
-                   for g in gs if not g.get("episode") and (ROOT / gdir / (g[lang]["slug"] + ".html")).exists())
+                   for g in gs if not g.get("episode") and isinstance(g.get(lang), dict) and (ROOT / gdir / (g[lang]["slug"] + ".html")).exists())
 
 
 def flashcard_links(lang):
@@ -127,9 +134,9 @@ def flashcard_links(lang):
         sets = json.loads((ROOT / "data" / "flashcards.json").read_text(encoding="utf-8"))
     except Exception:
         return ""
-    fdir = {"en": "flashcards", "es": "es/tarjetas", "pt": "pt/flashcards"}[lang]
+    fdir = langs.cards_dir(lang)
     return "".join(f'<li><a href="/{fdir}/{x[lang]["slug"]}.html">{esc(x[lang]["h1"])}</a></li>'
-                   for x in sets if (ROOT / "dl" / (x[lang]["file"] + ".pdf")).exists())
+                   for x in sets if isinstance(x.get(lang), dict) and (ROOT / "dl" / (x[lang]["file"] + ".pdf")).exists())
 
 
 def build(lang, groups, epw, base):
@@ -144,7 +151,7 @@ def build(lang, groups, epw, base):
     head = re.sub(r'<meta property="og:title"[^>]*>', f'<meta property="og:title" content="{esc(t["title"])}">', head)
     head = re.sub(r'<meta property="og:description"[^>]*>', f'<meta property="og:description" content="{esc(t["desc"])}">', head)
     head = re.sub(r'<link rel="alternate" hreflang[^>]*>\s*', "", head)
-    alts = "".join(f'<link rel="alternate" hreflang="{l}" href="{SITE}{PATH[l]}">' for l in PREFIX)
+    alts = "".join(f'<link rel="alternate" hreflang="{l}" href="{SITE}{PATH[l]}">' for l in LIVE)
     alts += f'<link rel="alternate" hreflang="x-default" href="{SITE}{PATH["en"]}">'
     head = head.replace("</head>", alts + "</head>", 1)
     head = re.sub(r'<script type="application/ld\+json">.*?</script>\s*', "", head, flags=re.S)
@@ -157,7 +164,7 @@ def build(lang, groups, epw, base):
     head += f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>\n'
     bar = '<!--X:LANG--><div class="langbar noprint"><span aria-hidden="true">🌎</span> ' + " · ".join(
         f"<b>{LABEL[l]}</b>" if l == lang else f'<a href="{PATH[l]}" hreflang="{l}" lang="{l}">{LABEL[l]}</a>'
-        for l in PREFIX) + "</div><!--/X:LANG-->"
+        for l in LIVE) + "</div><!--/X:LANG-->"
     head = re.sub(r"<!--X:LANG-->.*?<!--/X:LANG-->", lambda m: bar, head, flags=re.S)
     head = head.replace(' aria-current="page"', "")
     rows_css = ("<style>.fw{width:100%;border-collapse:collapse;margin-top:6px}.fw td,.fw th{text-align:left;padding:6px 8px;"
@@ -169,7 +176,8 @@ def build(lang, groups, epw, base):
         rows = ""
         for w in g["words"]:
             ep = epw.get(w["en"])
-            link = f'<a href="/{PREFIX[lang]}ep/{ep[0]}.html">▶ {esc(ep_title(ep[0], ep[1]))}</a>' if ep else ""
+            ep_pre = PREFIX[lang] if ep and (ROOT / PREFIX[lang] / "ep" / f"{ep[0]}.html").exists() else ""
+            link = f'<a href="/{ep_pre}ep/{ep[0]}.html">▶ {esc(ep_title(ep[0], ep[1]))}</a>' if ep else ""
             tr = f"<td>{esc(w[lang])}</td>" if lang != "en" else ""
             rows += f"<tr><td>{esc(w['en'])}</td>{tr}<td>{link}</td></tr>"
         th_tr = f"<th>{t['col_tr']}</th>" if lang != "en" else ""
@@ -200,13 +208,22 @@ def main():
     epw = episode_words()
     sm = ROOT / "sitemap.xml"
     smt = sm.read_text() if sm.exists() else ""
+    bases = {}
     for lang in PREFIX:
-        base = None
         for tp in topics:
-            f = ROOT / PREFIX[lang] / "play" / (tp[lang]["slug"] + ".html")
+            f = ROOT / PREFIX[lang] / "play" / ((tp.get(lang) or {}).get("slug", "-") + ".html")
             if f.exists():
-                base = f.read_text(encoding="utf-8")
+                bases[lang] = f.read_text(encoding="utf-8")
                 break
+    for lang in langs.SHOWN:  # a translated language joins when its words, its texts and a base page are all there
+        if lang in bases and langs.first_ready(lang):
+            try:
+                build(lang, groups, epw, bases[lang])
+                LIVE.append(lang)
+            except Exception as e:
+                print("first words: not built in", lang, repr(e)[:120])
+    for lang in LIVE:
+        base = bases.get(lang)
         if not base:
             print("first words: no base page for", lang)
             continue
@@ -219,7 +236,7 @@ def main():
             smt = smt.replace("</urlset>", f"  <url><loc>{u}</loc><priority>0.8</priority></url>\n</urlset>")
     if smt:
         sm.write_text(smt)
-    print(f"first words: built 3 pages, {sum(1 for g in groups for w in g['words'] if w['en'] in epw)} words linked to episodes")
+    print(f"first words: built {len(LIVE)} pages, {sum(1 for g in groups for w in g['words'] if w['en'] in epw)} words linked to episodes")
 
 
 if __name__ == "__main__":

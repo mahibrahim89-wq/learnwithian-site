@@ -19,6 +19,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import langs  # noqa: E402
 import lessons  # noqa: E402
 import update  # noqa: E402
 
@@ -60,6 +61,23 @@ L10N = {
            "en_2": "O plano de aula e as perguntas estão em português, para você acompanhar.",
            "words": "Palavras em inglês deste episódio:"},
 }
+NAV = {"en": dict(eps="Episodes", plans="Lesson plans", shop="Shop", free="Free printables"),
+       "es": dict(eps="Episodios", plans="Planes de clase", shop="Tienda", free="Hojas gratis"),
+       "pt": dict(eps="Episódios", plans="Planos de aula", shop="Loja", free="Folhas grátis")}
+SIGNUP_T = {"en": dict(h="Get a free printable page every week", ph="Your email", btn="Send me free pages",
+                       small="Free. One short email a week with a new episode and a printable page. Unsubscribe anytime.",
+                       ok="Thank you! You are on the list. Here is the free teacher pack to start:"),
+            "es": dict(h="Recibe una hoja gratis cada semana", ph="Tu email", btn="Quiero hojas gratis",
+                       small="Gratis. Un email corto por semana. Puedes darte de baja cuando quieras.",
+                       ok="¡Gracias! Ya estás en la lista. Aquí tienes el pack gratis para empezar:"),
+            "pt": dict(h="Receba uma folha grátis toda semana", ph="Seu email", btn="Quero folhas grátis",
+                       small="Grátis. Um email curto por semana. Cancele quando quiser.",
+                       ok="Obrigado! Você está na lista. Aqui está o pacote grátis para começar:")}
+L10N = langs.ui("extras", L10N)
+NAV = langs.ui("extras_nav", NAV)
+SIGNUP_T = langs.ui("extras_signup", SIGNUP_T)
+for _l, _t in L10N.items():
+    _t["lang"] = _l
 CSS = """
 .badge-free { display: inline-block; background: var(--leaf); color: #fff; font-family: var(--display); font-weight: 800; font-size: 14px; letter-spacing: .04em; padding: 2px 10px; border-radius: 999px; border: 2px solid var(--ink); vertical-align: middle; }
 .nav a.navfree { color: var(--leaf); }
@@ -163,10 +181,18 @@ def load_extras():
     except Exception as e:  # sheet not reachable: use the saved copy
         print("extras sheet not used:", e)
         text = CACHE.read_text() if CACHE.exists() else ""
+    try:
+        filled = json.loads((ROOT / "data" / "lang" / "extras.json").read_text(encoding="utf-8"))
+    except Exception:
+        filled = {}
     out = {}
     for r in csv.DictReader(io.StringIO(text)):
         r = {k: (v or "").strip() for k, v in r.items() if k}
         if r.get("youtube_id"):
+            for lang in langs.SHOWN:  # translated by lang_fill.py from the Spanish text
+                x = (filled.get(lang) or {}).get(r["youtube_id"])
+                if isinstance(x, dict) and x.get("title") and lang in L10N:
+                    r[lang] = x
             for lang in ("es", "pt"):
                 try:
                     r[lang] = json.loads(r.get(lang) or "{}")
@@ -187,15 +213,8 @@ def enbox(lang, words=""):
 
 
 def signup(lang="en", mini=False):
-    t = {"en": ("Get a free printable page every week", "Your email", "Send me free pages",
-                "Free. One short email a week with a new episode and a printable page. Unsubscribe anytime.",
-                "Thank you! You are on the list. Here is the free teacher pack to start:"),
-         "es": ("Recibe una hoja gratis cada semana", "Tu email", "Quiero hojas gratis",
-                "Gratis. Un email corto por semana. Puedes darte de baja cuando quieras.",
-                "¡Gracias! Ya estás en la lista. Aquí tienes el pack gratis para empezar:"),
-         "pt": ("Receba uma folha grátis toda semana", "Seu email", "Quero folhas grátis",
-                "Grátis. Um email curto por semana. Cancele quando quiser.",
-                "Obrigado! Você está na lista. Aqui está o pacote grátis para começar:")}[lang]
+    k = SIGNUP_T.get(lang) or SIGNUP_T["en"]
+    t = (k["h"], k["ph"], k["btn"], k["small"], k["ok"])
     if mini:
         t = (t[0].replace("Get a free printable page every week", "Free printable page every week"), t[1], "Send me pages") + t[3:]
     head = f'<h2>{t[0]}</h2>' if mini else f'<span class="badge-free">FREE</span>\n    <h2>{t[0]}</h2>'
@@ -212,9 +231,8 @@ def signup(lang="en", mini=False):
 
 
 def shell(title, desc, canonical, body, style, lang="en", alternates=""):
-    head_nav = {"en": ("Episodes", "Lesson plans", "Shop", "Free printables"),
-                "es": ("Episodios", "Planes de clase", "Tienda", "Hojas gratis"),
-                "pt": ("Episódios", "Planos de aula", "Loja", "Folhas grátis")}[lang]
+    _n = NAV.get(lang) or NAV["en"]
+    head_nav = (_n["eps"], _n["plans"], _n["shop"], _n["free"])
     return f'''<!DOCTYPE html>
 <html lang="{lang}">
 <head>
@@ -372,7 +390,8 @@ def build_pages(eps, plans, xt, style):
             # Latin plan (2 Dec 2026): a free page with instructions in this language, when the worksheet task made one
             fid = drive_id(xtra(e).get(f"free_pdf_{lang}")) or drive_id(xtra(e).get("free_pdf"))
             alt = (f'\n<link rel="alternate" hreflang="en" href="{SITE}/ep/{e["slug"]}.html">'
-                   + "".join(f'\n<link rel="alternate" hreflang="{l}" href="{SITE}/{l}/ep/{e["slug"]}.html">' for l in L10N))
+                   + "".join(f'\n<link rel="alternate" hreflang="{l}" href="{SITE}/{l}/ep/{e["slug"]}.html">'
+                             for l in L10N if (xtra(e).get(l) or {}).get("title")))
             free = (f'<section class="freebox"><img src="{thumb(fid, 300)}" alt="" loading="lazy" width="120" height="160"><div><span class="badge-free">FREE</span>'
                     f'<h2>{t["free"]}</h2><a class="btn btn-green" href="https://drive.google.com/file/d/{fid}/view">{t["dl"]}</a></div></section>' if fid else "")
             body = f'''<p class="crumbs"><a href="/{lang}/">{t["all"]}</a> · <a href="/ep/{esc(e["slug"])}.html">{t["english"]}</a></p>
@@ -394,6 +413,8 @@ def build_pages(eps, plans, xt, style):
             pages.append(f'{SITE}/{lang}/ep/{e["slug"]}.html')
             listing += (f'<a class="card" href="/{lang}/ep/{esc(e["slug"])}.html"><img src="https://i.ytimg.com/vi/{esc(e["id"])}/mqdefault.jpg" alt="" loading="lazy" width="320" height="180">'
                         f'<span>{esc(x["title"])}</span></a>')
+        if not listing:  # no episode in this language yet: no home page, so the language is not live
+            continue
         body = f'''<h1>{t["page"]}</h1><p class="lead">{t["intro"]}</p>{enbox(lang)}<div class="xlist">{listing}</div>{signup(lang)}{SIGNUP_JS}'''
         (ROOT / lang / "index.html").write_text(shell(t["page"], t["intro"], f"{SITE}/{lang}/", body, style, lang))
         pages.append(f"{SITE}/{lang}/")
@@ -406,7 +427,7 @@ def langbar(path):
     cur, rest = "en", rel
     if rel.split("/")[0] in L10N:
         cur, rest = rel.split("/")[0], rel.split("/", 1)[1]
-    names = (("en", "English"), ("es", "Español"), ("pt", "Português"))
+    names = [(l, langs.NAME[l]) for l in langs.ALL if l in ("en", "es", "pt") or langs.live(l)]
     out = []
     for l, n in names:
         if l == cur:
@@ -485,17 +506,18 @@ def main():
         box = (f'<section class="freebox"><img src="{thumb(fid, 300)}" alt="Free printable page preview" loading="lazy" width="120" height="160">'
                f'<div><span class="badge-free">FREE</span><h2>Free printable page</h2><p>Print it after the episode. Free for home and class.</p>'
                f'<a class="btn btn-green" href="https://drive.google.com/file/d/{fid}/view">Download free PDF</a></div></section>' if fid else "")
-        langs = "".join(f' · <a href="/{l}/ep/{esc(e["slug"])}.html" hreflang="{l}">{n}</a>' for l, n in (("es", "Español"), ("pt", "Português")) if (x.get(l) or {}).get("title"))
-        if langs:
-            box += f'<p class="langs">Also in{langs}</p>'
+        also = "".join(f' · <a href="/{l}/ep/{esc(e["slug"])}.html" hreflang="{l}">{n}</a>' for l, n in ((l, langs.NAME[l]) for l in langs.EXTRA) if (x.get(l) or {}).get("title"))
+        if also:
+            box += f'<p class="langs">Also in{also}</p>'
         s = between(s, "FREEBOX", box, anchor_before='\n  <section class="sbox" id="lesson-plan">')
         tips = (f'<section class="sbox" id="play-at-home"><span class="kicker">For parents</span><h2>Play at home</h2><ul>{items(x.get("tips"))}</ul></section>'
                 if x.get("tips") else "")
         s = between(s, "TIPS", tips + signup(), anchor_before='\n  <section class="sbox" id="more">')
         s = between(s, "JS", SIGNUP_JS, anchor_before="</body>")
-        if langs:
+        if also:
             alt = (f'<link rel="alternate" hreflang="en" href="{SITE}/ep/{e["slug"]}.html">'
-                   + "".join(f'<link rel="alternate" hreflang="{l}" href="{SITE}/{l}/ep/{e["slug"]}.html">' for l in L10N))
+                   + "".join(f'<link rel="alternate" hreflang="{l}" href="{SITE}/{l}/ep/{e["slug"]}.html">'
+                             for l in L10N if (x.get(l) or {}).get("title")))
             s = between(s, "ALT", alt, anchor_before="</head>")
         p.write_text(s)
 
@@ -503,7 +525,7 @@ def main():
     for f in ["index.html", "episodes.html", "lessons.html", "shop.html", "free.html", "teachers.html"]:
         if (ROOT / f).exists():
             decorate(ROOT / f)
-    for f in list((ROOT / "ep").glob("*.html")) + list((ROOT / "topic").glob("*.html")) + list((ROOT / "es").rglob("*.html")) + list((ROOT / "pt").rglob("*.html")):
+    for f in list((ROOT / "ep").glob("*.html")) + list((ROOT / "topic").glob("*.html")) + [f for l in langs.EXTRA for f in (ROOT / l).rglob("*.html")]:
         decorate(f)
 
     # Sitemap: add the new pages

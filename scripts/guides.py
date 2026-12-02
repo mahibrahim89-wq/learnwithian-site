@@ -7,13 +7,17 @@ existing topic list) or, for general questions, from the first 100 words page. N
 import html
 import json
 import re
+import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = "https://learnwithian.com"
-PREFIX = {"en": "", "es": "es/", "pt": "pt/"}
-GDIR = {"en": "guides", "es": "es/guias", "pt": "pt/guias"}
-LABEL = {"en": "English", "es": "Español", "pt": "Português"}
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import langs  # noqa: E402
+
+PREFIX = {l: langs.prefix(l) for l in langs.ALL}
+GDIR = {l: langs.guides_dir(l) for l in langs.ALL}
+LABEL = langs.NAME
 T = {
     "en": dict(home="Home", hub="Activities", steps="Step by step", tips="Tips", watch="Watch the free episode",
                faq="Questions parents ask", src="Source", upd="Updated", age="Ages 2 to 6", free="FREE"),
@@ -22,6 +26,18 @@ T = {
     "pt": dict(home="Início", hub="Atividades", steps="Passo a passo", tips="Dicas", watch="Assista ao episódio grátis",
                faq="Perguntas frequentes", src="Fonte", upd="Atualizado", age="De 2 a 6 anos", free="GRÁTIS"),
 }
+
+
+T = langs.ui("guides", T)
+_AV = {}
+
+
+def avail(g):
+    """Languages this guide exists in: English, Spanish, Portuguese, plus each translated language that is ready."""
+    k = g.get("id") or id(g)
+    if k not in _AV:
+        _AV[k] = ["en", "es", "pt"] + [l for l in langs.SHOWN if l in T and isinstance(g.get(l), dict) and g[l].get("slug") and base_page(l)]
+    return _AV[k]
 
 
 def esc(s):
@@ -65,7 +81,7 @@ def build(g, lang, base):
         head = re.sub(rf'<meta {k}[^>]*>', f'<meta {k} content="{esc(v)}">', head)
     head = re.sub(r'<link rel="canonical"[^>]*>', f'<link rel="canonical" href="{me}">', head)
     head = re.sub(r'<link rel="alternate" hreflang[^>]*>\s*', "", head)
-    head = head.replace("</head>", "".join(f'<link rel="alternate" hreflang="{l}" href="{SITE}{url(l, g)}">' for l in PREFIX)
+    head = head.replace("</head>", "".join(f'<link rel="alternate" hreflang="{l}" href="{SITE}{url(l, g)}">' for l in avail(g))
                         + f'<link rel="alternate" hreflang="x-default" href="{SITE}{url("en", g)}">' + "</head>", 1)
     head = re.sub(r'<script type="application/ld\+json">.*?</script>\s*', "", head, flags=re.S)
     graph = [{"@type": "Article", "headline": d["h1"], "description": d["desc"], "inLanguage": lang, "url": me,
@@ -81,7 +97,7 @@ def build(g, lang, base):
                       "embedUrl": f"https://www.youtube-nocookie.com/embed/{g['ytid']}"})
     head += f'<script type="application/ld+json">{json.dumps({"@context": "https://schema.org", "@graph": graph}, ensure_ascii=False)}</script>\n'
     bar = '<!--X:LANG--><div class="langbar noprint"><span aria-hidden="true">🌎</span> ' + " · ".join(
-        f"<b>{LABEL[l]}</b>" if l == lang else f'<a href="{url(l, g)}" hreflang="{l}" lang="{l}">{LABEL[l]}</a>' for l in PREFIX) + "</div><!--/X:LANG-->"
+        f"<b>{LABEL[l]}</b>" if l == lang else f'<a href="{url(l, g)}" hreflang="{l}" lang="{l}">{LABEL[l]}</a>' for l in avail(g)) + "</div><!--/X:LANG-->"
     head = re.sub(r"<!--X:LANG-->.*?<!--/X:LANG-->", lambda m: bar, head, flags=re.S).replace(' aria-current="page"', "")
     fact = ""
     if d.get("fact") and d.get("fact_src"):
@@ -90,7 +106,7 @@ def build(g, lang, base):
     if g.get("ytid"):
         video = (f'<section class="sbox"><h2>{t["watch"]}</h2><div class="player"><iframe src="https://www.youtube-nocookie.com/embed/{g["ytid"]}?rel=0" '
                  f'title="{esc(g.get("ep_title", ""))}" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>'
-                 f'<p style="margin-top:10px"><a href="/{PREFIX[lang]}ep/{g["episode"]}.html">{esc(g.get("ep_title", ""))}</a></p></section>')
+                 f'<p style="margin-top:10px"><a href="/{PREFIX[lang] if (ROOT / PREFIX[lang] / "ep" / (g["episode"] + ".html")).exists() else ""}ep/{g["episode"]}.html">{esc(g.get("ep_title", ""))}</a></p></section>')
     sm = re.search(r'<section class="signup noprint">.*?</section>', base, re.S)
     main = f'''<main class="wrap xpage">
   <p class="crumbs"><a href="/{PREFIX[lang]}">{t["home"]}</a> › <a href="/{PREFIX[lang]}play/">{t["hub"]}</a></p>
@@ -116,11 +132,22 @@ def main():
     sm = ROOT / "sitemap.xml"
     smt = sm.read_text() if sm.exists() else ""
     n = 0
+    for g in guides:  # a translated language never stops the three main ones: try it first, drop it if it fails
+        good = avail(g)[:3]
+        for l in avail(g)[3:]:
+            try:
+                build(g, l, base_page(l))
+                good.append(l)
+            except Exception as e:
+                print("guides: not built in", l, g.get("id"), repr(e)[:120])
+        _AV[g.get("id") or id(g)] = good
     for lang in PREFIX:
         base = base_page(lang)
         if not base:
             continue
         for g in guides:
+            if lang not in avail(g):
+                continue
             try:
                 page = build(g, lang, base)
             except Exception as e:

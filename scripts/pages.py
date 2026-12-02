@@ -16,9 +16,12 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = "https://learnwithian.com"
-PREFIX = {"en": "", "es": "es/", "pt": "pt/"}
-FW = {"en": "/first-100-english-words.html", "es": "/es/primeras-100-palabras-en-ingles.html", "pt": "/pt/primeiras-100-palavras-em-ingles.html"}  # first_words.py
-LABEL = {"en": "English", "es": "Español", "pt": "Português"}
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import langs  # noqa: E402
+
+PREFIX = {l: langs.prefix(l) for l in langs.ALL}
+FW = {l: langs.first_path(l) for l in langs.ALL}  # first_words.py
+LABEL = langs.NAME
 T = {
     "en": dict(home="Home", free="FREE", age="Ages 2 to 6", mins="15 minutes", learns="Your child learns:", kicker="Free lesson plan",
                words="Words to practice", need="What you need", play="How to play", ease="Easier or harder", watch="Watch the episode",
@@ -41,6 +44,19 @@ GAME = {
            ("Picture puzzle", "Quebra-cabeça"), ("6 pieces to cut and build", "6 peças para recortar e montar"),
            ("Memory match game", "Jogo da memória"), ("12 cards, find the pairs", "12 cartas, encontre os pares"), ("Free PDF:", "PDF grátis:")],
 }
+
+
+T = langs.ui("pages", T)
+GAME = langs.ui("pages_game", GAME)
+_AV = {}
+
+
+def avail(topic):
+    """The languages this activity has a page in: English, Spanish, Portuguese, plus every translated one that is ready."""
+    if topic.get("id") in _AV:
+        return _AV[topic["id"]]
+    return ["en", "es", "pt"] + [l for l in langs.SHOWN if l in T and isinstance(topic.get(l), dict) and topic[l].get("slug")
+                                  and (ROOT / f"{PREFIX[l]}ep/{topic['episode']}.html").exists()]
 
 
 def rd(p):
@@ -88,7 +104,7 @@ def build_page(topic, lang):
     head = re.sub(r'<meta property="og:description"[^>]*>', f'<meta property="og:description" content="{html.escape(d["desc"])}">', head)
     head = re.sub(r'<meta property="og:type"[^>]*>', '<meta property="og:type" content="article">', head)
     head = re.sub(r'<link rel="alternate" hreflang[^>]*>\s*', "", head)
-    alts = "".join(f'<link rel="alternate" hreflang="{l}" href="{url(l, topic[l]["slug"])}">' for l in ("en", "es", "pt"))
+    alts = "".join(f'<link rel="alternate" hreflang="{l}" href="{url(l, topic[l]["slug"])}">' for l in avail(topic))
     alts += f'<link rel="alternate" hreflang="x-default" href="{url("en", topic["en"]["slug"])}">'
     head = head.replace("</head>", alts + "</head>", 1) if "</head>" in head else head + alts
     ld = {"@context": "https://schema.org", "@type": "LearningResource", "name": d["h1"], "description": d["desc"],
@@ -113,7 +129,7 @@ def build_page(topic, lang):
     # language bar -> the three versions of this page
     bar = '<!--X:LANG--><div class="langbar noprint"><span aria-hidden="true">🌎</span> ' + " · ".join(
         f"<b>{LABEL[l]}</b>" if l == lang else f'<a href="/{PREFIX[l]}play/{topic[l]["slug"]}.html" hreflang="{l}" lang="{l}">{LABEL[l]}</a>'
-        for l in ("en", "es", "pt")) + "</div><!--/X:LANG-->"
+        for l in avail(topic)) + "</div><!--/X:LANG-->"
     after = re.sub(r"<!--X:LANG-->.*?<!--/X:LANG-->", "", after, flags=re.S)
     head = re.sub(r"<!--X:LANG-->.*?<!--/X:LANG-->", bar, head, flags=re.S)
     # games block of this episode (English file), translated for es/pt
@@ -121,7 +137,7 @@ def build_page(topic, lang):
     acts_m = re.search(r"<!--X:ACTS-->.*?<!--/X:ACTS-->", en_ep, re.S)
     acts = acts_m.group(0) if acts_m else ""
     if acts:
-        acts = re.sub(r"<h2>.*?</h2>", "<h2>" + t["acts_h"].format(g=topic["game_title"][lang]) + "</h2>", acts, count=1)
+        acts = re.sub(r"<h2>.*?</h2>", "<h2>" + t["acts_h"].format(g=topic["game_title"].get(lang) or d["topic"]) + "</h2>", acts, count=1)
         acts = re.sub(r"(<h2>.*?</h2>)<p>.*?</p>", lambda m: m.group(1) + "<p>" + t["acts_p"] + "</p>", acts, count=1)
         for a, b in GAME.get(lang, []):
             acts = acts.replace(a, b)
@@ -192,7 +208,15 @@ def main():
                 print("pages: SKIPPED", tp.get("id"), "->", "; ".join(problems))
                 continue
         try:
-            outs = {l: build_page(tp, l) for l in ("en", "es", "pt")}
+            good = ["en", "es", "pt"]
+            for l in avail(tp)[3:]:  # a translated language must never stop the three main ones
+                try:
+                    build_page(tp, l)
+                    good.append(l)
+                except Exception as e:
+                    print("pages: not built in", l, tp.get("id"), "->", repr(e)[:120])
+            _AV[tp["id"]] = good
+            outs = {l: build_page(tp, l) for l in good}
         except Exception as e:
             print("pages: SKIPPED", tp.get("id"), "->", repr(e))
             continue

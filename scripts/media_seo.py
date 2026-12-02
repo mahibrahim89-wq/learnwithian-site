@@ -20,6 +20,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import langs  # noqa: E402
 import update  # noqa: E402
 
 SITE = "https://learnwithian.com"
@@ -148,6 +149,8 @@ def write_llms(names):
         f"- [Teacher guide]({SITE}/teachers.html): how to use the episodes in class",
         f"- [Shop]({SITE}/shop.html): books, printables and T-shirts made from the episodes",
         f"- [Episodes in Spanish]({SITE}/es/) and [in Portuguese]({SITE}/pt/): lesson plans in Spanish and Portuguese (videos in simple English)",
+    ] + [f"- [Episodes in {langs.CFG[l]['short']}]({SITE}/{l}/): activities and word lists in {langs.CFG[l]['short']} (videos in simple English)"
+         for l in langs.SHOWN if langs.live(l)] + [
         "",
         "## Episodes",
     ]

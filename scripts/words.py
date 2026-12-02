@@ -11,12 +11,16 @@ import datetime
 import html
 import json
 import re
+import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = "https://learnwithian.com"
-DIR = {"es": "es/palabras", "pt": "pt/palavras"}
-LABEL = {"en": "English", "es": "Español", "pt": "Português"}
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import langs  # noqa: E402
+
+DIR = {l: langs.words_dir(l) for l in langs.EXTRA}
+LABEL = langs.NAME
 T = {
     "es": dict(home="Inicio", free="GRATIS", age="De 2 a 6 años", h_words="Las {n} palabras", cols=("Inglés", "Español", "Se dice"),
                h_phr="Frases fáciles", h_tip="Cómo practicar en casa", h_watch="Escucha las palabras en el episodio",
@@ -29,6 +33,22 @@ T = {
                faq="Perguntas dos pais", upd="Atualizado", other="Mais palavras em inglês para crianças",
                fw=("/pt/primeiras-100-palavras-em-ingles.html", "Primeiras 100 palavras em inglês")),
 }
+T["es"]["cards"], T["pt"]["cards"] = "Tarjetas para imprimir", "Flashcards para imprimir"
+T = langs.ui("words", T)
+for _l in T:
+    T[_l]["fw"] = (langs.first_path(_l), T[_l]["fw"][1])
+_AV = {}
+
+
+def avail(entry):
+    """Languages this word page exists in: Spanish and Portuguese, plus each translated language that is ready."""
+    k = id(entry)
+    if k not in _AV:
+        _AV[k] = ["es", "pt"] + [l for l in langs.SHOWN if l in T and isinstance(entry.get(l), dict) and entry[l].get("slug")
+                                 and (ROOT / l / "ep" / f"{entry['episode']}.html").exists()]
+    return _AV[k]
+
+
 CSS = """<!--X:WORDCSS--><style>
 .wlist{list-style:none;margin:0;padding:0}
 .wlist li{display:grid;grid-template-columns:1.1fr 1fr 1fr;gap:10px;align-items:center;padding:10px 0;border-top:2px solid var(--line)}
@@ -59,7 +79,7 @@ def live_entries():
     if not p.exists():
         return []
     return [e for e in json.loads(p.read_text(encoding="utf-8")) if e.get("live_from", "9999") <= today()
-            and all((ROOT / l / "ep" / f"{e['episode']}.html").exists() for l in DIR)]
+            and all((ROOT / l / "ep" / f"{e['episode']}.html").exists() for l in ("es", "pt"))]
 
 
 def play_link(lang, episode):
@@ -80,9 +100,9 @@ def flash_link(lang, entry):
         sets = json.loads((ROOT / "data" / "flashcards.json").read_text(encoding="utf-8"))
     except Exception:
         return []
-    fdir, label = {"es": ("es/tarjetas", "Tarjetas para imprimir"), "pt": ("pt/flashcards", "Flashcards para imprimir")}[lang]
+    fdir, label = langs.cards_dir(lang), T[lang]["cards"]
     return [f'<a href="/{fdir}/{s[lang]["slug"]}.html">{label}</a>' for s in sets
-            if s.get("words") == entry["es"]["slug"] and s.get("live_from", "9999") <= today()
+            if s.get("words") == entry["es"]["slug"] and s.get("live_from", "9999") <= today() and isinstance(s.get(lang), dict)
             and (ROOT / "dl" / (s[lang]["file"] + ".pdf")).exists()]
 
 
@@ -99,7 +119,7 @@ def build(entry, lang, all_entries=None):
     head = re.sub(r'<meta property="og:title"[^>]*>', f'<meta property="og:title" content="{esc(d["title"])}">', head)
     head = re.sub(r'<meta property="og:description"[^>]*>', f'<meta property="og:description" content="{esc(d["desc"])}">', head)
     head = re.sub(r'<link rel="alternate" hreflang[^>]*>\s*', "", head)
-    alts = "".join(f'<link rel="alternate" hreflang="{l}" href="{url(l, entry)}">' for l in DIR)
+    alts = "".join(f'<link rel="alternate" hreflang="{l}" href="{url(l, entry)}">' for l in avail(entry))
     head = re.sub(r'<script type="application/ld\+json">.*?</script>\s*', "", head, flags=re.S)
     head = re.sub(r"<!--X:WORDCSS-->.*?<!--/X:WORDCSS-->", "", head, flags=re.S)
     head = head.replace("</head>", alts + CSS + "</head>", 1)
@@ -115,7 +135,7 @@ def build(entry, lang, all_entries=None):
     head += f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>\n'
     bar = '<!--X:LANG--><div class="langbar noprint"><span aria-hidden="true">🌎</span> ' + " · ".join(
         [f'<a href="{"/first-100-english-words.html" if entry.get("group") else "/ep/" + entry["episode"] + ".html"}" hreflang="en" lang="en">English</a>'] +
-        [f"<b>{LABEL[l]}</b>" if l == lang else f'<a href="/{DIR[l]}/{entry[l]["slug"]}.html" hreflang="{l}" lang="{l}">{LABEL[l]}</a>' for l in DIR]
+        [f"<b>{LABEL[l]}</b>" if l == lang else f'<a href="/{DIR[l]}/{entry[l]["slug"]}.html" hreflang="{l}" lang="{l}">{LABEL[l]}</a>' for l in avail(entry)]
     ) + "</div><!--/X:LANG-->"
     after = re.sub(r"<!--X:LANG-->.*?<!--/X:LANG-->", "", after, flags=re.S)
     head = re.sub(r"<!--X:LANG-->.*?<!--/X:LANG-->", lambda m: bar, head, flags=re.S)
@@ -130,10 +150,11 @@ def build(entry, lang, all_entries=None):
     sm = re.search(r'<section class="signup noprint">.*?</section>', base, re.S)
     clean = lambda s: re.sub(r"<(?!/?b>)[^>]*>", "", s)
     more = "" if entry.get("group") else play_link(lang, entry["episode"])
-    crumb = (f'<a href="{t["fw"][0]}">{esc(d["topic"])}</a>' if entry.get("group")
+    fw_ok = langs.first_ready(lang)
+    crumb = (f'<a href="{t["fw"][0] if fw_ok else "/" + lang + "/"}">{esc(d["topic"])}</a>' if entry.get("group")
              else f'<a href="/{lang}/ep/{entry["episode"]}.html">{esc(d["topic"])}</a>')
-    others = " · ".join(flash_link(lang, entry) + [f'<a href="{t["fw"][0]}">{t["fw"][1]}</a>'] + [f'<a href="/{DIR[lang]}/{o[lang]["slug"]}.html">{esc(o[lang]["topic"])}</a>'
-                     for o in (all_entries or []) if o is not entry])
+    others = " · ".join(flash_link(lang, entry) + ([f'<a href="{t["fw"][0]}">{t["fw"][1]}</a>'] if fw_ok else []) + [f'<a href="/{DIR[lang]}/{o[lang]["slug"]}.html">{esc(o[lang]["topic"])}</a>'
+                     for o in (all_entries or []) if o is not entry and lang in avail(o)])
     faq = ("".join(f'<h3>{clean(f["q"])}</h3><p>{clean(f["a"])}</p>' for f in d["faq"]) if d.get("faq") else "")
     faq_box = f'<section class="sbox"><h2>{t["faq"]}</h2>{faq}</section>' if faq else ""
     other_p = f'<p><b>{t["other"]}:</b> {others}</p>'
@@ -161,9 +182,18 @@ def build(entry, lang, all_entries=None):
 
 def main():
     entries, urls, built = live_entries(), [], 0
+    for e in entries:  # a translated language never stops Spanish and Portuguese: try it first, drop it if it fails
+        good = ["es", "pt"]
+        for l in avail(e)[2:]:
+            try:
+                build(e, l, entries)
+                good.append(l)
+            except Exception as ex:
+                print("words: not built in", l, e.get("episode"), "->", repr(ex)[:120])
+        _AV[id(e)] = good
     for e in entries:
         try:
-            outs = {l: build(e, l, entries) for l in DIR}
+            outs = {l: build(e, l, entries) for l in avail(e)}
         except Exception as ex:
             print("words: SKIPPED", e.get("episode"), "->", repr(ex))
             continue

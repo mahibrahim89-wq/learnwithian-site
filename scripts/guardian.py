@@ -41,6 +41,12 @@ ROBOTS = [  # workflow file, Arabic name, max hours since last successful run
     ("scout.yml", "الكشّاف", 8 * 24 + 6),
 ]
 PAGES = ["/", "/free.html", "/episodes.html", "/sitemap.xml", "/es/", "/pt/", "/play/color-hunt-game.html"]
+try:  # each translated language that is live (scripts/langs.py): its home page is watched too
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    import langs
+    PAGES += [f"/{l}/" for l in langs.SHOWN if langs.live(l)]
+except Exception:
+    pass
 ENGLISH_BOARDS = ["christmas", "winter", "basics", "zoo-garden", "videos"]
 LANG_BOARDS = ["es-ingles", "es-videos", "pt-ingles", "pt-videos"]
 

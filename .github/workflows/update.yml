@@ -23,6 +23,10 @@ jobs:
         run: python3 scripts/update.py
       - name: Build the search pages (one page per episode, sitemap, robots.txt)
         run: python3 scripts/seo_pages.py
+      - name: The translator robot fills the other languages - French first (never stops the site)
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python3 scripts/lang_fill.py || true
       - name: Free printables, topic, teachers and Spanish/Portuguese pages
         run: python3 scripts/extras.py
       - name: Point episode clicks to the episode pages
@@ -66,5 +70,5 @@ jobs:
             echo "Nothing new on the channel."
           else
             git commit -m "Site update from YouTube"
-            git push
+            for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 20; done
           fi

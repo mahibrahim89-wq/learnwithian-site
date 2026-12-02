@@ -21,6 +21,7 @@ import html
 import json
 import math
 import re
+import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -32,9 +33,12 @@ FONTS = Path(__file__).resolve().parent / "fonts"
 QR = Path(__file__).resolve().parent / "assets" / "qr-channel.png"
 VERSION = "2"
 LANGS = ("en", "es", "pt")
-DIR = {"en": "flashcards", "es": "es/tarjetas", "pt": "pt/flashcards"}
-WDIR = {"es": "es/palabras", "pt": "pt/palavras"}
-LABEL = {"en": "English", "es": "Español", "pt": "Português"}
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import langs  # noqa: E402
+
+DIR = {l: langs.cards_dir(l) for l in langs.ALL}
+WDIR = {l: langs.words_dir(l) for l in langs.EXTRA}
+LABEL = langs.NAME
 INK, BERRY, SOFT, LINE = "#1d2b45", "#ec4f7b", "#5b6478", "#c9d0dd"
 PALETTE = ["#ec4f7b", "#2f8fe6", "#ffb321", "#3fae5a", "#8e5ce6", "#f76b15", "#16b3a6", "#e5484d"]
 T = {
@@ -60,6 +64,21 @@ T = {
                scan=("Escaneie e assista", "Ian no YouTube"), sub="Desenhos grátis em inglês, de 2 a 6 anos",
                wordpage="Lista de palavras com pronúncia", also=("/pt/primeiras-100-palavras-em-ingles.html", "Primeiras 100 palavras em inglês")),
 }
+T = langs.ui("flashcards", T)
+for _l in T:
+    T[_l]["homeurl"] = "/" + langs.prefix(_l)
+    T[_l]["also"] = (langs.first_path(_l), T[_l]["also"][1])
+_AV = {}
+
+
+def avail(st):
+    """Languages this set exists in: English, Spanish, Portuguese, plus each translated language that is ready."""
+    if st["id"] not in _AV:
+        _AV[st["id"]] = list(LANGS) + [l for l in langs.SHOWN if l in T and isinstance(st.get(l), dict) and st[l].get("slug")
+                                       and all(c.get(l) for c in st["cards"]) and base_page(l, st).exists()]
+    return _AV[st["id"]]
+
+
 CSS = """<!--X:FCCSS--><style>
 .fcprev{display:block;max-width:420px;margin:0 auto 14px}
 .fcprev img{display:block;width:100%;height:auto;border:3px solid var(--line);border-radius:16px;background:#fff}
@@ -240,7 +259,8 @@ def make_files(st, lang, built):
     """Write the PDF and the preview picture when missing or when the set changed. Returns True if written."""
     name = st[lang]["file"]
     pdf, png = ROOT / "dl" / f"{name}.pdf", ROOT / "img" / "flashcards" / f"{name}.png"
-    sig = hashlib.sha1(json.dumps([VERSION, lang, st["kind"], st["cards"], st[lang]["topic"]], sort_keys=True, ensure_ascii=False).encode()).hexdigest()
+    cards = [{k: v for k, v in c.items() if k == lang or k not in langs.NEW} for c in st["cards"]]  # a new language must not remake the other PDFs
+    sig = hashlib.sha1(json.dumps([VERSION, lang, st["kind"], cards, st[lang]["topic"]], sort_keys=True, ensure_ascii=False).encode()).hexdigest()
     if pdf.exists() and png.exists() and built.get(name) == sig:
         return False
     pages = render(st, lang)
@@ -270,7 +290,7 @@ def build(st, lang, sets):
     head = re.sub(r'<link rel="alternate" hreflang[^>]*>\s*', "", head)
     head = re.sub(r'<script type="application/ld\+json">.*?</script>\s*', "", head, flags=re.S)
     head = re.sub(r"<!--X:(WORDCSS|FCCSS)-->.*?<!--/X:\1-->", "", head, flags=re.S)
-    alts = "".join(f'<link rel="alternate" hreflang="{l}" href="{url(l, st)}">' for l in LANGS)
+    alts = "".join(f'<link rel="alternate" hreflang="{l}" href="{url(l, st)}">' for l in avail(st))
     alts += f'<link rel="alternate" hreflang="x-default" href="{url("en", st)}">'
     og = (f'<meta property="og:image" content="{SITE}{png}"><meta property="og:image:width" content="{PW}">'
           f'<meta property="og:image:height" content="{PH}">')
@@ -282,7 +302,7 @@ def build(st, lang, sets):
           "provider": {"@type": "Organization", "name": "Learn with Ian", "url": SITE + "/"}}
     head += f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>\n'
     bar = '<!--X:LANG--><div class="langbar noprint"><span aria-hidden="true">🌎</span> ' + " · ".join(
-        f"<b>{LABEL[l]}</b>" if l == lang else f'<a href="/{DIR[l]}/{st[l]["slug"]}.html" hreflang="{l}" lang="{l}">{LABEL[l]}</a>' for l in LANGS
+        f"<b>{LABEL[l]}</b>" if l == lang else f'<a href="/{DIR[l]}/{st[l]["slug"]}.html" hreflang="{l}" lang="{l}">{LABEL[l]}</a>' for l in avail(st)
     ) + "</div><!--/X:LANG-->"
     after = re.sub(r"<!--X:LANG-->.*?<!--/X:LANG-->", "", after, flags=re.S)
     head = re.sub(r"<!--X:LANG-->.*?<!--/X:LANG-->", lambda m: bar, head, flags=re.S)
@@ -293,10 +313,11 @@ def build(st, lang, sets):
     if lang in WDIR and st.get("words"):
         import words  # the word page of the same topic
         for e in words.live_entries():
-            if e["es"]["slug"] == st["words"]:
+            if e["es"]["slug"] == st["words"] and lang in words.avail(e):
                 links.append(f'<a href="/{WDIR[lang]}/{e[lang]["slug"]}.html">{t["wordpage"]}: {esc(e[lang]["topic"])}</a>')
-    links += [f'<a href="/{DIR[lang]}/{o[lang]["slug"]}.html">{esc(plain(o[lang]["h1"]))}</a>' for o in sets if o is not st]
-    links.append(f'<a href="{t["also"][0]}">{t["also"][1]}</a>')
+    links += [f'<a href="/{DIR[lang]}/{o[lang]["slug"]}.html">{esc(plain(o[lang]["h1"]))}</a>' for o in sets if o is not st and lang in avail(o)]
+    if langs.first_ready(lang):
+        links.append(f'<a href="{t["also"][0]}">{t["also"][1]}</a>')
     sm = re.search(r'<section class="signup noprint">.*?</section>', base, re.S)
     video = (f'''<section class="sbox"><h2>{t["h_watch"]}</h2>
     <div class="player"><iframe src="https://www.youtube-nocookie.com/embed/{yt.group(1)}?rel=0" title="Learn with Ian" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
@@ -324,7 +345,8 @@ def build(st, lang, sets):
 
 # ---------- Pinterest ----------
 PLAN = ROOT / "data" / "pins_auto.json"
-PIN_BOARD = {"es": "es-ingles", "pt": "pt-ingles"}
+PIN_BOARD = {"es": "es-ingles", "pt": "pt-ingles"}  # a translated language gets Pins once it has a board (langs.CFG "board")
+PIN_BOARD.update({l: langs.CFG[l]["board"] for l in langs.SHOWN if langs.CFG[l].get("board")})
 
 
 def make_pin(st, lang, dest):
@@ -376,7 +398,7 @@ def plan_pins(sets):
     start = (datetime.date.fromisoformat(today()) + datetime.timedelta(days=1)).isoformat()
     made = 0
     for st in sets:
-        for lang in LANGS:
+        for lang in [l for l in avail(st) if l in LANGS or l in PIN_BOARD]:
             pid = f'flash-{st["id"]}-{lang}'
             if pid in have or not (ROOT / "img" / "flashcards" / f"{st[lang]['file']}.png").exists():
                 continue
@@ -403,6 +425,18 @@ def main():
     sets = live_sets()
     built = json.loads(BUILT.read_text()) if BUILT.exists() else {}
     known, made, pages, urls = dict(built), 0, 0, []
+    for st in sets:  # a translated language never stops the three main ones: try it first, drop it if it fails
+        good = list(LANGS)
+        for l in avail(st)[len(LANGS):]:
+            try:
+                made += make_files(st, l, built)
+                if not (ROOT / "dl" / f"{st[l]['file']}.pdf").exists():
+                    raise RuntimeError("no PDF yet")
+                build(st, l, sets)
+                good.append(l)
+            except Exception as ex:
+                print("flashcards: not built in", l, st.get("id"), "->", repr(ex)[:120])
+        _AV[st["id"]] = good
     for st in sets:
         try:
             for l in LANGS:
@@ -412,7 +446,7 @@ def main():
                     print("flashcards: file not made", st["id"], l, "->", repr(ex))
                 if not (ROOT / "dl" / f"{st[l]['file']}.pdf").exists():
                     raise RuntimeError("no PDF yet")
-            for l in LANGS:
+            for l in avail(st):
                 out = ROOT / DIR[l] / f"{st[l]['slug']}.html"
                 page = build(st, l, sets)
                 out.parent.mkdir(parents=True, exist_ok=True)

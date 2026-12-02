@@ -12,13 +12,18 @@ Never stops the site. Off switch: data/PAUSE_GEO_SITE.
 import html
 import json
 import re
+import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = "https://learnwithian.com"
-PREFIX = {"en": "", "es": "es/", "pt": "pt/"}
-LABEL = {"en": "English", "es": "Español", "pt": "Português"}
-ABOUT = {"en": "/about.html", "es": "/es/sobre.html", "pt": "/pt/sobre.html"}
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import langs  # noqa: E402
+
+PREFIX = {l: langs.prefix(l) for l in langs.ALL}
+LABEL = langs.NAME
+ABOUT = {l: langs.about_path(l) for l in langs.ALL}
+LIVE = ["en", "es", "pt"]  # main() adds each translated language that is ready
 YT = "https://www.youtube.com/@LearnWithIanKids"
 PIN = "https://www.pinterest.com/mahibrahim89/"
 SAME = [YT, PIN]
@@ -50,6 +55,9 @@ T = {
 }
 
 
+T = langs.ui("geo_site", T)
+
+
 def rd(p):
     return (ROOT / p).read_text(encoding="utf-8")
 
@@ -77,8 +85,6 @@ def base_page(lang):
 def about(lang):
     t = T[lang]
     base = base_page(lang)
-    if not base:
-        return 0
     head, rest = base.split("<main", 1)
     after = rest.split("</main>", 1)[1]
     me = SITE + ABOUT[lang]
@@ -87,7 +93,7 @@ def about(lang):
         head = re.sub(rf'<meta {k}[^>]*>', f'<meta {k} content="{esc(v)}">', head)
     head = re.sub(r'<link rel="canonical"[^>]*>', f'<link rel="canonical" href="{me}">', head)
     head = re.sub(r'<link rel="alternate" hreflang[^>]*>\s*', "", head)
-    alts = "".join(f'<link rel="alternate" hreflang="{l}" href="{SITE}{ABOUT[l]}">' for l in PREFIX) + f'<link rel="alternate" hreflang="x-default" href="{SITE}{ABOUT["en"]}">'
+    alts = "".join(f'<link rel="alternate" hreflang="{l}" href="{SITE}{ABOUT[l]}">' for l in LIVE) + f'<link rel="alternate" hreflang="x-default" href="{SITE}{ABOUT["en"]}">'
     head = head.replace("</head>", alts + "</head>", 1)
     head = re.sub(r'<script type="application/ld\+json">.*?</script>\s*', "", head, flags=re.S)
     ld = {"@context": "https://schema.org", "@graph": [
@@ -97,7 +103,7 @@ def about(lang):
         {"@type": "AboutPage", "name": t["h1"], "url": me, "inLanguage": lang, "about": {"@id": SITE + "/#org"}}]}
     head += f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>\n'
     bar = '<!--X:LANG--><div class="langbar noprint"><span aria-hidden="true">🌎</span> ' + " · ".join(
-        f"<b>{LABEL[l]}</b>" if l == lang else f'<a href="{ABOUT[l]}" hreflang="{l}" lang="{l}">{LABEL[l]}</a>' for l in PREFIX) + "</div><!--/X:LANG-->"
+        f"<b>{LABEL[l]}</b>" if l == lang else f'<a href="{ABOUT[l]}" hreflang="{l}" lang="{l}">{LABEL[l]}</a>' for l in LIVE) + "</div><!--/X:LANG-->"
     head = re.sub(r"<!--X:LANG-->.*?<!--/X:LANG-->", lambda m: bar, head, flags=re.S).replace(' aria-current="page"', "")
     boxes = "".join(f'<section class="sbox"><h2>{esc(h)}</h2><ul>' + "".join(f"<li>{x}</li>" for x in xs) + "</ul></section>\n  " for h, xs in t["boxes"])
     main = f'''<main class="wrap xpage">
@@ -106,7 +112,7 @@ def about(lang):
   <p class="lead">{esc(t["lead"])}</p>
   {boxes}
 </main>'''
-    return write(ABOUT[lang].lstrip("/"), head + main + after)
+    return head + main + after
 
 
 def footers_and_org():
@@ -115,7 +121,9 @@ def footers_and_org():
         rel = path.relative_to(ROOT).as_posix()
         if rel.startswith(".") or rel.startswith("google"):
             continue
-        lang = "es" if rel.startswith("es/") else "pt" if rel.startswith("pt/") else "en"
+        lang = langs.lang_of(rel)
+        if lang not in LIVE:
+            lang = "en"
         s = path.read_text(encoding="utf-8")
         new = s
         new = re.sub(r"(©|&copy;) (\d{4}) Learn with Ian(?!</a>)", lambda m: f'{m.group(1)} {m.group(2)} <a class="wv" href="{ABOUT[lang]}">Learn with Ian</a>', new, count=1)
@@ -144,12 +152,17 @@ def llms():
     pages = []
     for pat in ["index.html", "about.html", "first-100-english-words.html", "episodes.html", "free.html", "teachers.html",
                 "play/*.html", "guides/*.html", "ep/*.html", "es/*.html", "es/play/*.html", "es/palabras/*.html", "es/guias/*.html",
-                "pt/*.html", "pt/play/*.html", "pt/palavras/*.html", "pt/guias/*.html"]:
+                "pt/*.html", "pt/play/*.html", "pt/palavras/*.html", "pt/guias/*.html"] + [
+                    x for l in LIVE[3:] for x in (f"{l}/*.html", f"{l}/play/*.html", f"{langs.words_dir(l)}/*.html", f"{langs.guides_dir(l)}/*.html")]:
         for p in sorted(ROOT.glob(pat)):
             if p not in pages:
                 pages.append(p)
+    names = ["English"] + [langs.CFG[l]["short"] for l in LIVE[1:]]
+    kinds = "|".join(sorted({"play", "guides", "guias", "palabras", "palavras"} | {langs.CFG[l][k] for l in LIVE[3:] for k in ("words", "guides")}))
+    pre = "|".join(l + "/" for l in LIVE[1:])
     full = ["# Learn with Ian: full text of the website", "",
-            "> Free English learning cartoons, activities and printables for children ages 2 to 6. Pages in English, Spanish and Portuguese.", ""]
+            "> Free English learning cartoons, activities and printables for children ages 2 to 6. Pages in "
+            + ", ".join(names[:-1]) + " and " + names[-1] + ".", ""]
     extra = ["<!-- geo_site -->", "", "## Free activities and word lists"]
     for p in pages:
         title, body = main_text(p)
@@ -158,7 +171,7 @@ def llms():
         url = SITE + "/" + p.relative_to(ROOT).as_posix().replace("index.html", "")
         full += [f"## {title}", f"URL: {url}", "", body, ""]
         rel = p.relative_to(ROOT).as_posix()
-        if re.match(r"(es/|pt/)?(play|guides|guias|palabras|palavras)/[^/]+\.html$|first-100|about|sobre", rel) and not rel.endswith("index.html"):
+        if re.match(rf"({pre})?({kinds})/[^/]+\.html$|first-100|about|sobre", rel) and not rel.endswith("index.html"):
             extra.append(f"- [{title}]({url})")
     extra += ["", f"- Full text of the site: {SITE}/llms-full.txt", "<!-- /geo_site -->", ""]
     write("llms-full.txt", "\n".join(full))
@@ -173,7 +186,7 @@ def sitemap():
     if not sm.exists():
         return
     t = sm.read_text()
-    add = "".join(f"  <url><loc>{SITE}{u}</loc><priority>0.5</priority></url>\n" for u in ABOUT.values() if f"<loc>{SITE}{u}</loc>" not in t)
+    add = "".join(f"  <url><loc>{SITE}{u}</loc><priority>0.5</priority></url>\n" for u in (ABOUT[l] for l in LIVE) if f"<loc>{SITE}{u}</loc>" not in t)
     if add:
         sm.write_text(t.replace("</urlset>", add + "</urlset>"))
 
@@ -182,7 +195,14 @@ def main():
     if (ROOT / "data" / "PAUSE_GEO_SITE").exists():
         print("geo site: paused")
         return
-    a = sum(about(l) for l in PREFIX)
+    for l in langs.SHOWN:  # a translated language joins when its texts and a base page are there
+        if l in T and base_page(l):
+            try:
+                about(l)
+                LIVE.append(l)
+            except Exception as e:
+                print("geo site: not built in", l, repr(e)[:120])
+    a = sum(write(ABOUT[l].lstrip("/"), about(l)) for l in LIVE)
     sitemap()
     f = footers_and_org()
     n = llms()

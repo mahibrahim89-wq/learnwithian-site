@@ -16,12 +16,18 @@ import datetime
 import html
 import json
 import re
+import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = "https://learnwithian.com"
-PREFIX = {"en": "", "es": "es/", "pt": "pt/"}
-LABEL = {"en": "English", "es": "Español", "pt": "Português"}
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import langs  # noqa: E402
+
+PREFIX = {l: langs.prefix(l) for l in langs.ALL}
+LABEL = langs.NAME
+MAIN = ("en", "es", "pt")
+LIVE = list(MAIN)  # main() adds each translated language that has activity pages
 MAX_PER_EPISODE = 3
 T = {
     "en": dict(home="Home", hub="Activities", free="FREE", tips="Play at home",
@@ -41,9 +47,16 @@ T = {
                lead="Brincadeiras fáceis para fazer em casa ou na sala de aula, para crianças de 2 a 6 anos. Cada uma leva uns 15 minutos, usa coisas que você já tem e vem com um desenho animado curto em inglês e jogos para imprimir grátis."),
 }
 YT = '<a href="https://www.youtube.com/@LearnWithIanKids">YouTube</a>'
-WORDS_DIR = {"es": "es/palabras", "pt": "pt/palavras"}
+WORDS_DIR = {l: langs.words_dir(l) for l in langs.EXTRA}
 FW_LI = {"es": '<li><a href="/es/primeras-100-palabras-en-ingles.html">Primeras 100 palabras en inglés para niños</a></li>', "pt": '<li><a href="/pt/primeiras-100-palavras-em-ingles.html">Primeiras 100 palavras em inglês para crianças</a></li>'}  # first_words.py
 WORDS_H = {"es": "Palabras en inglés", "pt": "Palavras em inglês"}
+T = langs.ui("weave", T)
+for _l in langs.SHOWN:  # the translated languages: the same words, from the files lang_fill.py wrote
+    _fw = (langs._json("data/ui/first_words.json") or {}).get(_l) or {}
+    if _l in T and T[_l].get("words_h"):
+        WORDS_H[_l] = T[_l]["words_h"]
+    if _fw.get("h1") and langs.first_ready(_l):
+        FW_LI[_l] = f'<li><a href="{langs.first_path(_l)}">{html.escape(_fw["h1"])}</a></li>'
 
 
 def esc(s):
@@ -77,7 +90,7 @@ def live_topics():
     for tp in json.loads(data.read_text(encoding="utf-8")):
         if tp.get("live_from", "9999") > now:
             continue
-        if all((ROOT / PREFIX[l] / "play" / (tp[l]["slug"] + ".html")).exists() for l in PREFIX):
+        if all((ROOT / PREFIX[l] / "play" / (tp[l]["slug"] + ".html")).exists() for l in MAIN):
             out.append(tp)
     return out
 
@@ -85,10 +98,12 @@ def live_topics():
 def word_pages(lang):
     """Live word pages of this language (scripts/words.py): [(episode, path, h1)]."""
     p = ROOT / "data" / "words.json"
-    if lang not in WORDS_DIR or not p.exists():
+    if lang not in WORDS_DIR or lang not in WORDS_H or not p.exists():
         return []
     out = []
     for e in json.loads(p.read_text(encoding="utf-8")):
+        if not isinstance(e.get(lang), dict):
+            continue
         f = ROOT / WORDS_DIR[lang] / (e[lang]["slug"] + ".html")
         if f.exists():
             out.append((e["episode"], f"/{WORDS_DIR[lang]}/{e[lang]['slug']}.html", e[lang]["h1"]))
@@ -118,7 +133,7 @@ def build_hub(lang, topics):
     head = re.sub(r'<meta property="og:title"[^>]*>', f'<meta property="og:title" content="{esc(t["title"])}">', head)
     head = re.sub(r'<meta property="og:description"[^>]*>', f'<meta property="og:description" content="{esc(t["desc"])}">', head)
     head = re.sub(r'<link rel="alternate" hreflang[^>]*>\s*', "", head)
-    alts = "".join(f'<link rel="alternate" hreflang="{l}" href="{SITE}{hub_path(l)}">' for l in PREFIX)
+    alts = "".join(f'<link rel="alternate" hreflang="{l}" href="{SITE}{hub_path(l)}">' for l in LIVE)
     alts += f'<link rel="alternate" hreflang="x-default" href="{SITE}{hub_path("en")}">'
     head = head.replace("</head>", alts + "</head>", 1)
     head = re.sub(r'<script type="application/ld\+json">.*?</script>\s*', "", head, flags=re.S)
@@ -130,14 +145,15 @@ def build_hub(lang, topics):
     head += f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>\n'
     bar = '<!--X:LANG--><div class="langbar noprint"><span aria-hidden="true">🌎</span> ' + " · ".join(
         f"<b>{LABEL[l]}</b>" if l == lang else f'<a href="{hub_path(l)}" hreflang="{l}" lang="{l}">{LABEL[l]}</a>'
-        for l in PREFIX) + "</div><!--/X:LANG-->"
+        for l in LIVE) + "</div><!--/X:LANG-->"
     head = re.sub(r"<!--X:LANG-->.*?<!--/X:LANG-->", lambda m: bar, head, flags=re.S)
     head = head.replace(' aria-current="page"', "")  # this page is not in the top menu
     groups = {}
     for tp in topics:
         groups.setdefault(tp[lang]["topic"], []).append(tp)
     gds = guides_for()
-    gdir = {"en": "guides", "es": "es/guias", "pt": "pt/guias"}[lang]
+    gdir = langs.guides_dir(lang)
+    gds = [g for g in gds if isinstance(g.get(lang), dict) and (ROOT / gdir / (g[lang]["slug"] + ".html")).exists()]
     boxes = "".join(
         f'<section class="sbox"><h2>{esc(name)}</h2><ul>' + "".join(
             f'<li><a href="{play_path(lang, tp)}">{esc(tp[lang]["h1"])}</a></li>' for tp in tps) + "".join(
@@ -184,14 +200,14 @@ def weave_episode(lang, slug, topics):
     return write(path, re.sub(pat, lambda m: m.group(1) + items + m.group(2), text, count=1, flags=re.S))
 
 
-def weave_footers(langs):
+def weave_footers(on):
     n = 0
     for path in ROOT.rglob("*.html"):
         rel = path.relative_to(ROOT).as_posix()
         if rel.startswith(".") or rel.startswith("google"):
             continue
-        lang = "es" if rel.startswith("es/") else "pt" if rel.startswith("pt/") else "en"
-        if lang not in langs:
+        lang = langs.lang_of(rel)
+        if lang not in on:
             continue
         text = path.read_text(encoding="utf-8")
         link = f' &middot; <a class="wv" href="{hub_path(lang)}">{T[lang]["hub"]}</a>'
@@ -255,7 +271,18 @@ def main():
         print("weave: no activity pages yet")
         return
     changed = 0
-    for lang in PREFIX:
+    mine = {l: topics for l in MAIN}
+    for l in langs.SHOWN:  # a translated language: only the activities it already has
+        have = [tp for tp in topics if isinstance(tp.get(l), dict) and (ROOT / PREFIX[l] / "play" / (tp[l].get("slug", "-") + ".html")).exists()]
+        if have and l in T:
+            try:
+                build_hub(l, have)
+                mine[l] = have
+                LIVE.append(l)
+            except Exception as e:
+                print("weave: not built in", l, repr(e)[:120])
+    for lang in LIVE:
+        topics = mine[lang]
         changed += write(ROOT / PREFIX[lang] / "play" / "index.html", build_hub(lang, topics))
         for tp in topics:
             changed += weave_play(lang, tp)
@@ -266,12 +293,13 @@ def main():
             by_ep.setdefault(ep, [])
         for slug, tps in by_ep.items():
             changed += weave_episode(lang, slug, tps)
-    changed += weave_footers(set(PREFIX))
+    topics = mine["en"]
+    changed += weave_footers(set(LIVE))
     sm = ROOT / "sitemap.xml"
     if sm.exists():
         text = sm.read_text()
         add = "".join(f"  <url><loc>{SITE}{hub_path(l)}</loc><priority>0.8</priority></url>\n"
-                      for l in PREFIX if f"<loc>{SITE}{hub_path(l)}</loc>" not in text)
+                      for l in LIVE if f"<loc>{SITE}{hub_path(l)}</loc>" not in text)
         if add:
             sm.write_text(text.replace("</urlset>", add + "</urlset>"))
     report = check()

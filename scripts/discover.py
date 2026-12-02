@@ -18,6 +18,7 @@ Never stops the site.
 import html
 import json
 import re
+import sys
 import urllib.request
 from pathlib import Path
 
@@ -29,6 +30,10 @@ ROBOTS = '<meta name="robots" content="max-image-preview:large">'
 LD_TYPES = {"LearningResource", "Article", "AboutPage", "WebPage", "CollectionPage", "WebSite", "ItemList", "Organization"}
 ALT = {"es": "Hoja para imprimir gratis: {t} (inglés para niños de 2 a 6 años)",
        "pt": "Folha para imprimir grátis: {t} (inglês para crianças de 2 a 6 anos)"}
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import langs  # noqa: E402
+
+ALT = langs.ui("discover", ALT)  # the translated languages: data/ui/discover.json (lang_fill.py)
 
 
 def pages():
