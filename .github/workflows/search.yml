@@ -40,6 +40,10 @@ jobs:
         run: python3 scripts/guides.py || true
       - name: First 100 English words page (never stops the site)
         run: python3 scripts/first_words.py || true
+      - name: Free printable flashcards - PDFs and pages (never stops the site)
+        run: |
+          python3 -m pip install --quiet pillow || true
+          python3 scripts/flashcards.py || true
       - name: The Weaver links the pages into the site
         run: python3 scripts/weave.py || true
       - name: GEO about page, footer link, llms files (never stops the site)

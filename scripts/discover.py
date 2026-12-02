@@ -10,7 +10,7 @@ For every page of the site this script:
    and the large Twitter card, when the page has none;
 3. adds "image" to the page's structured data when it has none;
 4. on Spanish and Portuguese pages, describes the free worksheet picture in that language;
-5. lists every picture hosted on the site (worksheets, games) in sitemap.xml under its page.
+5. lists every picture hosted on the site (worksheets, games, flashcards) in sitemap.xml under its page.
 
 Runs last in every site workflow. Safe to run many times. Off switch: data/PAUSE_DISCOVER.
 Never stops the site.
@@ -144,7 +144,7 @@ def image_sitemap():
         page = ROOT / rel
         if not page.exists():
             return m.group(0)
-        pics = sorted(set(re.findall(r'<img\b[^>]*\bsrc="(/img/(?:free|activities)/[^"]+)"', page.read_text(encoding="utf-8"))))[:30]
+        pics = sorted(set(re.findall(r'<img\b[^>]*\bsrc="(/img/(?:free|activities|flashcards)/[^"]+)"', page.read_text(encoding="utf-8"))))[:30]
         pics = [x for x in pics if (ROOT / x.lstrip("/")).exists()]
         count += len(pics)
         imgs = "".join(f"<image:image><image:loc>{SITE}{x}</image:loc></image:image>" for x in pics)

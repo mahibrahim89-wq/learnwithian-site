@@ -121,6 +121,17 @@ def general_guides(lang):
                    for g in gs if not g.get("episode") and (ROOT / gdir / (g[lang]["slug"] + ".html")).exists())
 
 
+def flashcard_links(lang):
+    """Free printable flashcard sets (scripts/flashcards.py), linked from this page."""
+    try:
+        sets = json.loads((ROOT / "data" / "flashcards.json").read_text(encoding="utf-8"))
+    except Exception:
+        return ""
+    fdir = {"en": "flashcards", "es": "es/tarjetas", "pt": "pt/flashcards"}[lang]
+    return "".join(f'<li><a href="/{fdir}/{x[lang]["slug"]}.html">{esc(x[lang]["h1"])}</a></li>'
+                   for x in sets if (ROOT / "dl" / (x[lang]["file"] + ".pdf")).exists())
+
+
 def build(lang, groups, epw, base):
     t = T[lang]
     head, rest = base.split("<main", 1)
@@ -172,7 +183,7 @@ def build(lang, groups, epw, base):
   <h1>{esc(t["h1"])}</h1>
   <p class="lead">{esc(t["answer"])}</p>
   <p style="margin-top:8px">{esc(t["fact"])} ({t["src"]}: <a href="{HARVARD[1]}" rel="noopener">{esc(HARVARD[0])}</a>)</p>
-  <section class="sbox"><h2>{t["how_h"]}</h2><ul>{"".join(f"<li>{esc(x)}</li>" for x in t["how"])}{general_guides(lang)}</ul></section>
+  <section class="sbox"><h2>{t["how_h"]}</h2><ul>{"".join(f"<li>{esc(x)}</li>" for x in t["how"])}{flashcard_links(lang)}{general_guides(lang)}</ul></section>
   {boxes}<section class="sbox"><h2>{t["faq_h"]}</h2>{faq}</section>
   {sm.group(0) if sm else ""}
 </main>'''

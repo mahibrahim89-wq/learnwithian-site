@@ -74,6 +74,18 @@ def play_link(lang, episode):
     return ""
 
 
+def flash_link(lang, entry):
+    """The free printable flashcards of the same topic (scripts/flashcards.py), if there is a set."""
+    try:
+        sets = json.loads((ROOT / "data" / "flashcards.json").read_text(encoding="utf-8"))
+    except Exception:
+        return []
+    fdir, label = {"es": ("es/tarjetas", "Tarjetas para imprimir"), "pt": ("pt/flashcards", "Flashcards para imprimir")}[lang]
+    return [f'<a href="/{fdir}/{s[lang]["slug"]}.html">{label}</a>' for s in sets
+            if s.get("words") == entry["es"]["slug"] and s.get("live_from", "9999") <= today()
+            and (ROOT / "dl" / (s[lang]["file"] + ".pdf")).exists()]
+
+
 def build(entry, lang, all_entries=None):
     d, t = entry[lang], T[lang]
     base = (ROOT / lang / "ep" / f"{entry['episode']}.html").read_text(encoding="utf-8")
@@ -120,7 +132,7 @@ def build(entry, lang, all_entries=None):
     more = "" if entry.get("group") else play_link(lang, entry["episode"])
     crumb = (f'<a href="{t["fw"][0]}">{esc(d["topic"])}</a>' if entry.get("group")
              else f'<a href="/{lang}/ep/{entry["episode"]}.html">{esc(d["topic"])}</a>')
-    others = " · ".join([f'<a href="{t["fw"][0]}">{t["fw"][1]}</a>'] + [f'<a href="/{DIR[lang]}/{o[lang]["slug"]}.html">{esc(o[lang]["topic"])}</a>'
+    others = " · ".join(flash_link(lang, entry) + [f'<a href="{t["fw"][0]}">{t["fw"][1]}</a>'] + [f'<a href="/{DIR[lang]}/{o[lang]["slug"]}.html">{esc(o[lang]["topic"])}</a>'
                      for o in (all_entries or []) if o is not entry])
     faq = ("".join(f'<h3>{clean(f["q"])}</h3><p>{clean(f["a"])}</p>' for f in d["faq"]) if d.get("faq") else "")
     faq_box = f'<section class="sbox"><h2>{t["faq"]}</h2>{faq}</section>' if faq else ""

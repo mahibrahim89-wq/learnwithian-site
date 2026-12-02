@@ -134,4 +134,13 @@
   <url><loc>https://learnwithian.com/about.html</loc><priority>0.5</priority></url>
   <url><loc>https://learnwithian.com/es/sobre.html</loc><priority>0.5</priority></url>
   <url><loc>https://learnwithian.com/pt/sobre.html</loc><priority>0.5</priority></url>
+  <url><loc>https://learnwithian.com/flashcards/colors-flashcards-for-toddlers.html</loc><priority>0.8</priority><image:image><image:loc>https://learnwithian.com/img/flashcards/colors-flashcards-for-toddlers-free-printable.png</image:loc></image:image></url>
+  <url><loc>https://learnwithian.com/es/tarjetas/tarjetas-colores-en-ingles.html</loc><priority>0.8</priority><image:image><image:loc>https://learnwithian.com/img/flashcards/tarjetas-colores-en-ingles-para-imprimir.png</image:loc></image:image></url>
+  <url><loc>https://learnwithian.com/pt/flashcards/flashcards-cores-em-ingles.html</loc><priority>0.8</priority><image:image><image:loc>https://learnwithian.com/img/flashcards/flashcards-cores-em-ingles-para-imprimir.png</image:loc></image:image></url>
+  <url><loc>https://learnwithian.com/flashcards/shapes-flashcards-for-toddlers.html</loc><priority>0.8</priority><image:image><image:loc>https://learnwithian.com/img/flashcards/shapes-flashcards-for-toddlers-free-printable.png</image:loc></image:image></url>
+  <url><loc>https://learnwithian.com/es/tarjetas/tarjetas-figuras-en-ingles.html</loc><priority>0.8</priority><image:image><image:loc>https://learnwithian.com/img/flashcards/tarjetas-figuras-geometricas-en-ingles-para-imprimir.png</image:loc></image:image></url>
+  <url><loc>https://learnwithian.com/pt/flashcards/flashcards-formas-em-ingles.html</loc><priority>0.8</priority><image:image><image:loc>https://learnwithian.com/img/flashcards/flashcards-formas-geometricas-em-ingles-para-imprimir.png</image:loc></image:image></url>
+  <url><loc>https://learnwithian.com/flashcards/numbers-1-10-flashcards-for-toddlers.html</loc><priority>0.8</priority><image:image><image:loc>https://learnwithian.com/img/flashcards/numbers-1-to-10-flashcards-for-toddlers-free-printable.png</image:loc></image:image></url>
+  <url><loc>https://learnwithian.com/es/tarjetas/tarjetas-numeros-en-ingles.html</loc><priority>0.8</priority><image:image><image:loc>https://learnwithian.com/img/flashcards/tarjetas-numeros-del-1-al-10-en-ingles-para-imprimir.png</image:loc></image:image></url>
+  <url><loc>https://learnwithian.com/pt/flashcards/flashcards-numeros-em-ingles.html</loc><priority>0.8</priority><image:image><image:loc>https://learnwithian.com/img/flashcards/flashcards-numeros-de-1-a-10-em-ingles-para-imprimir.png</image:loc></image:image></url>
 </urlset>
