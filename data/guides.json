@@ -715,5 +715,356 @@
     ]
    ]
   }
+ },
+ {
+  "id": "teach-food-words",
+  "by": "seed",
+  "written": "2026-12-02",
+  "episode": "ian-s-supermarket-trip",
+  "ytid": "4j1E2-drJls",
+  "ep_title": "Ian's Supermarket Trip",
+  "en": {
+   "slug": "teach-food-words-english-young-children",
+   "title": "How do I teach food words in English to young children? | Learn with Ian",
+   "h1": "How do I teach food words in English to young children?",
+   "desc": "A free 15-minute activity to teach food words in English to children aged 2 to 6, using real food from your kitchen and a free cartoon.",
+   "answer": "Start with a few real foods your child already knows, like <b>apple</b>, <b>bread</b> and <b>milk</b>. Say each word, let your child touch and smell it, and play simple games. Short, happy, repeated moments work best for ages 2 to 6.",
+   "steps": [
+    "Pick three or four foods from your kitchen, for example an apple, a banana, bread and a cup of milk.",
+    "Hold up one food and say its name clearly: &ldquo;Apple!&rdquo; Let your child touch it, smell it and say the word with you.",
+    "Watch &ldquo;Ian&rsquo;s Supermarket Trip&rdquo; together and point to the foods you already know, then say their names out loud.",
+    "Play &ldquo;Give me the&hellip;&rdquo;: ask for the <b>banana</b>, then the <b>bread</b>, and swap turns so your child asks you.",
+    "Finish with a pretend picnic and practise one short sentence: &ldquo;I like apple.&rdquo;"
+   ],
+   "tips": [
+    "For 2-year-olds, use only two or three foods, say one word at a time and let them point. Stay close when children eat, and cut round foods like grapes.",
+    "For 5-6-year-olds, add colors and feelings: &ldquo;It is a red apple. I like it,&rdquo; or &ldquo;I don&rsquo;t like it.&rdquo;",
+    "Avoid teaching too many words at once or asking your child to repeat on demand. Keep it playful and let them join in when ready."
+   ],
+   "faq": [
+    [
+     "How many food words should I teach at a time?",
+     "Three or four is plenty. Repeat the same words over a few days before adding new ones. Small, familiar steps help young children remember."
+    ],
+    [
+     "Do I need flashcards?",
+     "No. Real food, empty packaging that is clean and safe, or drawings on paper all work well. Real objects help children link the word to the thing."
+    ],
+    [
+     "My child answers in Spanish or Portuguese. Is that okay?",
+     "Yes. Just say the English word back warmly: &ldquo;Yes, apple!&rdquo; Children often understand first and speak later, so keep it relaxed."
+    ]
+   ],
+   "fact": "Warm back-and-forth interactions between a child and a caring adult, like naming things and responding together, help build language skills.",
+   "fact_src": {
+    "name": "Harvard Center on the Developing Child: Serve and Return",
+    "url": "https://developingchild.harvard.edu/science/key-concepts/serve-and-return/"
+   }
+  },
+  "es": {
+   "slug": "ensenar-comidas-en-ingles-ninos-pequenos",
+   "title": "¿Cómo enseñar las comidas en inglés a niños pequeños? | Learn with Ian",
+   "h1": "¿Cómo enseñar las comidas en inglés a niños pequeños?",
+   "desc": "Una actividad gratis de 15 minutos para enseñar las comidas en inglés a niños de 2 a 6 años, con comida real de tu cocina y un cartoon gratis.",
+   "answer": "Empieza con pocas comidas reales que tu hijo ya conoce, como <b>apple</b>, <b>bread</b> y <b>milk</b>. Di cada palabra, deja que la toque y la huela, y juega con juegos sencillos. Los momentos cortos, alegres y repetidos funcionan mejor de 2 a 6 años.",
+   "steps": [
+    "Elige tres o cuatro alimentos de tu cocina, por ejemplo una manzana, un plátano, pan y un vaso de leche.",
+    "Muestra un alimento y di su nombre en inglés con claridad: &ldquo;Apple!&rdquo; Deja que lo toque, lo huela y diga la palabra contigo.",
+    "Vean juntos &ldquo;Ian&rsquo;s Supermarket Trip&rdquo; y señala los alimentos que ya conocen, diciendo sus nombres en voz alta.",
+    "Jueguen a &ldquo;Give me the&hellip;&rdquo;: pide la <b>banana</b>, luego el <b>bread</b>, y cambien de turno para que tu hijo te pida a ti.",
+    "Termina con un picnic de mentira y practica una frase corta: &ldquo;I like apple.&rdquo;"
+   ],
+   "tips": [
+    "Con niños de 2 años, usa solo dos o tres alimentos, di una palabra a la vez y deja que señalen. Quédate cerca cuando coman y corta los alimentos redondos, como las uvas.",
+    "Con niños de 5 y 6 años, añade colores y gustos: &ldquo;It is a red apple. I like it&rdquo; o &ldquo;I don&rsquo;t like it.&rdquo;",
+    "Evita enseñar muchas palabras de golpe o pedirle que repita a la fuerza. Mantén el juego y deja que participe cuando quiera."
+   ],
+   "faq": [
+    [
+     "¿Cuántas palabras de comida debo enseñar a la vez?",
+     "Tres o cuatro son suficientes. Repite las mismas palabras varios días antes de añadir nuevas. Los pasos pequeños y conocidos ayudan a recordar."
+    ],
+    [
+     "¿Necesito tarjetas?",
+     "No. Sirven la comida real, envases vacíos limpios y seguros, o dibujos en papel. Los objetos reales ayudan a unir la palabra con la cosa."
+    ],
+    [
+     "Mi hijo responde en español. ¿Está bien?",
+     "Sí. Repite la palabra en inglés con cariño: &ldquo;Yes, apple!&rdquo; Muchos niños entienden primero y hablan después, así que mantén la calma."
+    ]
+   ],
+   "fact": "Las interacciones cálidas de ida y vuelta entre un niño y un adulto que lo cuida, como nombrar cosas y responder juntos, ayudan a desarrollar el lenguaje.",
+   "fact_src": {
+    "name": "Harvard Center on the Developing Child: Serve and Return",
+    "url": "https://developingchild.harvard.edu/science/key-concepts/serve-and-return/"
+   }
+  },
+  "pt": {
+   "slug": "ensinar-nomes-comidas-ingles-criancas-pequenas",
+   "title": "Como ensinar os nomes das comidas em inglês para crianças pequenas? | Learn with Ian",
+   "h1": "Como ensinar os nomes das comidas em inglês para crianças pequenas?",
+   "desc": "Uma atividade grátis de 15 minutos para ensinar comidas em inglês a crianças de 2 a 6 anos, com comida de verdade da sua cozinha e um desenho grátis.",
+   "answer": "Comece com poucas comidas reais que seu filho já conhece, como <b>apple</b>, <b>bread</b> e <b>milk</b>. Diga cada palavra, deixe tocar e cheirar, e faça brincadeiras simples. Momentos curtos, alegres e repetidos funcionam melhor de 2 a 6 anos.",
+   "steps": [
+    "Escolha três ou quatro alimentos da sua cozinha, por exemplo uma maçã, uma banana, pão e um copo de leite.",
+    "Mostre um alimento e diga o nome em inglês com clareza: &ldquo;Apple!&rdquo; Deixe a criança tocar, cheirar e dizer a palavra com você.",
+    "Assistam juntos a &ldquo;Ian&rsquo;s Supermarket Trip&rdquo; e aponte os alimentos que já conhecem, dizendo os nomes em voz alta.",
+    "Brinquem de &ldquo;Give me the&hellip;&rdquo;: peça a <b>banana</b>, depois o <b>bread</b>, e troquem de vez para a criança pedir para você.",
+    "Termine com um piquenique de faz de conta e pratique uma frase curta: &ldquo;I like apple.&rdquo;"
+   ],
+   "tips": [
+    "Para crianças de 2 anos, use só duas ou três comidas, diga uma palavra por vez e deixe apontarem. Fique perto na hora de comer e corte alimentos redondos, como uvas.",
+    "Para crianças de 5 e 6 anos, acrescente cores e gostos: &ldquo;It is a red apple. I like it&rdquo; ou &ldquo;I don&rsquo;t like it.&rdquo;",
+    "Evite ensinar muitas palavras de uma vez ou exigir que a criança repita. Mantenha a brincadeira e deixe participar quando quiser."
+   ],
+   "faq": [
+    [
+     "Quantas palavras de comida devo ensinar por vez?",
+     "Três ou quatro bastam. Repita as mesmas palavras por alguns dias antes de acrescentar novas. Passos pequenos e conhecidos ajudam a lembrar."
+    ],
+    [
+     "Preciso de cartões?",
+     "Não. Comida de verdade, embalagens vazias limpas e seguras, ou desenhos no papel funcionam bem. Objetos reais ligam a palavra à coisa."
+    ],
+    [
+     "Meu filho responde em português. Tudo bem?",
+     "Sim. Repita a palavra em inglês com carinho: &ldquo;Yes, apple!&rdquo; Muitas crianças entendem primeiro e falam depois, então mantenha a calma."
+    ]
+   ],
+   "fact": "Interações calorosas de ida e volta entre a criança e um adulto que cuida dela, como nomear coisas e responder juntos, ajudam a desenvolver a linguagem.",
+   "fact_src": {
+    "name": "Harvard Center on the Developing Child: Serve and Return",
+    "url": "https://developingchild.harvard.edu/science/key-concepts/serve-and-return/"
+   }
+  }
+ },
+ {
+  "id": "christmas-words-kids",
+  "by": "seed",
+  "written": "2026-12-02",
+  "episode": "ian-s-christmas-eve",
+  "ytid": "TAyFj_YT8KM",
+  "ep_title": "Ian's Christmas Eve",
+  "en": {
+   "slug": "first-christmas-words-in-english-for-kids",
+   "title": "What Christmas words in English should young children learn first? | Learn with Ian",
+   "h1": "What Christmas words in English should young children learn first?",
+   "desc": "Easy first Christmas words in English for children aged 2 to 6, with a free 15-minute home activity using things you already have.",
+   "answer": "Start with a few things children can see and touch: <b>tree</b>, <b>star</b>, <b>gift</b>, <b>snow</b> and <b>Santa</b>. Add <b>Merry Christmas</b> as a happy greeting. Five or six words are plenty for ages 2 to 6. Say each word often, with a real object or a picture.",
+   "steps": [
+    "Choose five words: <b>tree</b>, <b>star</b>, <b>gift</b>, <b>snow</b> and <b>Santa</b>.",
+    "Hunt for them at home: a star shape on paper, a plain box for the gift, a white towel for snow, a plant or a drawing for the tree.",
+    "Draw each word together on a sheet of paper, and say it clearly as the child watches you draw.",
+    "Play &ldquo;Where is the star?&rdquo;: hide a soft toy or paper star in the room and let the child find it, saying the word each time.",
+    "Finish by watching the free cartoon Ian&rsquo;s Christmas Eve (11 minutes) together, then say your Christmas words and wish each other <b>Merry Christmas</b>."
+   ],
+   "tips": [
+    "For 2-year-olds: use only two or three words with real objects, and let them point instead of speak.",
+    "For 5-6-year-olds: make short sentences such as &ldquo;I see a star&rdquo; or &ldquo;The gift is big&rdquo;, and let them draw and label the pictures.",
+    "Common mistake: teaching too many words at once or asking the child to repeat. Say the word warmly and let them join in when ready."
+   ],
+   "faq": [
+    [
+     "Are Christmas words too hard for a 2-year-old?",
+     "No. Short, concrete words like tree, star and gift work well. Hold the object, say the word slowly and let the child point or copy in their own time."
+    ],
+    [
+     "How many Christmas words should we learn at a time?",
+     "Five or six is enough for one 15-minute activity. Repeat the same words over several days before you add new ones."
+    ],
+    [
+     "Do we need decorations or special things?",
+     "No. Paper, a pencil, a box, a towel and a soft toy are enough. Children learn the words just as well from drawings and everyday objects."
+    ]
+   ],
+   "fact": "Back-and-forth moments between a child and a caring adult, such as naming things and responding to each other, help build language and learning.",
+   "fact_src": {
+    "name": "Harvard Center on the Developing Child: Serve and Return",
+    "url": "https://developingchild.harvard.edu/science/key-concepts/serve-and-return/"
+   }
+  },
+  "es": {
+   "slug": "palabras-de-navidad-en-ingles-para-ninos",
+   "title": "¿Qué palabras de Navidad en inglés pueden aprender los niños pequeños? | Learn with Ian",
+   "h1": "¿Qué palabras de Navidad en inglés pueden aprender los niños pequeños?",
+   "desc": "Primeras palabras de Navidad en inglés para niños de 2 a 6 años, con una actividad gratis de 15 minutos con cosas que ya tienes en casa.",
+   "answer": "Empieza con cosas que el niño puede ver y tocar: <b>tree</b>, <b>star</b>, <b>gift</b>, <b>snow</b> y <b>Santa</b>. Agrega <b>Merry Christmas</b> como saludo alegre. Cinco o seis palabras bastan para niños de 2 a 6 años. Repite cada palabra con un objeto real o un dibujo.",
+   "steps": [
+    "Elige cinco palabras: <b>tree</b>, <b>star</b>, <b>gift</b>, <b>snow</b> y <b>Santa</b>.",
+    "Búsquenlas en casa: una estrella de papel, una caja lisa como gift, una toalla blanca como snow, una planta o un dibujo como tree.",
+    "Dibujen cada palabra juntos en una hoja, y dila con claridad mientras el niño te ve dibujar.",
+    "Jueguen a &ldquo;Where is the star?&rdquo;: esconde un peluche o una estrella de papel y deja que el niño la encuentre, diciendo la palabra cada vez.",
+    "Terminen viendo juntos la caricatura gratis Ian&rsquo;s Christmas Eve (11 minutos), y luego digan sus palabras de Navidad y deséense <b>Merry Christmas</b>."
+   ],
+   "tips": [
+    "Para los de 2 años: usa solo dos o tres palabras con objetos reales y deja que señalen en lugar de hablar.",
+    "Para los de 5 a 6 años: formen frases cortas como &ldquo;I see a star&rdquo; o &ldquo;The gift is big&rdquo;, y que dibujen y escriban el nombre.",
+    "Error común: enseñar demasiadas palabras de una vez o pedir que repitan. Di la palabra con cariño y deja que se animen solos."
+   ],
+   "faq": [
+    [
+     "¿Son muy difíciles las palabras de Navidad para un niño de 2 años?",
+     "No. Palabras cortas y concretas como tree, star y gift funcionan bien. Muestra el objeto, di la palabra despacio y deja que señale o imite a su ritmo."
+    ],
+    [
+     "¿Cuántas palabras de Navidad conviene aprender a la vez?",
+     "Cinco o seis bastan para una actividad de 15 minutos. Repitan las mismas palabras varios días antes de agregar nuevas."
+    ],
+    [
+     "¿Necesitamos adornos o cosas especiales?",
+     "No. Con papel, lápiz, una caja, una toalla y un peluche es suficiente. Los niños aprenden igual con dibujos y objetos de todos los días."
+    ]
+   ],
+   "fact": "Los intercambios de ida y vuelta entre un niño y un adulto que lo cuida, como nombrar cosas y responderse, ayudan a desarrollar el lenguaje y el aprendizaje.",
+   "fact_src": {
+    "name": "Harvard Center on the Developing Child: Serve and Return",
+    "url": "https://developingchild.harvard.edu/science/key-concepts/serve-and-return/"
+   }
+  },
+  "pt": {
+   "slug": "palavras-de-natal-em-ingles-para-criancas",
+   "title": "Quais palavras de Natal em inglês as crianças pequenas podem aprender? | Learn with Ian",
+   "h1": "Quais palavras de Natal em inglês as crianças pequenas podem aprender?",
+   "desc": "Primeiras palavras de Natal em inglês para crianças de 2 a 6 anos, com uma atividade grátis de 15 minutos usando coisas que você já tem em casa.",
+   "answer": "Comece com coisas que a criança pode ver e tocar: <b>tree</b>, <b>star</b>, <b>gift</b>, <b>snow</b> e <b>Santa</b>. Acrescente <b>Merry Christmas</b> como uma saudação alegre. Cinco ou seis palavras bastam para crianças de 2 a 6 anos. Repita cada palavra com um objeto real ou um desenho.",
+   "steps": [
+    "Escolha cinco palavras: <b>tree</b>, <b>star</b>, <b>gift</b>, <b>snow</b> e <b>Santa</b>.",
+    "Procurem por elas em casa: uma estrela de papel, uma caixa lisa como gift, uma toalha branca como snow, uma planta ou um desenho como tree.",
+    "Desenhem cada palavra juntos numa folha, e diga a palavra com clareza enquanto a criança vê você desenhar.",
+    "Brinquem de &ldquo;Where is the star?&rdquo;: esconda um bichinho de pelúcia ou uma estrela de papel e deixe a criança achar, dizendo a palavra a cada vez.",
+    "Terminem assistindo juntos ao desenho grátis Ian&rsquo;s Christmas Eve (11 minutos), depois digam as palavras de Natal e desejem um ao outro <b>Merry Christmas</b>."
+   ],
+   "tips": [
+    "Para os de 2 anos: use só duas ou três palavras com objetos reais e deixe a criança apontar em vez de falar.",
+    "Para os de 5 a 6 anos: façam frases curtas como &ldquo;I see a star&rdquo; ou &ldquo;The gift is big&rdquo;, e deixe desenharem e escreverem o nome.",
+    "Erro comum: ensinar palavras demais de uma vez ou pedir para repetir. Diga a palavra com carinho e deixe a criança se animar sozinha."
+   ],
+   "faq": [
+    [
+     "As palavras de Natal são difíceis para uma criança de 2 anos?",
+     "Não. Palavras curtas e concretas como tree, star e gift funcionam bem. Mostre o objeto, diga a palavra devagar e deixe a criança apontar ou imitar no tempo dela."
+    ],
+    [
+     "Quantas palavras de Natal devemos aprender por vez?",
+     "Cinco ou seis bastam para uma atividade de 15 minutos. Repitam as mesmas palavras por alguns dias antes de acrescentar novas."
+    ],
+    [
+     "Precisamos de enfeites ou coisas especiais?",
+     "Não. Papel, lápis, uma caixa, uma toalha e um bichinho de pelúcia são suficientes. As crianças aprendem do mesmo jeito com desenhos e objetos do dia a dia."
+    ]
+   ],
+   "fact": "As trocas de ida e volta entre a criança e um adulto que cuida dela, como nomear coisas e responder uma à outra, ajudam a desenvolver a linguagem e a aprendizagem.",
+   "fact_src": {
+    "name": "Harvard Center on the Developing Child: Serve and Return",
+    "url": "https://developingchild.harvard.edu/science/key-concepts/serve-and-return/"
+   }
+  }
+ },
+ {
+  "id": "explain-plants-grow",
+  "by": "seed",
+  "written": "2026-12-02",
+  "episode": "little-garden",
+  "ytid": "oUq2iLSBxUU",
+  "ep_title": "Ian's Little Garden",
+  "en": {
+   "slug": "explain-how-plants-grow-to-preschooler",
+   "title": "How do I explain how plants grow to a preschooler? | Learn with Ian",
+   "h1": "How do I explain how plants grow to a preschooler?",
+   "desc": "A free 15-minute seed activity for ages 2 to 6 that shows how plants grow, with simple English words: seed, water, sun, root, leaf.",
+   "answer": "Let your child watch it happen. Put a seed in a clear cup with a damp paper towel, then check it each day. Say the simple words <b>seed</b>, <b>water</b>, <b>sun</b>, <b>root</b>, <b>leaf</b> and <b>grow</b>. Seeing the change makes the idea clear for ages 2 to 6.",
+   "steps": [
+    "Show a dried bean or any seed from your kitchen and say <b>&ldquo;This is a seed.&rdquo;</b> Let your child look at it and hold it in an open hand.",
+    "Wet a paper towel, fold it into a clear cup or jar, and let your child tuck the seed between the towel and the glass. Say <b>&ldquo;water&rdquo;</b> as you wet it.",
+    "Put the cup on a sunny windowsill and say <b>&ldquo;sun&rdquo;</b>. Say <b>&ldquo;The seed needs water and sun.&rdquo;</b>",
+    "Watch Ian&rsquo;s Little Garden together, a short cartoon about how plants grow. Point out words you know, for example <b>seed</b>, <b>water</b> and <b>sun</b>.",
+    "Draw the seed together on paper. Each day, check the cup, add what you see (<b>root</b>, <b>leaf</b>), and say <b>&ldquo;It grows!&rdquo;</b>"
+   ],
+   "tips": [
+    "For 2-year-olds: only do steps 1 to 3 and say one word at a time. An adult must hold the seed, because small seeds are not safe for under-3s to handle alone.",
+    "For 5 to 6-year-olds: ask <b>&ldquo;What does the plant need?&rdquo;</b> and let them draw four pictures in order: seed, root, leaf, flower.",
+    "Common mistake: giving a long explanation. Keep it short and let your child see the seed change instead."
+   ],
+   "faq": [
+    [
+     "How long does it take to see a seed grow?",
+     "Often a few days to a week, but it depends on the seed and the warmth. Check the cup together each day and talk about any small change."
+    ],
+    [
+     "Which English words should I teach first?",
+     "Start with <b>seed</b>, <b>water</b>, <b>sun</b> and <b>grow</b>. Add <b>root</b>, <b>leaf</b> and <b>flower</b> when your child is ready."
+    ],
+    [
+     "What if the seed does not grow?",
+     "That is fine. Try another seed and ask <b>&ldquo;What does it need?&rdquo;</b> Trying again is part of learning how plants grow."
+    ]
+   ]
+  },
+  "es": {
+   "slug": "como-explicar-crecen-plantas-preescolar-ingles",
+   "title": "¿Cómo explicar a un preescolar cómo crecen las plantas, en inglés? | Learn with Ian",
+   "h1": "¿Cómo explicar a un niño de preescolar cómo crecen las plantas, en inglés?",
+   "desc": "Actividad gratis de 15 minutos para niños de 2 a 6 años: una semilla en un vaso para ver cómo crece una planta, con palabras en inglés.",
+   "answer": "Deja que tu hijo lo vea con sus ojos. Pon una semilla en un vaso transparente con una servilleta de papel húmeda y revísenla cada día. Usa palabras sencillas en inglés: <b>seed</b>, <b>water</b>, <b>sun</b>, <b>root</b>, <b>leaf</b> y <b>grow</b>. Ver el cambio ayuda mucho de los 2 a los 6 años.",
+   "steps": [
+    "Muestra un frijol seco u otra semilla de tu cocina y di <b>&ldquo;This is a seed.&rdquo;</b> (Esta es una semilla). Deja que la mire en la palma de la mano.",
+    "Humedece una servilleta de papel, dóblala dentro de un vaso o frasco transparente y deja que tu hijo ponga la semilla entre la servilleta y el vidrio. Di <b>&ldquo;water&rdquo;</b> mientras la mojas.",
+    "Pon el vaso en una ventana con sol y di <b>&ldquo;sun&rdquo;</b>. Repite <b>&ldquo;The seed needs water and sun.&rdquo;</b>",
+    "Vean juntos Ian&rsquo;s Little Garden, un cortometraje sobre cómo crecen las plantas. Señala palabras que ya conocen, por ejemplo <b>seed</b>, <b>water</b> y <b>sun</b>.",
+    "Dibujen la semilla en una hoja. Cada día revisen el vaso, agreguen lo que ven (<b>root</b>, <b>leaf</b>) y digan <b>&ldquo;It grows!&rdquo;</b> (¡Crece!)"
+   ],
+   "tips": [
+    "Para niños de 2 años: haz solo los pasos 1 a 3 y di una palabra a la vez. Un adulto debe sostener la semilla, porque las semillas pequeñas no son seguras para menores de 3 años solos.",
+    "Para niños de 5 a 6 años: pregunta <b>&ldquo;What does the plant need?&rdquo;</b> y pídeles que dibujen cuatro imágenes en orden: seed, root, leaf, flower.",
+    "Error común: dar una explicación larga. Sé breve y deja que tu hijo vea cómo cambia la semilla."
+   ],
+   "faq": [
+    [
+     "¿Cuánto tarda en crecer una semilla?",
+     "Con frecuencia entre unos días y una semana, según la semilla y el calor. Revisen el vaso juntos cada día y comenten cualquier cambio pequeño."
+    ],
+    [
+     "¿Qué palabras en inglés enseño primero?",
+     "Empieza con <b>seed</b>, <b>water</b>, <b>sun</b> y <b>grow</b>. Agrega <b>root</b>, <b>leaf</b> y <b>flower</b> cuando tu hijo esté listo."
+    ],
+    [
+     "¿Y si la semilla no crece?",
+     "No pasa nada. Prueben con otra semilla y pregunta <b>&ldquo;What does it need?&rdquo;</b> Intentarlo otra vez también es aprender cómo crecen las plantas."
+    ]
+   ]
+  },
+  "pt": {
+   "slug": "como-explicar-plantas-crescem-educacao-infantil-ingles",
+   "title": "Como explicar a uma criança como as plantas crescem, em inglês? | Learn with Ian",
+   "h1": "Como explicar para uma criança da educação infantil como as plantas crescem, em inglês?",
+   "desc": "Atividade grátis de 15 minutos para crianças de 2 a 6 anos: uma semente no copo para ver a planta crescer, com palavras em inglês.",
+   "answer": "Deixe a criança ver acontecer. Coloque uma semente em um copo transparente com papel toalha úmido e olhem todo dia. Use palavras simples em inglês: <b>seed</b>, <b>water</b>, <b>sun</b>, <b>root</b>, <b>leaf</b> e <b>grow</b>. Ver a mudança ajuda muito dos 2 aos 6 anos.",
+   "steps": [
+    "Mostre um feijão seco ou outra semente da sua cozinha e diga <b>&ldquo;This is a seed.&rdquo;</b> (Esta é uma semente). Deixe a criança olhar na palma da mão.",
+    "Umedeça um papel toalha, dobre dentro de um copo ou pote transparente e deixe a criança colocar a semente entre o papel e o vidro. Diga <b>&ldquo;water&rdquo;</b> enquanto molha.",
+    "Coloque o copo na janela com sol e diga <b>&ldquo;sun&rdquo;</b>. Repita <b>&ldquo;The seed needs water and sun.&rdquo;</b>",
+    "Assistam juntos a Ian&rsquo;s Little Garden, um desenho curto sobre como as plantas crescem. Aponte palavras que vocês já conhecem, por exemplo <b>seed</b>, <b>water</b> e <b>sun</b>.",
+    "Desenhem a semente numa folha. Todo dia, olhem o copo, acrescentem o que veem (<b>root</b>, <b>leaf</b>) e digam <b>&ldquo;It grows!&rdquo;</b> (Ela cresce!)"
+   ],
+   "tips": [
+    "Para crianças de 2 anos: faça só os passos 1 a 3 e diga uma palavra de cada vez. Um adulto deve segurar a semente, pois sementes pequenas não são seguras para menores de 3 anos sozinhos.",
+    "Para crianças de 5 a 6 anos: pergunte <b>&ldquo;What does the plant need?&rdquo;</b> e peça quatro desenhos em ordem: seed, root, leaf, flower.",
+    "Erro comum: dar uma explicação longa. Seja breve e deixe a criança ver a semente mudar."
+   ],
+   "faq": [
+    [
+     "Quanto tempo leva para a semente crescer?",
+     "Muitas vezes de alguns dias a uma semana, conforme a semente e o calor. Olhem o copo juntos todo dia e comentem qualquer mudança pequena."
+    ],
+    [
+     "Quais palavras em inglês ensino primeiro?",
+     "Comece com <b>seed</b>, <b>water</b>, <b>sun</b> e <b>grow</b>. Acrescente <b>root</b>, <b>leaf</b> e <b>flower</b> quando a criança estiver pronta."
+    ],
+    [
+     "E se a semente não crescer?",
+     "Tudo bem. Tentem outra semente e pergunte <b>&ldquo;What does it need?&rdquo;</b> Tentar de novo também é aprender como as plantas crescem."
+    ]
+   ]
+  }
  }
 ]
