@@ -24,15 +24,20 @@ NAME = {"en": "English", "es": "Español", "pt": "Português", "fr": "Français"
 
 # words/guides/cards: folder names; about/first: file names; age and in_english: fixed phrases the texts must use
 CFG = {
-    "es": dict(short="Spanish", english_name="Latin American Spanish", words="palabras", guides="guias", cards="tarjetas", about="sobre.html",
+    "es": dict(voice="Address the adult reader with the informal tú, as the site already does.",
+               short="Spanish", english_name="Latin American Spanish", words="palabras", guides="guias", cards="tarjetas", about="sobre.html",
                first="primeras-100-palabras-en-ingles.html", age="2 a 6 años", in_english="en inglés"),
-    "pt": dict(short="Portuguese", english_name="Brazilian Portuguese", words="palavras", guides="guias", cards="flashcards", about="sobre.html",
+    "pt": dict(voice="Address the adult reader with você, as the site already does.",
+               short="Portuguese", english_name="Brazilian Portuguese", words="palavras", guides="guias", cards="flashcards", about="sobre.html",
                first="primeiras-100-palavras-em-ingles.html", age="2 a 6 anos", in_english="em inglês"),
-    "fr": dict(short="French", english_name="French (France, also read in Canada, Belgium and French-speaking Africa)", words="mots", guides="guides",
+    "fr": dict(voice="Address the adult reader (parent or teacher) with vous, never tu. Words that an adult says to the child use tu.",
+               short="French", english_name="French (France, also read in Canada, Belgium and French-speaking Africa)", words="mots", guides="guides",
                cards="cartes", about="a-propos.html", first="100-premiers-mots-en-anglais.html", age="2 à 6 ans", in_english="en anglais"),
-    "it": dict(short="Italian", english_name="Italian", words="parole", guides="guide", cards="flashcard", about="chi-siamo.html",
+    "it": dict(voice="Address the adult reader (parent or teacher) with the informal tu, in a warm tone. Words that an adult says to the child use tu.",
+               short="Italian", english_name="Italian", words="parole", guides="guide", cards="flashcard", about="chi-siamo.html",
                first="prime-100-parole-in-inglese.html", age="2 a 6 anni", in_english="in inglese"),
-    "de": dict(short="German", english_name="German (Germany, Austria, Switzerland)", words="woerter", guides="ratgeber", cards="lernkarten", about="ueber-uns.html",
+    "de": dict(voice="Address the adult reader (parent or teacher) with the informal du (lowercase), in a warm tone. Words that an adult says to the child use du.",
+               short="German", english_name="German (Germany, Austria, Switzerland)", words="woerter", guides="ratgeber", cards="lernkarten", about="ueber-uns.html",
                first="erste-100-englische-woerter.html", age="2 bis 6 Jahre", in_english="auf Englisch"),
 }
 NEW = [l for l in EXTRA if l not in WRITTEN]  # filled by lang_fill.py

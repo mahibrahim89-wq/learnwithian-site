@@ -147,6 +147,7 @@ def system(lang):
         f"Readers are parents and preschool teachers who speak {c['short']} and want their child to learn English.\n"
         "Rules:\n"
         f"- Write natural, warm, simple {c['short']}, the way a native preschool teacher writes for parents. Short sentences. No slang.\n"
+        f"- {c['voice']} Keep the same voice in every sentence.\n"
         "- The English words and English sentences being taught (inside <b>…</b>, inside quotes, or in an \"en\" field) stay in English, exactly as they are.\n"
         f"- 'Learn with Ian', 'Ian', 'YouTube', 'Pinterest', 'PDF' and episode titles such as \"Ian's Color Day\" stay as they are.\n"
         f"- The age range is always written \"{c['age']}\" (children ages 2 to 6). Never another range.\n"
