@@ -14,6 +14,7 @@ import io
 import json
 import re
 import sys
+import unicodedata
 import urllib.request
 from pathlib import Path
 
@@ -74,6 +75,19 @@ def free_files(names):
         kw = kw or f'episode {r.get("episode", "")}'
         out[m.group(1)] = (f"{slugify(kw)}-free-printable-worksheet",
                            f"Free printable worksheet – {name or kw} (ages 2 to 6)")
+        # Latin plan (2 Dec 2026): the same free page with Spanish / Portuguese instructions, named in that language
+        for lang, tail, alt in (("es", "hoja-para-imprimir-gratis-ingles-para-ninos", "Hoja para imprimir gratis – {t} (inglés para niños de 2 a 6 años)"),
+                                ("pt", "folha-para-imprimir-gratis-ingles-para-criancas", "Folha para imprimir grátis – {t} (inglês para crianças de 2 a 6 anos)")):
+            ml = re.search(r"/d/([A-Za-z0-9_-]{20,})", r.get(f"free_pdf_{lang}") or "")
+            if not ml:
+                continue
+            try:
+                title = (json.loads(r.get(lang) or "{}").get("title") or "").strip()
+            except Exception:
+                title = ""
+            title = title or name or kw
+            plain = unicodedata.normalize("NFKD", title).encode("ascii", "ignore").decode()
+            out[ml.group(1)] = (f"{slugify(plain)}-{tail}", alt.format(t=title))
     return out
 
 
