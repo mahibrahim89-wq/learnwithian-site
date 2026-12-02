@@ -87,6 +87,36 @@ def valid(g, others):
     return probs
 
 
+QSYSTEM = """You plan short help pages for parents on "Learn with Ian", a free calm cartoon that teaches English to children aged 2 to 6 (USA, Latin America, Brazil).
+Propose real questions parents type into Google about teaching English (words, routines, first steps, play, screen time, bilingual homes) to children aged 2 to 6.
+Never repeat or overlap a question already listed. No medical or therapy questions, no prices, no apps or brands. Answer with ONE JSON object only."""
+
+
+def refill(plan):
+    """Never run out (Mahmoud 2 Dec 2026): when fewer than 6 questions wait, Claude adds 9 new ones."""
+    have = [q["en"] for q in plan]
+    prompt = ("Questions we already have:\n" + "\n".join(have) + "\n\nPropose 9 new questions. For each: "
+              '"id" (a-z and hyphens), "en", "es" (natural Latin-American Spanish), "pt" (natural Brazilian Portuguese). '
+              'Return: {"questions": [...]}')
+    try:
+        ans = pw.parse_json(pw.ask_claude(pw.Budget(), QSYSTEM, prompt))
+    except Exception as e:
+        print("guides: refill failed:", str(e)[:200])
+        return 0
+    ids = {q["id"] for q in plan}
+    n = 0
+    for q in (ans.get("questions") or [])[:9]:
+        qid = re.sub(r"[^a-z-]", "", str(q.get("id", "")).lower())
+        if qid and qid not in ids and all(isinstance(q.get(l), str) and q[l].strip() for l in ("en", "es", "pt")):
+            plan.append({"id": qid, "en": q["en"].strip(), "es": q["es"].strip(), "pt": q["pt"].strip(), "episode": "",
+                         "by": "auto-refill", "added": pw.today().isoformat()})
+            ids.add(qid)
+            n += 1
+    pw.save(PLAN, plan)
+    print(f"guides: refill added {n} questions")
+    return n
+
+
 def main():
     if PAUSE.exists():
         print("guides: paused")
@@ -94,6 +124,8 @@ def main():
     plan = pw.load(PLAN, [])
     guides = pw.load(GUIDES, [])
     done = {g["id"] for g in guides}
+    if len([q for q in plan if q["id"] not in done and not q.get("failed")]) < 6:
+        refill(plan)
     todo = [q for q in plan if q["id"] not in done and not q.get("failed")][:PER_RUN]
     print(f"guides: {len([q for q in plan if q['id'] not in done])} waiting, writing {len(todo)}")
     if not todo:
