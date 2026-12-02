@@ -1,0 +1,26 @@
+{
+ "fr": {
+  "home": "Accueil",
+  "free": "GRATUIT",
+  "age": "De 2 à 6 ans",
+  "h_words": "Les {n} mots",
+  "cols": [
+   "Anglais",
+   "Français",
+   "Ça se dit"
+  ],
+  "h_phr": "Phrases faciles",
+  "h_tip": "Comment s'entraîner à la maison",
+  "h_watch": "Écoute les mots dans l'épisode",
+  "watch": "Regarde l'épisode complet gratuitement sur YouTube",
+  "more": "Pour jouer avec ces mots :",
+  "faq": "Questions des parents",
+  "upd": "Mis à jour",
+  "other": "Plus de mots en anglais pour les enfants",
+  "fw": [
+   "/es/primeras-100-palabras-en-ingles.html",
+   "Les 100 premiers mots en anglais"
+  ],
+  "cards": "Cartes à imprimer"
+ }
+}

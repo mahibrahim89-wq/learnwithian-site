@@ -4,58 +4,69 @@
   "name": {
    "en": "Colors",
    "es": "Colores",
-   "pt": "Cores"
+   "pt": "Cores",
+   "fr": "Les couleurs"
   },
   "words": [
    {
     "en": "red",
     "es": "rojo",
-    "pt": "vermelho"
+    "pt": "vermelho",
+    "fr": "rouge"
    },
    {
     "en": "blue",
     "es": "azul",
-    "pt": "azul"
+    "pt": "azul",
+    "fr": "bleu"
    },
    {
     "en": "yellow",
     "es": "amarillo",
-    "pt": "amarelo"
+    "pt": "amarelo",
+    "fr": "jaune"
    },
    {
     "en": "green",
     "es": "verde",
-    "pt": "verde"
+    "pt": "verde",
+    "fr": "vert"
    },
    {
     "en": "orange",
     "es": "naranja",
-    "pt": "laranja"
+    "pt": "laranja",
+    "fr": "orange"
    },
    {
     "en": "purple",
     "es": "morado",
-    "pt": "roxo"
+    "pt": "roxo",
+    "fr": "violet"
    },
    {
     "en": "pink",
     "es": "rosa",
-    "pt": "rosa"
+    "pt": "rosa",
+    "fr": "rose"
    },
    {
     "en": "black",
     "es": "negro",
-    "pt": "preto"
+    "pt": "preto",
+    "fr": "noir"
    },
    {
     "en": "white",
     "es": "blanco",
-    "pt": "branco"
+    "pt": "branco",
+    "fr": "blanc"
    },
    {
     "en": "brown",
     "es": "marrón",
-    "pt": "marrom"
+    "pt": "marrom",
+    "fr": "marron"
    }
   ]
  },
@@ -64,58 +75,69 @@
   "name": {
    "en": "Numbers",
    "es": "Números",
-   "pt": "Números"
+   "pt": "Números",
+   "fr": "Les nombres"
   },
   "words": [
    {
     "en": "one",
     "es": "uno",
-    "pt": "um"
+    "pt": "um",
+    "fr": "un"
    },
    {
     "en": "two",
     "es": "dos",
-    "pt": "dois"
+    "pt": "dois",
+    "fr": "deux"
    },
    {
     "en": "three",
     "es": "tres",
-    "pt": "três"
+    "pt": "três",
+    "fr": "trois"
    },
    {
     "en": "four",
     "es": "cuatro",
-    "pt": "quatro"
+    "pt": "quatro",
+    "fr": "quatre"
    },
    {
     "en": "five",
     "es": "cinco",
-    "pt": "cinco"
+    "pt": "cinco",
+    "fr": "cinq"
    },
    {
     "en": "six",
     "es": "seis",
-    "pt": "seis"
+    "pt": "seis",
+    "fr": "six"
    },
    {
     "en": "seven",
     "es": "siete",
-    "pt": "sete"
+    "pt": "sete",
+    "fr": "sept"
    },
    {
     "en": "eight",
     "es": "ocho",
-    "pt": "oito"
+    "pt": "oito",
+    "fr": "huit"
    },
    {
     "en": "nine",
     "es": "nueve",
-    "pt": "nove"
+    "pt": "nove",
+    "fr": "neuf"
    },
    {
     "en": "ten",
     "es": "diez",
-    "pt": "dez"
+    "pt": "dez",
+    "fr": "dix"
    }
   ]
  },
@@ -124,33 +146,39 @@
   "name": {
    "en": "Shapes",
    "es": "Formas",
-   "pt": "Formas"
+   "pt": "Formas",
+   "fr": "Les formes"
   },
   "words": [
    {
     "en": "circle",
     "es": "círculo",
-    "pt": "círculo"
+    "pt": "círculo",
+    "fr": "le cercle"
    },
    {
     "en": "square",
     "es": "cuadrado",
-    "pt": "quadrado"
+    "pt": "quadrado",
+    "fr": "le carré"
    },
    {
     "en": "triangle",
     "es": "triángulo",
-    "pt": "triângulo"
+    "pt": "triângulo",
+    "fr": "le triangle"
    },
    {
     "en": "star",
     "es": "estrella",
-    "pt": "estrela"
+    "pt": "estrela",
+    "fr": "l'étoile"
    },
    {
     "en": "heart",
     "es": "corazón",
-    "pt": "coração"
+    "pt": "coração",
+    "fr": "le cœur"
    }
   ]
  },
@@ -159,48 +187,57 @@
   "name": {
    "en": "Family and people",
    "es": "Familia y personas",
-   "pt": "Família e pessoas"
+   "pt": "Família e pessoas",
+   "fr": "La famille et les personnes"
   },
   "words": [
    {
     "en": "mom",
     "es": "mamá",
-    "pt": "mamãe"
+    "pt": "mamãe",
+    "fr": "maman"
    },
    {
     "en": "dad",
     "es": "papá",
-    "pt": "papai"
+    "pt": "papai",
+    "fr": "papa"
    },
    {
     "en": "baby",
     "es": "bebé",
-    "pt": "bebê"
+    "pt": "bebê",
+    "fr": "le bébé"
    },
    {
     "en": "brother",
     "es": "hermano",
-    "pt": "irmão"
+    "pt": "irmão",
+    "fr": "le frère"
    },
    {
     "en": "sister",
     "es": "hermana",
-    "pt": "irmã"
+    "pt": "irmã",
+    "fr": "la sœur"
    },
    {
     "en": "friend",
     "es": "amigo",
-    "pt": "amigo"
+    "pt": "amigo",
+    "fr": "l'ami"
    },
    {
     "en": "boy",
     "es": "niño",
-    "pt": "menino"
+    "pt": "menino",
+    "fr": "le garçon"
    },
    {
     "en": "girl",
     "es": "niña",
-    "pt": "menina"
+    "pt": "menina",
+    "fr": "la fille"
    }
   ]
  },
@@ -209,48 +246,57 @@
   "name": {
    "en": "My body",
    "es": "Mi cuerpo",
-   "pt": "Meu corpo"
+   "pt": "Meu corpo",
+   "fr": "Mon corps"
   },
   "words": [
    {
     "en": "head",
     "es": "cabeza",
-    "pt": "cabeça"
+    "pt": "cabeça",
+    "fr": "la tête"
    },
    {
     "en": "eyes",
     "es": "ojos",
-    "pt": "olhos"
+    "pt": "olhos",
+    "fr": "les yeux"
    },
    {
     "en": "nose",
     "es": "nariz",
-    "pt": "nariz"
+    "pt": "nariz",
+    "fr": "le nez"
    },
    {
     "en": "mouth",
     "es": "boca",
-    "pt": "boca"
+    "pt": "boca",
+    "fr": "la bouche"
    },
    {
     "en": "ears",
     "es": "orejas",
-    "pt": "orelhas"
+    "pt": "orelhas",
+    "fr": "les oreilles"
    },
    {
     "en": "hands",
     "es": "manos",
-    "pt": "mãos"
+    "pt": "mãos",
+    "fr": "les mains"
    },
    {
     "en": "feet",
     "es": "pies",
-    "pt": "pés"
+    "pt": "pés",
+    "fr": "les pieds"
    },
    {
     "en": "tummy",
     "es": "pancita",
-    "pt": "barriga"
+    "pt": "barriga",
+    "fr": "le ventre"
    }
   ]
  },
@@ -259,68 +305,81 @@
   "name": {
    "en": "Animals",
    "es": "Animales",
-   "pt": "Animais"
+   "pt": "Animais",
+   "fr": "Les animaux"
   },
   "words": [
    {
     "en": "dog",
     "es": "perro",
-    "pt": "cachorro"
+    "pt": "cachorro",
+    "fr": "le chien"
    },
    {
     "en": "cat",
     "es": "gato",
-    "pt": "gato"
+    "pt": "gato",
+    "fr": "le chat"
    },
    {
     "en": "bird",
     "es": "pájaro",
-    "pt": "pássaro"
+    "pt": "pássaro",
+    "fr": "l'oiseau"
    },
    {
     "en": "fish",
     "es": "pez",
-    "pt": "peixe"
+    "pt": "peixe",
+    "fr": "le poisson"
    },
    {
     "en": "cow",
     "es": "vaca",
-    "pt": "vaca"
+    "pt": "vaca",
+    "fr": "la vache"
    },
    {
     "en": "duck",
     "es": "pato",
-    "pt": "pato"
+    "pt": "pato",
+    "fr": "le canard"
    },
    {
     "en": "lion",
     "es": "león",
-    "pt": "leão"
+    "pt": "leão",
+    "fr": "le lion"
    },
    {
     "en": "elephant",
     "es": "elefante",
-    "pt": "elefante"
+    "pt": "elefante",
+    "fr": "l'éléphant"
    },
    {
     "en": "monkey",
     "es": "mono",
-    "pt": "macaco"
+    "pt": "macaco",
+    "fr": "le singe"
    },
    {
     "en": "bear",
     "es": "oso",
-    "pt": "urso"
+    "pt": "urso",
+    "fr": "l'ours"
    },
    {
     "en": "frog",
     "es": "rana",
-    "pt": "sapo"
+    "pt": "sapo",
+    "fr": "la grenouille"
    },
    {
     "en": "rabbit",
     "es": "conejo",
-    "pt": "coelho"
+    "pt": "coelho",
+    "fr": "le lapin"
    }
   ]
  },
@@ -329,58 +388,69 @@
   "name": {
    "en": "Food",
    "es": "Comida",
-   "pt": "Comida"
+   "pt": "Comida",
+   "fr": "La nourriture"
   },
   "words": [
    {
     "en": "apple",
     "es": "manzana",
-    "pt": "maçã"
+    "pt": "maçã",
+    "fr": "la pomme"
    },
    {
     "en": "banana",
     "es": "plátano",
-    "pt": "banana"
+    "pt": "banana",
+    "fr": "la banane"
    },
    {
     "en": "bread",
     "es": "pan",
-    "pt": "pão"
+    "pt": "pão",
+    "fr": "le pain"
    },
    {
     "en": "milk",
     "es": "leche",
-    "pt": "leite"
+    "pt": "leite",
+    "fr": "le lait"
    },
    {
     "en": "egg",
     "es": "huevo",
-    "pt": "ovo"
+    "pt": "ovo",
+    "fr": "l'œuf"
    },
    {
     "en": "juice",
     "es": "jugo",
-    "pt": "suco"
+    "pt": "suco",
+    "fr": "le jus"
    },
    {
     "en": "water",
     "es": "agua",
-    "pt": "água"
+    "pt": "água",
+    "fr": "l'eau"
    },
    {
     "en": "cookie",
     "es": "galleta",
-    "pt": "biscoito"
+    "pt": "biscoito",
+    "fr": "le biscuit"
    },
    {
     "en": "rice",
     "es": "arroz",
-    "pt": "arroz"
+    "pt": "arroz",
+    "fr": "le riz"
    },
    {
     "en": "cheese",
     "es": "queso",
-    "pt": "queijo"
+    "pt": "queijo",
+    "fr": "le fromage"
    }
   ]
  },
@@ -389,43 +459,51 @@
   "name": {
    "en": "Clothes",
    "es": "Ropa",
-   "pt": "Roupas"
+   "pt": "Roupas",
+   "fr": "Les vêtements"
   },
   "words": [
    {
     "en": "hat",
     "es": "gorro",
-    "pt": "gorro"
+    "pt": "gorro",
+    "fr": "le bonnet"
    },
    {
     "en": "coat",
     "es": "abrigo",
-    "pt": "casaco"
+    "pt": "casaco",
+    "fr": "le manteau"
    },
    {
     "en": "boots",
     "es": "botas",
-    "pt": "botas"
+    "pt": "botas",
+    "fr": "les bottes"
    },
    {
     "en": "scarf",
     "es": "bufanda",
-    "pt": "cachecol"
+    "pt": "cachecol",
+    "fr": "l'écharpe"
    },
    {
     "en": "gloves",
     "es": "guantes",
-    "pt": "luvas"
+    "pt": "luvas",
+    "fr": "les gants"
    },
    {
     "en": "shoes",
     "es": "zapatos",
-    "pt": "sapatos"
+    "pt": "sapatos",
+    "fr": "les chaussures"
    },
    {
     "en": "socks",
     "es": "calcetines",
-    "pt": "meias"
+    "pt": "meias",
+    "fr": "les chaussettes"
    }
   ]
  },
@@ -434,48 +512,57 @@
   "name": {
    "en": "Home and toys",
    "es": "Casa y juguetes",
-   "pt": "Casa e brinquedos"
+   "pt": "Casa e brinquedos",
+   "fr": "La maison et les jouets"
   },
   "words": [
    {
     "en": "ball",
     "es": "pelota",
-    "pt": "bola"
+    "pt": "bola",
+    "fr": "le ballon"
    },
    {
     "en": "book",
     "es": "libro",
-    "pt": "livro"
+    "pt": "livro",
+    "fr": "le livre"
    },
    {
     "en": "bed",
     "es": "cama",
-    "pt": "cama"
+    "pt": "cama",
+    "fr": "le lit"
    },
    {
     "en": "chair",
     "es": "silla",
-    "pt": "cadeira"
+    "pt": "cadeira",
+    "fr": "la chaise"
    },
    {
     "en": "cup",
     "es": "taza",
-    "pt": "copo"
+    "pt": "copo",
+    "fr": "la tasse"
    },
    {
     "en": "car",
     "es": "carro",
-    "pt": "carro"
+    "pt": "carro",
+    "fr": "la voiture"
    },
    {
     "en": "door",
     "es": "puerta",
-    "pt": "porta"
+    "pt": "porta",
+    "fr": "la porte"
    },
    {
     "en": "toy",
     "es": "juguete",
-    "pt": "brinquedo"
+    "pt": "brinquedo",
+    "fr": "le jouet"
    }
   ]
  },
@@ -484,48 +571,57 @@
   "name": {
    "en": "Nature and weather",
    "es": "Naturaleza y clima",
-   "pt": "Natureza e tempo"
+   "pt": "Natureza e tempo",
+   "fr": "La nature et la météo"
   },
   "words": [
    {
     "en": "sun",
     "es": "sol",
-    "pt": "sol"
+    "pt": "sol",
+    "fr": "le soleil"
    },
    {
     "en": "moon",
     "es": "luna",
-    "pt": "lua"
+    "pt": "lua",
+    "fr": "la lune"
    },
    {
     "en": "tree",
     "es": "árbol",
-    "pt": "árvore"
+    "pt": "árvore",
+    "fr": "l'arbre"
    },
    {
     "en": "flower",
     "es": "flor",
-    "pt": "flor"
+    "pt": "flor",
+    "fr": "la fleur"
    },
    {
     "en": "seed",
     "es": "semilla",
-    "pt": "semente"
+    "pt": "semente",
+    "fr": "la graine"
    },
    {
     "en": "snow",
     "es": "nieve",
-    "pt": "neve"
+    "pt": "neve",
+    "fr": "la neige"
    },
    {
     "en": "rain",
     "es": "lluvia",
-    "pt": "chuva"
+    "pt": "chuva",
+    "fr": "la pluie"
    },
    {
     "en": "cold",
     "es": "frío",
-    "pt": "frio"
+    "pt": "frio",
+    "fr": "froid"
    }
   ]
  },
@@ -534,48 +630,57 @@
   "name": {
    "en": "Action words",
    "es": "Palabras de acción",
-   "pt": "Palavras de ação"
+   "pt": "Palavras de ação",
+   "fr": "Les mots d'action"
   },
   "words": [
    {
     "en": "eat",
     "es": "comer",
-    "pt": "comer"
+    "pt": "comer",
+    "fr": "manger"
    },
    {
     "en": "drink",
     "es": "beber",
-    "pt": "beber"
+    "pt": "beber",
+    "fr": "boire"
    },
    {
     "en": "sleep",
     "es": "dormir",
-    "pt": "dormir"
+    "pt": "dormir",
+    "fr": "dormir"
    },
    {
     "en": "jump",
     "es": "saltar",
-    "pt": "pular"
+    "pt": "pular",
+    "fr": "sauter"
    },
    {
     "en": "run",
     "es": "correr",
-    "pt": "correr"
+    "pt": "correr",
+    "fr": "courir"
    },
    {
     "en": "sit",
     "es": "sentarse",
-    "pt": "sentar"
+    "pt": "sentar",
+    "fr": "s'asseoir"
    },
    {
     "en": "look",
     "es": "mirar",
-    "pt": "olhar"
+    "pt": "olhar",
+    "fr": "regarder"
    },
    {
     "en": "clap",
     "es": "aplaudir",
-    "pt": "bater palmas"
+    "pt": "bater palmas",
+    "fr": "applaudir"
    }
   ]
  },
@@ -584,38 +689,45 @@
   "name": {
    "en": "Little words",
    "es": "Palabras pequeñas",
-   "pt": "Palavras pequenas"
+   "pt": "Palavras pequenas",
+   "fr": "Les petits mots"
   },
   "words": [
    {
     "en": "hello",
     "es": "hola",
-    "pt": "olá"
+    "pt": "olá",
+    "fr": "bonjour"
    },
    {
     "en": "bye",
     "es": "adiós",
-    "pt": "tchau"
+    "pt": "tchau",
+    "fr": "au revoir"
    },
    {
     "en": "yes",
     "es": "sí",
-    "pt": "sim"
+    "pt": "sim",
+    "fr": "oui"
    },
    {
     "en": "no",
     "es": "no",
-    "pt": "não"
+    "pt": "não",
+    "fr": "non"
    },
    {
     "en": "please",
     "es": "por favor",
-    "pt": "por favor"
+    "pt": "por favor",
+    "fr": "s'il te plaît"
    },
    {
     "en": "thank you",
     "es": "gracias",
-    "pt": "obrigado"
+    "pt": "obrigado",
+    "fr": "merci"
    }
   ]
  }

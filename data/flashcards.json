@@ -1,108 +1,405 @@
 [
  {
-  "id": "colors", "episode": "ian-s-color-day", "words": "colores-en-ingles", "kind": "color", "live_from": "2026-12-02",
+  "id": "colors",
+  "episode": "ian-s-color-day",
+  "words": "colores-en-ingles",
+  "kind": "color",
+  "live_from": "2026-12-02",
   "cards": [
-   {"en": "red", "es": "rojo", "pt": "vermelho", "v": "#e5484d"},
-   {"en": "blue", "es": "azul", "pt": "azul", "v": "#2f8fe6"},
-   {"en": "yellow", "es": "amarillo", "pt": "amarelo", "v": "#ffcf33"},
-   {"en": "green", "es": "verde", "pt": "verde", "v": "#3fae5a"},
-   {"en": "orange", "es": "naranja", "pt": "laranja", "v": "#f76b15"},
-   {"en": "purple", "es": "morado", "pt": "roxo", "v": "#8e5ce6"},
-   {"en": "pink", "es": "rosa", "pt": "rosa", "v": "#f2a7c3"},
-   {"en": "brown", "es": "marrón", "pt": "marrom", "v": "#8b5a2b"},
-   {"en": "black", "es": "negro", "pt": "preto", "v": "#1f1f1f"},
-   {"en": "white", "es": "blanco", "pt": "branco", "v": "#ffffff"}
+   {
+    "en": "red",
+    "es": "rojo",
+    "pt": "vermelho",
+    "v": "#e5484d",
+    "fr": "rouge"
+   },
+   {
+    "en": "blue",
+    "es": "azul",
+    "pt": "azul",
+    "v": "#2f8fe6",
+    "fr": "bleu"
+   },
+   {
+    "en": "yellow",
+    "es": "amarillo",
+    "pt": "amarelo",
+    "v": "#ffcf33",
+    "fr": "jaune"
+   },
+   {
+    "en": "green",
+    "es": "verde",
+    "pt": "verde",
+    "v": "#3fae5a",
+    "fr": "vert"
+   },
+   {
+    "en": "orange",
+    "es": "naranja",
+    "pt": "laranja",
+    "v": "#f76b15",
+    "fr": "orange"
+   },
+   {
+    "en": "purple",
+    "es": "morado",
+    "pt": "roxo",
+    "v": "#8e5ce6",
+    "fr": "violet"
+   },
+   {
+    "en": "pink",
+    "es": "rosa",
+    "pt": "rosa",
+    "v": "#f2a7c3",
+    "fr": "rose"
+   },
+   {
+    "en": "brown",
+    "es": "marrón",
+    "pt": "marrom",
+    "v": "#8b5a2b",
+    "fr": "marron"
+   },
+   {
+    "en": "black",
+    "es": "negro",
+    "pt": "preto",
+    "v": "#1f1f1f",
+    "fr": "noir"
+   },
+   {
+    "en": "white",
+    "es": "blanco",
+    "pt": "branco",
+    "v": "#ffffff",
+    "fr": "blanc"
+   }
   ],
-  "en": {"slug": "colors-flashcards-for-toddlers", "file": "colors-flashcards-for-toddlers-free-printable", "topic": "Colors",
+  "en": {
+   "slug": "colors-flashcards-for-toddlers",
+   "file": "colors-flashcards-for-toddlers-free-printable",
+   "topic": "Colors",
    "title": "Colors Flashcards for Toddlers: Free Printable PDF (10 Cards) | Learn with Ian",
    "h1": "Colors flashcards for toddlers (free printable)",
    "desc": "Free printable colors flashcards for toddlers and preschoolers, ages 2 to 6: 10 big, clear cards in one PDF, with a free cartoon that says every color.",
    "lead": "Ten big color cards to print, cut and play with. One PDF, no sign-up.",
    "answer": "The set has 10 cards: <b>red</b>, <b>blue</b>, <b>yellow</b>, <b>green</b>, <b>orange</b>, <b>purple</b>, <b>pink</b>, <b>brown</b>, <b>black</b> and <b>white</b>. Each card shows one color and its name in large letters, so a child aged 2 to 6 can match what they see with what they hear.",
-   "tips": ["<b>Color hunt.</b> Put three cards on the floor. Say one color and let your child find something in the room with the same color.", "<b>Which one is missing?</b> Show four cards, hide one behind your back and ask which color went away.", "<b>Watch and hold up.</b> Play the cartoon and hold up the card each time Ian says its color."]},
-  "es": {"slug": "tarjetas-colores-en-ingles", "file": "tarjetas-colores-en-ingles-para-imprimir", "topic": "Colores",
+   "tips": [
+    "<b>Color hunt.</b> Put three cards on the floor. Say one color and let your child find something in the room with the same color.",
+    "<b>Which one is missing?</b> Show four cards, hide one behind your back and ask which color went away.",
+    "<b>Watch and hold up.</b> Play the cartoon and hold up the card each time Ian says its color."
+   ]
+  },
+  "es": {
+   "slug": "tarjetas-colores-en-ingles",
+   "file": "tarjetas-colores-en-ingles-para-imprimir",
+   "topic": "Colores",
    "title": "Tarjetas de los colores en inglés para imprimir gratis (flashcards PDF) | Learn with Ian",
    "h1": "Tarjetas de los colores en inglés para imprimir",
    "desc": "Tarjetas (flashcards) de los colores en inglés para niños de 2 a 6 años: 10 tarjetas grandes en un PDF gratis, con la palabra en inglés y en español y un dibujo animado para escucharlas.",
    "lead": "Diez tarjetas grandes de colores para imprimir, recortar y jugar. Cada una tiene la palabra en inglés y en español. Un solo PDF, sin registro.",
    "answer": "El juego trae 10 tarjetas: <b>red</b> (rojo), <b>blue</b> (azul), <b>yellow</b> (amarillo), <b>green</b> (verde), <b>orange</b> (naranja), <b>purple</b> (morado), <b>pink</b> (rosa), <b>brown</b> (marrón), <b>black</b> (negro) y <b>white</b> (blanco). La palabra en inglés va en grande para que tu hijo de 2 a 6 años una lo que ve con lo que escucha.",
-   "tips": ["<b>Búsqueda de colores.</b> Pon tres tarjetas en el suelo. Di un color en inglés y deja que tu hijo busque algo de ese color en la casa.", "<b>¿Cuál falta?</b> Muestra cuatro tarjetas, esconde una y pregunta qué color desapareció.", "<b>Mira y levanta.</b> Pon el dibujo animado y levanten la tarjeta cada vez que Ian diga su color."]},
-  "pt": {"slug": "flashcards-cores-em-ingles", "file": "flashcards-cores-em-ingles-para-imprimir", "topic": "Cores",
+   "tips": [
+    "<b>Búsqueda de colores.</b> Pon tres tarjetas en el suelo. Di un color en inglés y deja que tu hijo busque algo de ese color en la casa.",
+    "<b>¿Cuál falta?</b> Muestra cuatro tarjetas, esconde una y pregunta qué color desapareció.",
+    "<b>Mira y levanta.</b> Pon el dibujo animado y levanten la tarjeta cada vez que Ian diga su color."
+   ]
+  },
+  "pt": {
+   "slug": "flashcards-cores-em-ingles",
+   "file": "flashcards-cores-em-ingles-para-imprimir",
+   "topic": "Cores",
    "title": "Flashcards das cores em inglês para imprimir grátis (PDF) | Learn with Ian",
    "h1": "Flashcards das cores em inglês para imprimir",
    "desc": "Flashcards das cores em inglês para crianças de 2 a 6 anos: 10 cartões grandes em um PDF grátis, com a palavra em inglês e em português e um desenho animado para ouvir.",
    "lead": "Dez cartões grandes de cores para imprimir, recortar e brincar. Cada um tem a palavra em inglês e em português. Um único PDF, sem cadastro.",
    "answer": "O conjunto tem 10 cartões: <b>red</b> (vermelho), <b>blue</b> (azul), <b>yellow</b> (amarelo), <b>green</b> (verde), <b>orange</b> (laranja), <b>purple</b> (roxo), <b>pink</b> (rosa), <b>brown</b> (marrom), <b>black</b> (preto) e <b>white</b> (branco). A palavra em inglês fica bem grande para a criança de 2 a 6 anos ligar o que vê com o que ouve.",
-   "tips": ["<b>Caça às cores.</b> Coloque três cartões no chão. Fale uma cor em inglês e deixe a criança procurar algo dessa cor pela casa.", "<b>Qual sumiu?</b> Mostre quatro cartões, esconda um e pergunte qual cor desapareceu.", "<b>Assista e levante.</b> Coloque o desenho e levantem o cartão cada vez que o Ian falar a cor."]}
+   "tips": [
+    "<b>Caça às cores.</b> Coloque três cartões no chão. Fale uma cor em inglês e deixe a criança procurar algo dessa cor pela casa.",
+    "<b>Qual sumiu?</b> Mostre quatro cartões, esconda um e pergunte qual cor desapareceu.",
+    "<b>Assista e levante.</b> Coloque o desenho e levantem o cartão cada vez que o Ian falar a cor."
+   ]
+  },
+  "fr": {
+   "slug": "cartes-couleurs-anglais-a-imprimer",
+   "file": "cartes-couleurs-anglais-enfants-a-imprimer-gratuitement",
+   "topic": "Couleurs",
+   "title": "Cartes des couleurs en anglais à imprimer gratuitement (PDF) | Learn with Ian",
+   "h1": "Cartes des couleurs en anglais à imprimer",
+   "desc": "Cartes (flashcards) des couleurs en anglais pour enfants de 2 à 6 ans : 10 grandes cartes dans un PDF gratuit, avec un dessin animé pour les écouter.",
+   "lead": "Dix grandes cartes de couleurs à imprimer, découper et utiliser pour jouer. Chacune montre le mot en anglais et en français. Un seul PDF, sans inscription.",
+   "answer": "Le jeu contient 10 cartes : <b>red</b> (rouge), <b>blue</b> (bleu), <b>yellow</b> (jaune), <b>green</b> (vert), <b>orange</b> (orange), <b>purple</b> (violet), <b>pink</b> (rose), <b>brown</b> (marron), <b>black</b> (noir) et <b>white</b> (blanc). Le mot en anglais est écrit en grand pour que votre enfant de 2 à 6 ans associe ce qu'il voit à ce qu'il entend.",
+   "tips": [
+    "<b>La chasse aux couleurs.</b> Posez trois cartes sur le sol. Dites une couleur en anglais et laissez votre enfant chercher dans la maison un objet de cette couleur.",
+    "<b>Laquelle manque ?</b> Montrez quatre cartes, cachez-en une et demandez quelle couleur a disparu.",
+    "<b>Regarder et lever.</b> Lancez le dessin animé et levez la carte chaque fois qu'Ian dit sa couleur."
+   ]
+  }
  },
  {
-  "id": "shapes", "episode": "shape-hunt", "words": "formas-en-ingles", "kind": "shape", "live_from": "2026-12-02",
+  "id": "shapes",
+  "episode": "shape-hunt",
+  "words": "formas-en-ingles",
+  "kind": "shape",
+  "live_from": "2026-12-02",
   "cards": [
-   {"en": "circle", "es": "círculo", "pt": "círculo", "v": "circle"},
-   {"en": "square", "es": "cuadrado", "pt": "quadrado", "v": "square"},
-   {"en": "triangle", "es": "triángulo", "pt": "triângulo", "v": "triangle"},
-   {"en": "rectangle", "es": "rectángulo", "pt": "retângulo", "v": "rectangle"},
-   {"en": "star", "es": "estrella", "pt": "estrela", "v": "star"},
-   {"en": "heart", "es": "corazón", "pt": "coração", "v": "heart"},
-   {"en": "oval", "es": "óvalo", "pt": "oval", "v": "oval"},
-   {"en": "diamond", "es": "rombo", "pt": "losango", "v": "diamond"}
+   {
+    "en": "circle",
+    "es": "círculo",
+    "pt": "círculo",
+    "v": "circle",
+    "fr": "cercle"
+   },
+   {
+    "en": "square",
+    "es": "cuadrado",
+    "pt": "quadrado",
+    "v": "square",
+    "fr": "carré"
+   },
+   {
+    "en": "triangle",
+    "es": "triángulo",
+    "pt": "triângulo",
+    "v": "triangle",
+    "fr": "triangle"
+   },
+   {
+    "en": "rectangle",
+    "es": "rectángulo",
+    "pt": "retângulo",
+    "v": "rectangle",
+    "fr": "rectangle"
+   },
+   {
+    "en": "star",
+    "es": "estrella",
+    "pt": "estrela",
+    "v": "star",
+    "fr": "étoile"
+   },
+   {
+    "en": "heart",
+    "es": "corazón",
+    "pt": "coração",
+    "v": "heart",
+    "fr": "cœur"
+   },
+   {
+    "en": "oval",
+    "es": "óvalo",
+    "pt": "oval",
+    "v": "oval",
+    "fr": "ovale"
+   },
+   {
+    "en": "diamond",
+    "es": "rombo",
+    "pt": "losango",
+    "v": "diamond",
+    "fr": "losange"
+   }
   ],
-  "en": {"slug": "shapes-flashcards-for-toddlers", "file": "shapes-flashcards-for-toddlers-free-printable", "topic": "Shapes",
+  "en": {
+   "slug": "shapes-flashcards-for-toddlers",
+   "file": "shapes-flashcards-for-toddlers-free-printable",
+   "topic": "Shapes",
    "title": "Shapes Flashcards for Toddlers: Free Printable PDF (8 Cards) | Learn with Ian",
    "h1": "Shapes flashcards for toddlers (free printable)",
    "desc": "Free printable shapes flashcards for toddlers and preschoolers, ages 2 to 6: 8 big, clear cards in one PDF, with a free cartoon about finding shapes.",
    "lead": "Eight big shape cards to print, cut and play with. One PDF, no sign-up.",
    "answer": "The set has 8 cards: <b>circle</b>, <b>square</b>, <b>triangle</b>, <b>rectangle</b>, <b>star</b>, <b>heart</b>, <b>oval</b> and <b>diamond</b>. Each card shows one shape in a bright color with its name in large letters, made for children aged 2 to 6.",
-   "tips": ["<b>Shape hunt.</b> Hold up one card and look together for that shape around the house: a round plate, a square window.", "<b>Trace it.</b> Let your child follow the edge of the shape with a finger while you both say its name.", "<b>Sort the cards.</b> Make two piles: shapes with corners and shapes with no corners."]},
-  "es": {"slug": "tarjetas-figuras-en-ingles", "file": "tarjetas-figuras-geometricas-en-ingles-para-imprimir", "topic": "Figuras",
+   "tips": [
+    "<b>Shape hunt.</b> Hold up one card and look together for that shape around the house: a round plate, a square window.",
+    "<b>Trace it.</b> Let your child follow the edge of the shape with a finger while you both say its name.",
+    "<b>Sort the cards.</b> Make two piles: shapes with corners and shapes with no corners."
+   ]
+  },
+  "es": {
+   "slug": "tarjetas-figuras-en-ingles",
+   "file": "tarjetas-figuras-geometricas-en-ingles-para-imprimir",
+   "topic": "Figuras",
    "title": "Tarjetas de las figuras geométricas en inglés para imprimir gratis (PDF) | Learn with Ian",
    "h1": "Tarjetas de las figuras en inglés para imprimir",
    "desc": "Tarjetas (flashcards) de las figuras geométricas en inglés para niños de 2 a 6 años: 8 tarjetas grandes en un PDF gratis, con la palabra en inglés y en español.",
    "lead": "Ocho tarjetas grandes de figuras para imprimir, recortar y jugar. Cada una tiene la palabra en inglés y en español. Un solo PDF, sin registro.",
    "answer": "El juego trae 8 tarjetas: <b>circle</b> (círculo), <b>square</b> (cuadrado), <b>triangle</b> (triángulo), <b>rectangle</b> (rectángulo), <b>star</b> (estrella), <b>heart</b> (corazón), <b>oval</b> (óvalo) y <b>diamond</b> (rombo). Cada figura va en un color vivo y con su nombre en inglés en grande, pensada para niños de 2 a 6 años.",
-   "tips": ["<b>Búsqueda de figuras.</b> Levanta una tarjeta y busquen juntos esa figura en la casa: un plato redondo, una ventana cuadrada.", "<b>Sigue el borde.</b> Deja que tu hijo recorra el borde de la figura con el dedo mientras dicen su nombre en inglés.", "<b>Ordena las tarjetas.</b> Hagan dos montones: figuras con esquinas y figuras sin esquinas."]},
-  "pt": {"slug": "flashcards-formas-em-ingles", "file": "flashcards-formas-geometricas-em-ingles-para-imprimir", "topic": "Formas",
+   "tips": [
+    "<b>Búsqueda de figuras.</b> Levanta una tarjeta y busquen juntos esa figura en la casa: un plato redondo, una ventana cuadrada.",
+    "<b>Sigue el borde.</b> Deja que tu hijo recorra el borde de la figura con el dedo mientras dicen su nombre en inglés.",
+    "<b>Ordena las tarjetas.</b> Hagan dos montones: figuras con esquinas y figuras sin esquinas."
+   ]
+  },
+  "pt": {
+   "slug": "flashcards-formas-em-ingles",
+   "file": "flashcards-formas-geometricas-em-ingles-para-imprimir",
+   "topic": "Formas",
    "title": "Flashcards das formas geométricas em inglês para imprimir grátis (PDF) | Learn with Ian",
    "h1": "Flashcards das formas em inglês para imprimir",
    "desc": "Flashcards das formas geométricas em inglês para crianças de 2 a 6 anos: 8 cartões grandes em um PDF grátis, com a palavra em inglês e em português.",
    "lead": "Oito cartões grandes de formas para imprimir, recortar e brincar. Cada um tem a palavra em inglês e em português. Um único PDF, sem cadastro.",
    "answer": "O conjunto tem 8 cartões: <b>circle</b> (círculo), <b>square</b> (quadrado), <b>triangle</b> (triângulo), <b>rectangle</b> (retângulo), <b>star</b> (estrela), <b>heart</b> (coração), <b>oval</b> (oval) e <b>diamond</b> (losango). Cada forma vem em uma cor viva com o nome em inglês bem grande, feita para crianças de 2 a 6 anos.",
-   "tips": ["<b>Caça às formas.</b> Levante um cartão e procurem juntos essa forma pela casa: um prato redondo, uma janela quadrada.", "<b>Siga a borda.</b> Deixe a criança passar o dedo pela borda da forma enquanto vocês falam o nome em inglês.", "<b>Separe os cartões.</b> Façam dois montes: formas com cantos e formas sem cantos."]}
+   "tips": [
+    "<b>Caça às formas.</b> Levante um cartão e procurem juntos essa forma pela casa: um prato redondo, uma janela quadrada.",
+    "<b>Siga a borda.</b> Deixe a criança passar o dedo pela borda da forma enquanto vocês falam o nome em inglês.",
+    "<b>Separe os cartões.</b> Façam dois montes: formas com cantos e formas sem cantos."
+   ]
+  },
+  "fr": {
+   "slug": "cartes-formes-geometriques-en-anglais",
+   "file": "cartes-formes-geometriques-en-anglais-a-imprimer",
+   "topic": "Formes",
+   "title": "Cartes des formes en anglais à imprimer (PDF) | Learn with Ian",
+   "h1": "Cartes des formes en anglais à imprimer",
+   "desc": "Cartes (flashcards) des formes géométriques en anglais pour enfants de 2 à 6 ans : 8 grandes cartes en PDF gratuit, avec le mot en anglais et en français.",
+   "lead": "Huit grandes cartes de formes à imprimer, découper et utiliser pour jouer. Chacune porte le mot en anglais et en français. Un seul PDF, sans inscription.",
+   "answer": "Le jeu contient 8 cartes : <b>circle</b> (cercle), <b>square</b> (carré), <b>triangle</b> (triangle), <b>rectangle</b> (rectangle), <b>star</b> (étoile), <b>heart</b> (cœur), <b>oval</b> (ovale) et <b>diamond</b> (losange). Chaque forme est dessinée dans une couleur vive, avec son nom en anglais en gros, pour les enfants de 2 à 6 ans.",
+   "tips": [
+    "<b>Chasse aux formes.</b> Montre une carte et cherchez ensemble cette forme dans la maison : une assiette ronde, une fenêtre carrée.",
+    "<b>Suis le contour.</b> Laisse ton enfant suivre le contour de la forme avec son doigt pendant que vous dites son nom en anglais.",
+    "<b>Trie les cartes.</b> Faites deux tas : les formes avec des coins et les formes sans coins."
+   ]
+  }
  },
  {
-  "id": "numbers", "episode": "number-walk", "words": "numeros-en-ingles", "kind": "number", "live_from": "2026-12-02",
+  "id": "numbers",
+  "episode": "number-walk",
+  "words": "numeros-en-ingles",
+  "kind": "number",
+  "live_from": "2026-12-02",
   "cards": [
-   {"en": "one", "es": "uno", "pt": "um", "v": 1},
-   {"en": "two", "es": "dos", "pt": "dois", "v": 2},
-   {"en": "three", "es": "tres", "pt": "três", "v": 3},
-   {"en": "four", "es": "cuatro", "pt": "quatro", "v": 4},
-   {"en": "five", "es": "cinco", "pt": "cinco", "v": 5},
-   {"en": "six", "es": "seis", "pt": "seis", "v": 6},
-   {"en": "seven", "es": "siete", "pt": "sete", "v": 7},
-   {"en": "eight", "es": "ocho", "pt": "oito", "v": 8},
-   {"en": "nine", "es": "nueve", "pt": "nove", "v": 9},
-   {"en": "ten", "es": "diez", "pt": "dez", "v": 10}
+   {
+    "en": "one",
+    "es": "uno",
+    "pt": "um",
+    "v": 1,
+    "fr": "un"
+   },
+   {
+    "en": "two",
+    "es": "dos",
+    "pt": "dois",
+    "v": 2,
+    "fr": "deux"
+   },
+   {
+    "en": "three",
+    "es": "tres",
+    "pt": "três",
+    "v": 3,
+    "fr": "trois"
+   },
+   {
+    "en": "four",
+    "es": "cuatro",
+    "pt": "quatro",
+    "v": 4,
+    "fr": "quatre"
+   },
+   {
+    "en": "five",
+    "es": "cinco",
+    "pt": "cinco",
+    "v": 5,
+    "fr": "cinq"
+   },
+   {
+    "en": "six",
+    "es": "seis",
+    "pt": "seis",
+    "v": 6,
+    "fr": "six"
+   },
+   {
+    "en": "seven",
+    "es": "siete",
+    "pt": "sete",
+    "v": 7,
+    "fr": "sept"
+   },
+   {
+    "en": "eight",
+    "es": "ocho",
+    "pt": "oito",
+    "v": 8,
+    "fr": "huit"
+   },
+   {
+    "en": "nine",
+    "es": "nueve",
+    "pt": "nove",
+    "v": 9,
+    "fr": "neuf"
+   },
+   {
+    "en": "ten",
+    "es": "diez",
+    "pt": "dez",
+    "v": 10,
+    "fr": "dix"
+   }
   ],
-  "en": {"slug": "numbers-1-10-flashcards-for-toddlers", "file": "numbers-1-to-10-flashcards-for-toddlers-free-printable", "topic": "Numbers",
+  "en": {
+   "slug": "numbers-1-10-flashcards-for-toddlers",
+   "file": "numbers-1-to-10-flashcards-for-toddlers-free-printable",
+   "topic": "Numbers",
    "title": "Numbers 1 to 10 Flashcards for Toddlers: Free Printable PDF | Learn with Ian",
    "h1": "Numbers 1 to 10 flashcards for toddlers (free printable)",
    "desc": "Free printable number flashcards 1 to 10 for toddlers and preschoolers, ages 2 to 6: each card has the number, the word and dots to count, in one PDF.",
    "lead": "Ten big number cards to print, cut and play with. Each card has the number, its name and dots to count. One PDF, no sign-up.",
    "answer": "The set has 10 cards, from <b>one</b> to <b>ten</b>. Every card shows the number, the word in large letters and the same number of dots, so a child aged 2 to 6 can touch and count: one dot for <b>one</b>, ten dots for <b>ten</b>.",
-   "tips": ["<b>Touch and count.</b> Let your child touch each dot on the card while you count aloud together.", "<b>Bring me that many.</b> Show a card and ask for that many spoons, blocks or socks.", "<b>Number line.</b> Mix the cards and put them back in order on the floor, from one to ten."]},
-  "es": {"slug": "tarjetas-numeros-en-ingles", "file": "tarjetas-numeros-del-1-al-10-en-ingles-para-imprimir", "topic": "Números",
+   "tips": [
+    "<b>Touch and count.</b> Let your child touch each dot on the card while you count aloud together.",
+    "<b>Bring me that many.</b> Show a card and ask for that many spoons, blocks or socks.",
+    "<b>Number line.</b> Mix the cards and put them back in order on the floor, from one to ten."
+   ]
+  },
+  "es": {
+   "slug": "tarjetas-numeros-en-ingles",
+   "file": "tarjetas-numeros-del-1-al-10-en-ingles-para-imprimir",
+   "topic": "Números",
    "title": "Tarjetas de los números en inglés del 1 al 10 para imprimir gratis (PDF) | Learn with Ian",
    "h1": "Tarjetas de los números en inglés del 1 al 10 para imprimir",
    "desc": "Tarjetas (flashcards) de los números en inglés del 1 al 10 para niños de 2 a 6 años: cada tarjeta tiene el número, la palabra en inglés y en español y puntos para contar. PDF gratis.",
    "lead": "Diez tarjetas grandes de números para imprimir, recortar y jugar. Cada una tiene el número, la palabra en inglés y en español y puntos para contar. Un solo PDF, sin registro.",
    "answer": "El juego trae 10 tarjetas, de <b>one</b> (uno) a <b>ten</b> (diez). Cada tarjeta muestra el número, la palabra en inglés en grande y la misma cantidad de puntos, para que tu hijo de 2 a 6 años toque y cuente: un punto para <b>one</b>, diez puntos para <b>ten</b>.",
-   "tips": ["<b>Toca y cuenta.</b> Deja que tu hijo toque cada punto de la tarjeta mientras cuentan juntos en inglés.", "<b>Tráeme esa cantidad.</b> Muestra una tarjeta y pide esa cantidad de cucharas, bloques o calcetines.", "<b>Fila de números.</b> Mezcla las tarjetas y vuelvan a ponerlas en orden en el suelo, de one a ten."]},
-  "pt": {"slug": "flashcards-numeros-em-ingles", "file": "flashcards-numeros-de-1-a-10-em-ingles-para-imprimir", "topic": "Números",
+   "tips": [
+    "<b>Toca y cuenta.</b> Deja que tu hijo toque cada punto de la tarjeta mientras cuentan juntos en inglés.",
+    "<b>Tráeme esa cantidad.</b> Muestra una tarjeta y pide esa cantidad de cucharas, bloques o calcetines.",
+    "<b>Fila de números.</b> Mezcla las tarjetas y vuelvan a ponerlas en orden en el suelo, de one a ten."
+   ]
+  },
+  "pt": {
+   "slug": "flashcards-numeros-em-ingles",
+   "file": "flashcards-numeros-de-1-a-10-em-ingles-para-imprimir",
+   "topic": "Números",
    "title": "Flashcards dos números em inglês de 1 a 10 para imprimir grátis (PDF) | Learn with Ian",
    "h1": "Flashcards dos números em inglês de 1 a 10 para imprimir",
    "desc": "Flashcards dos números em inglês de 1 a 10 para crianças de 2 a 6 anos: cada cartão tem o número, a palavra em inglês e em português e bolinhas para contar. PDF grátis.",
    "lead": "Dez cartões grandes de números para imprimir, recortar e brincar. Cada um tem o número, a palavra em inglês e em português e bolinhas para contar. Um único PDF, sem cadastro.",
    "answer": "O conjunto tem 10 cartões, de <b>one</b> (um) a <b>ten</b> (dez). Cada cartão mostra o número, a palavra em inglês bem grande e a mesma quantidade de bolinhas, para a criança de 2 a 6 anos tocar e contar: uma bolinha para <b>one</b>, dez bolinhas para <b>ten</b>.",
-   "tips": ["<b>Toque e conte.</b> Deixe a criança tocar cada bolinha do cartão enquanto vocês contam juntos em inglês.", "<b>Traga essa quantidade.</b> Mostre um cartão e peça essa quantidade de colheres, blocos ou meias.", "<b>Fila dos números.</b> Misture os cartões e coloquem de volta em ordem no chão, de one a ten."]}
+   "tips": [
+    "<b>Toque e conte.</b> Deixe a criança tocar cada bolinha do cartão enquanto vocês contam juntos em inglês.",
+    "<b>Traga essa quantidade.</b> Mostre um cartão e peça essa quantidade de colheres, blocos ou meias.",
+    "<b>Fila dos números.</b> Misture os cartões e coloquem de volta em ordem no chão, de one a ten."
+   ]
+  },
+  "fr": {
+   "slug": "cartes-chiffres-anglais-1-a-10",
+   "file": "cartes-chiffres-anglais-1-a-10-pour-enfants-a-imprimer",
+   "topic": "Les nombres",
+   "title": "Cartes des chiffres en anglais de 1 à 10 à imprimer (PDF) | Learn with Ian",
+   "h1": "Cartes des chiffres en anglais de 1 à 10 à imprimer",
+   "desc": "Cartes (flashcards) des chiffres en anglais de 1 à 10 pour enfants de 2 à 6 ans : chiffre, mot en anglais et en français, points à compter. PDF gratuit.",
+   "lead": "Dix grandes cartes de chiffres à imprimer, à découper et pour jouer. Chacune montre le chiffre, le mot en anglais et en français, et des points à compter. Un seul PDF, sans inscription.",
+   "answer": "Le jeu contient 10 cartes, de <b>one</b> (un) à <b>ten</b> (dix). Chaque carte montre le chiffre, le mot en anglais en grand et le même nombre de points, pour que votre enfant de 2 à 6 ans touche et compte : un point pour <b>one</b>, dix points pour <b>ten</b>.",
+   "tips": [
+    "<b>Touche et compte.</b> Laissez votre enfant toucher chaque point de la carte pendant que vous comptez ensemble en anglais.",
+    "<b>Apporte-moi autant.</b> Montrez une carte et demandez autant de cuillères, de cubes ou de chaussettes.",
+    "<b>La file des chiffres.</b> Mélangez les cartes et remettez-les dans l'ordre sur le sol, de one à ten."
+   ]
+  }
  }
 ]
