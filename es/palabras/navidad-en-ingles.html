@@ -273,6 +273,13 @@ body > footer .wrap { display: flex; justify-content: space-between; gap: 12px; 
 .langbar a { color: #fff; text-decoration: underline; text-underline-offset: 3px; }
 .langbar b { color: var(--sun); }
 @media (max-width: 640px) { .nav a.navfree::before, .nav .nf-x { display: none; } .freestrip .fs-links { font-size: 16px; } .signup.signup-mini form { flex-wrap: wrap; } .signup.signup-mini input[type=email] { flex-basis: 100%; } .signup.signup-mini .btn { width: 100%; } .topbar:not(.scrolled) .nav { gap: 4px 12px; } .topbar:not(.scrolled) .nav a { font-size: 14px; white-space: nowrap; } }
+.nav .nf-s { display: none; }
+@media (max-width: 640px) {
+  .nav .nf-s { display: inline; }
+  .topbar.inner .bar { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 2px 10px; }
+  .topbar.inner .nav { display: flex; grid-column: 1 / -1; grid-row: 2; margin: 0; justify-content: center; flex-wrap: wrap; gap: 0 9px; }
+  .topbar.inner .nav a { font-size: 12.5px; white-space: nowrap; padding: 3px 0; }
+}
 @media print { .noprint, header, footer, .signup { display: none !important; } }
 </style><!--/X:CSS--><link rel="alternate" hreflang="es" href="https://learnwithian.com/es/palabras/navidad-en-ingles.html"><link rel="alternate" hreflang="pt" href="https://learnwithian.com/pt/palavras/natal-em-ingles.html"><link rel="alternate" hreflang="fr" href="https://learnwithian.com/fr/mots/noel-en-anglais-pour-enfants.html"><!--X:WORDCSS--><style>
 .wlist{list-style:none;margin:0;padding:0}
@@ -290,15 +297,15 @@ body > footer .wrap { display: flex; justify-content: space-between; gap: 12px; 
 <meta name="twitter:card" content="summary_large_image">
 </head>
 <body>
-<!--X:LANG--><div class="langbar noprint"><span aria-hidden="true">🌎</span> <a href="/ep/ian-s-christmas-eve.html" hreflang="en" lang="en">English</a> · <b>Español</b> · <a href="/pt/palavras/natal-em-ingles.html" hreflang="pt" lang="pt">Português</a> · <a href="/fr/mots/noel-en-anglais-pour-enfants.html" hreflang="fr" lang="fr">Français</a></div><!--/X:LANG--><header class="topbar scrolled" id="topbar">
+<!--X:LANG--><div class="langbar noprint"><span aria-hidden="true">🌎</span> <a href="/ep/ian-s-christmas-eve.html" hreflang="en" lang="en">English</a> · <b>Español</b> · <a href="/pt/palavras/natal-em-ingles.html" hreflang="pt" lang="pt">Português</a> · <a href="/fr/mots/noel-en-anglais-pour-enfants.html" hreflang="fr" lang="fr">Français</a></div><!--/X:LANG--><header class="topbar scrolled inner" id="topbar">
   <div class="wrap bar">
     <a class="logo rainbow" translate="no" href="/" aria-label="Learn with Ian, home"><span class="w"><span>L</span><span>E</span><span>A</span><span>R</span><span>N</span></span> <span class="w"><span>W</span><span>I</span><span>T</span><span>H</span></span> <span class="w"><span>I</span><span>A</span><span>N</span></span></a>
     <nav class="nav" aria-label="Main">
-      <a class="navfree" href="/free.html">Free<span class="nf-x"> printables</span></a>
-      <a href="/episodes.html">Episodios</a>
+      <a class="navfree" href="/free.html"><span class="nf-s">Gratis</span><span class="nf-x">Hojas gratis</span></a>
+      <a href="/es/">Episodios</a>
       <a href="/lessons.html">Planes de clase</a>
       <a href="/shop.html">Tienda</a>
-      <a href="/#contact">Contact</a>
+      <a href="/#contact">Contacto</a>
     </nav>
     <a class="subnow" href="https://www.youtube.com/@LearnWithIanKids?sub_confirmation=1">Subscribe</a>
   </div>
