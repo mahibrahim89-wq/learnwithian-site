@@ -69,6 +69,26 @@
    "activity": "Compter des étoiles. Donne à chaque enfant dix cubes, boutons ou étoiles en papier. Dis un nombre de 6 à 10 ; les enfants comptent cette quantité, puis les remettent un par un en comptant à rebours jusqu'à 1.",
    "tips": "Comptez de 10 à 1 avant le bain ou le coucher, puis fêtez cela ensemble. | Mettez de 6 à 10 cuillères, chaussettes ou jouets et comptez-les un par un. | Le soir, regardez par la fenêtre et parlez de la lune et des étoiles.",
    "words": "star = étoile | moon = lune | clock = horloge"
+  },
+  "_5Jwth51cnc": {
+   "title": "La promenade des nombres de Ian",
+   "goal": "Les enfants comptent des objets de 1 à 5, un nombre pour chaque objet.",
+   "before": "Lève les doigts un à un et comptez ensemble jusqu'à cinq.",
+   "pause": "Combien en vois-tu ? | Peux-tu compter avec Ian sur tes doigts ? | Quel nombre vient après le 3 ?",
+   "after": "Placez cinq jouets en rang et comptez-les ensemble. Enlevez-en un et comptez encore une fois.",
+   "activity": "La promenade pour compter. Marchez dans la cour et chaque enfant ramasse cinq feuilles, cailloux ou petits bâtons. Asseyez-vous en cercle et comptez-les à voix haute.",
+   "tips": "Comptez tout ensemble : les marches, les cuillères, les petites voitures, jusqu'à cinq. | Lève les doigts et demande : combien ? Ensuite, changez de rôle. | Mets cinq petits gâteaux, mangez-en un et comptez encore une fois.",
+   "words": "one = un | two = deux | three = trois"
+  },
+  "4j1E2-drJls": {
+   "title": "La visite d'Ian au supermarché",
+   "goal": "Les enfants nomment des aliments du supermarché comme la pomme, la banane, l'orange, le pain, le lait, l'œuf et le jus. Ils disent aussi où on les met : dans le chariot et dans le sac.",
+   "before": "Montre un sac de courses. Demande : qu'est-ce qu'on achète au supermarché ? Où met-on la nourriture ?",
+   "pause": "Dans quoi Ian est-il assis ? | Peux-tu nommer un fruit que tu vois ? | Qu'est-ce qu'on met dans le sac ?",
+   "after": "Demande à chaque enfant de dire un aliment de l'épisode qu'il mettrait dans le chariot.",
+   "activity": "Jeu du petit magasin. Prépare de la nourriture en jouet ou des dessins d'aliments sur papier, un panier et un sac. À tour de rôle, chaque enfant est le client : il demande deux aliments par leur nom, les met dans le panier, puis remplit le sac.",
+   "tips": "Au supermarché, laisse ton enfant trouver les pommes, les bananes ou le pain et dire leurs noms. | Jouez au petit magasin à la maison avec de la nourriture de la cuisine : ton enfant demande chaque chose par son nom. | Avant de sortir, nommez chaque vêtement que l'on met : manteau, bonnet, écharpe, bottes.",
+   "words": "apple = pomme | bread = pain | milk = lait"
   }
  }
 }

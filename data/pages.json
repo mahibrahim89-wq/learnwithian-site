@@ -7,7 +7,8 @@
   "game_title": {
    "en": "Color Day",
    "es": "Color Day",
-   "pt": "Color Day"
+   "pt": "Color Day",
+   "fr": "Color Day"
   },
   "live_from": "2026-11-27",
   "en": {
@@ -169,7 +170,60 @@
     "url": "https://developingchild.harvard.edu/science/key-concepts/serve-and-return/"
    }
   },
-  "geo": "2026-12-01"
+  "geo": "2026-12-01",
+  "fr": {
+   "slug": "jeu-des-couleurs-en-anglais",
+   "topic": "Couleurs",
+   "title": "Jeu des couleurs en anglais : activité gratuite | Learn with Ian",
+   "h1": "Jeu des couleurs en anglais pour les enfants de maternelle",
+   "desc": "Un jeu gratuit pour apprendre les couleurs en anglais, de 2 à 6 ans. Les enfants disent six couleurs et les cherchent dans la pièce. Jeux à imprimer inclus.",
+   "learns": "Les enfants disent six couleurs en anglais (red, blue, yellow, orange, green et purple) et cherchent chacune d'elles dans la pièce.",
+   "words": [
+    "red &middot; rouge",
+    "blue &middot; bleu",
+    "yellow &middot; jaune",
+    "orange &middot; orange",
+    "green &middot; vert",
+    "purple &middot; violet"
+   ],
+   "need": [
+    "6 feuilles de couleur (une par couleur) ou 6 crayons de couleur",
+    "Un panier ou une boîte",
+    "L&rsquo;épisode Ian&rsquo;s Color Day (gratuit sur YouTube), si vous voulez commencer par une histoire"
+   ],
+   "steps": [
+    "Regardez d'abord Ian&rsquo;s Color Day ensemble, ou dites simplement les six couleurs à voix haute : red, blue, yellow, orange, green, purple.",
+    "Posez les six feuilles de couleur par terre. Montrez-en une et dites : &ldquo;This is <b>red</b>.&rdquo; Les enfants répètent.",
+    "Demandez : &ldquo;Can you find something <b>red</b>?&rdquo; Les enfants regardent dans la pièce, puis apportent ou montrent un objet.",
+    "Posez ce qu'ils trouvent sur la feuille de la même couleur et dites-le ensemble : &ldquo;A red block. Red!&rdquo;",
+    "Faites toutes les couleurs. À la fin, demandez à chaque enfant : &ldquo;What is your favourite color?&rdquo;"
+   ],
+   "easy": [
+    "<b>Plus petits :</b> commencez avec trois couleurs (red, blue, yellow) et laissez-les montrer du doigt au lieu de parler.",
+    "<b>Plus grands :</b> demandez deux couleurs à la fois, ou la phrase entière : &ldquo;It is a blue ball.&rdquo;",
+    "<b>Groupe d'âges mélangés :</b> associez un petit et un grand pour qu'ils cherchent ensemble."
+   ],
+   "answer": "Le jeu Color Hunt pour les tout-petits est une activité gratuite d'environ 15 minutes, de 2 à 6 ans. Les enfants apprennent à dire six couleurs en anglais (red, blue, yellow, orange, green, purple) et à trouver chacune d'elles dans la pièce.",
+   "faq": [
+    [
+     "Un enfant de 2 ans peut-il faire le jeu Color Hunt ?",
+     "Oui. Un enfant de 2 ans peut montrer du doigt ou toucher la couleur qu'il trouve, même s'il ne dit pas encore le mot. Commencez avec deux ou trois couleurs, dites chaque mot à voix haute et ajoutez les autres un autre jour."
+    ],
+    [
+     "Et si mon enfant ne parle pas encore anglais ?",
+     "Ce n'est pas un problème. La chasse aux couleurs est active : votre enfant apprend en cherchant, en montrant du doigt et en écoutant le nom des couleurs. Répéter les mots viendra plus tard, à son rythme."
+    ],
+    [
+     "Comment l'utiliser en classe ou à la maison ?",
+     "Montrez l'épisode « Ian's Color Day », puis demandez aux enfants de chercher chacune des six couleurs dans la salle. À la maison, jouez environ 15 minutes, une couleur à la fois."
+    ]
+   ],
+   "fact": "Les jeunes enfants apprennent mieux le langage par le jeu et par des échanges chaleureux avec les adultes, par exemple en nommant et en commentant ce qu'ils trouvent et touchent.",
+   "fact_src": {
+    "name": "Harvard Center on the Developing Child: Serve and Return",
+    "url": "https://developingchild.harvard.edu/science/key-concepts/serve-and-return/"
+   }
+  }
  },
  {
   "id": "shape-hunt-activity",

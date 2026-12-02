@@ -1,22 +1,6 @@
 {
  "fr": {
-  "_fails": {
-   "extras:_5Jwth51cnc": {
-    "day": "2026-12-02",
-    "n": 1,
-    "why": "ValueError(': keys differ')"
-   },
-   "extras:4j1E2-drJls": {
-    "day": "2026-12-02",
-    "n": 1,
-    "why": "ValueError(': keys differ')"
-   },
-   "pages:color-hunt-game": {
-    "day": "2026-12-02",
-    "n": 1,
-    "why": "ValueError(': keys differ')"
-   }
-  },
+  "_fails": {},
   "ui:pages": "c28cf60fae30ba54",
   "ui:extras_signup": "661b0a6ff35f0b99",
   "ui:guides": "57e38acae305e43e",
@@ -70,6 +54,9 @@
   "flashcards:numbers": "012dac871d8e6bb4",
   "guides:christmas-words-kids": "bf68e62e941f458d",
   "guides:explain-plants-grow": "e51b71513049dae6",
-  "flashcards:shapes": "1bd5f1b110ca14eb"
+  "flashcards:shapes": "1bd5f1b110ca14eb",
+  "extras:_5Jwth51cnc": "a636a730e3bc0e70",
+  "extras:4j1E2-drJls": "f21ce5b9d5320f61",
+  "pages:color-hunt-game": "641c8ce76b2e3d7a"
  }
 }
