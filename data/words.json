@@ -6,10 +6,10 @@
   "es": {
    "slug": "colores-en-ingles",
    "topic": "Colores",
-   "title": "Los colores en inglés para niños: 6 palabras con pronunciación | Learn with Ian",
+   "title": "Los colores en inglés para niños: 10 palabras con pronunciación | Learn with Ian",
    "h1": "Los colores en inglés para niños",
-   "desc": "Los colores en inglés para niños de 2 a 6 años: 6 palabras con su significado y cómo se pronuncian, frases fáciles y un dibujo animado gratis para escucharlas.",
-   "lead": "Seis colores en inglés, con lo que significan y cómo se dicen. Lee la lista con tu hijo, mira el episodio y repitan juntos.",
+   "desc": "Los colores en inglés para niños de 2 a 6 años: 10 palabras con su significado y cómo se pronuncian, frases fáciles y un dibujo animado gratis para escucharlas.",
+   "lead": "Diez colores en inglés, con lo que significan y cómo se dicen. Lee la lista con tu hijo, mira el episodio y repitan juntos.",
    "words": [
     {
      "en": "red",
@@ -46,6 +46,30 @@
      "tr": "morado",
      "say": "PÉR-pol",
      "color": "#8e4ec6"
+    },
+    {
+     "en": "pink",
+     "tr": "rosa",
+     "say": "pink",
+     "color": "#f2a7c3"
+    },
+    {
+     "en": "black",
+     "tr": "negro",
+     "say": "blak",
+     "color": "#1f1f1f"
+    },
+    {
+     "en": "white",
+     "tr": "blanco",
+     "say": "uait",
+     "color": "#ffffff"
+    },
+    {
+     "en": "brown",
+     "tr": "marrón",
+     "say": "braun",
+     "color": "#8b5a2b"
     }
    ],
    "phrases": [
@@ -71,10 +95,10 @@
   "pt": {
    "slug": "cores-em-ingles",
    "topic": "Cores",
-   "title": "As cores em inglês para crianças: 6 palavras com pronúncia | Learn with Ian",
+   "title": "As cores em inglês para crianças: 10 palavras com pronúncia | Learn with Ian",
    "h1": "As cores em inglês para crianças",
-   "desc": "As cores em inglês para crianças de 2 a 6 anos: 6 palavras com o significado e como se pronunciam, frases fáceis e um desenho animado grátis para ouvir.",
-   "lead": "Seis cores em inglês, com o que significam e como se falam. Leia a lista com seu filho, assistam ao episódio e repitam juntos.",
+   "desc": "As cores em inglês para crianças de 2 a 6 anos: 10 palavras com o significado e como se pronunciam, frases fáceis e um desenho animado grátis para ouvir.",
+   "lead": "Dez cores em inglês, com o que significam e como se falam. Leia a lista com seu filho, assistam ao episódio e repitam juntos.",
    "words": [
     {
      "en": "red",
@@ -111,6 +135,30 @@
      "tr": "roxo",
      "say": "PÂR-pou",
      "color": "#8e4ec6"
+    },
+    {
+     "en": "pink",
+     "tr": "rosa",
+     "say": "pink",
+     "color": "#f2a7c3"
+    },
+    {
+     "en": "black",
+     "tr": "preto",
+     "say": "blék",
+     "color": "#1f1f1f"
+    },
+    {
+     "en": "white",
+     "tr": "branco",
+     "say": "uáit",
+     "color": "#ffffff"
+    },
+    {
+     "en": "brown",
+     "tr": "marrom",
+     "say": "bráun",
+     "color": "#8b5a2b"
     }
    ],
    "phrases": [
@@ -132,7 +180,8 @@
     "Uma cor por dia: hoje tudo o que é vermelho é <b>red</b>.",
     "Não corrija a pronúncia. Repita a palavra com calma e continue brincando."
    ]
-  }
+  },
+  "updated": "2026-12-02"
  },
  {
   "episode": "ian-s-christmas-eve",

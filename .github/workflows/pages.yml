@@ -28,6 +28,10 @@ jobs:
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: python3 scripts/words_write.py
+      - name: Latin plan - new Spanish/Portuguese word topics and parent questions (never stops the site)
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python3 scripts/words_topics.py
       - name: GEO upgrade - direct answer, questions and a sourced fact (never stops the site)
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}

@@ -20,10 +20,14 @@ LABEL = {"en": "English", "es": "Español", "pt": "Português"}
 T = {
     "es": dict(home="Inicio", free="GRATIS", age="De 2 a 6 años", h_words="Las {n} palabras", cols=("Inglés", "Español", "Se dice"),
                h_phr="Frases fáciles", h_tip="Cómo practicar en casa", h_watch="Escucha las palabras en el episodio",
-               watch="Mira el episodio completo gratis en YouTube", more="Para jugar con estas palabras:"),
+               watch="Mira el episodio completo gratis en YouTube", more="Para jugar con estas palabras:",
+               faq="Preguntas de los padres", upd="Actualizado", other="Más palabras en inglés para niños",
+               fw=("/es/primeras-100-palabras-en-ingles.html", "Primeras 100 palabras en inglés")),
     "pt": dict(home="Início", free="GRÁTIS", age="De 2 a 6 anos", h_words="As {n} palavras", cols=("Inglês", "Português", "Como se fala"),
                h_phr="Frases fáceis", h_tip="Como praticar em casa", h_watch="Ouça as palavras no episódio",
-               watch="Assista ao episódio completo grátis no YouTube", more="Para brincar com estas palavras:"),
+               watch="Assista ao episódio completo grátis no YouTube", more="Para brincar com estas palavras:",
+               faq="Perguntas dos pais", upd="Atualizado", other="Mais palavras em inglês para crianças",
+               fw=("/pt/primeiras-100-palavras-em-ingles.html", "Primeiras 100 palavras em inglês")),
 }
 CSS = """<!--X:WORDCSS--><style>
 .wlist{list-style:none;margin:0;padding:0}
@@ -70,7 +74,7 @@ def play_link(lang, episode):
     return ""
 
 
-def build(entry, lang):
+def build(entry, lang, all_entries=None):
     d, t = entry[lang], T[lang]
     base = (ROOT / lang / "ep" / f"{entry['episode']}.html").read_text(encoding="utf-8")
     head, rest = base.split("<main", 1)
@@ -90,9 +94,15 @@ def build(entry, lang):
     ld = {"@context": "https://schema.org", "@type": "LearningResource", "name": d["h1"], "description": d["desc"], "inLanguage": lang,
           "educationalLevel": "Preschool", "typicalAgeRange": "2-6", "isAccessibleForFree": True, "url": me, "teaches": "English vocabulary",
           "provider": {"@type": "Organization", "name": "Learn with Ian", "url": SITE + "/"}}
+    plain = lambda x: html.unescape(re.sub(r"<[^>]+>", "", str(x)))
+    ld["dateModified"] = entry.get("updated") or entry.get("live_from")
+    if d.get("faq"):
+        ld = {"@context": "https://schema.org", "@graph": [{k: v for k, v in ld.items() if k != "@context"}, {
+            "@type": "FAQPage", "inLanguage": lang, "mainEntity": [{"@type": "Question", "name": plain(f["q"]),
+            "acceptedAnswer": {"@type": "Answer", "text": plain(f["a"])}} for f in d["faq"]]}]}
     head += f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>\n'
     bar = '<!--X:LANG--><div class="langbar noprint"><span aria-hidden="true">🌎</span> ' + " · ".join(
-        [f'<a href="/ep/{entry["episode"]}.html" hreflang="en" lang="en">English</a>'] +
+        [f'<a href="{"/first-100-english-words.html" if entry.get("group") else "/ep/" + entry["episode"] + ".html"}" hreflang="en" lang="en">English</a>'] +
         [f"<b>{LABEL[l]}</b>" if l == lang else f'<a href="/{DIR[l]}/{entry[l]["slug"]}.html" hreflang="{l}" lang="{l}">{LABEL[l]}</a>' for l in DIR]
     ) + "</div><!--/X:LANG-->"
     after = re.sub(r"<!--X:LANG-->.*?<!--/X:LANG-->", "", after, flags=re.S)
@@ -106,21 +116,32 @@ def build(entry, lang):
         + f'<span class="en" lang="en">{esc(w["en"])}</span><span>{esc(w["tr"])}</span><span class="say">{esc(w["say"])}</span></li>'
         for w in d["words"])
     sm = re.search(r'<section class="signup noprint">.*?</section>', base, re.S)
-    more = play_link(lang, entry["episode"])
+    clean = lambda s: re.sub(r"<(?!/?b>)[^>]*>", "", s)
+    more = "" if entry.get("group") else play_link(lang, entry["episode"])
+    crumb = (f'<a href="{t["fw"][0]}">{esc(d["topic"])}</a>' if entry.get("group")
+             else f'<a href="/{lang}/ep/{entry["episode"]}.html">{esc(d["topic"])}</a>')
+    others = " · ".join([f'<a href="{t["fw"][0]}">{t["fw"][1]}</a>'] + [f'<a href="/{DIR[lang]}/{o[lang]["slug"]}.html">{esc(o[lang]["topic"])}</a>'
+                     for o in (all_entries or []) if o is not entry])
+    faq = ("".join(f'<h3>{clean(f["q"])}</h3><p>{clean(f["a"])}</p>' for f in d["faq"]) if d.get("faq") else "")
+    faq_box = f'<section class="sbox"><h2>{t["faq"]}</h2>{faq}</section>' if faq else ""
+    other_p = f'<p><b>{t["other"]}:</b> {others}</p>'
+    upd_p = f'<p style="font-size:13px;color:var(--ink-soft)">{t["upd"]}: {esc(entry.get("updated") or entry.get("live_from"))}</p>' 
     video = (f'''<section class="sbox"><h2>{t["h_watch"]}</h2>
     <div class="player"><iframe src="https://www.youtube-nocookie.com/embed/{yt.group(1)}?rel=0" title="Learn with Ian" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
     <p style="margin-top:10px"><a href="https://www.youtube.com/watch?v={yt.group(1)}">{t["watch"]}</a></p></section>''' if yt else "")
-    clean = lambda s: re.sub(r"<(?!/?b>)[^>]*>", "", s)
     main = f'''<main class="wrap xpage">
-  <p class="crumbs"><a href="/{lang}/">{t["home"]}</a> › <a href="/{lang}/ep/{entry["episode"]}.html">{esc(d["topic"])}</a></p>
+  <p class="crumbs"><a href="/{lang}/">{t["home"]}</a> › {crumb}</p>
   <span class="badge-free">{t["free"]}</span>
   <h1>{esc(d["h1"])}</h1>
   <p class="lead">{esc(d["lead"])}</p>
+  {f'<p>{clean(d["answer"])}</p>' if d.get("answer") else ""}
   <p style="margin-top:10px"><span class="badge-free">{t["age"]}</span></p>
   <section class="sbox"><h2>{t["h_words"].format(n=len(d["words"]))}</h2><ul class="wlist">{hdr}{rows}</ul></section>
   <section class="sbox"><h2>{t["h_phr"]}</h2><ul class="phr">{"".join(f'<li><b lang="en">{esc(a)}</b>{esc(b)}</li>' for a, b in d["phrases"])}</ul></section>
-  <section class="sbox"><h2>{t["h_tip"]}</h2><ul>{"".join(f"<li>{clean(x)}</li>" for x in d["tips"])}</ul>{f"<p>{t['more']} {more}</p>" if more else ""}</section>
+  <section class="sbox"><h2>{t["h_tip"]}</h2><ul>{"".join(f"<li>{clean(x)}</li>" for x in d["tips"])}</ul>{f"<p>{t['more']} {more}</p>" if more else ""}{other_p}</section>
   {video}
+  {faq_box}
+  {upd_p}
   {sm.group(0) if sm else ""}
 </main>'''
     return head + main + after
@@ -130,7 +151,7 @@ def main():
     entries, urls, built = live_entries(), [], 0
     for e in entries:
         try:
-            outs = {l: build(e, l) for l in DIR}
+            outs = {l: build(e, l, entries) for l in DIR}
         except Exception as ex:
             print("words: SKIPPED", e.get("episode"), "->", repr(ex))
             continue
