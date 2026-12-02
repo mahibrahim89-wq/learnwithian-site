@@ -94,7 +94,7 @@ def same_shape(src, out, path=""):
     """The answer must have the shape of the source: same keys, same list sizes, text where there was text."""
     if isinstance(src, dict):
         if not isinstance(out, dict) or set(src) != set(out):
-            return f"{path}: keys differ"
+            return f"{path}: keys differ" + (f" (missing {sorted(set(src) - set(out))[:4]}, extra {sorted(set(out) - set(src))[:4]})" if isinstance(out, dict) else "")
         for k in src:
             e = same_shape(src[k], out[k], f"{path}.{k}")
             if e:
@@ -166,8 +166,11 @@ def ask(budget, lang, task, payload, fake):
     prompt = task + "\n\nSOURCE (JSON):\n" + json.dumps(payload, ensure_ascii=False, indent=1)
     out = PW.parse_json(PW.ask_claude(budget, system(lang), prompt))
     # the answer sometimes comes wrapped in one key ({"es": {...}} or {"fr": {...}}): open the wrapper
-    if isinstance(out, dict) and len(out) == 1 and next(iter(out)) in ("es", "en", lang, "translation", "result") and isinstance(next(iter(out.values())), dict):
-        out = next(iter(out.values()))
+    # or shaped like the source ({"es": {...}, "words": "..."}): lift the inner page up
+    for wrap in ("es", lang, "translation", "result"):
+        if isinstance(out, dict) and isinstance(out.get(wrap), dict) and "slug" not in out and "title" not in out and "home" not in out:
+            inner = out.pop(wrap)
+            out = dict(inner, **out)
     return out
 
 
@@ -489,7 +492,7 @@ def main():
                         print("lang fill: could not plan", kind, repr(e)[:120])
             else:
                 print(f"lang fill: {lang} waits for its interface words, content comes in the next run")
-            jobs = [(k, fn) for k, fn in jobs if not (fails.get(k, {}).get("day") == today() and fails[k].get("n", 0) >= 2)]
+            jobs = [(k, fn) for k, fn in jobs if not (fails.get(k, {}).get("day") == today() and fails[k].get("n", 0) >= 3)]
 
             def work(job):
                 k, fn = job
