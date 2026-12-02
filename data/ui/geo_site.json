@@ -1,0 +1,45 @@
+{
+ "fr": {
+  "home": "Accueil",
+  "crumb": "À propos",
+  "title": "À propos de Learn with Ian : dessins animés gratuits en anglais pour les enfants de 2 à 6 ans",
+  "desc": "Learn with Ian crée des dessins animés, des activités et des fiches à imprimer gratuits pour apprendre l'anglais, pour les enfants de 2 à 6 ans. Les pages du site sont en français, les dessins animés sont en anglais simple.",
+  "h1": "À propos de Learn with Ian",
+  "lead": "Learn with Ian est une série gratuite de dessins animés qui apprend les premiers mots en anglais aux enfants de 2 à 6 ans. Bébé Ian, maman et papa découvrent une idée simple dans chaque court épisode, comme les couleurs, les formes, les nombres, les animaux, les plantes, la nourriture ou les saisons.",
+  "boxes": [
+   [
+    "Ce qui est gratuit",
+    [
+     "Tous les épisodes sur YouTube.",
+     "Des jeux à imprimer pour chaque épisode (cartes de l'histoire, un puzzle et un jeu de mémoire).",
+     "Un plan de leçon pour chaque épisode, pour les enseignants de maternelle.",
+     "Des pages d'activités avec des jeux faciles de 15 minutes et une liste des 100 premiers mots en anglais."
+    ]
+   ],
+   [
+    "Pour qui",
+    [
+     "Les parents d'enfants de 2 à 6 ans.",
+     "Les enseignants de maternelle et de jardin d'enfants.",
+     "Les familles qui parlent français à la maison : les pages sont en français et les dessins animés en anglais simple."
+    ]
+   ],
+   [
+    "Comment les épisodes enseignent",
+    [
+     "Une idée nouvelle par épisode, avec quelques mots nouveaux.",
+     "Chaque mot nouveau est dit clairement, puis Ian le répète, pour que les enfants l'imitent.",
+     "Une musique douce, pas de publicité sur le site, et des vidéos Made for Kids sur YouTube."
+    ]
+   ],
+   [
+    "Où nous trouver",
+    [
+     "YouTube : <a href=\"https://www.youtube.com/@LearnWithIanKids\">@LearnWithIanKids</a>",
+     "Pinterest : <a href=\"https://www.pinterest.com/mahibrahim89/\">activités et cartes de mots gratuites</a>",
+     "E-mail : hello@learnwithian.com"
+    ]
+   ]
+  ]
+ }
+}

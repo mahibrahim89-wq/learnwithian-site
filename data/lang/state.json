@@ -1,0 +1,38 @@
+{
+ "fr": {
+  "_fails": {
+   "ui:extras": {
+    "day": "2026-12-02",
+    "n": 1,
+    "why": "ValueError(': keys differ')"
+   },
+   "ui:extras_nav": {
+    "day": "2026-12-02",
+    "n": 1,
+    "why": "ValueError('.shop: empty or not text')"
+   },
+   "ui:pages_game": {
+    "day": "2026-12-02",
+    "n": 1,
+    "why": "ValueError(': keys differ')"
+   },
+   "ui:words": {
+    "day": "2026-12-02",
+    "n": 1,
+    "why": "ValueError(': keys differ')"
+   },
+   "ui:discover": {
+    "day": "2026-12-02",
+    "n": 1,
+    "why": "ValueError(': keys differ')"
+   }
+  },
+  "ui:pages": "c28cf60fae30ba54",
+  "ui:extras_signup": "661b0a6ff35f0b99",
+  "ui:guides": "57e38acae305e43e",
+  "ui:weave": "2c62fe45de61d839",
+  "ui:flashcards": "6d9c210ef4976005",
+  "ui:first_words": "691f468220404361",
+  "ui:geo_site": "cbea84b75db3b392"
+ }
+}

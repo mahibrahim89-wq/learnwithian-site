@@ -1,0 +1,33 @@
+{
+ "fr": {
+  "home": "Accueil",
+  "homeurl": "/es/",
+  "free": "GRATUIT",
+  "age": "De 2 à 6 ans",
+  "h_get": "Télécharger et imprimer",
+  "btn": "Télécharger le PDF gratuit",
+  "note": "Papier A4 ou Letter. Imprimez, découpez le long des pointillés et jouez. Un papier épais dure plus longtemps.",
+  "h_cards": "Les {n} cartes",
+  "cols": [
+   "Anglais",
+   "Français"
+  ],
+  "h_play": "3 façons de jouer",
+  "h_watch": "Écoutez les mots dans le dessin animé",
+  "watch": "Regardez l'épisode complet gratuitement sur YouTube",
+  "more": "Plus de cartes gratuites à imprimer",
+  "upd": "Mis à jour",
+  "alt": "{h1} : aperçu du PDF",
+  "top": "Cartes : {topic} en anglais · imprimez, découpez le long des pointillés et jouez · de 2 à 6 ans",
+  "scan": [
+   "Scannez et regardez",
+   "Ian sur YouTube"
+  ],
+  "sub": "Dessins animés gratuits en anglais, de 2 à 6 ans",
+  "wordpage": "Liste de mots avec prononciation",
+  "also": [
+   "/es/primeras-100-palabras-en-ingles.html",
+   "Les 100 premiers mots en anglais"
+  ]
+ }
+}
