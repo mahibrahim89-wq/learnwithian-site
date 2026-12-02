@@ -154,7 +154,7 @@ def system(lang):
         f"- The source may be in Spanish, written for Spanish-speaking parents. Where it mentions Spanish as the parents' own language "
         f"(\"en español\", \"si en casa hablamos español\"), write {c['short']} instead.\n"
         "- Keep HTML tags, HTML entities such as &ldquo; and {placeholders} exactly. Copy URLs and anything that starts with / or http unchanged.\n"
-        "- Never mention prices, shops, buying or selling.\n"
+        "- Do not add prices or sales talk. (A menu word such as Shop is translated like any other word.)\n"
         "- Answer with one JSON object only, no other text."
     )
 
@@ -164,7 +164,11 @@ def ask(budget, lang, task, payload, fake):
     if FAKE:
         return fake()
     prompt = task + "\n\nSOURCE (JSON):\n" + json.dumps(payload, ensure_ascii=False, indent=1)
-    return PW.parse_json(PW.ask_claude(budget, system(lang), prompt))
+    out = PW.parse_json(PW.ask_claude(budget, system(lang), prompt))
+    # the answer sometimes comes wrapped in one key ({"es": {...}} or {"fr": {...}}): open the wrapper
+    if isinstance(out, dict) and len(out) == 1 and next(iter(out)) in ("es", "en", lang, "translation", "result") and isinstance(next(iter(out.values())), dict):
+        out = next(iter(out.values()))
+    return out
 
 
 # ---------- 1. the fixed words of the builders ----------
@@ -193,7 +197,7 @@ def ui_sources():
 UI_TASK = (
     "Translate the fixed interface words of the website (menus, buttons, headings, short texts) into {name}. "
     "SOURCE has \"es\" (the Spanish version, the one to follow key by key) and sometimes \"en\" (the English version of the same texts, for meaning). "
-    "Return a JSON object with exactly the same keys and structure as \"es\": same keys, lists of the same length, text for text. "
+    "Return one JSON object that has exactly the keys that are inside \"es\" (not wrapped in another key): same keys, lists of the same length, text for text. "
     "Notes: the key \"lang\" stays as it is. The key \"english\" stays \"English\". "
     "If there is a key \"note\" about the video, write only that the video is in simple English (do not mention audio or subtitles). "
     "In \"pairs\", each item is [English phrase, translation]: keep the English phrase, translate the second one. "
