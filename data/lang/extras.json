@@ -31,7 +31,7 @@
    "words": "seed = graine | water = eau | sun = soleil"
   },
   "baG8fJsSXFg": {
-   "title": "La journée de Ian au zoo",
+   "title": "La journée d'Ian au zoo",
    "goal": "Les enfants nomment des animaux du zoo et disent une chose sur chacun.",
    "before": "Demandez : qui est déjà allé au zoo ? Quels animaux y vivent ?",
    "pause": "Quel est cet animal ? | Quel bruit fait-il ? | Est-il grand ou petit ?",
@@ -71,7 +71,7 @@
    "words": "star = étoile | moon = lune | clock = horloge"
   },
   "_5Jwth51cnc": {
-   "title": "La promenade des nombres de Ian",
+   "title": "La promenade des nombres d'Ian",
    "goal": "Les enfants comptent des objets de 1 à 5, un nombre pour chaque objet.",
    "before": "Lève les doigts un à un et comptez ensemble jusqu'à cinq.",
    "pause": "Combien en vois-tu ? | Peux-tu compter avec Ian sur tes doigts ? | Quel nombre vient après le 3 ?",
