@@ -210,6 +210,23 @@ def check_scout():
     if not r.get("suggestions"):
         add("scout-blind", f"الكشّاف ماقدرش يقرا اقتراحات البحث في آخر تشغيل ({r.get('date')}): خدمات الاقتراحات ماردّتش.")
 
+def check_content_flow():
+    """Mahmoud 2 Dec 2026: Spanish/Portuguese content must never stop. Alert if no new word page or guide in 3 days."""
+    import datetime as _dt
+    today = (_dt.datetime.now(_dt.timezone.utc) + _dt.timedelta(hours=4)).date()
+    w = ROOT / "data" / "words.json"
+    if w.exists() and not (ROOT / "data" / "PAUSE_WORDS").exists():
+        last = max((e.get("live_from", "") for e in json.loads(w.read_text())), default="")
+        if last and (today - _dt.date.fromisoformat(last)).days > 3:
+            add("words-stalled", f"صفحات الكلمات بالإسباني والبرتغالي وقفت: آخر صفحة جديدة يوم {last}.")
+    g = ROOT / "data" / "guides.json"
+    if g.exists() and not (ROOT / "data" / "PAUSE_GUIDES").exists():
+        dates = [x.get("written") or x.get("live_from") or x.get("added") or "" for x in json.loads(g.read_text())]
+        last = max((d for d in dates if d), default="")
+        if last and (today - _dt.date.fromisoformat(last[:10])).days > 3:
+            add("guides-stalled", f"صفحات أسئلة الأمهات وقفت: آخر صفحة جديدة يوم {last[:10]}.")
+
+
 def page_price(html):
     """The price a product page tells machines about (JSON-LD or meta tags), as 'USD 3.99'. None if it tells nothing."""
     cur = None
@@ -313,7 +330,7 @@ def body_text():
 
 
 def main():
-    for check in (check_site, check_robots, check_youtube_feed, check_writer, check_pinterest, check_episodes, check_translations, check_links, check_scout, check_program, check_stores):
+    for check in (check_site, check_robots, check_youtube_feed, check_writer, check_pinterest, check_episodes, check_translations, check_links, check_scout, check_program, check_stores, check_content_flow):
         try:
             check()
         except Exception as e:
