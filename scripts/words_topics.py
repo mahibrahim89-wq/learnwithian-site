@@ -22,6 +22,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import pages_write as W  # noqa: E402
 import words_write as WW  # noqa: E402
+import scout as SC  # noqa: E402  (public search suggestions, no key)
 
 W.MAX_CALLS_PER_RUN = 40
 FILE = ROOT / "data" / "words.json"
@@ -116,6 +117,58 @@ def try_twice(budget, system, prompt, checker):
     return None, problems
 
 
+REFILL_SYSTEM = """You plan vocabulary pages for "Learn with Ian", a free calm cartoon that teaches English to children aged 2 to 6.
+Readers are parents in Latin America (Spanish) and Brazil (Portuguese) who search Google for lists like "frutas em inglês" or "colores en inglés".
+Propose NEW everyday topics a 2 to 6 year old can learn (things, places, actions, routines, seasons, celebrations). Never a topic already listed.
+No songs, coloring, apps, school grades, adult topics, brands or characters. Answer with ONE JSON object only."""
+
+
+def refill_prompt(have):
+    return f"""Topics we already have (do not repeat or overlap): {sorted(have)}
+Propose 10 new topics. For each: "id" (a-z and hyphens), "name": {{"en": "..."}}, "es": the short Spanish words a mother types before "en inglés" (e.g. "frutas", "partes de la casa"), "pt": the same in Brazilian Portuguese before "em inglês", "words": 8 simple English words for that topic (lowercase).
+Return: {{"topics": [...]}}"""
+
+
+def suggested(phrase, lang):
+    """True if Google suggests a search that contains the phrase and the word English in that language."""
+    try:
+        out = SC.s_google(phrase, lang)
+    except Exception:
+        return None  # service did not answer
+    key = phrase.split(" ")[0].lower()
+    return any(key in x.lower() and "ingl" in x.lower() for x in out)
+
+
+def refill(budget, entries, groups):
+    """Never run out: when fewer than 3 topics are left, Claude proposes new ones and Google suggestions confirm parents search them."""
+    have = sorted({g for g in groups} | {e[l]["topic"].lower() for e in entries for l in LANGS})
+    try:
+        ans = W.parse_json(W.ask_claude(budget, REFILL_SYSTEM, refill_prompt(have)))
+    except Exception as e:
+        print("words topics: refill failed:", str(e)[:200])
+        return []
+    added = []
+    for t in (ans.get("topics") or [])[:10]:
+        tid = re.sub(r"[^a-z-]", "", str(t.get("id", "")).lower())
+        words = [w for w in (t.get("words") or []) if isinstance(w, str) and re.fullmatch(r"[a-z][a-z '-]{0,24}", w)]
+        if not tid or tid in groups or len(words) < 6 or not t.get("es") or not t.get("pt"):
+            continue
+        ok_es = suggested(f"{t['es']} en inglés", "es")
+        ok_pt = suggested(f"{t['pt']} em inglês", "pt")
+        if ok_es is False and ok_pt is False:
+            print(f"words topics: refill skipped {tid} (no real searches)")
+            continue
+        evidence = "google" if (ok_es or ok_pt) else "no-answer"
+        added.append({"id": tid, "name": {"en": str(t.get("name", {}).get("en", tid))}, "words": words[:8],
+                      "by": "auto", "added": W.today().isoformat(), "evidence": evidence, "es": t["es"], "pt": t["pt"]})
+    if added:
+        extra = json.loads(EXTRA.read_text(encoding="utf-8")) if EXTRA.exists() else []
+        extra += added
+        EXTRA.write_text(json.dumps(extra, ensure_ascii=False, indent=1), encoding="utf-8")
+    print(f"words topics: refill added {len(added)} topics: {[a['id'] for a in added]}")
+    return added
+
+
 def main():
     if WW.PAUSE.exists():
         print("words topics: paused (data/PAUSE_WORDS)")
@@ -134,6 +187,11 @@ def main():
     # 1. new topic pages
     done = {e.get("group") for e in entries}
     todo = [g for g in order if g in groups and g not in done]
+    if len(todo) < 3:  # never let the daily topics run out (Mahmoud 2 Dec: "never, ever stop")
+        for t in refill(budget, entries, groups):
+            groups[t["id"]] = t
+            order.append(t["id"])
+            todo.append(t["id"])
     n = 5 if not any(e.get("group") for e in entries) else 2  # 2 new topics a day (Mahmoud 2 Dec: more Spanish/Portuguese content)
     for gid in todo[:n]:
         used = {e[l]["slug"] for e in entries for l in LANGS}
