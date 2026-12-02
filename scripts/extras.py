@@ -369,7 +369,8 @@ def build_pages(eps, plans, xt, style):
             x = xtra(e).get(lang) or {}
             if not x.get("title"):
                 continue
-            fid = drive_id(xtra(e).get("free_pdf"))
+            # Latin plan (2 Dec 2026): a free page with instructions in this language, when the worksheet task made one
+            fid = drive_id(xtra(e).get(f"free_pdf_{lang}")) or drive_id(xtra(e).get("free_pdf"))
             alt = (f'\n<link rel="alternate" hreflang="en" href="{SITE}/ep/{e["slug"]}.html">'
                    + "".join(f'\n<link rel="alternate" hreflang="{l}" href="{SITE}/{l}/ep/{e["slug"]}.html">' for l in L10N))
             free = (f'<section class="freebox"><img src="{thumb(fid, 300)}" alt="" loading="lazy" width="120" height="160"><div><span class="badge-free">FREE</span>'
