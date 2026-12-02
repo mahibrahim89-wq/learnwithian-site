@@ -78,5 +78,93 @@
   "pt": "Desenhos animados ajudam a criança pequena a aprender inglês? Como usar?",
   "episode": "",
   "by": "seed"
+ },
+ {
+  "id": "english-at-home-no-english",
+  "en": "How can I teach my child English at home if I don't speak English well?",
+  "es": "¿Cómo enseñar inglés a mi hijo en casa si yo no hablo bien inglés?",
+  "pt": "Como ensinar inglês para meu filho em casa se eu não falo bem inglês?",
+  "episode": "",
+  "by": "latin-plan-2dec"
+ },
+ {
+  "id": "bilingual-confusion",
+  "en": "Will learning English confuse my toddler's first language?",
+  "es": "¿Aprender inglés confunde a mi hijo pequeño con su idioma?",
+  "pt": "Aprender inglês confunde a criança pequena com o português?",
+  "episode": "",
+  "by": "latin-plan-2dec"
+ },
+ {
+  "id": "screen-time-english",
+  "en": "How much screen time is OK for English cartoons at ages 2 to 6?",
+  "es": "¿Cuánto tiempo de pantalla es bueno para dibujos en inglés de 2 a 6 años?",
+  "pt": "Quanto tempo de tela é bom para desenhos em inglês de 2 a 6 anos?",
+  "episode": "",
+  "by": "latin-plan-2dec"
+ },
+ {
+  "id": "english-routine-daily",
+  "en": "What is a simple daily English routine for a preschooler?",
+  "es": "¿Qué rutina diaria sencilla de inglés puedo hacer con mi hijo de preescolar?",
+  "pt": "Qual rotina diária simples de inglês posso fazer com meu filho da educação infantil?",
+  "episode": "",
+  "by": "latin-plan-2dec"
+ },
+ {
+  "id": "teach-animals-english",
+  "en": "How do I teach animal names in English to a small child?",
+  "es": "¿Cómo enseñar los animales en inglés a un niño pequeño?",
+  "pt": "Como ensinar os animais em inglês para criança pequena?",
+  "episode": "zoo-day",
+  "by": "latin-plan-2dec"
+ },
+ {
+  "id": "teach-body-english",
+  "en": "How do I teach the parts of the body in English to toddlers?",
+  "es": "¿Cómo enseñar las partes del cuerpo en inglés a niños pequeños?",
+  "pt": "Como ensinar as partes do corpo em inglês para crianças pequenas?",
+  "episode": "",
+  "by": "latin-plan-2dec"
+ },
+ {
+  "id": "teach-food-english",
+  "en": "How do I teach food words in English to a 3 year old?",
+  "es": "¿Cómo enseñar las comidas en inglés a un niño de 3 años?",
+  "pt": "Como ensinar os alimentos em inglês para uma criança de 3 anos?",
+  "episode": "ian-s-supermarket-trip",
+  "by": "latin-plan-2dec"
+ },
+ {
+  "id": "english-songs-vs-cartoons",
+  "en": "Are songs or cartoons better for a toddler learning English?",
+  "es": "¿Qué es mejor para aprender inglés: canciones o dibujos animados?",
+  "pt": "O que é melhor para aprender inglês: músicas ou desenhos animados?",
+  "episode": "",
+  "by": "latin-plan-2dec"
+ },
+ {
+  "id": "pronunciation-parent",
+  "en": "How do I help my child pronounce English words if my accent is not perfect?",
+  "es": "¿Cómo ayudar a mi hijo a pronunciar en inglés si mi acento no es perfecto?",
+  "pt": "Como ajudar meu filho a pronunciar em inglês se meu sotaque não é perfeito?",
+  "episode": "",
+  "by": "latin-plan-2dec"
+ },
+ {
+  "id": "christmas-english-kids",
+  "en": "How can we learn Christmas words in English with small children?",
+  "es": "¿Cómo aprender palabras de Navidad en inglés con niños pequeños?",
+  "pt": "Como aprender palavras de Natal em inglês com crianças pequenas?",
+  "episode": "ian-s-christmas-eve",
+  "by": "latin-plan-2dec"
+ },
+ {
+  "id": "free-english-resources-preschool",
+  "en": "What free resources help preschoolers learn English at home?",
+  "es": "¿Qué recursos gratis ayudan a niños de preescolar a aprender inglés en casa?",
+  "pt": "Quais recursos grátis ajudam crianças da educação infantil a aprender inglês em casa?",
+  "episode": "",
+  "by": "latin-plan-2dec"
  }
 ]

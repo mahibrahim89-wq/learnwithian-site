@@ -6,7 +6,7 @@ Google showed that mothers in Brazil and Latin America find us with searches lik
 1. New topic pages that are not tied to one episode (animals, body, food, clothes, family,
    home and toys, nature, action words), from the groups in data/first_words.json.
    Claude picks the episode whose video fits best (for the video box). 5 on the first run,
-   then 1 new topic per day until every group has a page.
+   then 2 new topics per day (data/word_topics_extra.json adds 20 more everyday topics) until every topic has a page.
 2. A direct answer + 3 parent questions (FAQ) for every word page that has none yet.
 
 Shares the pages writer's monthly budget (pages_write.Budget). Off switch: data/PAUSE_WORDS.
@@ -26,6 +26,7 @@ import words_write as WW  # noqa: E402
 W.MAX_CALLS_PER_RUN = 40
 FILE = ROOT / "data" / "words.json"
 GROUPS = ROOT / "data" / "first_words.json"
+EXTRA = ROOT / "data" / "word_topics_extra.json"  # Latin plan 2 Dec: more everyday topics, English words only
 ORDER = ["animals", "body", "food", "clothes", "people", "home", "nature", "actions"]  # colors/numbers/shapes have episode pages
 LANGS = WW.LANGS
 AGE = {"es": "2 a 6 años", "pt": "2 a 6 anos"}
@@ -56,7 +57,7 @@ def episodes_list():
 
 
 def topic_prompt(group, example, used):
-    words = "\n".join(f"{w['en']} = {w['es']} / {w['pt']}" for w in group["words"])
+    words = "\n".join(f"{w['en']} = {w['es']} / {w['pt']}" if isinstance(w, dict) else f"{w} (translate it)" for w in group["words"])
     return f"""Write the word page for the topic "{group['name']['en']}" in Spanish (es) and Portuguese (pt).
 
 TOPIC WORDS (English = Spanish / Portuguese):
@@ -124,13 +125,16 @@ def main():
         return
     entries = W.load(FILE, [])
     groups = {g["id"]: g for g in json.loads(GROUPS.read_text(encoding="utf-8"))}
+    extra = json.loads(EXTRA.read_text(encoding="utf-8")) if EXTRA.exists() else []
+    groups.update({g["id"]: g for g in extra})
+    order = ORDER + [g["id"] for g in extra]
     budget = W.Budget()
     eps = set(W.site_episodes())
 
     # 1. new topic pages
     done = {e.get("group") for e in entries}
-    todo = [g for g in ORDER if g in groups and g not in done]
-    n = 5 if not any(e.get("group") for e in entries) else 1
+    todo = [g for g in order if g in groups and g not in done]
+    n = 5 if not any(e.get("group") for e in entries) else 2  # 2 new topics a day (Mahmoud 2 Dec: more Spanish/Portuguese content)
     for gid in todo[:n]:
         used = {e[l]["slug"] for e in entries for l in LANGS}
 

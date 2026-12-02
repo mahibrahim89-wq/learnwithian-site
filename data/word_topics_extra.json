@@ -1,0 +1,273 @@
+[
+ {
+  "id": "fruits",
+  "name": {
+   "en": "Fruits"
+  },
+  "words": [
+   "apple",
+   "banana",
+   "orange",
+   "grapes",
+   "strawberry",
+   "pear",
+   "watermelon",
+   "lemon"
+  ]
+ },
+ {
+  "id": "days",
+  "name": {
+   "en": "Days of the week"
+  },
+  "words": [
+   "monday",
+   "tuesday",
+   "wednesday",
+   "thursday",
+   "friday",
+   "saturday",
+   "sunday"
+  ]
+ },
+ {
+  "id": "farm",
+  "name": {
+   "en": "Farm animals"
+  },
+  "words": [
+   "cow",
+   "pig",
+   "sheep",
+   "horse",
+   "chicken",
+   "duck",
+   "goat",
+   "dog"
+  ]
+ },
+ {
+  "id": "greetings",
+  "name": {
+   "en": "Greetings and polite words"
+  },
+  "words": [
+   "hello",
+   "goodbye",
+   "please",
+   "thank you",
+   "sorry",
+   "good morning",
+   "good night",
+   "you're welcome"
+  ]
+ },
+ {
+  "id": "feelings",
+  "name": {
+   "en": "Feelings"
+  },
+  "words": [
+   "happy",
+   "sad",
+   "angry",
+   "scared",
+   "tired",
+   "hungry",
+   "sleepy",
+   "excited"
+  ]
+ },
+ {
+  "id": "vehicles",
+  "name": {
+   "en": "Vehicles"
+  },
+  "words": [
+   "car",
+   "bus",
+   "train",
+   "plane",
+   "boat",
+   "bike",
+   "truck",
+   "taxi"
+  ]
+ },
+ {
+  "id": "weather",
+  "name": {
+   "en": "Weather"
+  },
+  "words": [
+   "sun",
+   "rain",
+   "snow",
+   "wind",
+   "cloud",
+   "hot",
+   "cold",
+   "rainbow"
+  ]
+ },
+ {
+  "id": "toys",
+  "name": {
+   "en": "Toys"
+  },
+  "words": [
+   "ball",
+   "doll",
+   "teddy bear",
+   "blocks",
+   "puzzle",
+   "car",
+   "kite",
+   "balloon"
+  ]
+ },
+ {
+  "id": "sea",
+  "name": {
+   "en": "Sea animals"
+  },
+  "words": [
+   "fish",
+   "whale",
+   "shark",
+   "crab",
+   "octopus",
+   "turtle",
+   "dolphin",
+   "starfish"
+  ]
+ },
+ {
+  "id": "school",
+  "name": {
+   "en": "School things"
+  },
+  "words": [
+   "book",
+   "pencil",
+   "crayon",
+   "paper",
+   "bag",
+   "teacher",
+   "chair",
+   "table"
+  ]
+ },
+ {
+  "id": "rooms",
+  "name": {
+   "en": "Rooms of the house"
+  },
+  "words": [
+   "kitchen",
+   "bedroom",
+   "bathroom",
+   "living room",
+   "garden",
+   "door",
+   "window",
+   "bed"
+  ]
+ },
+ {
+  "id": "vegetables",
+  "name": {
+   "en": "Vegetables"
+  },
+  "words": [
+   "carrot",
+   "potato",
+   "tomato",
+   "corn",
+   "peas",
+   "onion",
+   "cucumber",
+   "broccoli"
+  ]
+ },
+ {
+  "id": "opposites",
+  "name": {
+   "en": "Opposites"
+  },
+  "words": [
+   "big",
+   "small",
+   "hot",
+   "cold",
+   "up",
+   "down",
+   "fast",
+   "slow"
+  ]
+ },
+ {
+  "id": "insects",
+  "name": {
+   "en": "Bugs and insects"
+  },
+  "words": [
+   "bee",
+   "ant",
+   "butterfly",
+   "ladybug",
+   "spider",
+   "snail",
+   "worm",
+   "fly"
+  ]
+ },
+ {
+  "id": "breakfast",
+  "name": {
+   "en": "Breakfast foods"
+  },
+  "words": [
+   "milk",
+   "bread",
+   "egg",
+   "juice",
+   "cereal",
+   "cheese",
+   "butter",
+   "water"
+  ]
+ },
+ {
+  "id": "birthday",
+  "name": {
+   "en": "Birthday party"
+  },
+  "words": [
+   "cake",
+   "candle",
+   "gift",
+   "balloon",
+   "party",
+   "happy birthday",
+   "friends",
+   "song"
+  ]
+ },
+ {
+  "id": "bedtime",
+  "name": {
+   "en": "Bedtime words"
+  },
+  "words": [
+   "bed",
+   "pillow",
+   "blanket",
+   "moon",
+   "star",
+   "dream",
+   "sleep",
+   "pajamas"
+  ]
+ }
+]
