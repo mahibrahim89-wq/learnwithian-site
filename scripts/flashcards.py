@@ -322,6 +322,80 @@ def build(st, lang, sets):
     return head + main + after
 
 
+# ---------- Pinterest ----------
+PLAN = ROOT / "data" / "pins_auto.json"
+PIN_BOARD = {"es": "es-ingles", "pt": "pt-ingles"}
+
+
+def make_pin(st, lang, dest):
+    """A 1000x1500 Pinterest picture: the title, a FREE label and the first page of the set."""
+    from PIL import Image, ImageDraw
+    t, d0 = T[lang], st[lang]
+    page = Image.open(ROOT / "img" / "flashcards" / f"{d0['file']}.png").convert("RGB")
+    W, H = 1000, 1500
+    img = Image.new("RGB", (W * S, H * S), "#fff9ef")
+    d = ImageDraw.Draw(img)
+    words, lines, cur = plain(d0["h1"]).split(), [], ""
+    f = font("Baloo2-ExtraBold.ttf", 62)
+    for w in words:
+        if d.textlength((cur + " " + w).strip(), font=f) > (W - 100) * S and cur:
+            lines.append(cur)
+            cur = w
+        else:
+            cur = (cur + " " + w).strip()
+    lines.append(cur)
+    y = 36
+    for line in lines[:3]:
+        text_c(d, W / 2, y, line, f, INK)
+        y += 70
+    pill = (f'{t["free"]} PDF' if lang == "en" else f'PDF {t["free"]}') + f'  ·  {t["age"]}'
+    fp = font("AtkinsonHyperlegible-Bold.ttf", 30)
+    pw = d.textlength(pill, font=fp) / S + 60
+    d.rounded_rectangle([(W / 2 - pw / 2) * S, (y + 14) * S, (W / 2 + pw / 2) * S, (y + 70) * S], radius=28 * S, fill="#3fae5a", outline=INK, width=4 * S)
+    text_c(d, W / 2, y + 22, pill, fp, "#ffffff")
+    top = y + 96
+    ph = H - top - 30
+    pwid = int(ph * PW / PH)
+    small = page.resize((pwid * S, ph * S), Image.LANCZOS)
+    x0 = (W - pwid) // 2
+    img.paste(small, (x0 * S, top * S))
+    d.rounded_rectangle([x0 * S, top * S, (x0 + pwid) * S, (top + ph) * S], radius=6 * S, outline=INK, width=5 * S)
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    img.resize((W, H), Image.LANCZOS).save(dest, "JPEG", quality=88)
+
+
+def plan_pins(sets):
+    """One Pin per set and language, one a day per language, after the Pins already planned."""
+    if not PLAN.exists():
+        return 0
+    doc = json.loads(PLAN.read_text(encoding="utf-8"))
+    have = {p["id"] for p in doc["pins"]}
+    last = {}
+    for p in doc["pins"]:
+        last[p["lang"]] = max(last.get(p["lang"], ""), p["date"])
+    start = (datetime.date.fromisoformat(today()) + datetime.timedelta(days=1)).isoformat()
+    made = 0
+    for st in sets:
+        for lang in LANGS:
+            pid = f'flash-{st["id"]}-{lang}'
+            if pid in have or not (ROOT / "img" / "flashcards" / f"{st[lang]['file']}.png").exists():
+                continue
+            try:
+                make_pin(st, lang, ROOT / "img" / "pins" / f"{pid}.jpg")
+            except Exception as ex:
+                print("flashcards: pin not made", pid, "->", repr(ex))
+                continue
+            day = start if not last.get(lang) else max(start, (datetime.date.fromisoformat(last[lang]) + datetime.timedelta(days=1)).isoformat())
+            last[lang] = day
+            doc["pins"].append({"id": pid, "lang": lang, "date": day, "topic": "flashcards-" + st["id"], "episode": st["episode"],
+                                "board": PIN_BOARD.get(lang) or st.get("board", "basics"), "title": plain(st[lang]["h1"])[:100],
+                                "description": st[lang]["desc"][:480], "link": url(lang, st) + "?pin=flash", "img": f"/img/pins/{pid}.jpg"})
+            made += 1
+    if made:
+        PLAN.write_text(json.dumps(doc, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    return made
+
+
 def main():
     if PAUSE.exists():
         print("flashcards: paused (data/PAUSE_FLASHCARDS)")
@@ -356,7 +430,12 @@ def main():
         add = "".join(f"  <url><loc>{u}</loc><priority>0.8</priority></url>\n" for u in urls if f"<loc>{u}</loc>" not in text)
         if add:
             sm.write_text(text.replace("</urlset>", add + "</urlset>"))
-    print(f"flashcards: {pages} pages for {len(sets)} sets, {made} files made")
+    try:
+        pins = plan_pins(sets)
+    except Exception as ex:
+        pins = 0
+        print("flashcards: pins skipped ->", repr(ex))
+    print(f"flashcards: {pages} pages for {len(sets)} sets, {made} files made, {pins} new Pins planned")
 
 
 if __name__ == "__main__":

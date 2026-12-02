@@ -333,6 +333,114 @@
    "description": "Um jogo grátis de vocabulário de comida em inglês para crianças de 2 a 6 anos. Elas dizem apple, banana, bread, milk e egg e guardam in the basket e in the bag.",
    "link": "https://learnwithian.com/pt/play/jogo-vocabulario-comida-em-ingles-para-criancas.html?pin=pt",
    "img": "/img/pins/play-food-vocabulary-activities-for-toddlers-pt.jpg"
+  },
+  {
+   "id": "flash-colors-en",
+   "lang": "en",
+   "date": "2026-12-07",
+   "topic": "flashcards-colors",
+   "episode": "ian-s-color-day",
+   "board": "basics",
+   "title": "Colors flashcards for toddlers (free printable)",
+   "description": "Free printable colors flashcards for toddlers and preschoolers, ages 2 to 6: 10 big, clear cards in one PDF, with a free cartoon that says every color.",
+   "link": "https://learnwithian.com/flashcards/colors-flashcards-for-toddlers.html?pin=flash",
+   "img": "/img/pins/flash-colors-en.jpg"
+  },
+  {
+   "id": "flash-colors-es",
+   "lang": "es",
+   "date": "2026-12-07",
+   "topic": "flashcards-colors",
+   "episode": "ian-s-color-day",
+   "board": "es-ingles",
+   "title": "Tarjetas de los colores en inglés para imprimir",
+   "description": "Tarjetas (flashcards) de los colores en inglés para niños de 2 a 6 años: 10 tarjetas grandes en un PDF gratis, con la palabra en inglés y en español y un dibujo animado para escucharlas.",
+   "link": "https://learnwithian.com/es/tarjetas/tarjetas-colores-en-ingles.html?pin=flash",
+   "img": "/img/pins/flash-colors-es.jpg"
+  },
+  {
+   "id": "flash-colors-pt",
+   "lang": "pt",
+   "date": "2026-12-07",
+   "topic": "flashcards-colors",
+   "episode": "ian-s-color-day",
+   "board": "pt-ingles",
+   "title": "Flashcards das cores em inglês para imprimir",
+   "description": "Flashcards das cores em inglês para crianças de 2 a 6 anos: 10 cartões grandes em um PDF grátis, com a palavra em inglês e em português e um desenho animado para ouvir.",
+   "link": "https://learnwithian.com/pt/flashcards/flashcards-cores-em-ingles.html?pin=flash",
+   "img": "/img/pins/flash-colors-pt.jpg"
+  },
+  {
+   "id": "flash-shapes-en",
+   "lang": "en",
+   "date": "2026-12-08",
+   "topic": "flashcards-shapes",
+   "episode": "shape-hunt",
+   "board": "basics",
+   "title": "Shapes flashcards for toddlers (free printable)",
+   "description": "Free printable shapes flashcards for toddlers and preschoolers, ages 2 to 6: 8 big, clear cards in one PDF, with a free cartoon about finding shapes.",
+   "link": "https://learnwithian.com/flashcards/shapes-flashcards-for-toddlers.html?pin=flash",
+   "img": "/img/pins/flash-shapes-en.jpg"
+  },
+  {
+   "id": "flash-shapes-es",
+   "lang": "es",
+   "date": "2026-12-08",
+   "topic": "flashcards-shapes",
+   "episode": "shape-hunt",
+   "board": "es-ingles",
+   "title": "Tarjetas de las figuras en inglés para imprimir",
+   "description": "Tarjetas (flashcards) de las figuras geométricas en inglés para niños de 2 a 6 años: 8 tarjetas grandes en un PDF gratis, con la palabra en inglés y en español.",
+   "link": "https://learnwithian.com/es/tarjetas/tarjetas-figuras-en-ingles.html?pin=flash",
+   "img": "/img/pins/flash-shapes-es.jpg"
+  },
+  {
+   "id": "flash-shapes-pt",
+   "lang": "pt",
+   "date": "2026-12-08",
+   "topic": "flashcards-shapes",
+   "episode": "shape-hunt",
+   "board": "pt-ingles",
+   "title": "Flashcards das formas em inglês para imprimir",
+   "description": "Flashcards das formas geométricas em inglês para crianças de 2 a 6 anos: 8 cartões grandes em um PDF grátis, com a palavra em inglês e em português.",
+   "link": "https://learnwithian.com/pt/flashcards/flashcards-formas-em-ingles.html?pin=flash",
+   "img": "/img/pins/flash-shapes-pt.jpg"
+  },
+  {
+   "id": "flash-numbers-en",
+   "lang": "en",
+   "date": "2026-12-09",
+   "topic": "flashcards-numbers",
+   "episode": "number-walk",
+   "board": "basics",
+   "title": "Numbers 1 to 10 flashcards for toddlers (free printable)",
+   "description": "Free printable number flashcards 1 to 10 for toddlers and preschoolers, ages 2 to 6: each card has the number, the word and dots to count, in one PDF.",
+   "link": "https://learnwithian.com/flashcards/numbers-1-10-flashcards-for-toddlers.html?pin=flash",
+   "img": "/img/pins/flash-numbers-en.jpg"
+  },
+  {
+   "id": "flash-numbers-es",
+   "lang": "es",
+   "date": "2026-12-09",
+   "topic": "flashcards-numbers",
+   "episode": "number-walk",
+   "board": "es-ingles",
+   "title": "Tarjetas de los números en inglés del 1 al 10 para imprimir",
+   "description": "Tarjetas (flashcards) de los números en inglés del 1 al 10 para niños de 2 a 6 años: cada tarjeta tiene el número, la palabra en inglés y en español y puntos para contar. PDF gratis.",
+   "link": "https://learnwithian.com/es/tarjetas/tarjetas-numeros-en-ingles.html?pin=flash",
+   "img": "/img/pins/flash-numbers-es.jpg"
+  },
+  {
+   "id": "flash-numbers-pt",
+   "lang": "pt",
+   "date": "2026-12-09",
+   "topic": "flashcards-numbers",
+   "episode": "number-walk",
+   "board": "pt-ingles",
+   "title": "Flashcards dos números em inglês de 1 a 10 para imprimir",
+   "description": "Flashcards dos números em inglês de 1 a 10 para crianças de 2 a 6 anos: cada cartão tem o número, a palavra em inglês e em português e bolinhas para contar. PDF grátis.",
+   "link": "https://learnwithian.com/pt/flashcards/flashcards-numeros-em-ingles.html?pin=flash",
+   "img": "/img/pins/flash-numbers-pt.jpg"
   }
  ]
 }
