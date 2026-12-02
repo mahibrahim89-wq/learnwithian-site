@@ -61,9 +61,10 @@ L10N = {
            "en_2": "O plano de aula e as perguntas estão em português, para você acompanhar.",
            "words": "Palavras em inglês deste episódio:"},
 }
-NAV = {"en": dict(eps="Episodes", plans="Lesson plans", shop="Shop", free="Free printables"),
-       "es": dict(eps="Episodios", plans="Planes de clase", shop="Tienda", free="Hojas gratis"),
-       "pt": dict(eps="Episódios", plans="Planos de aula", shop="Loja", free="Folhas grátis")}
+# free_s: the short word for "free" shown on phones; contact: the last word of the menu
+NAV = {"en": dict(eps="Episodes", plans="Lesson plans", shop="Shop", free="Free printables", free_s="Free", contact="Contact"),
+       "es": dict(eps="Episodios", plans="Planes de clase", shop="Tienda", free="Hojas gratis", free_s="Gratis", contact="Contacto"),
+       "pt": dict(eps="Episódios", plans="Planos de aula", shop="Loja", free="Folhas grátis", free_s="Grátis", contact="Contato")}
 SIGNUP_T = {"en": dict(h="Get a free printable page every week", ph="Your email", btn="Send me free pages",
                        small="Free. One short email a week with a new episode and a printable page. Unsubscribe anytime.",
                        ok="Thank you! You are on the list. Here is the free teacher pack to start:"),
@@ -140,6 +141,13 @@ CSS = """
 .langbar a { color: #fff; text-decoration: underline; text-underline-offset: 3px; }
 .langbar b { color: var(--sun); }
 @media (max-width: 640px) { .nav a.navfree::before, .nav .nf-x { display: none; } .freestrip .fs-links { font-size: 16px; } .signup.signup-mini form { flex-wrap: wrap; } .signup.signup-mini input[type=email] { flex-basis: 100%; } .signup.signup-mini .btn { width: 100%; } .topbar:not(.scrolled) .nav { gap: 4px 12px; } .topbar:not(.scrolled) .nav a { font-size: 14px; white-space: nowrap; } }
+.nav .nf-s { display: none; }
+@media (max-width: 640px) {
+  .nav .nf-s { display: inline; }
+  .topbar.inner .bar { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 2px 10px; }
+  .topbar.inner .nav { display: flex; grid-column: 1 / -1; grid-row: 2; margin: 0; justify-content: center; flex-wrap: wrap; gap: 0 9px; }
+  .topbar.inner .nav a { font-size: 12.5px; white-space: nowrap; padding: 3px 0; }
+}
 @media print { .noprint, header, footer, .signup { display: none !important; } }
 """
 NAVFREE = '<a class="navfree" href="/free.html">Free<span class="nf-x"> printables</span></a>'
@@ -233,6 +241,10 @@ def signup(lang="en", mini=False):
 def shell(title, desc, canonical, body, style, lang="en", alternates=""):
     _n = NAV.get(lang) or NAV["en"]
     head_nav = (_n["eps"], _n["plans"], _n["shop"], _n["free"])
+    eps_url = "/episodes.html" if lang == "en" else f"/{lang}/"
+    free_a = NAVFREE if lang == "en" else (f'<a class="navfree" href="/free.html"><span class="nf-s">{_n.get("free_s") or _n["free"]}</span>'
+                                           f'<span class="nf-x">{_n["free"]}</span></a>')
+    contact = _n.get("contact") or "Contact"
     return f'''<!DOCTYPE html>
 <html lang="{lang}">
 <head>
@@ -254,14 +266,15 @@ def shell(title, desc, canonical, body, style, lang="en", alternates=""):
 </style>
 </head>
 <body>
-<header class="topbar scrolled" id="topbar">
+<header class="topbar scrolled inner" id="topbar">
   <div class="wrap bar">
     <a class="logo rainbow" translate="no" href="/" aria-label="Learn with Ian, home"><span class="w"><span>L</span><span>E</span><span>A</span><span>R</span><span>N</span></span> <span class="w"><span>W</span><span>I</span><span>T</span><span>H</span></span> <span class="w"><span>I</span><span>A</span><span>N</span></span></a>
     <nav class="nav" aria-label="Main">
-      <a href="/episodes.html">{head_nav[0]}</a>
+      {free_a}
+      <a href="{eps_url}">{head_nav[0]}</a>
       <a href="/lessons.html">{head_nav[1]}</a>
       <a href="/shop.html">{head_nav[2]}</a>
-      <a href="/#contact">Contact</a>
+      <a href="/#contact">{contact}</a>
     </nav>
     <a class="subnow" href="{CHANNEL}?sub_confirmation=1">Subscribe</a>
   </div>
@@ -463,6 +476,8 @@ def decorate(path, extra_css=True):
     if extra_css:
         s = between(s, "CSS", f"<style>{CSS}</style>", anchor_before="</head>")
     s = s.replace('<a class="navfree" href="/free.html">Free printables</a>', NAVFREE)
+    if path != ROOT / "index.html":  # every page but the home page keeps its menu line on phones
+        s = s.replace('<header class="topbar scrolled" id="topbar">', '<header class="topbar scrolled inner" id="topbar">')
     s = between(s, "LANG", langbar(path), anchor_before='<header class="topbar')
     if 'class="navfree"' not in s:
         s = re.sub(r'(<nav class="nav" aria-label="Main">)', lambda m: m.group(1) + "\n      " + NAVFREE, s, count=1)
