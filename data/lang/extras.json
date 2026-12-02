@@ -41,13 +41,13 @@
    "words": "zoo = zoo | big = grand | small = petit"
   },
   "g-E2RaXlU0s": {
-   "title": "La journée de neige d'Ian",
-   "goal": "Les enfants nomment des vêtements d'hiver (bonnet, écharpe, gants, bottes, manteau) et disent pourquoi on les porte quand il fait froid.",
-   "before": "Montre un bonnet, une écharpe ou un gant. Demande : quand porte-t-on cela ? Un jour de chaleur ou un jour de froid ?",
-   "pause": "Qu'est-ce qui tombe par la fenêtre ? | Que met Ian pour ne pas avoir froid ? | Qu'ont-ils fait avec la neige ?",
-   "after": "Demande à chaque enfant de dire une chose qu'Ian portait dans la neige et de montrer où elle va sur le corps.",
-   "activity": "S'habiller pour la neige. Place au centre des bonnets, des écharpes, des gants et des manteaux. À tour de rôle, chaque enfant met un vêtement et dit son nom. Ensuite, la classe compte combien de vêtements il porte.",
-   "tips": "Avant de sortir, laisse ton enfant nommer chaque vêtement chaud qu'il met. | Faites de la « neige » avec des boules de coton et comptez-les jusqu'à cinq. | Parlez du temps chaque matin : aujourd'hui, il fait chaud ou froid ?",
+   "title": "Le jour de neige d'Ian",
+   "goal": "Les enfants nomment des vêtements d'hiver (bonnet, écharpe, gants, bottes, manteau) et disent pourquoi nous les portons quand il fait froid.",
+   "before": "Montrez un bonnet, une écharpe ou un gant. Demandez : « Quand est-ce qu'on porte ça ? Un jour de chaud ou un jour de froid ? »",
+   "pause": "Qu'est-ce qui tombe par la fenêtre ? | Que met Ian pour ne pas avoir froid ? | Qu'est-ce qu'ils ont fait avec la neige ?",
+   "after": "Demandez à chaque enfant de dire une chose qu'Ian portait dans la neige et de montrer où elle se met sur le corps.",
+   "activity": "S'habiller pour la neige. Placez au centre des bonnets, des écharpes, des gants et des manteaux. À tour de rôle, chaque enfant enfile un vêtement et dit son nom. Ensuite, la classe compte combien de vêtements il porte.",
+   "tips": "Avant de sortir, laissez votre enfant nommer chaque vêtement chaud qu'il enfile. | Fabriquez de la « neige » avec des boules de coton et comptez-les jusqu'à cinq. | Parlez de la météo chaque matin : fait-il chaud ou froid aujourd'hui ?",
    "words": "hat = bonnet | scarf = écharpe | boots = bottes"
   },
   "TAyFj_YT8KM": {
@@ -82,12 +82,12 @@
   },
   "4j1E2-drJls": {
    "title": "La visite d'Ian au supermarché",
-   "goal": "Les enfants nomment des aliments du supermarché comme la pomme, la banane, l'orange, le pain, le lait, l'œuf et le jus. Ils disent aussi où on les met : dans le chariot et dans le sac.",
-   "before": "Montre un sac de courses. Demande : qu'est-ce qu'on achète au supermarché ? Où met-on la nourriture ?",
-   "pause": "Dans quoi Ian est-il assis ? | Peux-tu nommer un fruit que tu vois ? | Qu'est-ce qu'on met dans le sac ?",
-   "after": "Demande à chaque enfant de dire un aliment de l'épisode qu'il mettrait dans le chariot.",
-   "activity": "Jeu du petit magasin. Prépare de la nourriture en jouet ou des dessins d'aliments sur papier, un panier et un sac. À tour de rôle, chaque enfant est le client : il demande deux aliments par leur nom, les met dans le panier, puis remplit le sac.",
-   "tips": "Au supermarché, laisse ton enfant trouver les pommes, les bananes ou le pain et dire leurs noms. | Jouez au petit magasin à la maison avec de la nourriture de la cuisine : ton enfant demande chaque chose par son nom. | Avant de sortir, nommez chaque vêtement que l'on met : manteau, bonnet, écharpe, bottes.",
+   "goal": "Les enfants nomment des aliments du supermarché comme la pomme, la banane, l'orange, le pain, le lait, l'œuf et le jus, et disent où on les met : dans le chariot et dans le sac.",
+   "before": "Montrez un sac de courses. Demandez : qu'est-ce qu'on achète au supermarché ? Où met-on la nourriture ?",
+   "pause": "Où Ian est-il assis ? | Peux-tu nommer un fruit que tu vois ? | Qu'est-ce qu'on met dans le sac ?",
+   "after": "Demandez à chaque enfant de dire un aliment de l'épisode qu'il mettrait dans le chariot.",
+   "activity": "Jeu de la marchande. Mettez de la nourriture en jouet ou des dessins d'aliments sur papier, un panier et un sac. À tour de rôle, chaque enfant est l'acheteur : il demande deux aliments par leur nom, les met dans le panier, puis remplit le sac.",
+   "tips": "Au supermarché, laissez votre enfant trouver les pommes, les bananes ou le pain et dire leurs noms. | Jouez à la marchande à la maison avec de la nourriture de la cuisine : votre enfant demande chaque chose par son nom. | Avant de sortir, nommez chaque vêtement que l'on met : manteau, bonnet, écharpe, bottes.",
    "words": "apple = pomme | bread = pain | milk = lait"
   }
  }
