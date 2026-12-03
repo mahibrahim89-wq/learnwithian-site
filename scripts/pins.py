@@ -42,6 +42,7 @@ BOARDS = {
     "videos": "Learning videos for toddlers",
     "fr-anglais": "Anglais pour enfants de maternelle : activités gratuites",
     "de-englisch": "Englisch für Kinder im Kindergarten: kostenlose Aktivitäten",
+    "it-inglese": "Inglese per bambini della scuola dell'infanzia: attività gratis",
 }
 DESC = {
     "story": "Free printable {t} story sequencing cards for preschool and toddlers. Four pictures from the Learn with Ian cartoon {e}: "

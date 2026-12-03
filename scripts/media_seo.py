@@ -80,7 +80,8 @@ def free_files(names):
         for lang, tail, alt in (("es", "hoja-para-imprimir-gratis-ingles-para-ninos", "Hoja para imprimir gratis – {t} (inglés para niños de 2 a 6 años)"),
                                 ("pt", "folha-para-imprimir-gratis-ingles-para-criancas", "Folha para imprimir grátis – {t} (inglês para crianças de 2 a 6 anos)"),
                                 ("fr", "feuille-a-imprimer-gratuite-anglais-pour-enfants", "Feuille à imprimer gratuite – {t} (anglais pour enfants de 2 à 6 ans)"),
-                                ("de", "arbeitsblatt-kostenlos-ausdrucken-englisch-fuer-kinder", "Kostenloses Arbeitsblatt zum Ausdrucken – {t} (Englisch für Kinder von 2 bis 6 Jahren)")):
+                                ("de", "arbeitsblatt-kostenlos-ausdrucken-englisch-fuer-kinder", "Kostenloses Arbeitsblatt zum Ausdrucken – {t} (Englisch für Kinder von 2 bis 6 Jahren)"),
+                                ("it", "scheda-da-stampare-gratis-inglese-per-bambini", "Scheda da stampare gratis – {t} (inglese per bambini da 2 a 6 anni)")):
             ml = re.search(r"/d/([A-Za-z0-9_-]{20,})", r.get(f"free_pdf_{lang}") or "")
             if not ml:
                 continue
