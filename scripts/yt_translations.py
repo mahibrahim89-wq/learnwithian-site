@@ -51,6 +51,10 @@ MORE = {
                age="Für Kinder von 2 bis 6 Jahren, zu Hause oder im Kindergarten.", games="Kostenlose Spiele zum Ausdrucken und Unterrichtsplan auf Deutsch:",
                act="Kostenlose 15-Minuten-Aktivität:", end="Learn with Ian: kurze, ruhige Zeichentrickfilme zum Englischlernen.",
                lang="German", learner="Kinder"),
+    "it": dict(must="in inglese per bambini", intro="Impara l'inglese giocando con Ian. Il video è in inglese: il tuo bambino ascolta e ripete le parole in inglese.",
+               age="Per bambini da 2 a 6 anni, a casa o all'asilo.", games="Giochi gratis da stampare e piano della lezione in italiano:",
+               act="Attività gratis di 15 minuti:", end="Learn with Ian: cartoni animati brevi e tranquilli per imparare l'inglese.",
+               lang="Italian", learner="I bambini"),
 }
 T.update(MORE)
 MAX_MORE_PER_RUN = 10
