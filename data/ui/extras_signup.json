@@ -5,5 +5,12 @@
   "btn": "Je veux des fiches gratuites",
   "small": "Gratuit. Un court e-mail par semaine. Vous pouvez vous désabonner à tout moment.",
   "ok": "Merci ! Vous êtes sur la liste. Voici le pack gratuit pour commencer :"
+ },
+ "de": {
+  "h": "Bekomme jede Woche ein kostenloses Arbeitsblatt",
+  "ph": "Deine E-Mail",
+  "btn": "Ich möchte kostenlose Blätter",
+  "small": "Kostenlos. Eine kurze E-Mail pro Woche. Du kannst dich jederzeit abmelden.",
+  "ok": "Danke! Du bist jetzt auf der Liste. Hier ist das kostenlose Paket für den Start:"
  }
 }

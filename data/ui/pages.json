@@ -17,5 +17,24 @@
   "upd": "Mis à jour",
   "acts_h": "Activités gratuites à imprimer : {g}",
   "acts_p": "Pour les tout-petits et les enfants de maternelle, créées à partir des images de l'épisode. Regardez l'épisode, puis imprimez et jouez."
+ },
+ "de": {
+  "home": "Startseite",
+  "free": "KOSTENLOS",
+  "age": "2 bis 6 Jahre",
+  "mins": "15 Minuten",
+  "learns": "Dein Kind lernt:",
+  "kicker": "Kostenloser Stundenplan",
+  "words": "Wörter zum Üben",
+  "need": "Das brauchst du",
+  "play": "So wird gespielt",
+  "ease": "Leichter oder schwerer",
+  "watch": "Sieh dir die Folge an",
+  "watchlink": "Sieh dir die ganze Folge kostenlos auf YouTube an",
+  "faq": "Fragen, die Eltern stellen",
+  "src": "Quelle",
+  "upd": "Aktualisiert",
+  "acts_h": "Kostenlose Ausmalbilder und Spiele zum Ausdrucken: {g}",
+  "acts_p": "Für Kindergarten und Kleinkinder, gemacht aus den Bildern der Folge. Sieh dir die Folge an, drucke dann aus und spielt."
  }
 }

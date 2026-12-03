@@ -33,5 +33,40 @@
     "De trois à cinq nouveaux mots par jour, c'est suffisant pour les enfants de 2 à 6 ans. Répétez-les en jouant pendant plusieurs jours plutôt que d'en ajouter beaucoup d'un coup."
    ]
   ]
+ },
+ "de": {
+  "home": "Startseite",
+  "hub": "Aktivitäten",
+  "free": "KOSTENLOS",
+  "title": "Die ersten 100 englischen Wörter für Kinder von 2 bis 6 Jahre: kostenlose Wortliste | Learn with Ian",
+  "desc": "Eine kostenlose Liste der ersten 100 englischen Wörter für Kinder von 2 bis 6 Jahre, in 12 einfachen Gruppen, mit der deutschen Bedeutung und kostenlosen Cartoons, die viele davon lehren.",
+  "h1": "Die ersten 100 englischen Wörter für Kinder",
+  "answer": "Eine kostenlose Liste mit 100 ersten englischen Wörtern für Kinder von 2 bis 6 Jahre, in 12 Gruppen: Farben, Zahlen, Formen, Familie, Körper, Tiere, Essen, Kleidung, Zuhause, Natur, Tätigkeiten und kleine Wörter. Die Wörter mit ▶ werden in einem kostenlosen Cartoon von Learn with Ian gelehrt.",
+  "how_h": "So nutzt du die Liste",
+  "how": [
+   "Wähle jede Woche eine Gruppe aus und sag jeden Tag drei bis fünf Wörter.",
+   "Zeige auf die echte Sache, während du das Wort sagst, und lass dein Kind dich nachmachen. Zeigen zählt auch.",
+   "Schau dir die Folge zur Gruppe an, halte nach jedem neuen Wort an und sagt es zusammen."
+  ],
+  "fact": "Kleine Kinder lernen Wörter am besten in den alltäglichen Momenten des Hin und Hers, wenn ein Erwachsener benennt, was das Kind gerade ansieht, und darauf antwortet.",
+  "src": "Quelle",
+  "col_w": "Auf Englisch",
+  "col_tr": "Bedeutet",
+  "col_ep": "Kostenloser Cartoon",
+  "faq_h": "Häufige Fragen von Eltern",
+  "faq": [
+   [
+    "Welche englischen Wörter bringe ich einem kleinen Kind zuerst bei?",
+    "Fang mit Wörtern an, die dein Kind jeden Tag sieht: Familie, Körperteile, Essen, Spielsachen, Farben und kleine Wörter wie hello, bye, yes und no."
+   ],
+   [
+    "Kann mein 2-jähriges Kind Englisch lernen, wenn wir zu Hause Deutsch sprechen?",
+    "Ja. Kleine Kinder können Wörter in zwei Sprachen lernen. Halte es kurz und spielerisch und nutze echte Dinge und Bilder."
+   ],
+   [
+    "Wie viele neue Wörter pro Tag sind genug?",
+    "Drei bis fünf neue Wörter am Tag reichen für Kinder von 2 bis 6 Jahre völlig aus. Wiederhole sie an mehreren Tagen im Spiel, statt viele auf einmal dazuzunehmen."
+   ]
+  ]
  }
 }

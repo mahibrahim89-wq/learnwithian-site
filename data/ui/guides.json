@@ -10,5 +10,17 @@
   "upd": "Mis à jour",
   "age": "De 2 à 6 ans",
   "free": "GRATUIT"
+ },
+ "de": {
+  "home": "Startseite",
+  "hub": "Aktivitäten",
+  "steps": "Schritt für Schritt",
+  "tips": "Tipps",
+  "watch": "Sieh dir die kostenlose Folge an",
+  "faq": "Fragen, die Eltern oft stellen",
+  "src": "Quelle",
+  "upd": "Aktualisiert",
+  "age": "2 bis 6 Jahre",
+  "free": "KOSTENLOS"
  }
 }

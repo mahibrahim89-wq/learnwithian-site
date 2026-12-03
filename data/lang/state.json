@@ -59,5 +59,26 @@
   "extras:6GWbhQzhfSY": "5fd65fd2d2586981",
   "extras:TAyFj_YT8KM": "7df38c5030e57d14",
   "ui:pins_auto": "212f309003171a46"
+ },
+ "de": {
+  "_fails": {
+   "ui:discover": {
+    "day": "2026-12-03",
+    "n": 1,
+    "why": "JSONDecodeError('Extra data: line 3 column 1 (char 98)')"
+   }
+  },
+  "ui:extras_nav": "48e3c518b20b396f",
+  "ui:pins_auto": "212f309003171a46",
+  "ui:extras_signup": "661b0a6ff35f0b99",
+  "ui:pages": "c28cf60fae30ba54",
+  "ui:extras": "68656f3d7b700265",
+  "ui:pages_game": "a495a73569bd3919",
+  "ui:guides": "57e38acae305e43e",
+  "ui:words": "3780ac36e7daa18a",
+  "ui:weave": "2c62fe45de61d839",
+  "ui:first_words": "691f468220404361",
+  "ui:geo_site": "cbea84b75db3b392",
+  "ui:flashcards": "6d9c210ef4976005"
  }
 }

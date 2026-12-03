@@ -29,5 +29,36 @@
    "/es/primeras-100-palabras-en-ingles.html",
    "Les 100 premiers mots en anglais"
   ]
+ },
+ "de": {
+  "home": "Startseite",
+  "homeurl": "/es/",
+  "free": "KOSTENLOS",
+  "age": "2 bis 6 Jahre",
+  "h_get": "Herunterladen und ausdrucken",
+  "btn": "Das kostenlose PDF herunterladen",
+  "note": "Papier im Format A4 oder Letter. Drucke aus, schneide an den gepunkteten Linien aus und spiel los. Auf dickerem Papier halten die Karten länger.",
+  "h_cards": "Die {n} Karten",
+  "cols": [
+   "Englisch",
+   "Deutsch"
+  ],
+  "h_play": "3 Spielideen",
+  "h_watch": "Hör dir die Wörter im Zeichentrickfilm an",
+  "watch": "Sieh dir die ganze Folge kostenlos auf YouTube an",
+  "more": "Mehr kostenlose Karten zum Ausdrucken",
+  "upd": "Aktualisiert",
+  "alt": "{h1}: Vorschau des PDF",
+  "top": "Karten: {topic} auf Englisch · drucke aus, schneide an den Linien aus und spiel mit · 2 bis 6 Jahre",
+  "scan": [
+   "Scanne und schau zu",
+   "Ian auf YouTube"
+  ],
+  "sub": "Kostenlose Zeichentrickfilme auf Englisch für 2 bis 6 Jahre",
+  "wordpage": "Wortliste mit Aussprache",
+  "also": [
+   "/es/primeras-100-palabras-en-ingles.html",
+   "Die ersten 100 englischen Wörter"
+  ]
  }
 }

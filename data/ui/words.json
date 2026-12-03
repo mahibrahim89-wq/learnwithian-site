@@ -22,5 +22,29 @@
    "Les 100 premiers mots en anglais"
   ],
   "cards": "Cartes à imprimer"
+ },
+ "de": {
+  "home": "Startseite",
+  "free": "KOSTENLOS",
+  "age": "2 bis 6 Jahre",
+  "h_words": "Die {n} Wörter",
+  "cols": [
+   "Englisch",
+   "Deutsch",
+   "So sagt man es"
+  ],
+  "h_phr": "Einfache Sätze",
+  "h_tip": "So übst du zu Hause",
+  "h_watch": "Hör dir die Wörter in der Folge an",
+  "watch": "Sieh dir die ganze Folge kostenlos auf YouTube an",
+  "more": "Zum Spielen mit diesen Wörtern:",
+  "faq": "Fragen von Eltern",
+  "upd": "Aktualisiert",
+  "other": "Mehr englische Wörter für Kinder",
+  "fw": [
+   "/es/primeras-100-palabras-en-ingles.html",
+   "Die ersten 100 Wörter auf Englisch"
+  ],
+  "cards": "Karten zum Ausdrucken"
  }
 }
