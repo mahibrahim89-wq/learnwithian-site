@@ -15,7 +15,9 @@
   "Supermercado": "Supermarché",
   "Mi cuerpo": "Mon corps",
   "Ropa": "Vêtements",
-  "Familia": "Famille"
+  "Familia": "Famille",
+  "Casa y juguetes": "Maison et jouets",
+  "Naturaleza y clima": "Nature et météo"
  },
  "de": {
   "Colores": "Farben",
@@ -33,6 +35,8 @@
   "Zoológico": "Zoo",
   "Mi cuerpo": "Mein Körper",
   "Familia": "Familie",
-  "Ropa": "Kleidung"
+  "Ropa": "Kleidung",
+  "Casa y juguetes": "Haus und Spielzeug",
+  "Naturaleza y clima": "Natur und Wetter"
  }
 }

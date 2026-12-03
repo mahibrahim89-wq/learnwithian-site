@@ -598,13 +598,13 @@
    "topic": "Noël",
    "title": "Noël en anglais : 7 mots avec prononciation | Learn with Ian",
    "h1": "Noël en anglais pour les enfants",
-   "desc": "Noël en anglais pour les enfants de 2 à 6 ans : 7 mots avec leur sens et leur prononciation, des phrases faciles et un dessin animé gratuit.",
+   "desc": "Apprenez 7 mots de Noël en anglais avec leur sens et leur prononciation, des phrases faciles et un dessin animé gratuit pour les enfants de 2 à 6 ans.",
    "lead": "Sept mots de Noël en anglais, avec leur sens et leur prononciation. Lisez la liste avec votre enfant, regardez l'épisode et répétez ensemble.",
    "words": [
     {
      "en": "star",
      "tr": "étoile",
-     "say": "stâr"
+     "say": "star"
     },
     {
      "en": "bell",
@@ -613,7 +613,7 @@
     },
     {
      "en": "tree",
-     "tr": "arbre, sapin",
+     "tr": "arbre",
      "say": "tri"
     },
     {
@@ -629,12 +629,12 @@
     {
      "en": "present",
      "tr": "cadeau",
-     "say": "PRÈ-zènt"
+     "say": "PRÈ-zeunt"
     },
     {
      "en": "ribbon",
      "tr": "ruban",
-     "say": "RI-bonn"
+     "say": "RI-beune"
     }
    ],
    "phrases": [
@@ -648,27 +648,36 @@
     ],
     [
      "Lights on the tree.",
-     "Des lumières sur le sapin."
+     "Des lumières sur l'arbre."
     ]
    ],
    "tips": [
     "Dites le mot en anglais et faites un geste : les mains en l'air pour <b>tree</b>, secouez la main pour <b>bell</b>. Votre enfant vous imite.",
-    "Un mot par jour : aujourd'hui, cherchez ensemble quelque chose qui brille comme une <b>star</b>.",
+    "Un mot par jour : aujourd'hui, cherchons quelque chose qui brille comme une <b>star</b>.",
     "Ne corrigez pas la prononciation. Répétez le mot calmement et continuez à jouer."
    ],
-   "answer": "Noël en anglais se dit <b>Christmas</b>, et les mots les plus faciles pour commencer sont <b>star</b> (étoile), <b>bell</b> (cloche), <b>tree</b> (arbre) et <b>present</b> (cadeau). Avec eux, votre enfant peut déjà dire des phrases courtes comme I see a star (je vois une étoile).",
+   "answer": "Noël en anglais se dit <b>Christmas</b>. Parmi les 7 mots pour commencer, il y a <b>star</b> (étoile), <b>bell</b> (cloche), <b>tree</b> (arbre) et <b>present</b> (cadeau). Avec eux, votre enfant peut déjà dire de courtes phrases comme I see a star (je vois une étoile).",
    "faq": [
     {
-     "q": "Dès quel âge les enfants peuvent-ils apprendre les mots de Noël en anglais ?",
-     "a": "Cela fonctionne très bien de 2 à 6 ans. Les plus petits retiennent un ou deux mots isolés, comme star ou tree, et les plus grands peuvent déjà former des phrases courtes. Il n'est pas nécessaire qu'ils les prononcent parfaitement : l'important est qu'ils les écoutent et qu'ils s'amusent."
+     "q": "À quel âge les enfants peuvent-ils apprendre les mots de Noël en anglais ?",
+     "a": "Cela fonctionne très bien de 2 à 6 ans. Les plus petits retiennent un ou deux mots isolés, comme star ou tree, et les plus grands peuvent déjà former de courtes phrases. Il n'est pas nécessaire qu'ils les prononcent parfaitement. L'important est qu'ils les écoutent et qu'ils s'amusent."
     },
     {
      "q": "Comment pratiquer ces mots à la maison sans que cela ressemble à un devoir ?",
-     "a": "Profitez de ce que vous avez déjà à la maison à cette période. Quand vous décorez le sapin, montrez du doigt et dites tree, lights ou star, et laissez votre enfant répéter avec vous. Deux ou trois mots par jour, sans se presser, donnent de meilleurs résultats qu'une longue liste."
+     "a": "Profitez de ce qui est déjà dans la maison à cette période. Quand vous décorez le sapin, montrez du doigt et dites tree, lights ou star, et laissez votre enfant répéter avec vous. Deux ou trois mots par jour, calmement, sont plus efficaces qu'une longue liste."
     },
     {
-     "q": "Comment se prononcent bow et present pour que mon enfant les dise bien ?",
-     "a": "<b>Bow</b> sonne ici comme « bô », comme le nœud d'un cadeau. <b>Present</b> se dit PRÈ-zènt, en appuyant sur la première partie. Dites-les lentement et plusieurs fois, et votre enfant les imitera peu à peu."
+     "q": "Comment prononcer bow et present pour que mon enfant les dise bien ?",
+     "a": "<b>Bow</b> se prononce ici comme bô, comme le nœud d'un cadeau. <b>Present</b> se dit PRÈ-zeunt, avec l'accent sur la première partie. Dites-les lentement et plusieurs fois, et votre enfant les imitera peu à peu."
+    }
+   ],
+   "boosted": "2026-12-03",
+   "title_history": [
+    {
+     "date": "2026-12-03",
+     "old": "La Navidad en inglés para niños: 7 palabras con pronunciación | Learn with Ian",
+     "impressions": 9,
+     "position": 8.1
     }
    ]
   },
@@ -677,8 +686,8 @@
    "topic": "Weihnachten",
    "title": "Weihnachten auf Englisch: 7 Wörter mit Aussprache | Learn with Ian",
    "h1": "Weihnachten auf Englisch für Kinder",
-   "desc": "Sieben Weihnachtswörter auf Englisch für Kinder (2 bis 6 Jahre) mit Bedeutung und Aussprache, einfachen Sätzen und einem kostenlosen Cartoon.",
-   "lead": "Sieben Weihnachtswörter auf Englisch, mit Bedeutung und Aussprache. Lies die Liste mit deinem Kind, schaut euch die Folge an und sprecht gemeinsam nach.",
+   "desc": "Entdecke 7 Weihnachtswörter auf Englisch mit Bedeutung und Aussprache, leichten Sätzen und einem kostenlosen Cartoon für Kinder von 2 bis 6 Jahren.",
+   "lead": "Sieben Weihnachtswörter auf Englisch, mit Bedeutung und Aussprache. Lies die Liste mit deinem Kind, seht euch die Folge an und sprecht gemeinsam nach.",
    "words": [
     {
      "en": "star",
@@ -693,7 +702,7 @@
     {
      "en": "tree",
      "tr": "Baum",
-     "say": "trih"
+     "say": "trii"
     },
     {
      "en": "bow",
@@ -713,7 +722,7 @@
     {
      "en": "ribbon",
      "tr": "Band, Geschenkband",
-     "say": "RIB-ben"
+     "say": "RIB-ən"
     }
    ],
    "phrases": [
@@ -731,23 +740,32 @@
     ]
    ],
    "tips": [
-    "Sag das Wort auf Englisch und mach dazu eine Geste: Hände nach oben für <b>tree</b>, die Hand schütteln für <b>bell</b>. Dein Kind macht es dir nach.",
-    "Ein Wort pro Tag: Heute suchen wir etwas, das glitzert wie ein <b>star</b>.",
+    "Sag das Wort auf Englisch und mach eine Geste: Arme hoch für <b>tree</b>, wackle mit der Hand für <b>bell</b>. Dein Kind macht es dir nach.",
+    "Ein Wort pro Tag: Heute suchen wir etwas, das glitzert wie eine <b>star</b>.",
     "Verbessere die Aussprache nicht. Sag das Wort selbst noch einmal in Ruhe und spielt weiter."
    ],
-   "answer": "Weihnachten heißt auf Englisch <b>Christmas</b>. Die einfachsten Wörter zum Anfangen sind <b>star</b> (Stern), <b>bell</b> (Glocke), <b>tree</b> (Baum) und <b>present</b> (Geschenk). Damit kann dein Kind schon kurze Sätze sagen wie I see a star (Ich sehe einen Stern).",
+   "answer": "Weihnachten sagt man auf Englisch <b>Christmas</b>. Zu den 7 Wörtern für den Anfang gehören <b>star</b> (Stern), <b>bell</b> (Glocke), <b>tree</b> (Baum) und <b>present</b> (Geschenk). Damit kann dein Kind schon kurze Sätze sagen, zum Beispiel I see a star (Ich sehe einen Stern).",
    "faq": [
     {
-     "q": "Ab welchem Alter können Kinder die Weihnachtswörter auf Englisch lernen?",
-     "a": "Es passt sehr gut für Kinder von 2 bis 6 Jahren. Die Kleinsten merken sich ein oder zwei einzelne Wörter, zum Beispiel star oder tree. Die Größeren können schon kurze Sätze bilden. Die Aussprache muss nicht perfekt sein. Wichtig ist, dass dein Kind die Wörter hört und Spaß hat."
+     "q": "Ab welchem Alter können Kinder Weihnachtswörter auf Englisch lernen?",
+     "a": "Es funktioniert sehr gut bei Kindern von 2 bis 6 Jahren. Die Kleinsten merken sich ein oder zwei einzelne Wörter, zum Beispiel star oder tree, die Größeren können schon kurze Sätze bilden. Die Wörter müssen nicht perfekt klingen. Wichtig ist, dass dein Kind sie hört und Spaß hat."
     },
     {
      "q": "Wie übe ich diese Wörter zu Hause, ohne dass es wie eine Aufgabe wirkt?",
-     "a": "Nutze, was in dieser Zeit sowieso zu Hause ist. Wenn ihr den Baum schmückt, zeig darauf und sag tree, lights oder star. Dein Kind darf es mit dir wiederholen. Zwei oder drei Wörter pro Tag, in Ruhe, bringen mehr als eine lange Liste."
+     "a": "Nutze, was in dieser Zeit sowieso zu Hause ist. Wenn ihr den Baum schmückt, zeig darauf und sag tree, lights oder star, und lass dein Kind mitsprechen. Zwei oder drei Wörter pro Tag, in Ruhe, bringen mehr als eine lange Liste."
     },
     {
      "q": "Wie spricht man bow und present aus, damit mein Kind sie richtig sagt?",
-     "a": "<b>Bow</b> klingt hier wie boh, so wie die Schleife an einem Geschenk. <b>Present</b> sagt man PRÄ-sent, mit der Betonung auf dem ersten Teil. Sprich die Wörter langsam und mehrmals vor, dann ahmt dein Kind sie nach und nach nach."
+     "a": "<b>Bow</b> klingt hier wie boh, wie die Schleife an einem Geschenk. <b>Present</b> sagt man PRÄ-sent, mit der Betonung auf dem ersten Teil. Sag die Wörter langsam und mehrmals, dein Kind macht sie nach und nach nach."
+    }
+   ],
+   "boosted": "2026-12-03",
+   "title_history": [
+    {
+     "date": "2026-12-03",
+     "old": "Weihnachten auf Englisch für Kinder: 7 Wörter mit Aussprache | Learn with Ian",
+     "impressions": 9,
+     "position": 8.1
     }
    ]
   }
@@ -1239,15 +1257,15 @@
   "fr": {
    "slug": "jardin-en-anglais-pour-enfants",
    "topic": "Jardin",
-   "title": "Le jardin en anglais : 6 mots avec prononciation | Learn with Ian",
-   "h1": "Le jardin en anglais pour enfants",
-   "desc": "Les plantes et le jardin en anglais pour enfants de 2 à 6 ans : 6 mots avec leur sens et leur prononciation, des phrases simples et un dessin animé gratuit.",
+   "title": "Jardin en anglais : garden et 6 mots pour enfants | Learn with Ian",
+   "h1": "Le jardin en anglais pour les enfants",
+   "desc": "Jardin en anglais : garden. 6 mots avec sens et prononciation, des phrases simples et un dessin animé gratuit pour les enfants de 2 à 6 ans.",
    "lead": "Six mots en anglais pour parler de la façon dont une plante pousse, avec leur sens et leur prononciation. Lisez la liste avec votre enfant, regardez l'épisode et répétez ensemble.",
    "words": [
     {
      "en": "sun",
      "tr": "soleil",
-     "say": "sanne"
+     "say": "sann"
     },
     {
      "en": "seed",
@@ -1272,7 +1290,7 @@
     {
      "en": "grow",
      "tr": "pousser, grandir",
-     "say": "grô"
+     "say": "grôou"
     }
    ],
    "phrases": [
@@ -1294,39 +1312,48 @@
     "Comptez l'ordre sur vos doigts : seed, soil, water, sun, plant. Votre enfant répète avec vous.",
     "Ne corrigez pas la prononciation. Répétez simplement le mot calmement et continuez à jouer."
    ],
-   "answer": "Le jardin en anglais se dit <b>garden</b>, et ses mots de base sont <b>sun</b> (soleil), <b>seed</b> (graine), <b>water</b> (eau) et <b>plant</b> (plante). Vous pouvez aussi apprendre <b>soil</b> (terre) et <b>grow</b> (pousser) pour raconter comment naît une plante.",
+   "answer": "Jardin en anglais se dit <b>garden</b>. Les mots de base sont <b>sun</b> (soleil), <b>seed</b> (graine), <b>water</b> (eau) et <b>plant</b> (plante). Vous pouvez aussi apprendre <b>soil</b> (terre) et <b>grow</b> (pousser) pour raconter comment naît une plante.",
    "faq": [
     {
-     "q": "À partir de quel âge les enfants peuvent-ils apprendre les mots du jardin en anglais ?",
+     "q": "À quel âge les enfants peuvent-ils apprendre les mots du jardin en anglais ?",
      "a": "Ces mots conviennent bien de 2 à 6 ans, car ce sont des choses que les enfants voient et touchent. Les plus petits peuvent commencer par <b>sun</b> et <b>water</b>, et les plus grands peuvent utiliser des phrases comme <b>The plant needs water</b>."
     },
     {
      "q": "Comment pratiquer ces mots à la maison si je ne parle pas bien anglais ?",
-     "a": "Dites le mot en anglais quand vous arrosez un pot, regardez la terre ou sortez au soleil. Répétez toujours le même mot au même moment et laissez votre enfant l'imiter sans le brusquer. Une prononciation approximative, comme OUO-teur pour <b>water</b>, suffit."
+     "a": "Vous pouvez dire le mot en anglais quand vous arrosez une plante, regardez la terre ou sortez au soleil. Répétez toujours le même mot au même moment et laissez votre enfant l'imiter sans le brusquer. Une prononciation approximative, comme OUO-teur pour <b>water</b>, suffit."
     },
     {
      "q": "Comment aider mon enfant à retenir <b>grow</b> et <b>seed</b> ?",
-     "a": "Utilisez des gestes : accroupissez-vous pour <b>seed</b>, puis étirez-vous peu à peu en disant <b>grow</b>. Ensuite, répétez la phrase <b>The sun helps it grow</b> comme un petit jeu d'une minute. Avec quelques répétitions chaque jour, les mots restent mieux en mémoire."
+     "a": "Utilisez des gestes : accroupissez-vous pour <b>seed</b>, puis redressez-vous peu à peu en disant <b>grow</b>. Ensuite, répétez la phrase <b>The sun helps it grow</b> comme un petit jeu d'une minute. Avec quelques répétitions chaque jour, les mots se retiennent mieux."
+    }
+   ],
+   "boosted": "2026-12-03",
+   "title_history": [
+    {
+     "date": "2026-12-03",
+     "old": "El jardín en inglés para niños: 6 palabras con pronunciación | Learn with Ian",
+     "impressions": 3,
+     "position": 20.3
     }
    ]
   },
   "de": {
    "slug": "garten-auf-englisch-fuer-kinder",
    "topic": "Garten",
-   "title": "Garten auf Englisch: 6 Wörter mit Aussprache | Learn with Ian",
+   "title": "Garten auf Englisch: garden und 6 Wörter für Kinder | Learn with Ian",
    "h1": "Der Garten auf Englisch für Kinder",
-   "desc": "Garten und Pflanzen auf Englisch: 6 Wörter mit Bedeutung und Aussprache, einfache Sätze und ein kostenloser Cartoon für Kinder (2 bis 6 Jahre).",
-   "lead": "Sechs englische Wörter, mit denen du erzählen kannst, wie eine Pflanze wächst, mit Bedeutung und Aussprache. Lies die Liste gemeinsam mit deinem Kind, schaut euch die Folge an und sprecht die Wörter zusammen nach.",
+   "desc": "Garten auf Englisch heißt garden. Lerne 6 Wörter mit Bedeutung und Aussprache, einfache Sätze und einen kostenlosen Cartoon für Kinder von 2 bis 6 Jahren.",
+   "lead": "Sechs englische Wörter, mit denen du erzählst, wie eine Pflanze wächst, mit Bedeutung und Aussprache. Lies die Liste mit deinem Kind, schaut euch die Folge an und sprecht gemeinsam nach.",
    "words": [
     {
      "en": "sun",
      "tr": "Sonne",
-     "say": "ssan"
+     "say": "ssann"
     },
     {
      "en": "seed",
      "tr": "Samen",
-     "say": "ssiid"
+     "say": "ssied"
     },
     {
      "en": "water",
@@ -1341,7 +1368,7 @@
     {
      "en": "plant",
      "tr": "Pflanze",
-     "say": "plännt"
+     "say": "plänt"
     },
     {
      "en": "grow",
@@ -1364,23 +1391,32 @@
     ]
    ],
    "tips": [
-    "Hock dich wie ein Samen hin und sag <b>seed</b>. Steh langsam auf, die Arme nach oben, und sag <b>grow</b>.",
-    "Zähle die Reihenfolge an den Fingern ab: seed, soil, water, sun, plant. Dein Kind spricht sie mit dir nach.",
-    "Verbessere die Aussprache nicht. Sag das Wort noch einmal ruhig selbst und spielt weiter."
+    "Hocke dich hin wie ein Samen und sag <b>seed</b>. Steh langsam auf, die Arme nach oben, und sag <b>grow</b>.",
+    "Zähle die Reihenfolge an den Fingern ab: seed, soil, water, sun, plant. Dein Kind wiederholt sie mit dir.",
+    "Korrigiere die Aussprache nicht. Sag das Wort selbst noch einmal in Ruhe und spielt weiter."
    ],
-   "answer": "Der Garten heißt auf Englisch <b>garden</b>. Die wichtigsten Wörter dazu sind <b>sun</b> (Sonne), <b>seed</b> (Samen), <b>water</b> (Wasser) und <b>plant</b> (Pflanze). Du kannst auch <b>soil</b> (Erde) und <b>grow</b> (wachsen) beibringen, um zu erzählen, wie eine Pflanze entsteht.",
+   "answer": "Garten heißt auf Englisch <b>garden</b>. Die wichtigsten Wörter sind <b>sun</b> (Sonne), <b>seed</b> (Samen), <b>water</b> (Wasser) und <b>plant</b> (Pflanze). Du kannst auch <b>soil</b> (Erde) und <b>grow</b> (wachsen) beibringen, um zu erzählen, wie eine Pflanze entsteht.",
    "faq": [
     {
      "q": "Ab welchem Alter können Kinder die Gartenwörter auf Englisch lernen?",
-     "a": "Diese Wörter passen gut für Kinder von 2 bis 6 Jahren, weil Kinder diese Dinge sehen und anfassen können. Die Kleinsten starten mit <b>sun</b> und <b>water</b>, die Größeren können Sätze wie <b>The plant needs water</b> sagen."
+     "a": "Diese Wörter passen gut für Kinder von 2 bis 6 Jahren, denn es sind Dinge, die Kinder sehen und anfassen können. Die Kleinsten können mit <b>sun</b> und <b>water</b> anfangen, die Größeren können Sätze wie <b>The plant needs water</b> sagen."
     },
     {
-     "q": "Wie übe ich diese Wörter zu Hause, wenn mein Englisch nicht gut ist?",
-     "a": "Sag das englische Wort, wenn du einen Blumentopf gießt, die Erde anschaust oder ihr in die Sonne geht. Sag dasselbe Wort immer im selben Moment und lass dein Kind es ohne Druck nachsprechen. Eine ungefähre Aussprache, wie WOH-ter für <b>water</b>, reicht völlig."
+     "q": "Wie übe ich die Wörter zu Hause, wenn ich selbst nicht gut Englisch spreche?",
+     "a": "Sag das englische Wort, wenn du einen Blumentopf gießt, die Erde anschaust oder ihr in die Sonne geht. Sag immer dasselbe Wort im selben Moment und lass dein Kind es ohne Druck nachsprechen. Eine ungefähre Aussprache, wie WOH-ter für <b>water</b>, reicht völlig aus."
     },
     {
      "q": "Wie merkt sich mein Kind <b>grow</b> und <b>seed</b>?",
-     "a": "Nimm Gesten zu Hilfe: Hock dich für <b>seed</b> hin und streck dich langsam, während du <b>grow</b> sagst. Sprecht dann den Satz <b>The sun helps it grow</b> als kurzes Spiel von einer Minute. Wenige Wiederholungen jeden Tag helfen am meisten."
+     "a": "Nutze Gesten: Hocke dich für <b>seed</b> hin und strecke dich langsam, während du <b>grow</b> sagst. Sprecht dann den Satz <b>The sun helps it grow</b> als kurzes Spiel von einer Minute. Mit wenigen Wiederholungen jeden Tag bleiben die Wörter besser hängen."
+    }
+   ],
+   "boosted": "2026-12-03",
+   "title_history": [
+    {
+     "date": "2026-12-03",
+     "old": "Der Garten auf Englisch für Kinder: 6 Wörter mit Aussprache | Learn with Ian",
+     "impressions": 3,
+     "position": 20.3
     }
    ]
   }
@@ -4675,6 +4711,690 @@
     {
      "q": "Wie übe ich diese Wörter zu Hause, ohne dass es wie Unterricht wirkt?",
      "a": "Nimm Familienfotos, zeig auf jede Person und sag das Wort auf Englisch: This is my sister. Ein paar Minuten am Tag reichen. Wenn dein Kind auf Deutsch antwortet, sag das englische Wort in Ruhe noch einmal und spielt weiter."
+    }
+   ]
+  }
+ },
+ {
+  "episode": "shape-hunt",
+  "group": "home",
+  "live_from": "2026-12-03",
+  "written_by": "robot",
+  "es": {
+   "slug": "casa-y-juguetes-en-ingles",
+   "topic": "Casa y juguetes",
+   "title": "Casa y juguetes en inglés para niños: 8 palabras con pronunciación | Learn with Ian",
+   "h1": "Casa y juguetes en inglés para niños",
+   "desc": "La casa y los juguetes en inglés para niños de 2 a 6 años: 8 palabras con su significado y pronunciación, frases fáciles y un dibujo animado gratis.",
+   "lead": "Ocho palabras de la casa y de los juguetes en inglés, con lo que significan y cómo se dicen. Léelas con tu hijo, mira el episodio y repitan juntos.",
+   "words": [
+    {
+     "en": "ball",
+     "tr": "pelota",
+     "say": "bol"
+    },
+    {
+     "en": "book",
+     "tr": "libro",
+     "say": "buk"
+    },
+    {
+     "en": "bed",
+     "tr": "cama",
+     "say": "bed"
+    },
+    {
+     "en": "cup",
+     "tr": "taza",
+     "say": "cap"
+    },
+    {
+     "en": "car",
+     "tr": "carro",
+     "say": "car"
+    },
+    {
+     "en": "toy",
+     "tr": "juguete",
+     "say": "toi"
+    },
+    {
+     "en": "door",
+     "tr": "puerta",
+     "say": "dor"
+    },
+    {
+     "en": "chair",
+     "tr": "silla",
+     "say": "cher"
+    }
+   ],
+   "phrases": [
+    [
+     "I see a ball.",
+     "Veo una pelota."
+    ],
+    [
+     "Open the door.",
+     "Abre la puerta."
+    ],
+    [
+     "The cup is on the chair.",
+     "La taza está en la silla."
+    ]
+   ],
+   "tips": [
+    "Camina por la casa, señala algo y di su nombre en inglés. Tu hijo lo repite.",
+    "Juega a esconder un juguete. Cuando lo encuentre, di <b>toy</b> y celebren juntos.",
+    "No corrijas la pronunciación. Repite tú la palabra con calma y sigue jugando."
+   ],
+   "answer": "Las palabras de la casa y los juguetes en inglés se dicen así: <b>ball</b> es pelota, <b>book</b> es libro, <b>bed</b> es cama y <b>door</b> es puerta. Ian las enseña con dibujos y frases cortas, para que tu hijo las repita con calma.",
+   "faq": [
+    {
+     "q": "¿A qué edad pueden aprender estas palabras en inglés?",
+     "a": "Esta página está pensada para niños de 2 a 6 años. Los más pequeños empiezan señalando y repitiendo una o dos palabras, y los mayores ya pueden decir frases como I see a ball."
+    },
+    {
+     "q": "¿Cuántas palabras conviene enseñar al principio?",
+     "a": "Empieza con tres o cuatro cosas que tu hijo ve todos los días, por ejemplo <b>ball</b>, <b>book</b>, <b>bed</b> y <b>car</b>. Cuando las reconozca sin dudar, agrega una nueva cada pocos días, sin apuro."
+    },
+    {
+     "q": "¿Cómo practico estas palabras en inglés en casa?",
+     "a": "Aprovecha lo que ya hacen: al abrir la puerta di <b>door</b>, a la hora de dormir di <b>bed</b>. Deja que tu hijo responda con una sola palabra y celebra cada intento aunque la pronunciación no sea perfecta."
+    }
+   ]
+  },
+  "pt": {
+   "slug": "casa-e-brinquedos-em-ingles",
+   "topic": "Casa e brinquedos",
+   "title": "Casa e brinquedos em inglês para crianças: 8 palavras com pronúncia | Learn with Ian",
+   "h1": "Casa e brinquedos em inglês para crianças",
+   "desc": "A casa e os brinquedos em inglês para crianças de 2 a 6 anos: 8 palavras com significado e pronúncia, frases fáceis e um desenho animado grátis para ouvir.",
+   "lead": "Oito palavras da casa e dos brinquedos em inglês, com o que significam e como se falam. Leia com seu filho, assistam ao episódio e repitam juntos.",
+   "words": [
+    {
+     "en": "ball",
+     "tr": "bola",
+     "say": "ból"
+    },
+    {
+     "en": "book",
+     "tr": "livro",
+     "say": "búk"
+    },
+    {
+     "en": "bed",
+     "tr": "cama",
+     "say": "béd"
+    },
+    {
+     "en": "cup",
+     "tr": "copo",
+     "say": "câp"
+    },
+    {
+     "en": "car",
+     "tr": "carro",
+     "say": "cár"
+    },
+    {
+     "en": "toy",
+     "tr": "brinquedo",
+     "say": "tói"
+    },
+    {
+     "en": "door",
+     "tr": "porta",
+     "say": "dór"
+    },
+    {
+     "en": "chair",
+     "tr": "cadeira",
+     "say": "chér"
+    }
+   ],
+   "phrases": [
+    [
+     "I see a ball.",
+     "Eu vejo uma bola."
+    ],
+    [
+     "Open the door.",
+     "Abra a porta."
+    ],
+    [
+     "The cup is on the chair.",
+     "O copo está na cadeira."
+    ]
+   ],
+   "tips": [
+    "Ande pela casa, aponte para algo e fale o nome em inglês. Seu filho repete.",
+    "Brinque de esconder um brinquedo. Quando ele achar, diga <b>toy</b> e comemorem juntos.",
+    "Não corrija a pronúncia. Repita a palavra com calma e continue brincando."
+   ],
+   "answer": "As palavras da casa e dos brinquedos em inglês se dizem assim: <b>ball</b> é bola, <b>book</b> é livro, <b>bed</b> é cama e <b>door</b> é porta. O Ian ensina com desenhos e frases curtas, para a criança repetir com calma.",
+   "faq": [
+    {
+     "q": "Com que idade a criança pode aprender essas palavras em inglês?",
+     "a": "Esta página foi feita para crianças de 2 a 6 anos. Os menores começam apontando e repetindo uma ou duas palavras, e os maiores já conseguem dizer frases como I see a ball."
+    },
+    {
+     "q": "Quantas palavras devo ensinar no começo?",
+     "a": "Comece com três ou quatro coisas que a criança vê todo dia, por exemplo <b>ball</b>, <b>book</b>, <b>bed</b> e <b>car</b>. Quando ela reconhecer sem hesitar, acrescente uma nova a cada poucos dias, sem pressa."
+    },
+    {
+     "q": "Como praticar essas palavras em inglês em casa?",
+     "a": "Aproveite a rotina: ao abrir a porta, diga <b>door</b>; na hora de dormir, diga <b>bed</b>. Deixe a criança responder com uma palavra só e comemore cada tentativa, mesmo que a pronúncia não saia perfeita."
+    }
+   ]
+  },
+  "fr": {
+   "slug": "maison-et-jouets-en-anglais-pour-enfants",
+   "topic": "Maison et jouets",
+   "title": "Maison et jouets en anglais : 8 mots et prononciation | Learn with Ian",
+   "h1": "La maison et les jouets en anglais pour enfants",
+   "desc": "La maison et les jouets en anglais pour les enfants de 2 à 6 ans : 8 mots avec leur sens et leur prononciation, des phrases faciles et un dessin animé gratuit.",
+   "lead": "Huit mots de la maison et des jouets en anglais, avec leur sens et leur prononciation. Lisez-les avec votre enfant, regardez l'épisode et répétez ensemble.",
+   "words": [
+    {
+     "en": "ball",
+     "tr": "balle",
+     "say": "bôl"
+    },
+    {
+     "en": "book",
+     "tr": "livre",
+     "say": "bouk"
+    },
+    {
+     "en": "bed",
+     "tr": "lit",
+     "say": "bèd"
+    },
+    {
+     "en": "cup",
+     "tr": "tasse",
+     "say": "keup"
+    },
+    {
+     "en": "car",
+     "tr": "voiture",
+     "say": "kar"
+    },
+    {
+     "en": "toy",
+     "tr": "jouet",
+     "say": "toï"
+    },
+    {
+     "en": "door",
+     "tr": "porte",
+     "say": "dôr"
+    },
+    {
+     "en": "chair",
+     "tr": "chaise",
+     "say": "tchèr"
+    }
+   ],
+   "phrases": [
+    [
+     "I see a ball.",
+     "Je vois une balle."
+    ],
+    [
+     "Open the door.",
+     "Ouvre la porte."
+    ],
+    [
+     "The cup is on the chair.",
+     "La tasse est sur la chaise."
+    ]
+   ],
+   "tips": [
+    "Promenez-vous dans la maison, montrez un objet et dites son nom en anglais. Votre enfant le répète.",
+    "Jouez à cacher un jouet. Quand votre enfant le trouve, dites <b>toy</b> et fêtez-le ensemble.",
+    "Ne corrigez pas la prononciation. Répétez le mot calmement et continuez à jouer."
+   ],
+   "answer": "Voici les mots de la maison et des jouets en anglais : <b>ball</b> veut dire balle, <b>book</b> livre, <b>bed</b> lit et <b>door</b> porte. Ian les présente avec des images et des phrases courtes, pour que votre enfant les répète calmement.",
+   "faq": [
+    {
+     "q": "À quel âge peut-on apprendre ces mots en anglais ?",
+     "a": "Cette page est pensée pour les enfants de 2 à 6 ans. Les plus petits commencent par montrer et répéter un ou deux mots, et les plus grands peuvent déjà dire des phrases comme I see a ball."
+    },
+    {
+     "q": "Combien de mots faut-il enseigner au début ?",
+     "a": "Commencez par trois ou quatre objets que votre enfant voit tous les jours, par exemple <b>ball</b>, <b>book</b>, <b>bed</b> et <b>car</b>. Quand il les reconnaît sans hésiter, ajoutez un mot nouveau tous les quelques jours, sans vous presser."
+    },
+    {
+     "q": "Comment pratiquer ces mots en anglais à la maison ?",
+     "a": "Profitez de ce que vous faites déjà : en ouvrant la porte, dites <b>door</b> ; à l'heure du coucher, dites <b>bed</b>. Laissez votre enfant répondre avec un seul mot et félicitez chaque essai, même si la prononciation n'est pas parfaite."
+    }
+   ]
+  },
+  "de": {
+   "slug": "haus-und-spielzeug-auf-englisch-fuer-kinder",
+   "topic": "Haus und Spielzeug",
+   "title": "Haus und Spielzeug auf Englisch: 8 Wörter | Learn with Ian",
+   "h1": "Haus und Spielzeug auf Englisch für Kinder",
+   "desc": "Haus und Spielzeug auf Englisch für Kinder von 2 bis 6 Jahren: 8 Wörter mit Bedeutung und Aussprache, einfache Sätze und ein kostenloser Cartoon.",
+   "lead": "Acht Wörter rund um Haus und Spielzeug auf Englisch, mit Bedeutung und Aussprache. Lies sie gemeinsam mit deinem Kind, schaut die Folge an und sprecht zusammen nach.",
+   "words": [
+    {
+     "en": "ball",
+     "tr": "Ball",
+     "say": "bohl"
+    },
+    {
+     "en": "book",
+     "tr": "Buch",
+     "say": "buk"
+    },
+    {
+     "en": "bed",
+     "tr": "Bett",
+     "say": "bed"
+    },
+    {
+     "en": "cup",
+     "tr": "Tasse",
+     "say": "kapp"
+    },
+    {
+     "en": "car",
+     "tr": "Auto",
+     "say": "kahr"
+    },
+    {
+     "en": "toy",
+     "tr": "Spielzeug",
+     "say": "teu"
+    },
+    {
+     "en": "door",
+     "tr": "Tür",
+     "say": "dohr"
+    },
+    {
+     "en": "chair",
+     "tr": "Stuhl",
+     "say": "tschär"
+    }
+   ],
+   "phrases": [
+    [
+     "I see a ball.",
+     "Ich sehe einen Ball."
+    ],
+    [
+     "Open the door.",
+     "Mach die Tür auf."
+    ],
+    [
+     "The cup is on the chair.",
+     "Die Tasse steht auf dem Stuhl."
+    ]
+   ],
+   "tips": [
+    "Geh durch die Wohnung, zeig auf etwas und sag den Namen auf Englisch. Dein Kind spricht ihn nach.",
+    "Spielt Verstecken mit einem Spielzeug. Wenn dein Kind es findet, sag <b>toy</b> und freut euch zusammen.",
+    "Verbessere die Aussprache nicht. Sag das Wort ruhig noch einmal und spielt einfach weiter."
+   ],
+   "answer": "Die Wörter für Haus und Spielzeug sagt man auf Englisch so: <b>ball</b> heißt Ball, <b>book</b> heißt Buch, <b>bed</b> heißt Bett und <b>door</b> heißt Tür. Ian zeigt sie mit Bildern und kurzen Sätzen, damit dein Kind sie in Ruhe nachsprechen kann.",
+   "faq": [
+    {
+     "q": "Ab welchem Alter können Kinder diese Wörter auf Englisch lernen?",
+     "a": "Diese Seite ist für Kinder von 2 bis 6 Jahren gedacht. Die Kleinsten zeigen und sprechen zuerst ein oder zwei Wörter nach. Die Größeren können schon Sätze sagen wie I see a ball."
+    },
+    {
+     "q": "Wie viele Wörter sollte ich am Anfang beibringen?",
+     "a": "Fang mit drei oder vier Dingen an, die dein Kind jeden Tag sieht, zum Beispiel <b>ball</b>, <b>book</b>, <b>bed</b> und <b>car</b>. Wenn dein Kind sie sicher erkennt, nimm alle paar Tage ein neues Wort dazu, ganz ohne Eile."
+    },
+    {
+     "q": "Wie übe ich diese Wörter auf Englisch zu Hause?",
+     "a": "Nutze, was ihr sowieso tut: Wenn du die Tür öffnest, sag <b>door</b>. Beim Schlafengehen sag <b>bed</b>. Lass dein Kind mit einem einzelnen Wort antworten und freu dich über jeden Versuch, auch wenn die Aussprache nicht perfekt ist."
+    }
+   ]
+  }
+ },
+ {
+  "episode": "little-garden",
+  "group": "nature",
+  "live_from": "2026-12-03",
+  "written_by": "robot",
+  "es": {
+   "slug": "naturaleza-y-clima-en-ingles",
+   "topic": "Naturaleza y clima",
+   "title": "Naturaleza y clima en inglés para niños: 8 palabras con pronunciación | Learn with Ian",
+   "h1": "Naturaleza y clima en inglés para niños",
+   "desc": "La naturaleza y el clima en inglés para niños de 2 a 6 años: 8 palabras con su significado y cómo se pronuncian, frases fáciles y un dibujo animado gratis.",
+   "lead": "Ocho palabras de la naturaleza y del clima en inglés, con lo que significan y cómo se dicen. Léelas con tu hijo, mira el episodio y repitan juntos.",
+   "words": [
+    {
+     "en": "sun",
+     "tr": "sol",
+     "say": "san"
+    },
+    {
+     "en": "moon",
+     "tr": "luna",
+     "say": "muun"
+    },
+    {
+     "en": "tree",
+     "tr": "árbol",
+     "say": "trii"
+    },
+    {
+     "en": "rain",
+     "tr": "lluvia",
+     "say": "rein"
+    },
+    {
+     "en": "snow",
+     "tr": "nieve",
+     "say": "snou"
+    },
+    {
+     "en": "flower",
+     "tr": "flor",
+     "say": "FLÁU-er"
+    },
+    {
+     "en": "cold",
+     "tr": "frío",
+     "say": "kould"
+    },
+    {
+     "en": "seed",
+     "tr": "semilla",
+     "say": "siid"
+    }
+   ],
+   "phrases": [
+    [
+     "I see the sun.",
+     "Veo el sol."
+    ],
+    [
+     "It is cold today.",
+     "Hoy hace frío."
+    ],
+    [
+     "The flower likes the rain.",
+     "A la flor le gusta la lluvia."
+    ]
+   ],
+   "tips": [
+    "Salgan a la ventana o al patio y señala el cielo o una planta. Di la palabra en inglés, como <b>sun</b> o <b>tree</b>, y tu hijo la repite.",
+    "Cada mañana mira cómo está el día y di una sola palabra: <b>rain</b>, <b>sun</b> o <b>cold</b>.",
+    "No corrijas la pronunciación. Repite tú la palabra con calma y sigue jugando."
+   ],
+   "answer": "La naturaleza y el clima en inglés se dicen así: <b>sun</b> es sol, <b>moon</b> es luna, <b>tree</b> es árbol, <b>flower</b> es flor y <b>rain</b> es lluvia. Ian las enseña con dibujos tranquilos y frases cortas, para que tu hijo las repita con calma.",
+   "faq": [
+    {
+     "q": "¿A qué edad pueden aprender estas palabras en inglés?",
+     "a": "Esta página está pensada para niños de 2 a 6 años. Los más pequeños empiezan señalando y repitiendo una o dos palabras, y los mayores ya pueden decir frases como It is cold."
+    },
+    {
+     "q": "¿Cuántas palabras conviene enseñar al principio?",
+     "a": "Empieza con tres o cuatro, por ejemplo <b>sun</b>, <b>moon</b>, <b>tree</b> y <b>rain</b>. Cuando tu hijo las reconozca sin dudar, agrega una nueva cada pocos días, sin apuro."
+    },
+    {
+     "q": "¿Cómo practico el clima en inglés en casa?",
+     "a": "Mira por la ventana y pregunta con calma cómo está el día. Deja que tu hijo responda con una sola palabra, como <b>rain</b> o <b>sun</b>, y celebra cada intento aunque la pronunciación no sea perfecta."
+    }
+   ]
+  },
+  "pt": {
+   "slug": "natureza-e-clima-em-ingles",
+   "topic": "Natureza e clima",
+   "title": "Natureza e clima em inglês para crianças: 8 palavras com pronúncia | Learn with Ian",
+   "h1": "Natureza e clima em inglês para crianças",
+   "desc": "A natureza e o clima em inglês para crianças de 2 a 6 anos: 8 palavras com o significado e como se pronunciam, frases fáceis e um desenho animado grátis.",
+   "lead": "Oito palavras da natureza e do clima em inglês, com o que significam e como se falam. Leia com seu filho, assistam ao episódio e repitam juntos.",
+   "words": [
+    {
+     "en": "sun",
+     "tr": "sol",
+     "say": "san"
+    },
+    {
+     "en": "moon",
+     "tr": "lua",
+     "say": "mun"
+    },
+    {
+     "en": "tree",
+     "tr": "árvore",
+     "say": "tri"
+    },
+    {
+     "en": "rain",
+     "tr": "chuva",
+     "say": "rêin"
+    },
+    {
+     "en": "snow",
+     "tr": "neve",
+     "say": "snôu"
+    },
+    {
+     "en": "flower",
+     "tr": "flor",
+     "say": "FLÁU-er"
+    },
+    {
+     "en": "cold",
+     "tr": "frio",
+     "say": "kôuld"
+    },
+    {
+     "en": "seed",
+     "tr": "semente",
+     "say": "sid"
+    }
+   ],
+   "phrases": [
+    [
+     "I see the sun.",
+     "Eu vejo o sol."
+    ],
+    [
+     "It is cold today.",
+     "Hoje está frio."
+    ],
+    [
+     "The flower likes the rain.",
+     "A flor gosta da chuva."
+    ]
+   ],
+   "tips": [
+    "Vão até a janela ou ao quintal e aponte para o céu ou para uma planta. Fale a palavra em inglês, como <b>sun</b> ou <b>tree</b>, e seu filho repete.",
+    "Toda manhã olhe como está o dia e diga uma palavra só: <b>rain</b>, <b>sun</b> ou <b>cold</b>.",
+    "Não corrija a pronúncia. Repita a palavra com calma e continue brincando."
+   ],
+   "answer": "A natureza e o clima em inglês se dizem assim: <b>sun</b> é sol, <b>moon</b> é lua, <b>tree</b> é árvore, <b>flower</b> é flor e <b>rain</b> é chuva. O Ian ensina com desenhos tranquilos e frases curtas, para a criança repetir com calma.",
+   "faq": [
+    {
+     "q": "Com que idade a criança pode aprender essas palavras em inglês?",
+     "a": "Esta página foi feita para crianças de 2 a 6 anos. Os menores começam apontando e repetindo uma ou duas palavras, e os maiores já conseguem dizer frases como It is cold."
+    },
+    {
+     "q": "Quantas palavras devo ensinar no começo?",
+     "a": "Comece com três ou quatro, por exemplo <b>sun</b>, <b>moon</b>, <b>tree</b> e <b>rain</b>. Quando a criança reconhecer sem hesitar, acrescente uma nova a cada poucos dias, sem pressa."
+    },
+    {
+     "q": "Como praticar o clima em inglês em casa?",
+     "a": "Olhem pela janela e pergunte com calma como está o dia. Deixe a criança responder com uma palavra só, como <b>rain</b> ou <b>sun</b>, e comemore cada tentativa, mesmo que a pronúncia não saia perfeita."
+    }
+   ]
+  },
+  "fr": {
+   "slug": "nature-et-meteo-en-anglais-pour-enfants",
+   "topic": "Nature et météo",
+   "title": "Nature et météo en anglais : 8 mots et prononciation | Learn with Ian",
+   "h1": "La nature et la météo en anglais pour enfants",
+   "desc": "La nature et la météo en anglais pour enfants de 2 à 6 ans : 8 mots avec leur sens et leur prononciation, des phrases faciles et un dessin animé gratuit.",
+   "lead": "Huit mots de la nature et de la météo en anglais, avec leur sens et leur prononciation. Lisez-les avec votre enfant, regardez l'épisode et répétez ensemble.",
+   "words": [
+    {
+     "en": "sun",
+     "tr": "soleil",
+     "say": "sann"
+    },
+    {
+     "en": "moon",
+     "tr": "lune",
+     "say": "moune"
+    },
+    {
+     "en": "tree",
+     "tr": "arbre",
+     "say": "trî"
+    },
+    {
+     "en": "rain",
+     "tr": "pluie",
+     "say": "reine"
+    },
+    {
+     "en": "snow",
+     "tr": "neige",
+     "say": "snô"
+    },
+    {
+     "en": "flower",
+     "tr": "fleur",
+     "say": "FLAOU-eur"
+    },
+    {
+     "en": "cold",
+     "tr": "froid",
+     "say": "kôld"
+    },
+    {
+     "en": "seed",
+     "tr": "graine",
+     "say": "sîd"
+    }
+   ],
+   "phrases": [
+    [
+     "I see the sun.",
+     "Je vois le soleil."
+    ],
+    [
+     "It is cold today.",
+     "Il fait froid aujourd'hui."
+    ],
+    [
+     "The flower likes the rain.",
+     "La fleur aime la pluie."
+    ]
+   ],
+   "tips": [
+    "Allez à la fenêtre ou dans le jardin et montrez le ciel ou une plante. Dites le mot en anglais, comme <b>sun</b> ou <b>tree</b>, et votre enfant le répète.",
+    "Chaque matin, regardez le temps qu'il fait et dites un seul mot : <b>rain</b>, <b>sun</b> ou <b>cold</b>.",
+    "Ne corrigez pas la prononciation. Répétez le mot calmement et continuez à jouer."
+   ],
+   "answer": "La nature et la météo en anglais se disent ainsi : <b>sun</b> veut dire soleil, <b>moon</b> lune, <b>tree</b> arbre, <b>flower</b> fleur et <b>rain</b> pluie. Ian les enseigne avec des dessins doux et des phrases courtes, pour que votre enfant les répète tranquillement.",
+   "faq": [
+    {
+     "q": "À partir de quel âge peut-on apprendre ces mots en anglais ?",
+     "a": "Cette page est pensée pour les enfants de 2 à 6 ans. Les plus petits commencent en montrant et en répétant un ou deux mots, et les plus grands peuvent déjà dire des phrases comme It is cold."
+    },
+    {
+     "q": "Combien de mots faut-il enseigner au début ?",
+     "a": "Commencez par trois ou quatre, par exemple <b>sun</b>, <b>moon</b>, <b>tree</b> et <b>rain</b>. Quand votre enfant les reconnaît sans hésiter, ajoutez-en un nouveau tous les quelques jours, sans vous presser."
+    },
+    {
+     "q": "Comment pratiquer la météo en anglais à la maison ?",
+     "a": "Regardez par la fenêtre et demandez calmement quel temps il fait. Laissez votre enfant répondre par un seul mot, comme <b>rain</b> ou <b>sun</b>, et encouragez chaque essai, même si la prononciation n'est pas parfaite."
+    }
+   ]
+  },
+  "de": {
+   "slug": "natur-und-wetter-auf-englisch-fuer-kinder",
+   "topic": "Natur und Wetter",
+   "title": "Natur und Wetter auf Englisch: 8 Wörter für Kinder | Learn with Ian",
+   "h1": "Natur und Wetter auf Englisch für Kinder",
+   "desc": "Natur und Wetter auf Englisch für Kinder von 2 bis 6 Jahren: 8 Wörter mit Bedeutung und Aussprache, einfache Sätze und ein kostenloser Cartoon.",
+   "lead": "Acht Wörter zu Natur und Wetter auf Englisch, mit Bedeutung und Aussprache. Lies sie mit deinem Kind, schaut euch die Folge an und sprecht gemeinsam nach.",
+   "words": [
+    {
+     "en": "sun",
+     "tr": "Sonne",
+     "say": "sann"
+    },
+    {
+     "en": "moon",
+     "tr": "Mond",
+     "say": "muhn"
+    },
+    {
+     "en": "tree",
+     "tr": "Baum",
+     "say": "trie"
+    },
+    {
+     "en": "rain",
+     "tr": "Regen",
+     "say": "rehn"
+    },
+    {
+     "en": "snow",
+     "tr": "Schnee",
+     "say": "snou"
+    },
+    {
+     "en": "flower",
+     "tr": "Blume",
+     "say": "FLAU-er"
+    },
+    {
+     "en": "cold",
+     "tr": "kalt",
+     "say": "kould"
+    },
+    {
+     "en": "seed",
+     "tr": "Samen",
+     "say": "sied"
+    }
+   ],
+   "phrases": [
+    [
+     "I see the sun.",
+     "Ich sehe die Sonne."
+    ],
+    [
+     "It is cold today.",
+     "Heute ist es kalt."
+    ],
+    [
+     "The flower likes the rain.",
+     "Die Blume mag den Regen."
+    ]
+   ],
+   "tips": [
+    "Geht ans Fenster oder in den Garten und zeig auf den Himmel oder auf eine Pflanze. Sag das Wort auf Englisch, zum Beispiel <b>sun</b> oder <b>tree</b>, und dein Kind wiederholt es.",
+    "Schau jeden Morgen, wie das Wetter ist, und sag nur ein Wort: <b>rain</b>, <b>sun</b> oder <b>cold</b>.",
+    "Verbessere die Aussprache nicht. Sag das Wort noch einmal in Ruhe und spielt weiter."
+   ],
+   "answer": "Natur und Wetter heißen auf Englisch so: <b>sun</b> ist Sonne, <b>moon</b> ist Mond, <b>tree</b> ist Baum, <b>flower</b> ist Blume und <b>rain</b> ist Regen. Ian zeigt sie mit ruhigen Bildern und kurzen Sätzen, damit dein Kind sie in Ruhe nachsprechen kann.",
+   "faq": [
+    {
+     "q": "Ab welchem Alter können Kinder diese englischen Wörter lernen?",
+     "a": "Diese Seite ist für Kinder von 2 bis 6 Jahren gedacht. Die Kleinsten zeigen und sprechen ein oder zwei Wörter nach, die Größeren können schon Sätze sagen wie It is cold."
+    },
+    {
+     "q": "Wie viele Wörter sollte ich am Anfang beibringen?",
+     "a": "Fang mit drei oder vier an, zum Beispiel <b>sun</b>, <b>moon</b>, <b>tree</b> und <b>rain</b>. Wenn dein Kind sie sicher erkennt, nimm alle paar Tage ein neues dazu, ganz ohne Eile."
+    },
+    {
+     "q": "Wie übe ich das Wetter auf Englisch zu Hause?",
+     "a": "Schau aus dem Fenster und frag in Ruhe, wie das Wetter ist. Lass dein Kind mit einem Wort antworten, zum Beispiel <b>rain</b> oder <b>sun</b>, und freu dich über jeden Versuch, auch wenn die Aussprache nicht perfekt ist."
     }
    ]
   }

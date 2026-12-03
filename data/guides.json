@@ -1730,5 +1730,599 @@
     ]
    ]
   }
+ },
+ {
+  "id": "cartoons-learn-english",
+  "by": "seed",
+  "written": "2026-12-03",
+  "episode": "ian-s-color-day",
+  "ytid": "5Cwxl4TWipE",
+  "ep_title": "Ian's Color Day",
+  "en": {
+   "slug": "can-cartoons-help-toddler-learn-english",
+   "title": "Can cartoons help a toddler learn English? | Learn with Ian",
+   "h1": "Can cartoons help a toddler learn English, and how should I use them?",
+   "desc": "Yes, when you watch together. A free 15-minute activity for ages 2 to 6 with a calm cartoon, simple words and play at home.",
+   "answer": "Yes, a little, when a grown-up watches too. For ages 2 to 6, a calm cartoon works best as a shared moment: you pause, repeat a few words, then use them with real things. A cartoon alone is not enough, because children learn most from talking and playing with you.",
+   "steps": [
+    "Choose one short, calm cartoon with slow speech, for example <b>Ian&rsquo;s Color Day</b>, and pick just three words to focus on, like <b>red</b>, <b>blue</b> and <b>yellow</b>.",
+    "Before watching, show the three colors with real things: a red sock, a blue cup, a yellow towel. Say each word clearly.",
+    "Sit next to your child and watch together. Pause now and then and say, &ldquo;Look, <b>red</b>!&rdquo; Let your child point or repeat.",
+    "After the cartoon, turn it off and go on a color hunt around the room. Ask, &ldquo;Can you find something <b>blue</b>?&rdquo;",
+    "Finish with a little play or a song using the same words, and watch the same cartoon again another day. Repeating helps."
+   ],
+   "tips": [
+    "For 2-year-olds: use only one word at a time, point to the object, and accept pointing or a smile as an answer.",
+    "For 5-6-year-olds: ask them to say a full sentence, such as &ldquo;The cup is <b>blue</b>,&rdquo; or to tell you what happened in the cartoon.",
+    "Common mistake: leaving the child alone with the screen. Watch together, talk, and keep it short."
+   ],
+   "faq": [
+    [
+     "How much cartoon time is right for a toddler?",
+     "Keep it short and calm, around 10 to 15 minutes with you beside them, followed by play. Short, shared viewing works better than long, solo viewing."
+    ],
+    [
+     "Should I switch everything to English?",
+     "No. Keep speaking your own language. Add a few English words in play, like colors or animals, and let your child enjoy them without pressure."
+    ],
+    [
+     "My child does not repeat the words. Is that a problem?",
+     "No. Many children listen for weeks before they speak. Keep saying the words with real objects, stay relaxed and celebrate any pointing, smiling or trying."
+    ]
+   ],
+   "fact": "Children build language through warm back-and-forth exchanges with the adults who care for them, which is why talking about what you watch matters.",
+   "fact_src": {
+    "name": "Harvard Center on the Developing Child: Serve and Return",
+    "url": "https://developingchild.harvard.edu/science/key-concepts/serve-and-return/"
+   }
+  },
+  "es": {
+   "slug": "dibujos-animados-ayudan-aprender-ingles",
+   "title": "¿Los dibujos animados ayudan a un niño pequeño a aprender inglés? | Learn with Ian",
+   "h1": "¿Los dibujos animados ayudan a un niño pequeño a aprender inglés? ¿Cómo usarlos?",
+   "desc": "Sí, si los ven juntos. Una actividad gratis de 15 minutos para niños de 2 a 6 años con un dibujo calmado, palabras simples y juego en casa.",
+   "answer": "Sí, un poco, cuando un adulto mira con el niño. Para niños de 2 a 6 años, un dibujo calmado funciona mejor como un momento compartido: pausas, repites algunas palabras y luego las usas con objetos reales. Solo con la pantalla no basta; los niños aprenden más hablando y jugando contigo.",
+   "steps": [
+    "Elige un dibujo corto y calmado, con voces lentas, por ejemplo <b>Ian&rsquo;s Color Day</b>, y escoge solo tres palabras, como <b>red</b>, <b>blue</b> y <b>yellow</b>.",
+    "Antes de verlo, muestra los tres colores con cosas reales: un calcetín rojo, una taza azul, una toalla amarilla. Di cada palabra con claridad.",
+    "Siéntate junto a tu hijo y miren juntos. Pausa de vez en cuando y di: &ldquo;¡Mira, <b>red</b>!&rdquo; Deja que señale o repita.",
+    "Al terminar, apaga la pantalla y hagan una búsqueda de colores por la habitación. Pregunta: &ldquo;¿Puedes encontrar algo <b>blue</b>?&rdquo;",
+    "Cierren con un juego o una canción con las mismas palabras, y vean el mismo dibujo otro día. Repetir ayuda mucho."
+   ],
+   "tips": [
+    "Para niños de 2 años: usa una sola palabra a la vez, señala el objeto y acepta como respuesta que señale o sonría.",
+    "Para niños de 5-6 años: pídeles una frase completa, como &ldquo;The cup is <b>blue</b>&rdquo;, o que te cuenten qué pasó en el dibujo.",
+    "Error común: dejar al niño solo con la pantalla. Miren juntos, conversen y que sea corto."
+   ],
+   "faq": [
+    [
+     "¿Cuánto tiempo de dibujos es adecuado para un niño pequeño?",
+     "Que sea corto y tranquilo, unos 10 a 15 minutos contigo al lado, y luego a jugar. Ver poco y acompañado funciona mejor que ver mucho y solo."
+    ],
+    [
+     "¿Debo cambiar todo al inglés?",
+     "No. Sigue hablando tu idioma. Añade unas pocas palabras en inglés durante el juego, como colores o animales, y deja que tu hijo las disfrute sin presión."
+    ],
+    [
+     "Mi hijo no repite las palabras. ¿Es un problema?",
+     "No. Muchos niños escuchan durante semanas antes de hablar. Sigue diciendo las palabras con objetos reales, con calma, y celebra que señale, sonría o lo intente."
+    ]
+   ],
+   "fact": "Los niños desarrollan el lenguaje a través de intercambios cálidos, de ida y vuelta, con los adultos que los cuidan, por eso conversar sobre lo que ven es importante.",
+   "fact_src": {
+    "name": "Harvard Center on the Developing Child: Serve and Return",
+    "url": "https://developingchild.harvard.edu/science/key-concepts/serve-and-return/"
+   }
+  },
+  "pt": {
+   "slug": "desenhos-animados-ajudam-aprender-ingles",
+   "title": "Desenhos animados ajudam a criança pequena a aprender inglês? | Learn with Ian",
+   "h1": "Desenhos animados ajudam a criança pequena a aprender inglês? Como usar?",
+   "desc": "Sim, se assistirem juntos. Uma atividade grátis de 15 minutos para crianças de 2 a 6 anos com um desenho calmo, palavras simples e brincadeiras.",
+   "answer": "Sim, um pouco, quando um adulto assiste junto. Para crianças de 2 a 6 anos, um desenho calmo funciona melhor como um momento compartilhado: você pausa, repete algumas palavras e depois usa com objetos reais. Só a tela não basta; a criança aprende mais conversando e brincando com você.",
+   "steps": [
+    "Escolha um desenho curto e calmo, com falas lentas, por exemplo <b>Ian&rsquo;s Color Day</b>, e selecione só três palavras, como <b>red</b>, <b>blue</b> e <b>yellow</b>.",
+    "Antes de assistir, mostre as três cores com coisas reais: uma meia vermelha, um copo azul, uma toalha amarela. Diga cada palavra com clareza.",
+    "Sente ao lado da criança e assistam juntos. Pause de vez em quando e diga: &ldquo;Olha, <b>red</b>!&rdquo; Deixe a criança apontar ou repetir.",
+    "Depois, desligue a tela e façam uma caça às cores pela sala. Pergunte: &ldquo;Você acha algo <b>blue</b>?&rdquo;",
+    "Termine com uma brincadeira ou música usando as mesmas palavras e assistam ao mesmo desenho em outro dia. Repetir ajuda muito."
+   ],
+   "tips": [
+    "Para crianças de 2 anos: use uma palavra por vez, aponte para o objeto e aceite apontar ou sorrir como resposta.",
+    "Para crianças de 5-6 anos: peça uma frase completa, como &ldquo;The cup is <b>blue</b>&rdquo;, ou que contem o que aconteceu no desenho.",
+    "Erro comum: deixar a criança sozinha com a tela. Assistam juntos, conversem e mantenha curto."
+   ],
+   "faq": [
+    [
+     "Quanto tempo de desenho é bom para uma criança pequena?",
+     "Mantenha curto e tranquilo, uns 10 a 15 minutos com você ao lado, e depois brincadeira. Pouco tempo e acompanhado funciona melhor do que muito tempo e sozinha."
+    ],
+    [
+     "Devo passar tudo para o inglês?",
+     "Não. Continue falando seu idioma. Acrescente poucas palavras em inglês na brincadeira, como cores ou animais, e deixe a criança aproveitar sem pressão."
+    ],
+    [
+     "Meu filho não repete as palavras. Tem problema?",
+     "Não. Muitas crianças ouvem por semanas antes de falar. Continue dizendo as palavras com objetos reais, com calma, e comemore quando apontar, sorrir ou tentar."
+    ]
+   ],
+   "fact": "As crianças desenvolvem a linguagem por meio de trocas carinhosas, de ida e volta, com os adultos que cuidam delas, por isso conversar sobre o que assistem é importante.",
+   "fact_src": {
+    "name": "Harvard Center on the Developing Child: Serve and Return",
+    "url": "https://developingchild.harvard.edu/science/key-concepts/serve-and-return/"
+   }
+  },
+  "fr": {
+   "slug": "dessins-animes-aider-enfant-apprendre-anglais",
+   "title": "Dessins animés : aident-ils à apprendre l'anglais ? | Learn with Ian",
+   "h1": "Les dessins animés aident-ils un jeune enfant à apprendre l'anglais ? Comment les utiliser ?",
+   "desc": "Oui, en les regardant ensemble. Activité gratuite de 15 minutes pour enfants de 2 à 6 ans : un dessin animé calme, des mots simples, du jeu à la maison.",
+   "answer": "Oui, un peu, quand un adulte regarde avec l'enfant. Pour les enfants de 2 à 6 ans, un dessin animé calme fonctionne mieux comme un moment partagé : vous faites des pauses, vous répétez quelques mots, puis vous les utilisez avec de vrais objets. L'écran seul ne suffit pas ; les enfants apprennent davantage en parlant et en jouant avec vous.",
+   "steps": [
+    "Choisissez un dessin animé court et calme, aux voix lentes, par exemple <b>Ian&rsquo;s Color Day</b>, et retenez seulement trois mots, comme <b>red</b>, <b>blue</b> et <b>yellow</b>.",
+    "Avant de regarder, montrez les trois couleurs avec de vrais objets : une chaussette rouge, une tasse bleue, une serviette jaune. Dites chaque mot clairement.",
+    "Asseyez-vous près de votre enfant et regardez ensemble. Faites une pause de temps en temps et dites : &ldquo;Regarde, <b>red</b> !&rdquo; Laissez votre enfant montrer du doigt ou répéter.",
+    "Quand c'est fini, éteignez l'écran et partez à la chasse aux couleurs dans la pièce. Demandez : &ldquo;Peux-tu trouver quelque chose de <b>blue</b> ?&rdquo;",
+    "Terminez par un jeu ou une chanson avec les mêmes mots, et regardez le même dessin animé un autre jour. Répéter aide beaucoup."
+   ],
+   "tips": [
+    "Pour les enfants de 2 ans : utilisez un seul mot à la fois, montrez l'objet du doigt et acceptez comme réponse que l'enfant pointe du doigt ou sourie.",
+    "Pour les enfants de 5-6 ans : demandez une phrase complète, comme &ldquo;The cup is <b>blue</b>&rdquo;, ou de raconter ce qui s'est passé dans le dessin animé.",
+    "Erreur fréquente : laisser l'enfant seul devant l'écran. Regardez ensemble, discutez et faites court."
+   ],
+   "faq": [
+    [
+     "Combien de temps de dessins animés convient à un jeune enfant ?",
+     "Faites court et calme, environ 10 à 15 minutes avec vous à côté, puis place au jeu. Regarder peu et accompagné marche mieux que regarder beaucoup et seul."
+    ],
+    [
+     "Dois-je tout passer en anglais ?",
+     "Non. Continuez à parler votre langue. Ajoutez quelques mots d'anglais pendant le jeu, comme les couleurs ou les animaux, et laissez votre enfant en profiter sans pression."
+    ],
+    [
+     "Mon enfant ne répète pas les mots. Est-ce un problème ?",
+     "Non. Beaucoup d'enfants écoutent pendant des semaines avant de parler. Continuez à dire les mots avec de vrais objets, calmement, et félicitez votre enfant quand il montre du doigt, sourit ou essaie."
+    ]
+   ],
+   "fact": "Les enfants développent le langage grâce à des échanges chaleureux, en va-et-vient, avec les adultes qui s'occupent d'eux ; c'est pourquoi parler de ce qu'ils regardent est important.",
+   "fact_src": {
+    "name": "Harvard Center on the Developing Child: Serve and Return",
+    "url": "https://developingchild.harvard.edu/science/key-concepts/serve-and-return/"
+   }
+  },
+  "de": {
+   "slug": "zeichentrick-hilft-kleinkind-englisch-lernen",
+   "title": "Hilft Zeichentrick Kleinkindern beim Englischlernen? | Learn with Ian",
+   "h1": "Können Zeichentrickfilme einem Kleinkind helfen, Englisch zu lernen? Wie nutze ich sie?",
+   "desc": "Ja, wenn ihr gemeinsam schaut. Kostenlose 15-Minuten-Aktivität für Kinder von 2 bis 6 Jahren: ruhiger Zeichentrick, einfache Wörter, Spiel zu Hause.",
+   "answer": "Ja, ein wenig, wenn ein Erwachsener mitschaut. Für Kinder von 2 bis 6 Jahren funktioniert ein ruhiger Zeichentrickfilm am besten als gemeinsamer Moment: Du machst Pausen, wiederholst ein paar Wörter und benutzt sie dann mit echten Gegenständen. Der Bildschirm allein reicht nicht, denn Kinder lernen am meisten, wenn sie mit dir sprechen und spielen.",
+   "steps": [
+    "Wähle einen kurzen, ruhigen Zeichentrickfilm mit langsamer Sprache, zum Beispiel <b>Ian&rsquo;s Color Day</b>, und such dir nur drei Wörter aus, etwa <b>red</b>, <b>blue</b> und <b>yellow</b>.",
+    "Zeige deinem Kind vor dem Schauen die drei Farben an echten Dingen: eine rote Socke, eine blaue Tasse, ein gelbes Handtuch. Sag jedes Wort deutlich.",
+    "Setz dich neben dein Kind und schaut gemeinsam. Drück ab und zu auf Pause und sag: &ldquo;Schau mal, <b>red</b>!&rdquo; Lass dein Kind zeigen oder nachsprechen.",
+    "Schalte danach den Bildschirm aus und geht gemeinsam auf Farbensuche durchs Zimmer. Frag: &ldquo;Kannst du etwas finden, das <b>blue</b> ist?&rdquo;",
+    "Beendet die Aktivität mit einem Spiel oder einem Lied mit denselben Wörtern. Schaut den gleichen Film an einem anderen Tag noch einmal. Wiederholen hilft sehr."
+   ],
+   "tips": [
+    "Für Kinder von 2 Jahren: Nimm nur ein Wort auf einmal, zeige auf den Gegenstand und freu dich, wenn dein Kind zeigt oder lächelt.",
+    "Für Kinder von 5 bis 6 Jahren: Bitte sie, einen ganzen Satz zu sagen, zum Beispiel &ldquo;The cup is <b>blue</b>&rdquo;, oder dir zu erzählen, was im Film passiert ist.",
+    "Häufiger Fehler: das Kind allein vor dem Bildschirm lassen. Schaut gemeinsam, sprecht miteinander und haltet es kurz."
+   ],
+   "faq": [
+    [
+     "Wie lange darf ein Kleinkind Zeichentrick schauen?",
+     "Halte es kurz und ruhig, etwa 10 bis 15 Minuten, und sei dabei an der Seite deines Kindes. Danach wird gespielt. Wenig und gemeinsam schauen ist besser als lange und allein."
+    ],
+    [
+     "Muss ich zu Hause alles auf Englisch umstellen?",
+     "Nein. Sprich weiter Deutsch. Bring beim Spielen einfach ein paar englische Wörter ein, zum Beispiel Farben oder Tiere, und lass dein Kind sie ohne Druck entdecken."
+    ],
+    [
+     "Mein Kind spricht die Wörter nicht nach. Ist das ein Problem?",
+     "Nein. Viele Kinder hören wochenlang zu, bevor sie sprechen. Sag die Wörter weiter ruhig an echten Gegenständen und freu dich, wenn dein Kind zeigt, lächelt oder es versucht."
+    ]
+   ],
+   "fact": "Kinder entwickeln Sprache im herzlichen Hin und Her mit den Erwachsenen, die sich um sie kümmern. Deshalb ist es wichtig, über das Gesehene zu sprechen.",
+   "fact_src": {
+    "name": "Harvard Center on the Developing Child: Serve and Return",
+    "url": "https://developingchild.harvard.edu/science/key-concepts/serve-and-return/"
+   }
+  }
+ },
+ {
+  "id": "english-at-home-no-english",
+  "by": "latin-plan-2dec",
+  "written": "2026-12-03",
+  "episode": "ian-s-color-day",
+  "ytid": "5Cwxl4TWipE",
+  "ep_title": "Ian's Color Day",
+  "en": {
+   "slug": "teach-child-english-at-home-not-fluent",
+   "title": "Teach my child English at home if I don't speak English well | Learn with Ian",
+   "h1": "How can I teach my child English at home if I don&rsquo;t speak English well?",
+   "desc": "A free 15-minute activity for ages 2 to 6: teach English at home with colors, a few simple words and a calm cartoon, even if your English is basic.",
+   "answer": "You don&rsquo;t need perfect English. Pick a few simple words, say them slowly and play with them for 15 minutes. Let the cartoon be the English voice, and you be the warm partner who points, smiles and repeats. For ages 2 to 6, that is plenty.",
+   "steps": [
+    "Pick five color words to learn: <b>red, blue, yellow, green, orange</b>. Say them out loud a few times before you start.",
+    "Watch <b>Ian&rsquo;s Color Day</b> together and listen to the English. Repeat one or two color words with your child.",
+    "Play a color hunt: say &ldquo;<b>Red!</b>&rdquo; and find something red at home, like a sock, a cup or a spoon.",
+    "Switch roles: your child says a color word and you run to find it. Cheer every try.",
+    "Line up what you found, say each color once, and end with &ldquo;<b>Bye-bye, red!</b>&rdquo; so the game has a calm finish."
+   ],
+   "tips": [
+    "For 2-year-olds, use only two colors and big, safe objects. Keep small items away from under-3s unless an adult is holding them.",
+    "For 5 to 6-year-olds, add short sentences like &ldquo;<b>I see a blue cup</b>&rdquo; and ask &ldquo;<b>What color is it?</b>&rdquo;",
+    "Avoid testing or correcting. Keep it playful, and don&rsquo;t worry about your accent."
+   ],
+   "faq": [
+    [
+     "Will my accent hurt my child?",
+     "Please don&rsquo;t worry. At this age the goal is to enjoy English and hear it often. The cartoon gives your child the English voice, and you give the warm attention."
+    ],
+    [
+     "Is 15 minutes enough?",
+     "Yes. Short, happy and regular is easier for little children than a long lesson. A few minutes of play with the same words, again and again, works well."
+    ],
+    [
+     "What if I don&rsquo;t know a word?",
+     "Skip it, or learn it together with your child. Saying &ldquo;Let&rsquo;s find out!&rdquo; shows that learning is fun and that mistakes are okay."
+    ]
+   ],
+   "fact": "Warm back-and-forth moments between a child and a caring adult, like smiling, naming things and responding, help build language and brain development.",
+   "fact_src": {
+    "name": "Harvard Center on the Developing Child: Serve and Return",
+    "url": "https://developingchild.harvard.edu/science/key-concepts/serve-and-return/"
+   }
+  },
+  "es": {
+   "slug": "ensenar-ingles-a-mi-hijo-en-casa",
+   "title": "¿Cómo enseñar inglés a mi hijo en casa si yo no hablo bien inglés? | Learn with Ian",
+   "h1": "¿Cómo enseñar inglés a mi hijo en casa si yo no hablo bien inglés?",
+   "desc": "Actividad gratis de 15 minutos para niños de 2 a 6 años: enseña inglés en casa con colores, pocas palabras simples y un cartoon tranquilo, aunque sepas poco.",
+   "answer": "No necesitas un inglés perfecto. Elige pocas palabras simples, dilas despacio y juega con ellas 15 minutos. Deja que el cartoon sea la voz en inglés, y tú sé la compañía cálida que señala, sonríe y repite. Para niños de 2 a 6 años, es suficiente.",
+   "steps": [
+    "Elige cinco colores para aprender: <b>red, blue, yellow, green, orange</b>. Dilos en voz alta varias veces antes de empezar.",
+    "Vean juntos <b>Ian&rsquo;s Color Day</b> y escuchen el inglés. Repite con tu hijo uno o dos colores.",
+    "Jueguen a la búsqueda de colores: di &ldquo;<b>Red!</b>&rdquo; y busquen algo rojo en casa, como un calcetín, una taza o una cuchara.",
+    "Cambien de papel: tu hijo dice un color y tú corres a buscarlo. Celebra cada intento.",
+    "Pongan en fila lo que encontraron, digan cada color una vez y termina con &ldquo;<b>Bye-bye, red!</b>&rdquo; para cerrar el juego con calma."
+   ],
+   "tips": [
+    "Para niños de 2 años, usa solo dos colores y objetos grandes y seguros. Aleja las piezas pequeñas de los menores de 3 años, salvo que un adulto las sostenga.",
+    "Para niños de 5 a 6 años, agrega frases cortas como &ldquo;<b>I see a blue cup</b>&rdquo; y pregunta &ldquo;<b>What color is it?</b>&rdquo;",
+    "Evita examinar o corregir. Mantén el juego alegre y no te preocupes por tu acento."
+   ],
+   "faq": [
+    [
+     "¿Mi acento le hará daño a mi hijo?",
+     "No te preocupes. A esta edad lo importante es disfrutar el inglés y escucharlo seguido. El cartoon pone la voz en inglés y tú pones la atención cariñosa."
+    ],
+    [
+     "¿Bastan 15 minutos?",
+     "Sí. Para los niños pequeños es mejor algo corto, alegre y frecuente que una clase larga. Unos minutos de juego con las mismas palabras, una y otra vez, funcionan bien."
+    ],
+    [
+     "¿Y si no sé una palabra?",
+     "Sáltala o aprendan juntos. Decir &ldquo;¡Vamos a descubrirlo!&rdquo; muestra que aprender es divertido y que equivocarse está bien."
+    ]
+   ],
+   "fact": "Los momentos cálidos de ida y vuelta entre un niño y un adulto que lo cuida, como sonreír, nombrar cosas y responder, ayudan a construir el lenguaje y el desarrollo del cerebro.",
+   "fact_src": {
+    "name": "Harvard Center on the Developing Child: Serve and Return",
+    "url": "https://developingchild.harvard.edu/science/key-concepts/serve-and-return/"
+   }
+  },
+  "pt": {
+   "slug": "ensinar-ingles-ao-meu-filho-em-casa",
+   "title": "Como ensinar inglês para meu filho em casa se eu não falo bem inglês? | Learn with Ian",
+   "h1": "Como ensinar inglês para meu filho em casa se eu não falo bem inglês?",
+   "desc": "Atividade grátis de 15 minutos para crianças de 2 a 6 anos: ensine inglês em casa com cores, poucas palavras simples e um desenho calmo, mesmo sabendo pouco.",
+   "answer": "Você não precisa de um inglês perfeito. Escolha poucas palavras simples, fale devagar e brinque com elas por 15 minutos. Deixe o desenho ser a voz em inglês, e você seja a companhia carinhosa que aponta, sorri e repete. Para crianças de 2 a 6 anos, já basta.",
+   "steps": [
+    "Escolha cinco cores para aprender: <b>red, blue, yellow, green, orange</b>. Diga em voz alta algumas vezes antes de começar.",
+    "Assistam juntos a <b>Ian&rsquo;s Color Day</b> e escutem o inglês. Repita com seu filho uma ou duas cores.",
+    "Brinquem de caça às cores: diga &ldquo;<b>Red!</b>&rdquo; e procurem algo vermelho em casa, como uma meia, um copo ou uma colher.",
+    "Troquem os papéis: seu filho diz uma cor e você corre para achar. Comemore cada tentativa.",
+    "Alinhem o que encontraram, digam cada cor uma vez e termine com &ldquo;<b>Bye-bye, red!</b>&rdquo; para fechar a brincadeira com calma."
+   ],
+   "tips": [
+    "Para crianças de 2 anos, use só duas cores e objetos grandes e seguros. Mantenha peças pequenas longe de menores de 3 anos, a não ser que um adulto esteja segurando.",
+    "Para crianças de 5 a 6 anos, acrescente frases curtas como &ldquo;<b>I see a blue cup</b>&rdquo; e pergunte &ldquo;<b>What color is it?</b>&rdquo;",
+    "Evite testar ou corrigir. Mantenha a brincadeira leve e não se preocupe com o seu sotaque."
+   ],
+   "faq": [
+    [
+     "Meu sotaque vai atrapalhar meu filho?",
+     "Não se preocupe. Nessa idade o importante é gostar do inglês e ouvi-lo com frequência. O desenho dá a voz em inglês e você dá a atenção carinhosa."
+    ],
+    [
+     "15 minutos bastam?",
+     "Sim. Para crianças pequenas, é melhor algo curto, alegre e frequente do que uma aula longa. Poucos minutos de brincadeira com as mesmas palavras, de novo e de novo, funcionam bem."
+    ],
+    [
+     "E se eu não souber uma palavra?",
+     "Pule essa palavra ou aprendam juntos. Dizer &ldquo;Vamos descobrir!&rdquo; mostra que aprender é divertido e que errar tudo bem."
+    ]
+   ],
+   "fact": "Momentos carinhosos de troca entre a criança e um adulto que cuida dela, como sorrir, dar nome às coisas e responder, ajudam a construir a linguagem e o desenvolvimento do cérebro.",
+   "fact_src": {
+    "name": "Harvard Center on the Developing Child: Serve and Return",
+    "url": "https://developingchild.harvard.edu/science/key-concepts/serve-and-return/"
+   }
+  },
+  "fr": {
+   "slug": "apprendre-anglais-enfant-a-la-maison",
+   "title": "Apprendre l'anglais à son enfant sans bien le parler | Learn with Ian",
+   "h1": "Comment apprendre l&rsquo;anglais à mon enfant à la maison si je ne parle pas bien anglais ?",
+   "desc": "Activité gratuite de 15 minutes pour enfants de 2 à 6 ans : apprenez l'anglais à la maison avec des couleurs et un dessin animé, même si vous le parlez peu.",
+   "answer": "Vous n&rsquo;avez pas besoin d&rsquo;un anglais parfait. Choisissez quelques mots simples, dites-les lentement et jouez avec pendant 15 minutes. Laissez le dessin animé être la voix anglaise, et soyez le partenaire chaleureux qui montre, sourit et répète. Pour les enfants de 2 à 6 ans, c&rsquo;est suffisant.",
+   "steps": [
+    "Choisissez cinq couleurs à apprendre : <b>red, blue, yellow, green, orange</b>. Dites-les à voix haute plusieurs fois avant de commencer.",
+    "Regardez ensemble <b>Ian&rsquo;s Color Day</b> et écoutez l&rsquo;anglais. Répétez une ou deux couleurs avec votre enfant.",
+    "Jouez à la chasse aux couleurs : dites &ldquo;<b>Red!</b>&rdquo; et cherchez quelque chose de rouge à la maison, comme une chaussette, une tasse ou une cuillère.",
+    "Changez de rôle : votre enfant dit une couleur et vous courez la chercher. Encouragez chaque essai.",
+    "Alignez ce que vous avez trouvé, dites chaque couleur une fois, et terminez par &ldquo;<b>Bye-bye, red!</b>&rdquo; pour finir le jeu dans le calme."
+   ],
+   "tips": [
+    "Pour les enfants de 2 ans, utilisez seulement deux couleurs et de grands objets sans danger. Éloignez les petits objets des enfants de moins de 3 ans, sauf si un adulte les tient.",
+    "Pour les enfants de 5 à 6 ans, ajoutez de courtes phrases comme &ldquo;<b>I see a blue cup</b>&rdquo; et demandez &ldquo;<b>What color is it?</b>&rdquo;",
+    "Évitez d&rsquo;interroger ou de corriger. Gardez le jeu joyeux et ne vous inquiétez pas de votre accent."
+   ],
+   "faq": [
+    [
+     "Mon accent peut-il nuire à mon enfant ?",
+     "Ne vous inquiétez pas. À cet âge, l&rsquo;important est d&rsquo;aimer l&rsquo;anglais et de l&rsquo;entendre souvent. Le dessin animé donne la voix anglaise, et vous apportez l&rsquo;attention chaleureuse."
+    ],
+    [
+     "Est-ce que 15 minutes suffisent ?",
+     "Oui. Pour les petits, mieux vaut un moment court, joyeux et régulier qu&rsquo;une longue leçon. Quelques minutes de jeu avec les mêmes mots, encore et encore, fonctionnent bien."
+    ],
+    [
+     "Et si je ne connais pas un mot ?",
+     "Passez-le ou apprenez-le avec votre enfant. Dire &ldquo;Allons le découvrir !&rdquo; montre qu&rsquo;apprendre est amusant et qu&rsquo;on a le droit de se tromper."
+    ]
+   ],
+   "fact": "Les échanges chaleureux entre un enfant et un adulte attentionné, comme sourire, nommer les choses et répondre, aident à construire le langage et le développement du cerveau.",
+   "fact_src": {
+    "name": "Harvard Center on the Developing Child: Serve and Return",
+    "url": "https://developingchild.harvard.edu/science/key-concepts/serve-and-return/"
+   }
+  },
+  "de": {
+   "slug": "kind-englisch-beibringen-zuhause-wenig-englischkenntnisse",
+   "title": "Kind Englisch beibringen, auch ohne gutes Englisch | Learn with Ian",
+   "h1": "Wie bringe ich meinem Kind zu Hause Englisch bei, wenn ich selbst nicht gut Englisch spreche?",
+   "desc": "Kostenlose 15-Minuten-Aktivität für Kinder von 2 bis 6 Jahren: Englisch zu Hause mit Farben, einfachen Wörtern und ruhigem Cartoon, auch mit wenig Englisch.",
+   "answer": "Du brauchst kein perfektes Englisch. Wähle wenige einfache Wörter, sprich sie langsam aus und spielt 15 Minuten damit. Der Cartoon ist die englische Stimme, und du bist die liebevolle Begleitung, die zeigt, lächelt und wiederholt. Für Kinder von 2 bis 6 Jahren reicht das völlig.",
+   "steps": [
+    "Wähle fünf Farben zum Lernen: <b>red, blue, yellow, green, orange</b>. Sprich sie vorher ein paarmal laut aus.",
+    "Schaut gemeinsam <b>Ian&rsquo;s Color Day</b> an und hört auf das Englisch. Wiederhole mit deinem Kind ein oder zwei Farben.",
+    "Spielt Farbenjagd: Sag &ldquo;<b>Red!</b>&rdquo; und sucht zu Hause etwas Rotes, zum Beispiel eine Socke, eine Tasse oder einen Löffel.",
+    "Tauscht die Rollen: Dein Kind nennt eine Farbe, und du läufst los und suchst sie. Freu dich über jeden Versuch.",
+    "Legt alles, was ihr gefunden habt, in eine Reihe, sagt jede Farbe einmal und beendet das Spiel ganz ruhig mit &ldquo;<b>Bye-bye, red!</b>&rdquo;."
+   ],
+   "tips": [
+    "Bei Zweijährigen nimmst du nur zwei Farben und große, sichere Gegenstände. Halte Kleinteile von Kindern unter 3 Jahren fern, außer ein Erwachsener hält sie fest.",
+    "Für Kinder von 5 bis 6 Jahren kannst du kurze Sätze wie &ldquo;<b>I see a blue cup</b>&rdquo; ergänzen und fragen: &ldquo;<b>What color is it?</b>&rdquo;",
+    "Verzichte aufs Abfragen und Verbessern. Haltet das Spiel fröhlich, und mach dir um deinen Akzent keine Sorgen."
+   ],
+   "faq": [
+    [
+     "Schadet mein Akzent meinem Kind?",
+     "Mach dir keine Sorgen. In diesem Alter ist es wichtig, dass dein Kind Freude an Englisch hat und es oft hört. Der Cartoon liefert die englische Stimme, und du schenkst deinem Kind liebevolle Aufmerksamkeit."
+    ],
+    [
+     "Reichen 15 Minuten?",
+     "Ja. Für kleine Kinder ist etwas Kurzes, Fröhliches und Regelmäßiges besser als eine lange Stunde. Ein paar Minuten Spiel mit denselben Wörtern, immer wieder, wirken gut."
+    ],
+    [
+     "Was, wenn ich ein Wort nicht kenne?",
+     "Überspringe es oder lernt es gemeinsam. Wenn du sagst &ldquo;Das finden wir gemeinsam heraus!&rdquo;, zeigst du, dass Lernen Spaß macht und dass Fehler dazugehören."
+    ]
+   ],
+   "fact": "Warme Wechselspiele zwischen einem Kind und einer vertrauten erwachsenen Person, wie Lächeln, Dinge benennen und antworten, helfen beim Aufbau von Sprache und der Entwicklung des Gehirns.",
+   "fact_src": {
+    "name": "Harvard Center on the Developing Child: Serve and Return",
+    "url": "https://developingchild.harvard.edu/science/key-concepts/serve-and-return/"
+   }
+  }
+ },
+ {
+  "id": "bilingual-confusion",
+  "by": "latin-plan-2dec",
+  "written": "2026-12-03",
+  "episode": "ian-s-color-day",
+  "ytid": "5Cwxl4TWipE",
+  "ep_title": "Ian's Color Day",
+  "en": {
+   "slug": "will-learning-english-confuse-my-toddler",
+   "title": "Will learning English confuse my toddler's first language? | Learn with Ian",
+   "h1": "Will learning English confuse my toddler's first language?",
+   "desc": "A free 15-minute activity for ages 2 to 6 showing why learning English will not confuse your toddler's first language, and how to start.",
+   "answer": "No. Young children can learn two languages, and their first language is not lost when English is added. Mixing words is normal and is not a sign of confusion. For ages 2 to 6, keep your home language rich and add short, playful English moments each day.",
+   "steps": [
+    "Put four or five safe, big objects in a basket, for example a cup, a spoon, a sock, a ball and a book.",
+    "Sit together and name each object in your home language first, so the first language stays strong and happy.",
+    "Now say the English word once, with a smile: &ldquo;This is a <b>cup</b>.&rdquo; Do not ask your child to repeat it.",
+    "Play a find game: &ldquo;Can you give me the <b>sock</b>?&rdquo; Cheer when your child hands it over, then say it again in your home language.",
+    "Watch Ian's Color Day together, point to the colors you see, and say each one in English and then in your home language."
+   ],
+   "tips": [
+    "For 2-year-olds, use only three big objects (nothing small) and let your child just point or hand them to you.",
+    "For 5 to 6-year-olds, let your child be the teacher: they say the English word and you say it back in your home language.",
+    "Avoid pushing your child to speak English or correcting mixed sentences. Just repeat the sentence back calmly and correctly."
+   ],
+   "faq": [
+    [
+     "Is it normal if my child mixes two languages?",
+     "Yes. Mixing words from both languages is very common in young children. It shows they are using everything they know to talk to you, not that they are confused."
+    ],
+    [
+     "Should I wait until my child speaks the first language well?",
+     "You do not need to wait. Just keep talking, singing and reading a lot in your home language, and add short English play on top."
+    ],
+    [
+     "How much English does my child need each day?",
+     "Short and calm is enough. Fifteen minutes of play, a song or a cartoon with you is a good start for ages 2 to 6."
+    ]
+   ],
+   "fact": "Warm back-and-forth conversation between an adult and a young child, where the adult answers the child's sounds and words, helps build language skills.",
+   "fact_src": {
+    "name": "Harvard Center on the Developing Child: Serve and Return",
+    "url": "https://developingchild.harvard.edu/science/key-concepts/serve-and-return/"
+   }
+  },
+  "es": {
+   "slug": "aprender-ingles-confunde-a-mi-hijo-pequeno",
+   "title": "¿Aprender inglés confunde a mi hijo pequeño con su idioma? | Learn with Ian",
+   "h1": "¿Aprender inglés confunde a mi hijo pequeño con su idioma?",
+   "desc": "Actividad gratis de 15 minutos para niños de 2 a 6 años: aprender inglés no confunde su idioma. Aprende cómo empezar con calma en casa.",
+   "answer": "No. Los niños pequeños pueden aprender dos idiomas, y su primer idioma no se pierde cuando se suma el inglés. Mezclar palabras es normal y no es señal de confusión. Entre los 2 y 6 años, sigue hablando mucho en español y agrega momentos cortos y divertidos de inglés cada día.",
+   "steps": [
+    "Pon cuatro o cinco objetos grandes y seguros en una canasta, por ejemplo una taza (cup), una cuchara (spoon), un calcetín (sock), una pelota (ball) y un libro (book).",
+    "Siéntense juntos y nombra cada objeto primero en español, para que el primer idioma siga fuerte y feliz.",
+    "Ahora di la palabra en inglés una sola vez, con una sonrisa: &ldquo;This is a <b>cup</b>.&rdquo; No le pidas que la repita.",
+    "Jueguen a buscar: &ldquo;¿Me das el <b>sock</b>?&rdquo; Celebra cuando te lo alcance y vuelve a decir el nombre en español.",
+    "Vean juntos Ian's Color Day, señalen los colores que aparecen y díganlos en inglés y después en español."
+   ],
+   "tips": [
+    "Para los de 2 años, usa solo tres objetos grandes (nada pequeño) y deja que solo señalen o te los pasen.",
+    "Para los de 5 a 6 años, deja que sean ellos los maestros: dicen la palabra en inglés y tú la repites en español.",
+    "Evita presionar a tu hijo para que hable inglés o corregir sus frases mezcladas. Repite la frase con calma y de forma correcta."
+   ],
+   "faq": [
+    [
+     "¿Es normal que mi hijo mezcle los dos idiomas?",
+     "Sí. Mezclar palabras de los dos idiomas es muy común en los niños pequeños. Muestra que usa todo lo que sabe para hablar contigo, no que esté confundido."
+    ],
+    [
+     "¿Debo esperar a que hable bien su primer idioma?",
+     "No hace falta esperar. Sigue hablando, cantando y leyendo mucho en español, y agrega juegos cortos de inglés."
+    ],
+    [
+     "¿Cuánto inglés necesita mi hijo al día?",
+     "Poco y con calma es suficiente. Quince minutos de juego, una canción o una caricatura contigo son un buen comienzo entre los 2 y 6 años."
+    ]
+   ],
+   "fact": "La conversación cálida de ida y vuelta entre un adulto y un niño pequeño, donde el adulto responde a sus sonidos y palabras, ayuda a desarrollar el lenguaje.",
+   "fact_src": {
+    "name": "Harvard Center on the Developing Child: Serve and Return",
+    "url": "https://developingchild.harvard.edu/science/key-concepts/serve-and-return/"
+   }
+  },
+  "pt": {
+   "slug": "aprender-ingles-confunde-a-crianca-pequena",
+   "title": "Aprender inglês confunde a criança pequena com o português? | Learn with Ian",
+   "h1": "Aprender inglês confunde a criança pequena com o português?",
+   "desc": "Atividade grátis de 15 minutos para crianças de 2 a 6 anos: aprender inglês não confunde o português. Veja como começar com calma em casa.",
+   "answer": "Não. Crianças pequenas conseguem aprender dois idiomas, e o primeiro idioma não se perde quando o inglês entra. Misturar palavras é normal e não é sinal de confusão. De 2 a 6 anos, continue falando muito em português e some momentos curtos e divertidos de inglês todo dia.",
+   "steps": [
+    "Coloque quatro ou cinco objetos grandes e seguros em uma cesta, por exemplo uma xícara (cup), uma colher (spoon), uma meia (sock), uma bola (ball) e um livro (book).",
+    "Sentem juntos e diga o nome de cada objeto primeiro em português, para o primeiro idioma continuar forte e feliz.",
+    "Agora diga a palavra em inglês uma vez só, com um sorriso: &ldquo;This is a <b>cup</b>.&rdquo; Não peça para a criança repetir.",
+    "Brinquem de procurar: &ldquo;Me dá a <b>sock</b>?&rdquo; Comemore quando ela entregar e diga o nome de novo em português.",
+    "Assistam juntos a Ian's Color Day, apontem as cores que aparecem e digam em inglês e depois em português."
+   ],
+   "tips": [
+    "Para os de 2 anos, use só três objetos grandes (nada pequeno) e deixe que apenas apontem ou entreguem para você.",
+    "Para os de 5 a 6 anos, deixe que sejam os professores: dizem a palavra em inglês e você repete em português.",
+    "Evite pressionar a criança a falar inglês ou corrigir frases misturadas. Repita a frase com calma e de forma correta."
+   ],
+   "faq": [
+    [
+     "É normal a criança misturar os dois idiomas?",
+     "Sim. Misturar palavras dos dois idiomas é muito comum nas crianças pequenas. Mostra que ela usa tudo o que sabe para falar com você, não que está confusa."
+    ],
+    [
+     "Devo esperar a criança falar bem o português antes?",
+     "Não precisa esperar. Continue conversando, cantando e lendo muito em português e some brincadeiras curtas de inglês."
+    ],
+    [
+     "Quanto inglês a criança precisa por dia?",
+     "Pouco e com calma já basta. Quinze minutos de brincadeira, uma música ou um desenho com você são um bom começo de 2 a 6 anos."
+    ]
+   ],
+   "fact": "A conversa carinhosa de ida e volta entre um adulto e uma criança pequena, em que o adulto responde aos sons e às palavras dela, ajuda a desenvolver a linguagem.",
+   "fact_src": {
+    "name": "Harvard Center on the Developing Child: Serve and Return",
+    "url": "https://developingchild.harvard.edu/science/key-concepts/serve-and-return/"
+   }
+  },
+  "fr": {
+   "slug": "apprendre-anglais-confusion-langue-maternelle-enfant",
+   "title": "Apprendre l'anglais va-t-il perturber mon enfant ? | Learn with Ian",
+   "h1": "Apprendre l'anglais va-t-il perturber mon enfant ?",
+   "desc": "Activité gratuite de 15 minutes pour les enfants de 2 à 6 ans : l'anglais ne perturbe pas la langue maternelle. Voici comment commencer en douceur.",
+   "answer": "Non. Les jeunes enfants peuvent apprendre deux langues, et leur première langue ne disparaît pas quand on ajoute l'anglais. Mélanger les mots est normal et ne signifie pas que l'enfant est perdu. De 2 à 6 ans, continuez à parler beaucoup en français et ajoutez chaque jour de courts moments d'anglais amusants.",
+   "steps": [
+    "Mettez quatre ou cinq grands objets sans danger dans un panier, par exemple une tasse (cup), une cuillère (spoon), une chaussette (sock), un ballon (ball) et un livre (book).",
+    "Asseyez-vous ensemble et nommez chaque objet d'abord en français, pour que la première langue reste forte et joyeuse.",
+    "Dites maintenant le mot en anglais une seule fois, avec un sourire : &ldquo;This is a <b>cup</b>.&rdquo; Ne demandez pas à votre enfant de le répéter.",
+    "Jouez à chercher : &ldquo;Tu me donnes la <b>sock</b> ?&rdquo; Félicitez votre enfant quand il vous la tend, puis redites le nom en français.",
+    "Regardez ensemble Ian's Color Day, montrez du doigt les couleurs que vous voyez et dites-les en anglais, puis en français."
+   ],
+   "tips": [
+    "Pour les enfants de 2 ans, utilisez seulement trois grands objets (rien de petit) et laissez-les simplement les montrer du doigt ou vous les tendre.",
+    "Pour les enfants de 5 à 6 ans, laissez-les devenir les maîtres : ils disent le mot en anglais et vous le répétez en français.",
+    "Évitez de pousser votre enfant à parler anglais ou de corriger ses phrases mélangées. Répétez simplement la phrase, calmement et correctement."
+   ],
+   "faq": [
+    [
+     "Est-il normal que mon enfant mélange les deux langues ?",
+     "Oui. Mélanger des mots des deux langues est très courant chez les jeunes enfants. Cela montre qu'il utilise tout ce qu'il sait pour vous parler, et non qu'il est perdu."
+    ],
+    [
+     "Dois-je attendre que mon enfant parle bien sa première langue ?",
+     "Il n'est pas nécessaire d'attendre. Continuez à parler, à chanter et à lire beaucoup en français, et ajoutez de courts jeux en anglais."
+    ],
+    [
+     "Combien d'anglais faut-il à mon enfant chaque jour ?",
+     "Peu, et dans le calme, c'est suffisant. Quinze minutes de jeu, une chanson ou un dessin animé avec vous sont un bon début pour les enfants de 2 à 6 ans."
+    ]
+   ],
+   "fact": "Une conversation chaleureuse, en va-et-vient, entre un adulte et un jeune enfant, où l'adulte répond aux sons et aux mots de l'enfant, aide à développer le langage.",
+   "fact_src": {
+    "name": "Harvard Center on the Developing Child: Serve and Return",
+    "url": "https://developingchild.harvard.edu/science/key-concepts/serve-and-return/"
+   }
+  },
+  "de": {
+   "slug": "verwirrt-englisch-lernen-mein-kind-muttersprache",
+   "title": "Verwirrt es mein Kind, wenn es Englisch lernt? | Learn with Ian",
+   "h1": "Verwirrt es mein Kind, wenn es Englisch lernt?",
+   "desc": "Kostenlose 15-Minuten-Aktivität für Kinder von 2 bis 6 Jahren: Englisch lernen verwirrt die Muttersprache nicht. So startest du in Ruhe zu Hause.",
+   "answer": "Nein. Kleine Kinder können zwei Sprachen lernen, und ihre Muttersprache geht nicht verloren, wenn Englisch dazukommt. Wörter zu mischen ist normal und kein Zeichen von Verwirrung. Sprich bei Kindern von 2 bis 6 Jahren weiterhin viel Deutsch und füge jeden Tag kurze, fröhliche Momente auf Englisch hinzu.",
+   "steps": [
+    "Lege vier oder fünf große, sichere Gegenstände in einen Korb, zum Beispiel eine Tasse (cup), einen Löffel (spoon), eine Socke (sock), einen Ball (ball) und ein Buch (book).",
+    "Setzt euch zusammen hin und benenne jeden Gegenstand zuerst auf Deutsch, damit die Muttersprache stark und fröhlich bleibt.",
+    "Sage nun das englische Wort ein einziges Mal, mit einem Lächeln: &ldquo;This is a <b>cup</b>.&rdquo; Bitte dein Kind nicht, es nachzusprechen.",
+    "Spielt Suchen: &ldquo;Can you give me the <b>sock</b>?&rdquo; Freue dich, wenn dein Kind sie dir reicht, und sage den Namen noch einmal auf Deutsch.",
+    "Schaut zusammen Ian's Color Day an, zeigt auf die Farben, die ihr seht, und sagt sie zuerst auf Englisch und dann auf Deutsch."
+   ],
+   "tips": [
+    "Bei 2-Jährigen nimmst du nur drei große Gegenstände (nichts Kleines) und lässt dein Kind einfach darauf zeigen oder sie dir reichen.",
+    "Bei 5- bis 6-Jährigen darf dein Kind die Lehrerrolle übernehmen: Es sagt das englische Wort und du wiederholst es auf Deutsch.",
+    "Setze dein Kind nicht unter Druck, Englisch zu sprechen, und verbessere seine gemischten Sätze nicht. Wiederhole den Satz ruhig und richtig."
+   ],
+   "faq": [
+    [
+     "Ist es normal, dass mein Kind beide Sprachen mischt?",
+     "Ja. Wörter aus beiden Sprachen zu mischen ist bei kleinen Kindern sehr häufig. Es zeigt, dass dein Kind alles nutzt, was es kann, um mit dir zu sprechen. Es ist nicht verwirrt."
+    ],
+    [
+     "Muss ich warten, bis mein Kind seine Muttersprache gut spricht?",
+     "Du musst nicht warten. Sprich, singe und lies weiterhin viel auf Deutsch und ergänze kurze Spiele auf Englisch."
+    ],
+    [
+     "Wie viel Englisch braucht mein Kind pro Tag?",
+     "Wenig und in Ruhe reicht. Fünfzehn Minuten Spiel, ein Lied oder ein Cartoon mit dir sind ein guter Anfang für Kinder von 2 bis 6 Jahren."
+    ]
+   ],
+   "fact": "Warmes Hin und Her im Gespräch zwischen einem Erwachsenen und einem kleinen Kind, bei dem der Erwachsene auf die Laute und Wörter des Kindes antwortet, hilft beim Aufbau der Sprache.",
+   "fact_src": {
+    "name": "Harvard Center on the Developing Child: Serve and Return",
+    "url": "https://developingchild.harvard.edu/science/key-concepts/serve-and-return/"
+   }
+  }
  }
 ]
