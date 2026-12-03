@@ -36,8 +36,5 @@ doctor, nurse, bandage, medicine, cough, sneeze
 READY - brushing teeth
 toothbrush, toothpaste, teeth, mouth, sink, smile
 
-READY - bedtime
-bed, pillow, blanket, teddy, yawn, sleep
-
 ALREADY TAUGHT - never use any of these again
 animal, apple, bag, banana, bell, big, black, blue, boots, bow, bread, brown, cart, circle, coat, cold, corner, count, count down, egg, eight, five, four, gloves, green, grow, hat, hop, juice, lights, milk, nine, one, orange, pink, plant, present, purple, red, ribbon, scarf, seed, seven, shape, six, small, snow, soil, square, star, stomp, sun, swing, ten, three, tree, triangle, two, waddle, water, white, yellow, zoo
