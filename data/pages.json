@@ -1590,9 +1590,9 @@
   "en": {
    "slug": "counting-walk-activity",
    "topic": "Counting",
-   "title": "Counting Walk Activity for Toddlers: Free 15-Minute Number Game | Learn with Ian",
+   "title": "Counting Walk for Toddlers: Free 15-Minute Counting Game 1 to 5 | Learn with Ian",
    "h1": "Counting Walk Activity for Toddlers: Count 1 to 5 in English",
-   "desc": "A free counting walk activity for toddlers and preschoolers, ages 2 to 6. Find and count 1 to 5 things in English around the room or garden. Free printables included.",
+   "desc": "Free 15-minute counting walk for ages 2 to 6. Walk, find and count 1 to 5 things in English, saying one number for each object. Easy to do at home or in class.",
    "learns": "Children count objects from 1 to 5 in English, saying one number for each object.",
    "words": [
     "one",
@@ -1619,7 +1619,7 @@
     "<b>Older children:</b> give a number without the sheet and ask: &ldquo;Can you find <b>four</b> things?&rdquo; Then ask: &ldquo;How many?&rdquo;",
     "<b>Mixed group:</b> pair a younger child with an older one. The older child counts out loud and the younger child touches each thing."
    ],
-   "answer": "Counting Walk Activity for Toddlers is a free activity for ages 2 to 6, taking about 15 minutes. Children count objects from 1 to 5 in English, saying one number for each object.",
+   "answer": "A counting walk is a free 15-minute activity for ages 2 to 6. Children walk, find 1 to 5 things and count them in English, saying one number for each object.",
    "faq": [
     [
      "Can a 2-year-old do this counting walk?",
@@ -1638,7 +1638,16 @@
    "fact_src": {
     "name": "NAEYC: Play",
     "url": "https://www.naeyc.org/resources/topics/play"
-   }
+   },
+   "boosted": "2026-12-03",
+   "title_history": [
+    {
+     "date": "2026-12-03",
+     "old": "Counting Walk Activity for Toddlers: Free 15-Minute Number Game | Learn with Ian",
+     "impressions": 1,
+     "position": 9
+    }
+   ]
   },
   "es": {
    "slug": "contar-hasta-5-en-ingles",
@@ -2231,9 +2240,9 @@
   "pt": {
    "slug": "jogo-vocabulario-comida-em-ingles-para-criancas",
    "topic": "Comida",
-   "title": "Jogo de Vocabulário de Comida em Inglês para Crianças: Grátis de 15 Minutos | Learn with Ian",
+   "title": "Vocabulário de Comida em Inglês para Crianças: Jogo Grátis de 15 Minutos | Learn with Ian",
    "h1": "Jogo de Vocabulário de Comida em Inglês para Crianças com Cesta e Sacola",
-   "desc": "Um jogo grátis de vocabulário de comida em inglês para crianças de 2 a 6 anos. Elas dizem apple, banana, bread, milk e egg e guardam in the basket e in the bag.",
+   "desc": "Jogo grátis de comida em inglês para crianças de 2 a 6 anos: em 15 minutos, dizem apple, banana, bread, milk e egg e guardam in the basket ou in the bag.",
    "learns": "As crianças dizem alimentos em inglês (apple, banana, bread, milk e egg) e dizem onde os colocam: in the basket e in the bag.",
    "words": [
     "apple &middot; maçã",
@@ -2259,7 +2268,7 @@
     "<b>Maiores:</b> peça dois alimentos em uma frase: &ldquo;An apple and milk, please.&rdquo; Depois eles dizem sozinhos &ldquo;In the basket&rdquo;.",
     "<b>Grupo misto:</b> junte uma criança menor com uma maior. A maior diz os nomes e a menor guarda tudo na sacola."
    ],
-   "answer": "O Jogo da Cesta e da Sacola é uma atividade gratuita de vocabulário de comida, de 2 a 6 anos, de cerca de 15 minutos. As crianças dizem em inglês apple, banana, bread, milk e egg, e se vai na cesta ou na sacola.",
+   "answer": "Este jogo grátis de vocabulário de comida em inglês, para crianças de 2 a 6 anos, leva cerca de 15 minutos. A criança diz apple, banana, bread, milk e egg em inglês. Depois ela decide se cada comida vai in the basket ou in the bag.",
    "faq": [
     [
      "Uma criança de 2 anos consegue fazer esta atividade?",
@@ -2278,7 +2287,16 @@
    "fact_src": {
     "name": "NAEYC: Play",
     "url": "https://www.naeyc.org/resources/topics/play"
-   }
+   },
+   "boosted": "2026-12-03",
+   "title_history": [
+    {
+     "date": "2026-12-03",
+     "old": "Jogo de Vocabulário de Comida em Inglês para Crianças: Grátis de 15 Minutos | Learn with Ian",
+     "impressions": 1,
+     "position": 9
+    }
+   ]
   },
   "geo": "2026-12-01",
   "fr": {

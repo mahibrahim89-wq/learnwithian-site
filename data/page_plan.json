@@ -230,6 +230,42 @@
     "es": "actividades de supermercado en ingles para niños",
     "pt": "atividades de supermercado em inglês"
    }
+  },
+  {
+   "id": "color-names-in-english-for-kids-game",
+   "episode": "ian-s-color-day",
+   "idea": "A 15-minute color name hunt: say a color in English (for example red, blue, yellow, green), and the child finds something at home or in class in that color and says the word back. Adults repeat the color name warmly and keep it playful, with no pressure.",
+   "slugs": {
+    "en": "color-names-in-english-for-kids-game",
+    "es": "juego-nombres-de-colores-en-ingles-para-ninos",
+    "pt": "jogo-nomes-de-cores-em-ingles-para-criancas"
+   },
+   "phrases": {
+    "en": "color names in English for kids game",
+    "es": "juego de nombres de colores en inglés para niños",
+    "pt": "jogo de nomes de cores em inglês para crianças"
+   },
+   "added_by": "doctor",
+   "added": "2026-12-03",
+   "from_search": "nome de cores em inglês"
+  },
+  {
+   "id": "color-list-in-english-for-kids",
+   "episode": "ian-s-color-day",
+   "idea": "Together, make a simple color list on one sheet of paper. Use crayons or pencils to draw a stripe for each color, then say the English word as you point to it (for example red, blue, yellow, green). Read the list again at the end and let the child point to each color.",
+   "slugs": {
+    "en": "color-list-in-english-for-kids",
+    "es": "lista-de-colores-en-ingles-para-ninos",
+    "pt": "lista-de-cores-em-ingles-para-criancas"
+   },
+   "phrases": {
+    "en": "color list in English for kids",
+    "es": "lista de colores en inglés para niños",
+    "pt": "lista de cores em inglês para crianças"
+   },
+   "added_by": "doctor",
+   "added": "2026-12-03",
+   "from_search": "lista de cores em inglês"
   }
  ]
 }

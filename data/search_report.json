@@ -2,30 +2,51 @@
  "date": "2026-12-03",
  "property": "https://learnwithian.com/",
  "totals": {
-  "clicks": 1,
-  "impressions": 65
+  "clicks": 2,
+  "impressions": 200
  },
  "pages": [
   {
-   "url": "https://learnwithian.com/ep/shape-hunt.html",
+   "url": "https://learnwithian.com/es/palabras/numeros-en-ingles.html",
    "clicks": 0,
-   "impressions": 14,
+   "impressions": 39,
    "ctr": 0,
-   "position": 87.9
+   "position": 51.7
   },
   {
-   "url": "https://learnwithian.com/ep/zoo-day.html",
+   "url": "https://learnwithian.com/pt/palavras/cores-em-ingles.html",
    "clicks": 0,
-   "impressions": 9,
+   "impressions": 39,
    "ctr": 0,
-   "position": 72.9
+   "position": 64.9
+  },
+  {
+   "url": "https://learnwithian.com/ep/shape-hunt.html",
+   "clicks": 0,
+   "impressions": 21,
+   "ctr": 0,
+   "position": 86.0
   },
   {
    "url": "https://learnwithian.com/ep/ian-s-color-day.html",
    "clicks": 0,
-   "impressions": 8,
+   "impressions": 10,
    "ctr": 0,
-   "position": 80.2
+   "position": 83.7
+  },
+  {
+   "url": "https://learnwithian.com/ep/zoo-day.html",
+   "clicks": 0,
+   "impressions": 10,
+   "ctr": 0,
+   "position": 74.8
+  },
+  {
+   "url": "https://learnwithian.com/es/palabras/navidad-en-ingles.html",
+   "clicks": 0,
+   "impressions": 9,
+   "ctr": 0,
+   "position": 8.1
   },
   {
    "url": "https://learnwithian.com/es/",
@@ -37,16 +58,44 @@
   {
    "url": "https://learnwithian.com/ep/ian-s-christmas-eve.html",
    "clicks": 0,
-   "impressions": 6,
+   "impressions": 7,
    "ctr": 0,
-   "position": 70.2
+   "position": 71.9
+  },
+  {
+   "url": "https://learnwithian.com/pt/palavras/numeros-em-ingles.html",
+   "clicks": 0,
+   "impressions": 7,
+   "ctr": 0,
+   "position": 55.7
   },
   {
    "url": "https://learnwithian.com/",
+   "clicks": 1,
+   "impressions": 6,
+   "ctr": 0.1667,
+   "position": 3
+  },
+  {
+   "url": "https://learnwithian.com/es/palabras/colores-en-ingles.html",
    "clicks": 0,
-   "impressions": 4,
+   "impressions": 5,
    "ctr": 0,
-   "position": 4
+   "position": 61
+  },
+  {
+   "url": "https://learnwithian.com/lessons.html",
+   "clicks": 0,
+   "impressions": 5,
+   "ctr": 0,
+   "position": 25.4
+  },
+  {
+   "url": "https://learnwithian.com/pt/play/",
+   "clicks": 0,
+   "impressions": 5,
+   "ctr": 0,
+   "position": 5.4
   },
   {
    "url": "https://learnwithian.com/ep/little-garden.html",
@@ -56,32 +105,67 @@
    "position": 44.2
   },
   {
-   "url": "https://learnwithian.com/lessons.html",
-   "clicks": 0,
-   "impressions": 4,
-   "ctr": 0,
-   "position": 29.2
+   "url": "https://learnwithian.com/pt/",
+   "clicks": 1,
+   "impressions": 3,
+   "ctr": 0.3333,
+   "position": 25.7
   },
   {
-   "url": "https://learnwithian.com/pt/palavras/cores-em-ingles.html",
+   "url": "https://learnwithian.com/es/palabras/jardin-en-ingles.html",
    "clicks": 0,
    "impressions": 3,
    "ctr": 0,
-   "position": 50.7
+   "position": 20.3
   },
   {
-   "url": "https://learnwithian.com/pt/",
-   "clicks": 1,
-   "impressions": 2,
-   "ctr": 0.5,
-   "position": 35.5
+   "url": "https://learnwithian.com/es/palabras/zoologico-en-ingles.html",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 55
+  },
+  {
+   "url": "https://learnwithian.com/es/play/",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 81.7
   },
   {
    "url": "https://learnwithian.com/free.html",
    "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 6.3
+  },
+  {
+   "url": "https://learnwithian.com/es/palabras/formas-en-ingles.html",
+   "clicks": 0,
    "impressions": 2,
    "ctr": 0,
-   "position": 6.5
+   "position": 35
+  },
+  {
+   "url": "https://learnwithian.com/topic/weather.html",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 42.5
+  },
+  {
+   "url": "https://learnwithian.com/play/counting-walk-activity.html",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 9
+  },
+  {
+   "url": "https://learnwithian.com/pt/ep/zoo-day.html",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 11
   },
   {
    "url": "https://learnwithian.com/pt/palavras/contagem-regressiva-em-ingles.html",
@@ -89,9 +173,78 @@
    "impressions": 1,
    "ctr": 0,
    "position": 7
+  },
+  {
+   "url": "https://learnwithian.com/pt/play/jogo-vocabulario-comida-em-ingles-para-criancas.html",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 9
+  },
+  {
+   "url": "https://learnwithian.com/topic/food.html",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 76
+  },
+  {
+   "url": "https://learnwithian.com/topic/plants.html",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 65
   }
  ],
  "top_searches": [
+  {
+   "query": "cores em inglês",
+   "clicks": 0,
+   "impressions": 10,
+   "position": 77
+  },
+  {
+   "query": "números en inglés",
+   "clicks": 0,
+   "impressions": 10,
+   "position": 59.5
+  },
+  {
+   "query": "numeros en ingles",
+   "clicks": 0,
+   "impressions": 7,
+   "position": 55
+  },
+  {
+   "query": "nome de cores em inglês",
+   "clicks": 0,
+   "impressions": 6,
+   "position": 76.2
+  },
+  {
+   "query": "lista de cores em inglês",
+   "clicks": 0,
+   "impressions": 5,
+   "position": 68.6
+  },
+  {
+   "query": "nomes das cores em ingles",
+   "clicks": 0,
+   "impressions": 3,
+   "position": 60.7
+  },
+  {
+   "query": "numeros en ingles para niños",
+   "clicks": 0,
+   "impressions": 3,
+   "position": 48.3
+  },
+  {
+   "query": "numeros en inglés",
+   "clicks": 0,
+   "impressions": 3,
+   "position": 77.3
+  },
   {
    "query": "colors worksheets pdf",
    "clicks": 0,
@@ -99,16 +252,88 @@
    "position": 94
   },
   {
-   "query": "cores em inglês",
+   "query": "como escreve três em inglês",
    "clicks": 0,
    "impressions": 2,
-   "position": 70.5
+   "position": 46.5
+  },
+  {
+   "query": "contar en ingles",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 73
+  },
+  {
+   "query": "cor em ingles",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 63.5
+  },
+  {
+   "query": "juegos en inglés para niños gratis",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 87
+  },
+  {
+   "query": "palavra cores em inglês",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 68.5
+  },
+  {
+   "query": "shape activity",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 97
+  },
+  {
+   "query": "shapes printable",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 69.5
   },
   {
    "query": "the tiny seed sequencing activity free",
    "clicks": 0,
    "impressions": 2,
    "position": 58.5
+  },
+  {
+   "query": "zoologico en ingles",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 50
+  },
+  {
+   "query": "7 palabras navidad",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 10
+  },
+  {
+   "query": "aprender los numeros en ingles",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 56
+  },
+  {
+   "query": "as cores em inglês",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 46
+  },
+  {
+   "query": "color con j en inglés",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 71
+  },
+  {
+   "query": "colores en ingles",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 65
   },
   {
    "query": "coloring activity",
@@ -123,10 +348,148 @@
    "position": 57
   },
   {
+   "query": "como se dice jardín en inglés",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 27
+  },
+  {
+   "query": "como se dice los números en inglés",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 50
+  },
+  {
+   "query": "cor em inglês",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 78
+  },
+  {
+   "query": "cores em ingle",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 54
+  },
+  {
+   "query": "cores em inglês para crianças",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 7
+  },
+  {
    "query": "crayon color matching printable free",
    "clicks": 0,
    "impressions": 1,
    "position": 63
+  },
+  {
+   "query": "cutting shapes worksheet",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 92
+  },
+  {
+   "query": "cómo se dice jardín en inglés",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 25
+  },
+  {
+   "query": "cómo se dice los números en inglés",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 47
+  },
+  {
+   "query": "formas en ingles",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 49
+  },
+  {
+   "query": "los numeros en ingles",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 48
+  },
+  {
+   "query": "los número en inglés",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 70
+  },
+  {
+   "query": "los números de inglés",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 49
+  },
+  {
+   "query": "los números del 1 al 5 en inglés",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 25
+  },
+  {
+   "query": "nome de cores em ingles",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 82
+  },
+  {
+   "query": "nomes de cores em ingles",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 54
+  },
+  {
+   "query": "numerais em inglês",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 65
+  },
+  {
+   "query": "numero ingles",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 72
+  },
+  {
+   "query": "numeros del 1 al 5 en ingles para niños",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 9
+  },
+  {
+   "query": "número em inglês",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 50
+  },
+  {
+   "query": "número ingles",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 12
+  },
+  {
+   "query": "números em inglês",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 79
+  },
+  {
+   "query": "os números em inglês",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 38
+  },
+  {
+   "query": "paleta de cores em inglês",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 53
   },
   {
    "query": "preschool sequencing cards",
@@ -145,12 +508,6 @@
    "clicks": 0,
    "impressions": 1,
    "position": 94
-  },
-  {
-   "query": "shape activity",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 98
   },
   {
    "query": "shapes activities",
@@ -183,6 +540,18 @@
    "position": 92
   },
   {
+   "query": "todos os numeros em ingles",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 65
+  },
+  {
+   "query": "weather activities pdf",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 77
+  },
+  {
    "query": "year 1 shape activities",
    "clicks": 0,
    "impressions": 1,
@@ -199,25 +568,86 @@
    "clicks": 0,
    "impressions": 1,
    "position": 70
+  },
+  {
+   "query": "zoológico en inglés",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 65
   }
  ],
  "fixed": [
   {
-   "url": "https://learnwithian.com/pt/palavras/contagem-regressiva-em-ingles.html",
+   "url": "https://learnwithian.com/es/palabras/navidad-en-ingles.html",
    "kind": "words",
-   "position": 7,
-   "old": "A contagem regressiva em inglês para crianças: 7 palavras com pronúncia | Learn with Ian",
-   "new": "Contagem regressiva em inglês: 10 a 6 com pronúncia para crianças | Learn with Ian"
+   "position": 8.1,
+   "old": "La Navidad en inglés para niños: 7 palabras con pronunciación | Learn with Ian",
+   "new": "7 palabras de Navidad en inglés para niños, con pronunciación | Learn with Ian"
+  },
+  {
+   "url": "https://learnwithian.com/es/palabras/jardin-en-ingles.html",
+   "kind": "words",
+   "position": 20.3,
+   "old": "El jardín en inglés para niños: 6 palabras con pronunciación | Learn with Ian",
+   "new": "Cómo se dice jardín en inglés: garden y 6 palabras para niños | Learn with Ian"
+  },
+  {
+   "url": "https://learnwithian.com/play/counting-walk-activity.html",
+   "kind": "activity",
+   "position": 9,
+   "old": "Counting Walk Activity for Toddlers: Free 15-Minute Number Game | Learn with Ian",
+   "new": "Counting Walk for Toddlers: Free 15-Minute Counting Game 1 to 5 | Learn with Ian"
+  },
+  {
+   "url": "https://learnwithian.com/pt/play/jogo-vocabulario-comida-em-ingles-para-criancas.html",
+   "kind": "activity",
+   "position": 9,
+   "old": "Jogo de Vocabulário de Comida em Inglês para Crianças: Grátis de 15 Minutos | Learn with Ian",
+   "new": "Vocabulário de Comida em Inglês para Crianças: Jogo Grátis de 15 Minutos | Learn with Ian"
   }
  ],
- "new_topics": [],
+ "new_topics": [
+  {
+   "search": "nome de cores em inglês",
+   "topic": "color-names-in-english-for-kids-game"
+  },
+  {
+   "search": "lista de cores em inglês",
+   "topic": "color-list-in-english-for-kids"
+  }
+ ],
  "notes": [],
  "near_first_page": [
+  {
+   "url": "https://learnwithian.com/es/palabras/navidad-en-ingles.html",
+   "impressions": 9,
+   "position": 8.1
+  },
+  {
+   "url": "https://learnwithian.com/es/palabras/jardin-en-ingles.html",
+   "impressions": 3,
+   "position": 20.3
+  },
   {
    "url": "https://learnwithian.com/pt/palavras/contagem-regressiva-em-ingles.html",
    "impressions": 1,
    "position": 7
+  },
+  {
+   "url": "https://learnwithian.com/play/counting-walk-activity.html",
+   "impressions": 1,
+   "position": 9
+  },
+  {
+   "url": "https://learnwithian.com/pt/play/jogo-vocabulario-comida-em-ingles-para-criancas.html",
+   "impressions": 1,
+   "position": 9
+  },
+  {
+   "url": "https://learnwithian.com/es/palabras/formas-en-ingles.html",
+   "impressions": 2,
+   "position": 35
   }
  ],
- "spent_this_month_usd": 6.6851
+ "spent_this_month_usd": 6.7911
 }
