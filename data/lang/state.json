@@ -61,13 +61,6 @@
   "ui:pins_auto": "212f309003171a46"
  },
  "de": {
-  "_fails": {
-   "ui:discover": {
-    "day": "2026-12-03",
-    "n": 2,
-    "why": "JSONDecodeError('Extra data: line 3 column 1 (char 98)')"
-   }
-  },
   "ui:extras_nav": "48e3c518b20b396f",
   "ui:pins_auto": "212f309003171a46",
   "ui:extras_signup": "661b0a6ff35f0b99",
@@ -79,6 +72,7 @@
   "ui:weave": "2c62fe45de61d839",
   "ui:first_words": "691f468220404361",
   "ui:geo_site": "cbea84b75db3b392",
-  "ui:flashcards": "6d9c210ef4976005"
+  "ui:flashcards": "6d9c210ef4976005",
+  "ui:discover": "6c4a8434b6932a1f"
  }
 }
