@@ -20,13 +20,15 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import langs  # noqa: E402
 import pages_write as w  # noqa: E402
 
 FILE = ROOT / "data" / "youtube_es_pt.json"
 DONE_CSV = "https://docs.google.com/spreadsheets/d/1oxDQWj9UmokHvhHp05L9GPgZxyOlyMZ3ctli8nORgsc/gviz/tq?tqx=out:csv&sheet=yt_titles"
 PAUSE = ROOT / "data" / "PAUSE_TRANSLATIONS"
 MAX_PER_RUN = 3
-BANNED = ["$", "precio", "preço", "comprar", "compra", "tienda", "loja", "etsy", "payhip", "gumroad", "amazon", "2-5", "2 a 5"]
+BANNED = ["$", "precio", "preço", "comprar", "compra", "tienda", "loja", "etsy", "payhip", "gumroad", "amazon", "2-5", "2 a 5",
+          "prix", "acheter", "boutique", "2 à 5"]
 
 T = {
     "es": dict(must="en inglés para niños", intro="Aprende inglés jugando con Ian. El video está en inglés: tu hijo escucha y repite las palabras en inglés.",
@@ -38,6 +40,16 @@ T = {
                act="Atividade grátis de 15 minutos:", end="Learn with Ian: desenhos curtos e calmos para aprender inglês.",
                lang="Brazilian Portuguese", learner="As crianças"),
 }
+# The other languages of the site (scripts/langs.py). Each one gets its title and description after the Spanish and
+# Portuguese ones, in the same entry (entry["fr"], entry["status_fr"]). To add a language, add its block here.
+MORE = {
+    "fr": dict(must="en anglais pour enfants", intro="Apprenez l'anglais en jouant avec Ian. La vidéo est en anglais : votre enfant écoute et répète les mots en anglais.",
+               age="Pour les enfants de 2 à 6 ans, à la maison ou en classe.", games="Jeux à imprimer gratuits et plan de cours en français :",
+               act="Activité gratuite de 15 minutes :", end="Learn with Ian : des dessins animés courts et doux pour apprendre l'anglais.",
+               lang="French", learner="Les enfants"),
+}
+T.update(MORE)
+MAX_MORE_PER_RUN = 10
 
 
 def page_bits(lang, slug):
@@ -65,9 +77,9 @@ def build(lang, slug, phrase, learn, h1):
     return {"title": title, "description": "\n".join(desc)}
 
 
-def problems_of(entry):
+def problems_of(entry, only=("es", "pt")):
     p = []
-    for lang in ("es", "pt"):
+    for lang in only:
         x = entry[lang]
         if len(x["title"]) > 100:
             p.append(f"{lang}: title too long ({len(x['title'])})")
@@ -97,6 +109,58 @@ Titles already used for other episodes (do not repeat their phrase):
 No prices, no shops, no "buy". Return JSON only: {{"es": {{"phrase": "...", "learn": "..."}}, "pt": {{"phrase": "...", "learn": "..."}}}}"""
 
 
+def prompt_more(lang, slug, facts, bits, used):
+    t = T[lang]
+    ex = "\n".join(f"- {x}" for x in used[:6])
+    return f"""Episode "{facts['ep_title']}" of Learn with Ian, an English-learning cartoon for children aged 2 to 6.
+English page text (what it teaches): {w.episode_text(slug)[:1200]}
+{t['lang']} page: title "{bits[0]}", description "{bits[1]}"
+
+Write, for YouTube search in {t['lang']}:
+1. phrase: what the episode teaches as parents search it, ending exactly with "{t['must']}". 3 to 8 words. Natural {t['lang']}.
+2. learn: ONE short sentence starting "{t['learner']}" saying what children learn, true to the episode text. If it lists the English words, keep those words in English.
+Titles already used for other episodes (do not repeat their phrase):
+{ex}
+No prices, no shops, no "buy". Return JSON only: {{"phrase": "...", "learn": "..."}}"""
+
+
+def more_languages(data, budget):
+    """French (and each later language): one title and description per episode, kept beside the Spanish and Portuguese ones."""
+    eps, made = data["episodes"], 0
+    for lang in [l for l in langs.SHOWN if l in MORE]:
+        for ytid, entry in eps.items():
+            slug = entry["slug"]
+            if entry.get(lang) or made >= MAX_MORE_PER_RUN or not (ROOT / lang / "ep" / f"{slug}.html").exists():
+                continue
+            facts, bits = w.episode_facts(slug), page_bits(lang, slug)
+            used = [e[lang]["title"] for e in eps.values() if e.get(lang)]
+            probs = ["not tried"]
+            for attempt in (1, 2):
+                if not budget.can_call():
+                    print("translations: call limit reached, the rest comes tomorrow")
+                    return
+                try:
+                    extra = "" if attempt == 1 else "\nFix these problems: " + "; ".join(probs)
+                    ans = w.parse_json(w.ask_claude(budget, w.RULES, prompt_more(lang, slug, facts, bits, used) + extra))
+                    phrase = w.clean(ans["phrase"]).strip().rstrip(".")
+                    phrase = phrase[0].upper() + phrase[1:]
+                    learn = w.clean(ans["learn"]).strip()
+                    learn = learn if learn.endswith(".") else learn + "."
+                    if not learn.startswith(T[lang]["learner"]):
+                        raise ValueError(f"{lang}: learn must start with {T[lang]['learner']}")
+                    built = build(lang, slug, phrase, learn, bits[0])
+                    probs = problems_of({lang: built}, only=(lang,))
+                except Exception as e:
+                    probs = [str(e)[:200]]
+                if not probs:
+                    entry[lang], entry[f"status_{lang}"] = built, "ready"
+                    w.save(FILE, data)
+                    made += 1
+                    print(f"translations: {lang} ready for {slug}: {built['title']}")
+                    break
+                print(f"translations: {lang} try {attempt} for {slug}: {probs}")
+
+
 def main():
     if PAUSE.exists():
         print("translations: paused")
@@ -111,19 +175,32 @@ def main():
             if len(row) >= 3 and row[0] in eps and row[2].strip().lower() == "done" and eps[row[0]].get("status") != "done":
                 eps[row[0]].update(status="done", done=row[1])
                 print(f"translations: {eps[row[0]]['slug']} marked done (pasted {row[1]})")
+            m = re.fullmatch(r"done ([a-z]{2})", row[2].strip().lower()) if len(row) >= 3 else None  # "done fr": that language was pasted
+            if m and row[0] in eps and eps[row[0]].get(m.group(1)) and eps[row[0]].get(f"status_{m.group(1)}") != "done":
+                eps[row[0]][f"status_{m.group(1)}"] = "done"
+                print(f"translations: {eps[row[0]]['slug']} {m.group(1)} marked done (pasted {row[1]})")
         w.save(FILE, data)
     except Exception as e:
         print(f"translations: could not read the done list: {e}")
     have = {e["slug"] for e in eps.values()}
     todo = [s for s in w.site_episodes() if s not in have]
     print(f"translations: {len(todo)} episode(s) without Spanish/Portuguese titles")
-    if not todo:
-        return
     import os
     if not os.environ.get("ANTHROPIC_API_KEY"):
         print("translations: no key")
         return
     budget = w.Budget()
+    try:
+        main_languages(data, eps, todo, budget)
+    finally:
+        w.MAX_CALLS_PER_RUN = max(w.MAX_CALLS_PER_RUN, 30)  # the other languages have their own limit (MAX_MORE_PER_RUN)
+        try:
+            more_languages(data, budget)
+        except Exception as e:
+            print(f"translations: other languages stopped: {e}")
+
+
+def main_languages(data, eps, todo, budget):
     for slug in todo[:MAX_PER_RUN]:
         facts = w.episode_facts(slug)
         if not facts["ytid"] or facts["ytid"] in eps:
