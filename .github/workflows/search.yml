@@ -4,7 +4,7 @@ name: Search Doctor (weekly)
 # but not clicked, and new topics from real searches. Off switch: data/PAUSE_DOCTOR.
 on:
   schedule:
-    - cron: "13 5 * * 6"
+    - cron: "13 5 * * *"
   workflow_dispatch:
 
 permissions:

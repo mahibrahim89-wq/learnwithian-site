@@ -2,11 +2,18 @@
 
 1. Report: every page with its searches, impressions (people who saw it in Google), clicks and
    position for the last 28 days -> data/search_report.json (read in the Saturday check).
-2. Fix titles: a free activity page (data/pages.json) that is seen a lot but almost never clicked
-   gets a better title and description, written with Claude and checked by pages_check.py.
-   At most MAX_FIXES pages a week, and each page at most once every 28 days.
+2. Boost the pages that almost reach the first page of Google (3 Dec 2026, Mahmoud: "نعمل ايه
+   تاني عشان نظهر اكتر"). Every page type counts: activity pages, word pages, parent questions and
+   flashcards. A page that Google already shows around places 4 to 35 gets a better title,
+   description and first answer, written with Claude from the real searches that show it.
+   Moving a page from place 8 to place 3 brings several times more visits; moving place 77 to 60
+   brings nothing, so the pages far away are left alone.
+   Only the written languages (English, Spanish, Portuguese) are rewritten: the translated
+   languages follow by themselves when lang_fill.py sees the Spanish text change.
+   At most MAX_FIXES pages a run, and each page at most once every 28 days.
 3. New topics: real searches that bring people to the site but have no page of their own become
-   new topics in data/page_plan.json; the writer robot writes them. At most MAX_NEW_TOPICS a week.
+   new topics in data/page_plan.json; the writer robot writes them. At most MAX_NEW_TOPICS a run.
+   Long, specific searches only: a young site cannot win the short, broad ones.
 
 Google login is keyless (see gsc_session); Claude uses the ANTHROPIC_API_KEY secret.
 Without data (a new site) it only writes the report. Off switch: data/PAUSE_DOCTOR.
@@ -22,18 +29,25 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import langs  # noqa: E402
 import pages_check  # noqa: E402
 import pages_write as w  # noqa: E402  (shares the Claude call, the budget and the episode helpers)
 
 SITE = "https://learnwithian.com"
+WRITTEN = ("en", "es", "pt")  # the doctor rewrites these; fr, de and the next ones follow by translation
 PREFIX_OF = {"en": "", "es": "es/", "pt": "pt/"}
 PROPERTIES = ["sc-domain:learnwithian.com", "https://learnwithian.com/", "https://www.learnwithian.com/"]
 REPORT = ROOT / "data" / "search_report.json"
 PAUSE = ROOT / "data" / "PAUSE_DOCTOR"
-MAX_FIXES = 3
-MAX_NEW_TOPICS = 2
-FIX_MIN_IMPRESSIONS, FIX_MAX_CTR, FIX_MAX_POSITION = 80, 0.01, 20
-TOPIC_MIN_IMPRESSIONS = 15
+MAX_FIXES = 4
+MAX_NEW_TOPICS = 3
+# A page is worth boosting when Google already shows it near the first page. The old numbers
+# (80 impressions, place 20) never fired on a site this young: our best page had 39 in 28 days.
+BOOST_MIN_IMPRESSIONS = 1  # the whole site sees about 60 impressions a day: one is already a signal
+BOOST_MIN_POSITION, BOOST_MAX_POSITION = 3.5, 35.0
+TOPIC_MIN_IMPRESSIONS = 3
+TOPIC_MIN_WORDS = 4  # "cores em ingles para criancas" is winnable, "cores em ingles" is not
+BANNED = ("$", "precio", "preco", "comprar", "price", "buy ", "shop", "store", "loja", "tienda")
 
 
 def plain(s):
@@ -87,12 +101,69 @@ def find_property(sess):
     raise RuntimeError("no Search Console property is shared with the robot")
 
 
-def page_of_url(pages, url):
-    for t in pages:
-        for l in ("en", "es", "pt"):
-            if t.get(l) and url.rstrip("/").endswith(f"{PREFIX_OF[l]}play/{t[l]['slug']}.html"):
-                return t, l
-    return None, None
+# Every kind of page the doctor can boost: its data file and where its pages live on the site.
+KINDS = (
+    ("activity", "pages.json", lambda l, slug: f"{PREFIX_OF[l]}play/{slug}.html"),
+    ("words", "words.json", lambda l, slug: f"{langs.words_dir(l)}/{slug}.html" if l != "en" else None),
+    ("guide", "guides.json", lambda l, slug: f"{langs.guides_dir(l)}/{slug}.html"),
+    ("cards", "flashcards.json", lambda l, slug: f"{langs.cards_dir(l)}/{slug}.html"),
+)
+
+
+def site_index():
+    """{url path -> (kind, file name, the entry, language)} for every page the doctor may rewrite."""
+    out, files = {}, {}
+    for kind, name, path_of in KINDS:
+        items = w.load(ROOT / "data" / name, [])
+        files[name] = items
+        for entry in items:
+            for l in WRITTEN:
+                d = entry.get(l)
+                if not isinstance(d, dict) or not d.get("slug"):
+                    continue
+                rel = path_of(l, d["slug"])
+                if rel:
+                    out[f"{SITE}/{rel}"] = (kind, name, entry, l)
+    return out, files
+
+
+def boost_text(budget, kind, d, l, rows):
+    """A better title, description and first answer for a page Google already shows near the top."""
+    qs = ", ".join(f"\"{r['keys'][1]}\" (seen {int(r['impressions'])} times, place {round(r['position'])})" for r in rows[:8]) or "none recorded"
+    return w.parse_json(w.ask_claude(budget, w.RULES, f"""This free {kind} page of our site is already shown by Google near the first page, but not high enough to be visited.
+Language: {l}.
+Current title: {d['title']}
+Current description: {d['desc']}
+Current first answer: {d.get('answer', '')}
+The real searches that show this page: {qs}
+
+Rewrite the three so they answer those real searches directly and honestly. The page itself does not change, so promise nothing that is not already on it.
+- title: at most 95 characters, ends with " | Learn with Ian", starts with the words people actually search.
+- desc: 140 to 170 characters, says it is free and says the ages (en "ages 2 to 6", es "2 a 6 años", pt "2 a 6 anos").
+- answer: 2 or 3 short sentences that answer the main search in the first line, keeping every English word that is inside <b>…</b> in the current answer, with the same <b> tags.
+Keep the facts true (how many words or cards the page has). No prices, no shops. Same language as the current text.
+Return JSON: {{"title": "...", "desc": "...", "answer": "..."}}"""))
+
+
+def boost_ok(kind, entry, l, new, old):
+    """Refuse a rewrite that breaks a rule, so a bad answer can never reach the site."""
+    bad = []
+    t, desc, ans = new["title"], new["desc"], new["answer"]
+    if len(t) > 100 or not t.endswith(" | Learn with Ian"):
+        bad.append("title")
+    if not 100 <= len(desc) <= 200:
+        bad.append("desc length")
+    if old.get("answer") and not 50 <= len(ans) <= 700:
+        bad.append("answer length")
+    low = f"{t} {desc} {ans}".lower()
+    if any(x in low for x in BANNED):
+        bad.append("price or shop words")
+    for b in re.findall(r"<b>(.*?)</b>", old.get("answer", "")):
+        if b not in ans:
+            bad.append(f"lost the English word {b}")
+    if kind == "activity":
+        bad += [x for x in pages_check.check_topic(entry, []) if x.startswith(l)]
+    return bad
 
 
 def better_title(budget, t, l, rows):
@@ -150,51 +221,68 @@ def main():
     plan_doc = w.load(w.PLAN, {"topics": []})
     plan = plan_doc["topics"]
 
-    # 2) fix titles of activity pages that are seen but not clicked
+    # 2) boost the pages that almost reach the first page of Google
     if key:
-        fixes = 0
-        for r in sorted(by_page, key=lambda r: -r["impressions"]):
+        index, files = site_index()
+        fixes, seen_entries, changed = 0, set(), set()
+        # closest to the first page and most seen first: impressions divided by the place
+        near = [r for r in by_page
+                if r["impressions"] >= BOOST_MIN_IMPRESSIONS and BOOST_MIN_POSITION <= r["position"] <= BOOST_MAX_POSITION
+                and r["keys"][0].rstrip("/") in {u.rstrip("/") for u in index}]
+        report["near_first_page"] = [{"url": r["keys"][0], "impressions": int(r["impressions"]), "position": round(r["position"], 1)}
+                                     for r in sorted(near, key=lambda r: -r["impressions"] / max(r["position"], 1))][:30]
+        for r in sorted(near, key=lambda r: -r["impressions"] / max(r["position"], 1)):
             if fixes >= MAX_FIXES or not budget.can_call():
                 break
-            if r["impressions"] < FIX_MIN_IMPRESSIONS or r["ctr"] > FIX_MAX_CTR or r["position"] > FIX_MAX_POSITION:
+            url = r["keys"][0]
+            hit = index.get(url) or index.get(url.rstrip("/")) or index.get(url + "/")
+            if not hit:
                 continue
-            t, l = page_of_url(pages, r["keys"][0])
-            if not t or t[l].get("title_fixed", "") > (w.today() - datetime.timedelta(days=28)).isoformat():
-                continue
-            rows = sorted([x for x in by_pq if x["keys"][0] == r["keys"][0]], key=lambda x: -x["impressions"])
+            kind, name, entry, l = hit
+            d = entry[l]
+            if id(entry) in seen_entries or d.get("boosted", "") > (w.today() - datetime.timedelta(days=28)).isoformat():
+                continue  # one rewrite per page every 28 days, and one language of an entry per run
+            rows = sorted([x for x in by_pq if x["keys"][0] == url], key=lambda x: -x["impressions"])
             try:
-                title, desc = better_title(budget, t, l, rows)
-                old = dict(t[l])
-                t[l]["title"], t[l]["desc"] = title, desc
-                problems = [p for p in pages_check.check_topic(t, pages) if p.startswith(l)]
-                if len(title) > 100 or not 100 <= len(desc) <= 200:
-                    problems.append("length")
+                got = boost_text(budget, kind, d, l, rows)
+                ans = {k: w.clean(got.get(k, "")) for k in ("title", "desc", "answer")}
+                old = {k: d.get(k) for k in ("title", "desc", "answer")}
+                d["title"], d["desc"] = ans["title"], ans["desc"]
+                if old.get("answer"):
+                    d["answer"] = ans["answer"]
+                problems = boost_ok(kind, entry, l, ans, old)
                 if problems:
-                    t[l].update({k: old[k] for k in ("title", "desc")})
-                    report["notes"].append(f"title fix for {r['keys'][0]} rejected: {problems[:3]}")
+                    d.update({k: v for k, v in old.items() if v is not None})
+                    report["notes"].append(f"boost for {url} rejected: {problems[:3]}")
                     continue
-                t[l]["title_fixed"] = today
-                t[l].setdefault("title_history", []).append({"date": today, "old": old["title"], "impressions": int(r["impressions"]), "ctr": round(r["ctr"], 4)})
+                d["boosted"] = today
+                d.setdefault("title_history", []).append({"date": today, "old": old["title"],
+                                                          "impressions": int(r["impressions"]), "position": round(r["position"], 1)})
                 fixes += 1
-                report["fixed"].append({"url": r["keys"][0], "old": old["title"], "new": title})
-                print(f"doctor: new title for {r['keys'][0]}: {title}")
+                seen_entries.add(id(entry))
+                changed.add(name)
+                report["fixed"].append({"url": url, "kind": kind, "position": round(r["position"], 1),
+                                        "old": old["title"], "new": ans["title"]})
+                print(f"doctor: boosted {kind} page at place {round(r['position'])}: {url}")
             except Exception as e:
-                report["notes"].append(f"title fix for {r['keys'][0]} failed: {str(e)[:150]}")
-        w.save(w.PAGES, pages)
+                report["notes"].append(f"boost for {url} failed: {str(e)[:150]}")
+        for name in changed:  # only the files that really changed, so the history stays readable
+            w.save(ROOT / "data" / name, files[name])
+        pages = w.load(w.PAGES, [])  # re-read, the booster may have changed it
 
     # 3) real searches without their own page -> new topics for the writer
     if key:
         known = plain(" ".join([v for t in plan if t.get("phrases") for v in t["phrases"].values()] +
                                [t[l]["title"] for t in pages for l in ("en", "es", "pt") if t.get(l)]))
         # searches where one of our pages already shows on the first two Google pages
-        ranked = {plain(x["keys"][1]) for x in by_pq if x["position"] <= 20 and ("/play/" in x["keys"][0] or "/ep/" in x["keys"][0])}
+        ranked = {plain(x["keys"][1]) for x in by_pq if x["position"] <= 25}  # any page of ours already near the top
         added = 0
         for r in sorted(by_q, key=lambda r: -r["impressions"]):
             if added >= MAX_NEW_TOPICS or not budget.can_call():
                 break
             q = r["keys"][0].lower().strip()
-            if r["impressions"] < TOPIC_MIN_IMPRESSIONS or "learn with ian" in q or "ian" == q or len(q.split()) < 3:
-                continue
+            if r["impressions"] < TOPIC_MIN_IMPRESSIONS or "learn with ian" in q or "ian" == q or len(q.split()) < TOPIC_MIN_WORDS:
+                continue  # short, broad searches are owned by old big sites: we do not spend a page on them
             if plain(q) in ranked:
                 continue  # we already have a page that shows for it
             if all(word in known for word in re.findall(r"[a-z]+", plain(q)) if len(word) > 3):
@@ -221,7 +309,8 @@ def main():
 
     report["spent_this_month_usd"] = budget.spent()
     w.save(REPORT, report)
-    print(f"doctor: done. fixed {len(report['fixed'])} titles, added {len(report['new_topics'])} topics")
+    print(f"doctor: done. boosted {len(report['fixed'])} pages, added {len(report['new_topics'])} topics, "
+          f"{len(report.get('near_first_page', []))} pages are near the first page")
 
 
 if __name__ == "__main__":

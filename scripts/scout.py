@@ -171,6 +171,16 @@ def seeds_prompt(missing):
 Return JSON: {{"<episode slug>": {{"en": ["..."], "es": ["..."], "pt": ["..."]}}, ...}}"""
 
 
+MIN_WORDS = 4  # Search Console, 3 Dec 2026: we sit at place 7 for "cores em ingles para criancas"
+               # and at place 77 for "cores em ingles". Only the long, specific searches are winnable.
+
+
+def specific(phrases):
+    """Keep the long, specific searches. If an episode has none, allow the 3-word ones."""
+    long = {p: s for p, s in phrases.items() if len(p.split()) >= MIN_WORDS}
+    return long or {p: s for p, s in phrases.items() if len(p.split()) >= 3}
+
+
 def pick_prompt(room, episodes, found, plan, pages):
     used = sorted({v for t in plan if t.get("phrases") for v in t["phrases"].values()}
                   | {t[l]["title"] for t in pages for l in LANGS if t.get(l)})
@@ -180,7 +190,7 @@ def pick_prompt(room, episodes, found, plan, pages):
         lines = [f"EPISODE {ep} (\"{W.episode_facts(ep)['ep_title']}\", already has {count[ep]} activity topics). It teaches: "
                  + W.episode_text(ep)[:350]]
         for lang in LANGS:
-            top = sorted(found[ep][lang].items(), key=lambda kv: (-len(kv[1]), -len(kv[0].split()), kv[0]))[:PER_EPISODE_TO_CLAUDE]
+            top = sorted(specific(found[ep][lang]).items(), key=lambda kv: (-len(kv[1]), -len(kv[0].split()), kv[0]))[:PER_EPISODE_TO_CLAUDE]
             lines.append(f"  real searches ({lang}): " + " | ".join(f"{p} [{len(s)}]" for p, s in top) if top else f"  real searches ({lang}): none")
         blocks.append("\n".join(lines))
     return f"""Below are real search suggestions (what people type into Google, YouTube, Bing and DuckDuckGo), per episode. The number in [ ] is how many services showed the phrase.
@@ -190,7 +200,7 @@ Each topic must:
 - answer a real search from the lists (copy that search exactly into "evidence"; English evidence is required, Spanish and Portuguese evidence when a listed search fits, otherwise ""),
 - be a different activity and a different search phrase from everything already used: {used}
 - be doable with household or classroom things, be true to what the episode teaches, and need no drawing, printing or screen.
-Prefer the longer, more specific searches (4 words or more, e.g. with an age, a place or a kind of game) over the broadest ones: a young site cannot win the broadest phrases.
+Only the long, specific searches are worth a page (4 words or more, e.g. with an age, a place or a kind of game). Our site is young: Google puts us around place 77 for a broad phrase like "cores em ingles" and around place 7 for "cores em ingles para criancas". Never choose a topic whose phrase is 3 words or shorter.
 The "phrases" must be correctly spelled, with accents (inglés, inglês), even when the copied evidence has none.
 Slugs are short: 3 to 5 words that name the activity or the search (e.g. winter-clothes-game, juego-de-colores-en-ingles).
 If nothing good is left for an episode, skip it. Fewer good topics is better than weak ones.
