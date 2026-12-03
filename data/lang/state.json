@@ -64,7 +64,7 @@
   "_fails": {
    "ui:discover": {
     "day": "2026-12-03",
-    "n": 1,
+    "n": 2,
     "why": "JSONDecodeError('Extra data: line 3 column 1 (char 98)')"
    }
   },
