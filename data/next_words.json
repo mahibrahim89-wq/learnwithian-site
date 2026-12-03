@@ -1,5 +1,116 @@
 {
  "updated": "2026-12-03",
- "ready": [],
+ "ready": [
+  {
+   "topic": "bath time",
+   "words": [
+    "soap",
+    "duck",
+    "towel",
+    "bubbles",
+    "tub",
+    "splash"
+   ]
+  },
+  {
+   "topic": "getting dressed",
+   "words": [
+    "shirt",
+    "pants",
+    "socks",
+    "shoes",
+    "dress",
+    "button"
+   ]
+  },
+  {
+   "topic": "breakfast",
+   "words": [
+    "toast",
+    "cereal",
+    "spoon",
+    "bowl",
+    "cup",
+    "jam"
+   ]
+  },
+  {
+   "topic": "the park",
+   "words": [
+    "slide",
+    "bench",
+    "grass",
+    "kite",
+    "ball",
+    "run"
+   ]
+  },
+  {
+   "topic": "rain",
+   "words": [
+    "rain",
+    "umbrella",
+    "cloud",
+    "puddle",
+    "drip",
+    "mud"
+   ]
+  },
+  {
+   "topic": "the beach",
+   "words": [
+    "sand",
+    "wave",
+    "shell",
+    "bucket",
+    "spade",
+    "crab"
+   ]
+  },
+  {
+   "topic": "pets",
+   "words": [
+    "dog",
+    "cat",
+    "fish",
+    "bunny",
+    "bird",
+    "bone"
+   ]
+  },
+  {
+   "topic": "the doctor",
+   "words": [
+    "doctor",
+    "nurse",
+    "bandage",
+    "medicine",
+    "cough",
+    "sneeze"
+   ]
+  },
+  {
+   "topic": "brushing teeth",
+   "words": [
+    "toothbrush",
+    "toothpaste",
+    "teeth",
+    "mouth",
+    "sink",
+    "smile"
+   ]
+  },
+  {
+   "topic": "bedtime",
+   "words": [
+    "bed",
+    "pillow",
+    "blanket",
+    "pajamas",
+    "teddy",
+    "yawn"
+   ]
+  }
+ ],
  "used": []
 }

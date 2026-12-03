@@ -9,5 +9,35 @@ HOW TO USE THIS
 - The story, the scenes, the dialogue, the songs and the EPISODE PLAN stay yours.
   This file is only the word list.
 
+READY - bath time
+soap, duck, towel, bubbles, tub, splash
+
+READY - getting dressed
+shirt, pants, socks, shoes, dress, button
+
+READY - breakfast
+toast, cereal, spoon, bowl, cup, jam
+
+READY - the park
+slide, bench, grass, kite, ball, run
+
+READY - rain
+rain, umbrella, cloud, puddle, drip, mud
+
+READY - the beach
+sand, wave, shell, bucket, spade, crab
+
+READY - pets
+dog, cat, fish, bunny, bird, bone
+
+READY - the doctor
+doctor, nurse, bandage, medicine, cough, sneeze
+
+READY - brushing teeth
+toothbrush, toothpaste, teeth, mouth, sink, smile
+
+READY - bedtime
+bed, pillow, blanket, pajamas, teddy, yawn
+
 ALREADY TAUGHT - never use any of these again
 animal, apple, bag, banana, bell, big, black, blue, boots, bow, bread, brown, cart, circle, coat, cold, corner, count, count down, egg, eight, five, four, gloves, green, grow, hat, hop, juice, lights, milk, nine, one, orange, pink, plant, present, purple, red, ribbon, scarf, seed, seven, shape, six, small, snow, soil, square, star, stomp, sun, swing, ten, three, tree, triangle, two, waddle, water, white, yellow, zoo
