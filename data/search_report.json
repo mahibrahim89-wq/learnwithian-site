@@ -1,41 +1,90 @@
 {
- "date": "2026-11-28",
+ "date": "2026-12-03",
  "property": "https://learnwithian.com/",
  "totals": {
-  "clicks": 0,
-  "impressions": 5
+  "clicks": 1,
+  "impressions": 65
  },
  "pages": [
   {
-   "url": "https://learnwithian.com/ep/ian-s-christmas-eve.html",
+   "url": "https://learnwithian.com/ep/shape-hunt.html",
    "clicks": 0,
-   "impressions": 1,
+   "impressions": 14,
    "ctr": 0,
-   "position": 53
+   "position": 87.9
+  },
+  {
+   "url": "https://learnwithian.com/ep/zoo-day.html",
+   "clicks": 0,
+   "impressions": 9,
+   "ctr": 0,
+   "position": 72.9
   },
   {
    "url": "https://learnwithian.com/ep/ian-s-color-day.html",
    "clicks": 0,
-   "impressions": 1,
+   "impressions": 8,
    "ctr": 0,
-   "position": 92
-  },
-  {
-   "url": "https://learnwithian.com/ep/shape-hunt.html",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 94
+   "position": 80.2
   },
   {
    "url": "https://learnwithian.com/es/",
    "clicks": 0,
-   "impressions": 1,
+   "impressions": 8,
    "ctr": 0,
-   "position": 1
+   "position": 5.1
+  },
+  {
+   "url": "https://learnwithian.com/ep/ian-s-christmas-eve.html",
+   "clicks": 0,
+   "impressions": 6,
+   "ctr": 0,
+   "position": 70.2
+  },
+  {
+   "url": "https://learnwithian.com/",
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 4
+  },
+  {
+   "url": "https://learnwithian.com/ep/little-garden.html",
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 44.2
+  },
+  {
+   "url": "https://learnwithian.com/lessons.html",
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 29.2
+  },
+  {
+   "url": "https://learnwithian.com/pt/palavras/cores-em-ingles.html",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 50.7
+  },
+  {
+   "url": "https://learnwithian.com/pt/",
+   "clicks": 1,
+   "impressions": 2,
+   "ctr": 0.5,
+   "position": 35.5
   },
   {
    "url": "https://learnwithian.com/free.html",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 6.5
+  },
+  {
+   "url": "https://learnwithian.com/pt/palavras/contagem-regressiva-em-ingles.html",
    "clicks": 0,
    "impressions": 1,
    "ctr": 0,
@@ -46,8 +95,38 @@
   {
    "query": "colors worksheets pdf",
    "clicks": 0,
+   "impressions": 2,
+   "position": 94
+  },
+  {
+   "query": "cores em inglês",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 70.5
+  },
+  {
+   "query": "the tiny seed sequencing activity free",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 58.5
+  },
+  {
+   "query": "coloring activity",
+   "clicks": 0,
    "impressions": 1,
-   "position": 92
+   "position": 89
+  },
+  {
+   "query": "colors lesson plan pdf",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 57
+  },
+  {
+   "query": "crayon color matching printable free",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 63
   },
   {
    "query": "preschool sequencing cards",
@@ -56,14 +135,89 @@
    "position": 53
   },
   {
+   "query": "sequencing cards pdf",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 62
+  },
+  {
    "query": "shape activities for toddlers",
    "clicks": 0,
    "impressions": 1,
    "position": 94
+  },
+  {
+   "query": "shape activity",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 98
+  },
+  {
+   "query": "shapes activities",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 94
+  },
+  {
+   "query": "shapes for kids printable",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 91
+  },
+  {
+   "query": "shapes printout",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 73
+  },
+  {
+   "query": "shapes worksheets for preschool pdf",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 81
+  },
+  {
+   "query": "toddler shapes activities",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 92
+  },
+  {
+   "query": "year 1 shape activities",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 69
+  },
+  {
+   "query": "zoo activities preschool",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 82
+  },
+  {
+   "query": "zoo printable",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 70
   }
  ],
- "fixed": [],
+ "fixed": [
+  {
+   "url": "https://learnwithian.com/pt/palavras/contagem-regressiva-em-ingles.html",
+   "kind": "words",
+   "position": 7,
+   "old": "A contagem regressiva em inglês para crianças: 7 palavras com pronúncia | Learn with Ian",
+   "new": "Contagem regressiva em inglês: 10 a 6 com pronúncia para crianças | Learn with Ian"
+  }
+ ],
  "new_topics": [],
  "notes": [],
- "spent_this_month_usd": 0.7003
+ "near_first_page": [
+  {
+   "url": "https://learnwithian.com/pt/palavras/contagem-regressiva-em-ingles.html",
+   "impressions": 1,
+   "position": 7
+  }
+ ],
+ "spent_this_month_usd": 6.6851
 }
