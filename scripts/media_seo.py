@@ -78,7 +78,8 @@ def free_files(names):
                            f"Free printable worksheet – {name or kw} (ages 2 to 6)")
         # Latin plan (2 Dec 2026): the same free page with Spanish / Portuguese instructions, named in that language
         for lang, tail, alt in (("es", "hoja-para-imprimir-gratis-ingles-para-ninos", "Hoja para imprimir gratis – {t} (inglés para niños de 2 a 6 años)"),
-                                ("pt", "folha-para-imprimir-gratis-ingles-para-criancas", "Folha para imprimir grátis – {t} (inglês para crianças de 2 a 6 anos)")):
+                                ("pt", "folha-para-imprimir-gratis-ingles-para-criancas", "Folha para imprimir grátis – {t} (inglês para crianças de 2 a 6 anos)"),
+                                ("fr", "feuille-a-imprimer-gratuite-anglais-pour-enfants", "Feuille à imprimer gratuite – {t} (anglais pour enfants de 2 à 6 ans)")):
             ml = re.search(r"/d/([A-Za-z0-9_-]{20,})", r.get(f"free_pdf_{lang}") or "")
             if not ml:
                 continue
@@ -86,6 +87,12 @@ def free_files(names):
                 title = (json.loads(r.get(lang) or "{}").get("title") or "").strip()
             except Exception:
                 title = ""
+            if not title:  # translated languages keep their episode titles in data/lang/extras.json
+                try:
+                    filled = json.loads((ROOT / "data" / "lang" / "extras.json").read_text(encoding="utf-8"))
+                    title = ((filled.get(lang) or {}).get((r.get("youtube_id") or "").strip()) or {}).get("title", "").strip()
+                except Exception:
+                    title = ""
             title = title or name or kw
             plain = unicodedata.normalize("NFKD", title).encode("ascii", "ignore").decode()
             out[ml.group(1)] = (f"{slugify(plain)}-{tail}", alt.format(t=title))
