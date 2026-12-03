@@ -47,8 +47,8 @@ MORE = {
                age="Pour les enfants de 2 à 6 ans, à la maison ou en classe.", games="Jeux à imprimer gratuits et plan de cours en français :",
                act="Activité gratuite de 15 minutes :", end="Learn with Ian : des dessins animés courts et doux pour apprendre l'anglais.",
                lang="French", learner="Les enfants"),
-    "de": dict(must="englisch für kinder", intro="Englisch lernen und spielen mit Ian. Das Video ist auf Englisch: Dein Kind hört zu und spricht die englischen Wörter nach.",
-               age="Für Kinder von 2 bis 6 Jahren, zu Hause oder im Kindergarten.", games="Kostenlose Spiele zum Ausdrucken und Stundenplan auf Deutsch:",
+    "de": dict(must="auf englisch für kinder", must_show="auf Englisch für Kinder", intro="Englisch lernen und spielen mit Ian. Das Video ist auf Englisch: Dein Kind hört zu und spricht die englischen Wörter nach.",
+               age="Für Kinder von 2 bis 6 Jahren, zu Hause oder im Kindergarten.", games="Kostenlose Spiele zum Ausdrucken und Unterrichtsplan auf Deutsch:",
                act="Kostenlose 15-Minuten-Aktivität:", end="Learn with Ian: kurze, ruhige Zeichentrickfilme zum Englischlernen.",
                lang="German", learner="Kinder"),
 }
@@ -121,7 +121,7 @@ English page text (what it teaches): {w.episode_text(slug)[:1200]}
 {t['lang']} page: title "{bits[0]}", description "{bits[1]}"
 
 Write, for YouTube search in {t['lang']}:
-1. phrase: what the episode teaches as parents search it, ending exactly with "{t['must']}". 3 to 8 words. Natural {t['lang']}.
+1. phrase: what the episode teaches as parents search it, ending exactly with "{t.get('must_show', t['must'])}". 3 to 8 words. Natural {t['lang']}, with its normal capital letters.
 2. learn: ONE short sentence starting "{t['learner']}" saying what children learn, true to the episode text. If it lists the English words, keep those words in English.
 Titles already used for other episodes (do not repeat their phrase):
 {ex}
