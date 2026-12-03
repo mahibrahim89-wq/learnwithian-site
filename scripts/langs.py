@@ -39,7 +39,8 @@ CFG = {
                first="prime-100-parole-in-inglese.html", age="2 a 6 anni", in_english="in inglese"),
     "de": dict(voice="Address the adult reader (parent or teacher) with the informal du (lowercase), in a warm tone. Words that an adult says to the child use du. Grammar: after \"von\" the age range takes the dative, \"Kinder von 2 bis 6 Jahren\". A lesson plan is \"Unterrichtsplan\", never \"Stundenplan\". There are no colouring pages: never write \"Ausmalbilder\".",
                short="German", english_name="German (Germany, Austria, Switzerland)", words="woerter", guides="ratgeber", cards="lernkarten", about="ueber-uns.html",
-               first="erste-100-englische-woerter.html", age="2 bis 6 Jahre", in_english="auf Englisch"),
+               first="erste-100-englische-woerter.html", age="2 bis 6 Jahre", in_english="auf Englisch",
+               board="de-englisch"),
 }
 NEW = [l for l in EXTRA if l not in WRITTEN]  # filled by lang_fill.py
 # A new language is first translated and read, and only then shown: while the file data/lang/HOLD_<code> exists,
