@@ -12,7 +12,8 @@
     "pt": "vermelho",
     "v": "#e5484d",
     "fr": "rouge",
-    "de": "rot"
+    "de": "rot",
+    "it": "rosso"
    },
    {
     "en": "blue",
@@ -20,7 +21,8 @@
     "pt": "azul",
     "v": "#2f8fe6",
     "fr": "bleu",
-    "de": "blau"
+    "de": "blau",
+    "it": "blu"
    },
    {
     "en": "yellow",
@@ -28,7 +30,8 @@
     "pt": "amarelo",
     "v": "#ffcf33",
     "fr": "jaune",
-    "de": "gelb"
+    "de": "gelb",
+    "it": "giallo"
    },
    {
     "en": "green",
@@ -36,7 +39,8 @@
     "pt": "verde",
     "v": "#3fae5a",
     "fr": "vert",
-    "de": "grün"
+    "de": "grün",
+    "it": "verde"
    },
    {
     "en": "orange",
@@ -44,7 +48,8 @@
     "pt": "laranja",
     "v": "#f76b15",
     "fr": "orange",
-    "de": "orange"
+    "de": "orange",
+    "it": "arancione"
    },
    {
     "en": "purple",
@@ -52,7 +57,8 @@
     "pt": "roxo",
     "v": "#8e5ce6",
     "fr": "violet",
-    "de": "lila"
+    "de": "lila",
+    "it": "viola"
    },
    {
     "en": "pink",
@@ -60,7 +66,8 @@
     "pt": "rosa",
     "v": "#f2a7c3",
     "fr": "rose",
-    "de": "rosa"
+    "de": "rosa",
+    "it": "rosa"
    },
    {
     "en": "brown",
@@ -68,7 +75,8 @@
     "pt": "marrom",
     "v": "#8b5a2b",
     "fr": "marron",
-    "de": "braun"
+    "de": "braun",
+    "it": "marrone"
    },
    {
     "en": "black",
@@ -76,7 +84,8 @@
     "pt": "preto",
     "v": "#1f1f1f",
     "fr": "noir",
-    "de": "schwarz"
+    "de": "schwarz",
+    "it": "nero"
    },
    {
     "en": "white",
@@ -84,7 +93,8 @@
     "pt": "branco",
     "v": "#ffffff",
     "fr": "blanc",
-    "de": "weiß"
+    "de": "weiß",
+    "it": "bianco"
    }
   ],
   "en": {
@@ -161,6 +171,21 @@
     "<b>Welche fehlt?</b> Zeig vier Karten, versteck eine und frag, welche Farbe verschwunden ist.",
     "<b>Schauen und hochhalten.</b> Starte den Cartoon und haltet jedes Mal die Karte hoch, wenn Ian die Farbe sagt."
    ]
+  },
+  "it": {
+   "slug": "flashcard-colori-inglese-da-stampare",
+   "file": "flashcard-colori-in-inglese-gratis-da-stampare",
+   "topic": "Colori",
+   "title": "Flashcard dei colori in inglese da stampare gratis | Learn with Ian",
+   "h1": "Flashcard dei colori in inglese da stampare",
+   "desc": "Flashcard dei colori in inglese per bambini da 2 a 6 anni: 10 carte grandi in un PDF gratis, con la parola in inglese e in italiano e un cartone animato.",
+   "lead": "Dieci carte grandi dei colori da stampare, ritagliare e usare per giocare. Ognuna ha la parola in inglese e in italiano. Un solo PDF, senza registrazione.",
+   "answer": "Il set contiene 10 carte: <b>red</b> (rosso), <b>blue</b> (blu), <b>yellow</b> (giallo), <b>green</b> (verde), <b>orange</b> (arancione), <b>purple</b> (viola), <b>pink</b> (rosa), <b>brown</b> (marrone), <b>black</b> (nero) e <b>white</b> (bianco). La parola in inglese è scritta in grande, così il tuo bambino, da 2 a 6 anni, collega ciò che vede con ciò che sente.",
+   "tips": [
+    "<b>Caccia ai colori.</b> Metti tre carte sul pavimento. Di' un colore in inglese e lascia che tuo figlio cerchi in casa qualcosa di quel colore.",
+    "<b>Quale manca?</b> Mostra quattro carte, nascondine una e chiedi quale colore è sparito.",
+    "<b>Guarda e alza.</b> Metti il cartone animato e alzate la carta ogni volta che Ian dice quel colore."
+   ]
   }
  },
  {
@@ -176,7 +201,8 @@
     "pt": "círculo",
     "v": "circle",
     "fr": "cercle",
-    "de": "Kreis"
+    "de": "Kreis",
+    "it": "cerchio"
    },
    {
     "en": "square",
@@ -184,7 +210,8 @@
     "pt": "quadrado",
     "v": "square",
     "fr": "carré",
-    "de": "Quadrat"
+    "de": "Quadrat",
+    "it": "quadrato"
    },
    {
     "en": "triangle",
@@ -192,7 +219,8 @@
     "pt": "triângulo",
     "v": "triangle",
     "fr": "triangle",
-    "de": "Dreieck"
+    "de": "Dreieck",
+    "it": "triangolo"
    },
    {
     "en": "rectangle",
@@ -200,7 +228,8 @@
     "pt": "retângulo",
     "v": "rectangle",
     "fr": "rectangle",
-    "de": "Rechteck"
+    "de": "Rechteck",
+    "it": "rettangolo"
    },
    {
     "en": "star",
@@ -208,7 +237,8 @@
     "pt": "estrela",
     "v": "star",
     "fr": "étoile",
-    "de": "Stern"
+    "de": "Stern",
+    "it": "stella"
    },
    {
     "en": "heart",
@@ -216,7 +246,8 @@
     "pt": "coração",
     "v": "heart",
     "fr": "cœur",
-    "de": "Herz"
+    "de": "Herz",
+    "it": "cuore"
    },
    {
     "en": "oval",
@@ -224,7 +255,8 @@
     "pt": "oval",
     "v": "oval",
     "fr": "ovale",
-    "de": "Oval"
+    "de": "Oval",
+    "it": "ovale"
    },
    {
     "en": "diamond",
@@ -232,7 +264,8 @@
     "pt": "losango",
     "v": "diamond",
     "fr": "losange",
-    "de": "Raute"
+    "de": "Raute",
+    "it": "rombo"
    }
   ],
   "en": {
@@ -309,6 +342,21 @@
     "<b>Den Rand nachfahren.</b> Lass dein Kind mit dem Finger den Rand der Form nachfahren, während ihr den Namen auf Englisch sagt.",
     "<b>Karten sortieren.</b> Macht zwei Stapel: Formen mit Ecken und Formen ohne Ecken."
    ]
+  },
+  "it": {
+   "slug": "flashcard-figure-geometriche-in-inglese",
+   "file": "flashcard-figure-geometriche-in-inglese-da-stampare",
+   "topic": "Figure",
+   "title": "Flashcard figure geometriche in inglese da stampare | Learn with Ian",
+   "h1": "Flashcard delle figure in inglese da stampare",
+   "desc": "Flashcard delle figure geometriche in inglese per bambini da 2 a 6 anni: 8 carte grandi in un PDF gratis, con la parola in inglese e in italiano.",
+   "lead": "Otto grandi carte con le figure da stampare, ritagliare e usare per giocare. Ognuna ha la parola in inglese e in italiano. Un solo PDF, senza registrazione.",
+   "answer": "Il gioco comprende 8 carte: <b>circle</b> (cerchio), <b>square</b> (quadrato), <b>triangle</b> (triangolo), <b>rectangle</b> (rettangolo), <b>star</b> (stella), <b>heart</b> (cuore), <b>oval</b> (ovale) e <b>diamond</b> (rombo). Ogni figura ha un colore vivace e il suo nome in inglese scritto in grande, ed è pensata per bambini da 2 a 6 anni.",
+   "tips": [
+    "<b>Caccia alle figure.</b> Alza una carta e cercate insieme quella figura in casa: un piatto rotondo, una finestra quadrata.",
+    "<b>Segui il bordo.</b> Lascia che il tuo bambino segua il bordo della figura con il dito mentre dite il nome in inglese.",
+    "<b>Ordina le carte.</b> Fate due mucchietti: figure con gli angoli e figure senza angoli."
+   ]
   }
  },
  {
@@ -324,7 +372,8 @@
     "pt": "um",
     "v": 1,
     "fr": "un",
-    "de": "eins"
+    "de": "eins",
+    "it": "uno"
    },
    {
     "en": "two",
@@ -332,7 +381,8 @@
     "pt": "dois",
     "v": 2,
     "fr": "deux",
-    "de": "zwei"
+    "de": "zwei",
+    "it": "due"
    },
    {
     "en": "three",
@@ -340,7 +390,8 @@
     "pt": "três",
     "v": 3,
     "fr": "trois",
-    "de": "drei"
+    "de": "drei",
+    "it": "tre"
    },
    {
     "en": "four",
@@ -348,7 +399,8 @@
     "pt": "quatro",
     "v": 4,
     "fr": "quatre",
-    "de": "vier"
+    "de": "vier",
+    "it": "quattro"
    },
    {
     "en": "five",
@@ -356,7 +408,8 @@
     "pt": "cinco",
     "v": 5,
     "fr": "cinq",
-    "de": "fünf"
+    "de": "fünf",
+    "it": "cinque"
    },
    {
     "en": "six",
@@ -364,7 +417,8 @@
     "pt": "seis",
     "v": 6,
     "fr": "six",
-    "de": "sechs"
+    "de": "sechs",
+    "it": "sei"
    },
    {
     "en": "seven",
@@ -372,7 +426,8 @@
     "pt": "sete",
     "v": 7,
     "fr": "sept",
-    "de": "sieben"
+    "de": "sieben",
+    "it": "sette"
    },
    {
     "en": "eight",
@@ -380,7 +435,8 @@
     "pt": "oito",
     "v": 8,
     "fr": "huit",
-    "de": "acht"
+    "de": "acht",
+    "it": "otto"
    },
    {
     "en": "nine",
@@ -388,7 +444,8 @@
     "pt": "nove",
     "v": 9,
     "fr": "neuf",
-    "de": "neun"
+    "de": "neun",
+    "it": "nove"
    },
    {
     "en": "ten",
@@ -396,7 +453,8 @@
     "pt": "dez",
     "v": 10,
     "fr": "dix",
-    "de": "zehn"
+    "de": "zehn",
+    "it": "dieci"
    }
   ],
   "en": {
@@ -472,6 +530,21 @@
     "<b>Antippen und zählen.</b> Lass dein Kind jeden Punkt auf der Karte antippen, während ihr zusammen auf Englisch zählt.",
     "<b>Bring mir so viele.</b> Zeig eine Karte und bitte um so viele Löffel, Bausteine oder Socken.",
     "<b>Zahlenreihe.</b> Mischt die Karten und legt sie auf dem Boden wieder der Reihe nach hin, von one bis ten."
+   ]
+  },
+  "it": {
+   "slug": "flashcard-numeri-in-inglese-per-bambini",
+   "file": "flashcard-numeri-da-1-a-10-in-inglese-per-bambini-da-stampare",
+   "topic": "Numeri",
+   "title": "Flashcard numeri in inglese 1-10 da stampare gratis | Learn with Ian",
+   "h1": "Flashcard dei numeri in inglese da 1 a 10, da stampare",
+   "desc": "Flashcard dei numeri in inglese da 1 a 10 per bambini da 2 a 6 anni: numero, parola in inglese e in italiano e pallini da contare. PDF gratis.",
+   "lead": "Dieci grandi carte dei numeri da stampare, ritagliare e usare per giocare. Ognuna ha il numero, la parola in inglese e in italiano e i pallini da contare. Un solo PDF, senza registrazione.",
+   "answer": "Il set contiene 10 carte, da <b>one</b> (uno) a <b>ten</b> (dieci). Ogni carta mostra il numero, la parola in inglese in grande e lo stesso numero di pallini, così un bambino da 2 a 6 anni può toccare e contare: un pallino per <b>one</b>, dieci pallini per <b>ten</b>.",
+   "tips": [
+    "<b>Tocca e conta.</b> Lascia che il tuo bambino tocchi ogni pallino della carta mentre contate insieme in inglese.",
+    "<b>Portami la stessa quantità.</b> Mostra una carta e chiedi quel numero di cucchiai, mattoncini o calzini.",
+    "<b>Fila dei numeri.</b> Mescola le carte e rimettetele in ordine sul pavimento, da one a ten."
    ]
   }
  }

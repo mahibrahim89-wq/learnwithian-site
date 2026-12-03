@@ -12,5 +12,12 @@
   "btn": "Ich möchte kostenlose Blätter",
   "small": "Kostenlos. Eine kurze E-Mail pro Woche. Du kannst dich jederzeit abmelden.",
   "ok": "Danke! Du bist jetzt auf der Liste. Hier ist das kostenlose Paket für den Start:"
+ },
+ "it": {
+  "h": "Ricevi una scheda gratis ogni settimana",
+  "ph": "La tua email",
+  "btn": "Voglio le schede gratis",
+  "small": "Gratis. Una email breve a settimana. Puoi annullare l'iscrizione quando vuoi.",
+  "ok": "Grazie! Ora sei nella lista. Ecco il pack gratis per iniziare:"
  }
 }

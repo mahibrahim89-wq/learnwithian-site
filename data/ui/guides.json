@@ -22,5 +22,17 @@
   "upd": "Aktualisiert",
   "age": "2 bis 6 Jahre",
   "free": "KOSTENLOS"
+ },
+ "it": {
+  "home": "Home",
+  "hub": "Attività",
+  "steps": "Passo dopo passo",
+  "tips": "Consigli",
+  "watch": "Guarda l'episodio gratis",
+  "faq": "Domande frequenti",
+  "src": "Fonte",
+  "upd": "Aggiornato",
+  "age": "Da 2 a 6 anni",
+  "free": "GRATIS"
  }
 }

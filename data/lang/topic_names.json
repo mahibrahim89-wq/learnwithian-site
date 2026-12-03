@@ -38,5 +38,25 @@
   "Ropa": "Kleidung",
   "Casa y juguetes": "Haus und Spielzeug",
   "Naturaleza y clima": "Natur und Wetter"
+ },
+ "it": {
+  "Colores": "Colori",
+  "Formas": "Forme",
+  "Navidad": "Natale",
+  "Animales": "Animali",
+  "Invierno": "Inverno",
+  "Plantas": "Piante",
+  "Contar": "Contare",
+  "Cuenta regresiva": "Conto alla rovescia",
+  "Comida": "Cibo",
+  "Jardín": "Giardino",
+  "Números": "Numeri",
+  "Supermercado": "Supermercato",
+  "Zoológico": "Zoo",
+  "Mi cuerpo": "Il mio corpo",
+  "Ropa": "Vestiti",
+  "Casa y juguetes": "Casa e giocattoli",
+  "Naturaleza y clima": "Natura e meteo",
+  "Familia": "Famiglia"
  }
 }

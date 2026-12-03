@@ -60,5 +60,36 @@
    "/es/primeras-100-palabras-en-ingles.html",
    "Die ersten 100 englischen Wörter"
   ]
+ },
+ "it": {
+  "home": "Home",
+  "homeurl": "/es/",
+  "free": "GRATIS",
+  "age": "Da 2 a 6 anni",
+  "h_get": "Scarica e stampa",
+  "btn": "Scarica il PDF gratis",
+  "note": "Carta A4 o Letter. Stampa, ritaglia lungo le linee tratteggiate e via con il gioco. Su cartoncino durano di più.",
+  "h_cards": "Le {n} schede",
+  "cols": [
+   "Inglese",
+   "Italiano"
+  ],
+  "h_play": "3 modi di giocare",
+  "h_watch": "Ascolta le parole nel cartone animato",
+  "watch": "Guarda l'episodio completo gratis su YouTube",
+  "more": "Altre schede gratis da stampare",
+  "upd": "Aggiornato",
+  "alt": "{h1}: anteprima del PDF",
+  "top": "Schede: {topic} in inglese · stampa, ritaglia lungo le linee e gioca · da 2 a 6 anni",
+  "scan": [
+   "Inquadra e guarda",
+   "Ian su YouTube"
+  ],
+  "sub": "Cartoni animati gratis in inglese, da 2 a 6 anni",
+  "wordpage": "Elenco delle parole con la pronuncia",
+  "also": [
+   "/es/primeras-100-palabras-en-ingles.html",
+   "Le prime 100 parole in inglese"
+  ]
  }
 }

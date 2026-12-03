@@ -182,5 +182,97 @@
    "tips": "Lass dein Kind im Supermarkt die Äpfel, die Bananen oder das Brot suchen und ihre Namen sagen. | Spielt zu Hause Kaufladen mit Lebensmitteln aus der Küche: Dein Kind nennt jede Sache beim Namen. | Nennt vor dem Rausgehen jedes Kleidungsstück, das dein Kind anzieht: Mantel, Mütze, Schal, Stiefel.",
    "words": "apple = Apfel | bread = Brot | milk = Milch"
   }
+ },
+ "it": {
+  "oUq2iLSBxUU": {
+   "title": "Il piccolo giardino di Ian",
+   "goal": "I bambini dicono l'ordine: seme, terra, acqua, sole, pianta.",
+   "before": "Mostra un seme vero. Chiedi: che cosa crescerà, secondo te?",
+   "pause": "Di che cosa ha bisogno una pianta per crescere? | Che cosa ha fatto Ian per aiutare? | Che cosa nasce da un seme?",
+   "after": "Chiedi ai bambini di raccontare i passaggi in ordine, mostrando con le mani come cresce la pianta.",
+   "activity": "Giardino in un bicchiere. Ogni bambino mette un seme di fagiolo nel cotone bagnato, dentro un bicchiere trasparente, vicino alla finestra. Guardatelo ogni mattina e parlate di ciò che è cambiato.",
+   "tips": "Piantate un fagiolo in un bicchiere con del cotone bagnato e guardatelo ogni mattina. | Lascia che il tuo bambino innaffi una pianta e dica di che cosa ha bisogno: acqua, sole e terra. | Contate i passaggi con le mani: seme, germoglio, pianta, fiore.",
+   "words": "seed = seme | water = acqua | sun = sole"
+  },
+  "E2k4atUZDsg": {
+   "title": "La caccia alle forme di Ian",
+   "goal": "I bambini riconoscono e nominano un cerchio, un quadrato e un triangolo.",
+   "before": "Disegna un cerchio, un quadrato e un triangolo. Chiedi: conosci queste forme?",
+   "pause": "Che forma è quella? | Quanti angoli ha un triangolo? | Vedi quella forma nella nostra aula?",
+   "after": "Chiedi: quale forma non ha angoli? Quale ne ha quattro?",
+   "activity": "Caccia alle forme in classe. Disegna una forma grande su tre fogli. I bambini cercano degli oggetti in aula e li mettono sul foglio giusto.",
+   "tips": "Cerca le forme a casa: un piatto rotondo, una finestra quadrata, un panino a forma di triangolo. | Ritaglia delle forme di cartone e lascia che il tuo bambino le ordini. | Disegna una forma con il dito sulla schiena del tuo bambino e fagli indovinare qual è.",
+   "words": "circle = cerchio | square = quadrato | triangle = triangolo"
+  },
+  "baG8fJsSXFg": {
+   "title": "Il giorno di Ian allo zoo",
+   "goal": "I bambini nominano gli animali dello zoo e dicono una cosa su ognuno.",
+   "before": "Chiedi: chi è già stato allo zoo? Quali animali ci vivono?",
+   "pause": "Che animale è? | Che verso fa? | È grande o piccolo?",
+   "after": "Chiedi a ogni bambino: qual è stato il tuo animale preferito e perché?",
+   "activity": "Passeggiata degli animali. Di' un animale dell'episodio e i bambini si muovono come lui: camminare a passi pesanti, saltare, camminare come un'anatra o dondolarsi. Non serve nessun materiale.",
+   "tips": "Gioca ai versi: tu fai il verso e il tuo bambino dice l'animale. | Guarda un libro di animali con il tuo bambino e indicate quelli dell'episodio. | Durante una passeggiata, cerca con lui uccelli, gatti o cani e dite una cosa su ognuno.",
+   "words": "zoo = zoo | big = grande | small = piccolo"
+  },
+  "_5Jwth51cnc": {
+   "title": "La passeggiata dei numeri di Ian",
+   "goal": "I bambini contano gli oggetti da 1 a 5, un numero per ogni oggetto.",
+   "before": "Alza le dita una a una e conta con i bambini fino a cinque.",
+   "pause": "Quanti ne vedi? | Riesci a contare con Ian con le dita? | Quale numero viene dopo il 3?",
+   "after": "Metti cinque giocattoli in fila e contali insieme ai bambini. Togline uno e conta di nuovo.",
+   "activity": "Passeggiata per contare. Cammina con i bambini nel cortile: ogni bambino raccoglie cinque foglie, sassi o bastoncini. Siediti in cerchio con loro e conta ad alta voce gli oggetti raccolti.",
+   "tips": "Conta tutto insieme al bambino: scalini, cucchiai, macchinine, fino a cinque. | Alza le dita e chiedi: quanti? Poi scambia il ruolo con il bambino. | Metti cinque stuzzichini nel piatto, mangiane uno e conta di nuovo.",
+   "words": "one = uno | two = due | three = tre"
+  },
+  "5Cwxl4TWipE": {
+   "title": "Il giorno dei colori di Ian",
+   "goal": "I bambini dicono il nome di sei colori: rosso, blu, giallo, arancione, verde e viola.",
+   "before": "Mostra un pastello rosso, uno blu e uno giallo. Chiedi: chi conosce questi colori?",
+   "pause": "Di che colore è? | Trovi qualcosa dello stesso colore nella stanza? | Qual è il tuo colore preferito finora?",
+   "after": "Chiedi a ogni bambino di dire un colore dell'episodio e di indicare qualcosa di quel colore.",
+   "activity": "Ordinare per colore. Metti al centro pastelli, blocchi o pezzetti di carta. I bambini li dividono in sei gruppi, uno per colore, e dicono insieme il nome di ogni gruppo.",
+   "tips": "Gioca con il tuo bambino a «Vedo, vedo» con i colori: vedo qualcosa di rosso. | Ordina insieme al bambino calzini, blocchi o pastelli per colore. | A cena, nomina insieme al bambino i colori del cibo nel piatto.",
+   "words": "red = rosso | blue = blu | yellow = giallo"
+  },
+  "g-E2RaXlU0s": {
+   "title": "Il giorno di neve di Ian",
+   "goal": "I bambini dicono il nome dei vestiti invernali (cappello, sciarpa, guanti, stivali, cappotto) e spiegano perché li mettiamo quando fa freddo.",
+   "before": "Mostra un cappello, una sciarpa o un guanto. Chiedi: quando usiamo questo? In un giorno caldo o freddo?",
+   "pause": "Cosa cade dalla finestra? | Cosa si mette Ian per non avere freddo? | Cosa hanno fatto con la neve?",
+   "after": "Chiedi a ogni bambino di dire una cosa che Ian indossava sulla neve e di indicare dove va sul corpo.",
+   "activity": "Vestirsi per la neve. Metti al centro cappelli, sciarpe, guanti e cappotti. A turno, ogni bambino indossa un capo e dice il suo nome. Poi la classe conta quanti capi indossa.",
+   "tips": "Prima di uscire, lascia che tuo figlio dica il nome di ogni capo caldo che si mette. | Fai la 'neve' con palline di cotone e contale fino a cinque insieme a tuo figlio. | Parla del tempo ogni mattina con tuo figlio: oggi fa caldo o freddo?",
+   "words": "hat = cappello | scarf = sciarpa | boots = stivali"
+  },
+  "6GWbhQzhfSY": {
+   "title": "Il conto alla rovescia di Capodanno di Ian",
+   "goal": "I bambini contano oggetti da 6 a 10 e fanno insieme il conto alla rovescia da 10 a 1.",
+   "before": "Alza tutte e dieci le dita e contate insieme fino a dieci. Poi chiedi: chi sa contare all'indietro?",
+   "pause": "Quante stelle vedi? | Quale numero viene dopo il 7? | Riesci a contare all'indietro con Ian dal 10?",
+   "after": "Contate insieme da 10 a 1, poi tutti saltano e dicono \"Buon Anno!\"",
+   "activity": "Contare le stelle. Dai a ogni bambino dieci blocchetti, bottoni o stelle di carta. Di' un numero da 6 a 10: i bambini contano quella quantità e poi li rimettono via uno a uno, contando all'indietro fino a 1.",
+   "tips": "Contate da 10 a 1 prima del bagnetto o della nanna, poi festeggiate insieme. | Metti in tavola da 6 a 10 cucchiai, calzini o giocattoli e contateli uno per uno. | La sera, guardate fuori dalla finestra e parlate della luna e delle stelle.",
+   "words": "star = stella | moon = luna | clock = orologio"
+  },
+  "TAyFj_YT8KM": {
+   "title": "La Vigilia di Natale di Ian",
+   "goal": "I bambini nominano cose del Natale come l'albero, la stella, la campana, le luci, il regalo, il nastro e il fiocco, e dicono a cosa servono.",
+   "before": "Mostra una scatolina incartata o un pezzo di nastro. Chiedi: che cos'è questo? Quando si danno i regali?",
+   "pause": "Che cosa mette Ian sull'albero? | Trovi una stella o una campana? | Con che cosa incartiamo un regalo?",
+   "after": "Chiedi a ogni bambino di dire una cosa dell'episodio che metterebbe su un albero di Natale.",
+   "activity": "Incartare un regalo. Dai a ogni coppia una scatolina o un blocchetto, un foglio di carta e un pezzo di spago. Lo incartano insieme, fanno un fiocco e dicono ogni passaggio: scatola, carta, spago, fiocco.",
+   "tips": "Decora un albero di carta e nomina ogni cosa che aggiungi: stella, campana, luci. | Incarta una scatolina insieme al bambino e dite i passaggi: scatola, carta, nastro, fiocco. | Conta le luci o gli addobbi di un albero, fino a dieci.",
+   "words": "tree = albero | star = stella | bell = campana"
+  },
+  "4j1E2-drJls": {
+   "title": "La visita di Ian al supermercato",
+   "goal": "I bambini nominano gli alimenti del supermercato come mela, banana, arancia, pane, latte, uovo e succo, e dicono dove li mettiamo: nel carrello e nella borsa.",
+   "before": "Mostra una borsa della spesa. Chiedi: cosa compriamo al supermercato? Dove mettiamo il cibo?",
+   "pause": "Su cosa è seduto Ian? | Riesci a nominare un frutto che vedi? | Cosa mettiamo nella borsa?",
+   "after": "Chiedi a ogni bambino di dire un alimento dell'episodio che metterebbe nel carrello.",
+   "activity": "Gioco del negozietto. Metti cibo giocattolo o disegni di cibo su carta, un cestino e una borsa. A turno, ogni bambino fa il cliente: chiede due alimenti per nome, li mette nel cestino e poi riempie la borsa.",
+   "tips": "Al supermercato, lascia che tuo figlio trovi le mele, le banane o il pane e ne dica i nomi. | Giocate al negozietto a casa con il cibo della cucina: tuo figlio chiede ogni cosa per nome. | Prima di uscire, nominate ogni capo che si indossa: cappotto, cappello, sciarpa, stivali.",
+   "words": "apple = mela | bread = pane | milk = latte"
+  }
  }
 }

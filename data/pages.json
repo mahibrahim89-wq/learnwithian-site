@@ -9,7 +9,8 @@
    "es": "Color Day",
    "pt": "Color Day",
    "fr": "Color Day",
-   "de": "Color Day"
+   "de": "Color Day",
+   "it": "Color Day"
   },
   "live_from": "2026-11-27",
   "en": {
@@ -277,6 +278,59 @@
     "name": "Harvard Center on the Developing Child: Serve and Return",
     "url": "https://developingchild.harvard.edu/science/key-concepts/serve-and-return/"
    }
+  },
+  "it": {
+   "slug": "gioco-dei-colori-in-inglese",
+   "topic": "Colori",
+   "title": "Gioco dei Colori in Inglese: Attività Gratis | Learn with Ian",
+   "h1": "Gioco dei colori in inglese per bambini della scuola dell'infanzia",
+   "desc": "Un gioco gratis per imparare i colori in inglese, per bambini da 2 a 6 anni. Dicono sei colori e li cercano per la stanza. Con giochi stampabili gratis.",
+   "learns": "I bambini dicono sei colori in inglese (red, blue, yellow, orange, green e purple) e cercano ciascun colore per la stanza.",
+   "words": [
+    "red &middot; rosso",
+    "blue &middot; blu",
+    "yellow &middot; giallo",
+    "orange &middot; arancione",
+    "green &middot; verde",
+    "purple &middot; viola"
+   ],
+   "need": [
+    "6 fogli colorati (uno per ogni colore) o 6 pastelli colorati",
+    "Un cesto o una scatola",
+    "L'episodio Ian&rsquo;s Color Day (gratis su YouTube), se vuoi iniziare con una storia"
+   ],
+   "steps": [
+    "Guarda prima Ian&rsquo;s Color Day insieme ai bambini, oppure di' semplicemente i sei colori ad alta voce: red, blue, yellow, orange, green, purple.",
+    "Metti i sei fogli colorati sul pavimento. Indica un foglio e di': &ldquo;This is <b>red</b>.&rdquo; I bambini ripetono.",
+    "Chiedi: &ldquo;Can you find something <b>red</b>?&rdquo; I bambini guardano per la stanza e portano o indicano una cosa.",
+    "Appoggia ciò che trovano sul foglio dello stesso colore e ditelo insieme: &ldquo;A red block. Red!&rdquo;",
+    "Fai tutti i colori. Alla fine chiedi a ogni bambino: &ldquo;What is your favourite color?&rdquo;"
+   ],
+   "easy": [
+    "<b>Più piccoli:</b> inizia con tre colori (red, blue, yellow) e lascia che indichino invece di parlare.",
+    "<b>Più grandi:</b> chiedi due colori insieme, oppure la frase completa: &ldquo;It is a blue ball.&rdquo;",
+    "<b>Gruppo misto:</b> metti un bambino più piccolo in coppia con uno più grande, così cercano insieme."
+   ],
+   "answer": "Il gioco Color Hunt per bambini piccoli è un'attività gratis di circa 15 minuti, da 2 a 6 anni. I bambini imparano a dire sei colori in inglese (red, blue, yellow, orange, green, purple) e a trovare ciascun colore nella stanza.",
+   "faq": [
+    [
+     "Un bambino di 2 anni può fare il gioco Color Hunt?",
+     "Sì. Un bambino di 2 anni può indicare o toccare il colore che trova, anche se non dice ancora la parola. Inizia con due o tre colori, di' ogni parola ad alta voce e aggiungi gli altri un altro giorno."
+    ],
+    [
+     "E se mio figlio non parla ancora inglese?",
+     "Nessun problema. La ricerca è pratica, quindi tuo figlio impara trovando, indicando e ascoltando i nomi dei colori. Ripetere le parole può venire dopo, con i suoi tempi."
+    ],
+    [
+     "Come lo uso in classe o a casa?",
+     "Mostra l'episodio \"Ian's Color Day\" e poi chiedi ai bambini di cercare ciascuno dei sei colori nella stanza. A casa, giocaci per circa 15 minuti, un colore alla volta."
+    ]
+   ],
+   "fact": "I bambini piccoli imparano meglio il linguaggio attraverso il gioco e un'interazione calda, fatta di scambi con gli adulti, come nominare e commentare ciò che trovano e toccano.",
+   "fact_src": {
+    "name": "Harvard Center on the Developing Child: Serve and Return",
+    "url": "https://developingchild.harvard.edu/science/key-concepts/serve-and-return/"
+   }
   }
  },
  {
@@ -289,7 +343,8 @@
    "es": "Shape Hunt",
    "pt": "Shape Hunt",
    "fr": "Shape Hunt",
-   "de": "Shape Hunt"
+   "de": "Shape Hunt",
+   "it": "Shape Hunt"
   },
   "live_from": "2026-11-27",
   "en": {
@@ -507,6 +562,49 @@
      "Schau dir die Episode an und mach dann 15 Minuten lang eine Suche durch das Zimmer oder das Haus. Bitte die Kinder, einen Kreis, ein Quadrat und ein Dreieck zu finden und auf Englisch zu benennen. Danach kannst du die kostenlosen Spiele zum Ausdrucken nutzen."
     ]
    ]
+  },
+  "it": {
+   "slug": "attivita-forme-in-inglese-per-bambini",
+   "topic": "Forme",
+   "title": "Forme in inglese: gioco gratis di 15 minuti | Learn with Ian",
+   "h1": "Attività sulle forme in inglese per bambini della scuola dell'infanzia",
+   "desc": "Una caccia alle forme gratis per bambini da 2 a 6 anni. Trova cerchi, quadrati e triangoli per casa e dì i nomi in inglese. Con giochi stampabili gratis.",
+   "learns": "I bambini riconoscono e nominano un cerchio, un quadrato e un triangolo, e li trovano nelle cose di tutti i giorni.",
+   "words": [
+    "circle &middot; cerchio",
+    "square &middot; quadrato",
+    "triangle &middot; triangolo"
+   ],
+   "need": [
+    "3 fogli di carta e pastelli",
+    "Nient'altro. Le forme sono già intorno a te."
+   ],
+   "steps": [
+    "Disegna un cerchio, un quadrato e un triangolo grandi, uno su ogni foglio. Dì ogni nome insieme ai bambini.",
+    "Dì: &ldquo;Let&rsquo;s hunt for a <b>circle</b>!&rdquo; e cammina con i bambini per la stanza o per la casa.",
+    "Quando un bambino trova un oggetto con quella forma (un piatto, una finestra, un orologio), mettilo sul foglio giusto e dì: &ldquo;A circle.&rdquo;",
+    "Conta gli angoli insieme ai bambini: il quadrato ne ha quattro, il triangolo ne ha tre e il cerchio non ne ha nessuno.",
+    "Finisci con una domanda: &ldquo;Which shape has no corners?&rdquo;"
+   ],
+   "easy": [
+    "<b>Più piccoli:</b> all'inizio cerca solo cerchi.",
+    "<b>Più grandi:</b> fai contare quante forme di ogni tipo hanno trovato, oppure fai cercare una forma che non è sui fogli."
+   ],
+   "answer": "La Caccia alle forme è un'attività gratis per bambini da 2 a 6 anni che dura circa 15 minuti. I bambini imparano a riconoscere e a dire in inglese circle, square e triangle, e a trovare queste forme negli oggetti di tutti i giorni.",
+   "faq": [
+    [
+     "Un bambino di 2 anni può fare la Caccia alle forme?",
+     "Sì. Un bambino di 2 anni può indicare un cerchio, un quadrato o un triangolo e ripetere la parola con te. Comincia con una sola forma e non preoccuparti se non indovina tutto."
+    ],
+    [
+     "E se mio figlio non parla ancora inglese?",
+     "Nessun problema. Il cartone animato e le forme mostrano il significato, così tuo figlio può prima indicare e poi ripetere circle, square e triangle quando si sente pronto."
+    ],
+    [
+     "Come la uso a casa o in classe?",
+     "Guarda l'episodio, poi fai una caccia di 15 minuti per la stanza o per la casa. Chiedi ai bambini di trovare e nominare un circle, un square e un triangle, e usa poi i giochi stampabili gratis."
+    ]
+   ]
   }
  },
  {
@@ -519,7 +617,8 @@
    "es": "Christmas Eve",
    "pt": "Christmas Eve",
    "fr": "Christmas Eve",
-   "de": "Christmas Eve"
+   "de": "Christmas Eve",
+   "it": "Christmas Eve"
   },
   "live_from": "2026-11-27",
   "written_by": "robot",
@@ -763,6 +862,54 @@
      "Zeig die sechs Weihnachtsbilder und nennt sie gemeinsam. Versteck dann eines und frag, was fehlt. Das funktioniert mit einer ganzen Gruppe, mit ein paar Kindern oder mit einem einzelnen Kind am Küchentisch."
     ]
    ]
+  },
+  "it": {
+   "slug": "parole-di-natale-in-inglese-per-bambini",
+   "topic": "Natale",
+   "title": "Parole di Natale in inglese: gioco gratis | Learn with Ian",
+   "h1": "Parole di Natale in inglese per bambini: cosa manca?",
+   "desc": "Un gioco gratis con parole di Natale in inglese per bambini da 2 a 6 anni. Imparano sei parole e giocano a «cosa manca?». Include giochi stampabili gratis.",
+   "learns": "I bambini dicono in inglese sei cose di Natale (tree, star, bell, lights, present e ribbon) e dicono quale manca.",
+   "words": [
+    "tree &middot; albero",
+    "star &middot; stella",
+    "bell &middot; campana",
+    "lights &middot; luci",
+    "present &middot; regalo",
+    "ribbon &middot; nastro"
+   ],
+   "need": [
+    "6 oggetti di Natale o disegni, per esempio una campana, un nastro, una scatolina incartata, e disegni di un albero, una stella e delle luci",
+    "Un asciugamano o un panno per nascondere un oggetto alla volta",
+    "L'episodio Ian&rsquo;s Christmas Eve (gratis su YouTube), se vuoi iniziare con una storia"
+   ],
+   "steps": [
+    "Guardate prima insieme Ian&rsquo;s Christmas Eve, oppure mostra le sei cose e di' i loro nomi: tree, star, bell, lights, present, ribbon.",
+    "Metti le sei cose sul pavimento. Indica una e di': &ldquo;This is a <b>star</b>.&rdquo; I bambini la ripetono. Fate tutte e sei. Resta vicino se usi oggetti piccoli con bambini sotto i 3 anni.",
+    "Chiedi: &ldquo;Can you find the <b>bell</b>?&rdquo; I bambini la indicano o la alzano. Ripeti con altre due o tre parole.",
+    "Di': &ldquo;Close your eyes!&rdquo; Nascondi un oggetto sotto il panno. Poi di': &ldquo;Open your eyes. What is <b>missing</b>?&rdquo; I bambini dicono o indicano: &ldquo;The star!&rdquo;",
+    "Mostra l'oggetto nascosto e ditelo insieme: &ldquo;Yes! The star is missing.&rdquo; Giocate ancora. Lascia che sia un bambino a nascondere. Alla fine chiedi: &ldquo;What would you put on the tree?&rdquo;"
+   ],
+   "easy": [
+    "<b>Più piccoli:</b> inizia con tre cose (tree, star, bell) e lascia che indichino invece di parlare.",
+    "<b>Più grandi:</b> nascondi due cose insieme, oppure chiedi la frase completa: &ldquo;The ribbon is missing.&rdquo;",
+    "<b>Gruppo misto:</b> metti insieme un bambino piccolo e uno più grande. Il più grande nasconde e il più piccolo indica."
+   ],
+   "answer": "Il gioco di parole di Natale «Cosa manca?» è un'attività gratis per bambini da 2 a 6 anni, di circa 15 minuti. I bambini imparano a dire in inglese albero, stella, campana, luci, regalo e nastro, e a dire quale manca.",
+   "faq": [
+    [
+     "Un bambino di 2 anni può fare questo gioco di parole di Natale?",
+     "Sì, con il tuo aiuto. A 2 anni può indicare o ripetere una o due parole, come star o bell, mentre tu fai il resto. I più grandi possono nominare tutti e sei gli oggetti e dire quale manca."
+    ],
+    [
+     "E se mio figlio non parla ancora inglese?",
+     "Non c'è problema, perché il gioco comincia con l'ascolto. Di' ogni parola, indica l'immagine e lascia che il tuo bambino indichi o ti imiti. Dire cosa manca arriverà giocando più volte."
+    ],
+    [
+     "Come lo uso in classe o a casa?",
+     "Mostra le sei immagini di Natale e nominatele insieme. Poi nascondine una e chiedi cosa manca. Funziona con tutta la classe, con un piccolo gruppo o con un solo bambino al tavolo della cucina."
+    ]
+   ]
   }
  },
  {
@@ -775,7 +922,8 @@
    "es": "Snowy Day",
    "pt": "Snowy Day",
    "fr": "Snowy Day",
-   "de": "Snowy Day"
+   "de": "Snowy Day",
+   "it": "Snowy Day"
   },
   "live_from": "2026-11-27",
   "written_by": "robot",
@@ -1039,6 +1187,58 @@
     "name": "Harvard Center on the Developing Child: Serve and Return",
     "url": "https://developingchild.harvard.edu/science/key-concepts/serve-and-return/"
    }
+  },
+  "it": {
+   "slug": "vestiti-invernali-in-inglese-per-bambini",
+   "topic": "Inverno",
+   "title": "Vestiti invernali in inglese: gioco gratis | Learn with Ian",
+   "h1": "Vestiti invernali in inglese per bambini: il gioco dei travestimenti",
+   "desc": "Gioco gratis sui vestiti invernali in inglese, per bambini da 2 a 6 anni. Si travestono e dicono hat, scarf, gloves, coat e boots. Giochi da stampare inclusi.",
+   "learns": "I bambini dicono cinque capi invernali in inglese (hat, scarf, gloves, coat e boots) e spiegano perché li indossiamo quando fa freddo.",
+   "words": [
+    "hat &middot; berretto",
+    "scarf &middot; sciarpa",
+    "gloves &middot; guanti",
+    "coat &middot; cappotto",
+    "boots &middot; stivali"
+   ],
+   "need": [
+    "Un berretto, una sciarpa, un paio di guanti, un cappotto e un paio di stivali di casa o della classe (vanno bene anche quelli grandi)",
+    "Uno spazio sgombro sul pavimento e una sedia per sedersi a mettere gli stivali",
+    "L&rsquo;episodio Ian&rsquo;s Snowy Day (gratis su YouTube), se vuoi iniziare con una storia"
+   ],
+   "steps": [
+    "Guarda prima Ian&rsquo;s Snowy Day insieme ai bambini, oppure mostra semplicemente un berretto e chiedi: &ldquo;When do we wear a <b>hat</b>? Is it a hot day or a cold day?&rdquo;",
+    "Metti i cinque capi in un mucchio. Alza un capo alla volta e di&rsquo;: &ldquo;This is a <b>scarf</b>.&rdquo; I bambini lo ripetono.",
+    "Ogni bambino ha il suo turno. Chiedi: &ldquo;Can you find the <b>coat</b>?&rdquo; Il bambino lo prende e lo indossa. Un adulto aiuta e lascia la sciarpa morbida, mai stretta.",
+    "Dite insieme: &ldquo;I am wearing <b>boots</b>!&rdquo; Poi contate i capi che il bambino indossa: &ldquo;One, two, three!&rdquo;",
+    "Quando tutti hanno fatto il loro turno, chiedi: &ldquo;Why do we wear a <b>coat</b>?&rdquo; Aiutali a rispondere: &ldquo;Because it is cold.&rdquo; Poi togliete tutto: &ldquo;Hat off!&rdquo;"
+   ],
+   "easy": [
+    "<b>Più piccoli:</b> inizia con due capi (hat e gloves), resta vicino e lascia che indichino invece di parlare.",
+    "<b>Più grandi:</b> chiedi la frase completa: &ldquo;I am wearing a hat and gloves because it is cold.&rdquo;",
+    "<b>Gruppo misto:</b> abbina un bambino più piccolo a uno più grande. Il più grande dice i nomi e aiuta a vestirsi."
+   ],
+   "answer": "Il gioco dei vestiti invernali per bambini piccoli è un&rsquo;attività di travestimento gratis, da 2 a 6 anni, di circa 15 minuti. I bambini imparano a dire in inglese hat, scarf, gloves, coat e boots, e perché li indossiamo quando fa freddo.",
+   "faq": [
+    [
+     "Un bambino di 2 anni può fare questa attività?",
+     "Sì. Un bambino di 2 anni può indicare, toccare o indossare ogni capo e ripetere una parola alla volta, come hat o boots. Le frasi complete sul freddo possono aspettare che sia un po&rsquo; più grande."
+    ],
+    [
+     "E se mio figlio non parla ancora inglese?",
+     "Non c&rsquo;è problema, perché l&rsquo;attività è pensata per chi comincia. Mostra o indossa ogni capo, di&rsquo; il suo nome lentamente e lascia che tuo figlio ripeta la parola o indichi soltanto. L&rsquo;episodio animato aiuta a fare più pratica."
+    ],
+    [
+     "Come la uso in classe o a casa?",
+     "A casa, giocate con i vestiti veri dell&rsquo;armadio. In classe, metti i cinque capi su un tavolo e lascia che ogni bambino ne scelga uno, dica il suo nome e spieghi perché lo indossiamo."
+    ]
+   ],
+   "fact": "I bambini piccoli imparano meglio il linguaggio quando gli adulti parlano con loro, rispondono e si alternano con loro nei momenti di ogni giorno, come nominare le cose insieme mentre ci si veste.",
+   "fact_src": {
+    "name": "Harvard Center on the Developing Child: Serve and Return",
+    "url": "https://developingchild.harvard.edu/science/key-concepts/serve-and-return/"
+   }
   }
  },
  {
@@ -1051,7 +1251,8 @@
    "es": "Zoo Day",
    "pt": "Zoo Day",
    "fr": "Zoo Day",
-   "de": "Zoo Day"
+   "de": "Zoo Day",
+   "it": "Zoo Day"
   },
   "live_from": "2026-11-27",
   "written_by": "robot",
@@ -1295,6 +1496,54 @@
      "Zeig die Tiere aus der Folge \"Ian's Zoo Day\" und ratet dann abwechselnd mit Geräuschen und Bildern. Zu Hause kannst du mit einem Kind spielen, im Kindergarten eignen sich kleine Gruppen gut."
     ]
    ]
+  },
+  "it": {
+   "slug": "gioco-degli-animali-in-inglese",
+   "topic": "Animali",
+   "title": "Gioco degli animali in inglese: attività gratis | Learn with Ian",
+   "h1": "Gioco degli animali in inglese per bambini: indovina l'animale dello zoo",
+   "desc": "Un gioco gratis di animali in inglese per bambini da 2 a 6 anni. Fai il verso di un animale dello zoo e i bambini dicono il nome. Con giochi stampabili gratis.",
+   "learns": "I bambini dicono in inglese il nome di animali comuni dello zoo (per esempio lion, elephant e monkey) e raccontano una cosa su ciascuno.",
+   "words": [
+    "lion &middot; leone",
+    "elephant &middot; elefante",
+    "monkey &middot; scimmia",
+    "penguin &middot; pinguino",
+    "giraffe &middot; giraffa",
+    "zebra &middot; zebra"
+   ],
+   "need": [
+    "Carta e un pastello per disegnare 6 animali semplici, oppure immagini di animali prese da un libro",
+    "Una coperta o un cuscino per nascondere le immagini dietro",
+    "L'episodio Ian&rsquo;s Zoo Day (gratis su YouTube), se vuoi iniziare con una storia"
+   ],
+   "steps": [
+    "Guardate prima insieme Ian&rsquo;s Zoo Day, oppure chiacchierate: &ldquo;Who has been to a zoo? Which animals live there?&rdquo;",
+    "Mostra un'immagine e di': &ldquo;This is a <b>lion</b>. Roar!&rdquo; I bambini dicono il nome e fanno il verso. Fai lo stesso con ogni animale.",
+    "Ora nascondi le immagini dietro la coperta. Fai il verso di un animale e chiedi: &ldquo;Which animal is that?&rdquo; I bambini dicono: &ldquo;<b>Lion</b>!&rdquo; Mostra l'immagine per controllare.",
+    "Chiedi ancora una cosa: &ldquo;Is the <b>elephant</b> big or small?&rdquo; I bambini rispondono: &ldquo;Big!&rdquo; oppure dicono la frase completa.",
+    "Scambiatevi i ruoli. Un bambino fa un verso e tu indovini, magari sbagliando prima in modo buffo. Concludi con una camminata degli animali: &ldquo;Show me a <b>monkey</b>!&rdquo;"
+   ],
+   "easy": [
+    "<b>Più piccoli:</b> usa solo tre animali (lion, elephant, monkey) e lascia che indichino l'immagine invece di parlare.",
+    "<b>Più grandi:</b> chiedi la frase completa: &ldquo;It is a big elephant.&rdquo; Lascia che siano loro a fare i versi.",
+    "<b>Gruppo misto:</b> i più grandi fanno i versi e i più piccoli cercano l'immagine giusta."
+   ],
+   "answer": "Animal Sounds Game for Toddlers è un gioco gratis di indovinelli sullo zoo, per bambini da 2 a 6 anni, di circa 15 minuti. I bambini imparano a dire in inglese il nome di animali comuni, come lion, elephant e monkey, e a dire qualcosa su ciascuno.",
+   "faq": [
+    [
+     "Un bambino di 2 anni può giocare al gioco per indovinare gli animali?",
+     "Sì. Un bambino di 2 anni può partecipare facendo il verso dell'animale, indicando l'immagine o ripetendo una parola come \"lion\". I più grandi possono aggiungere una frase breve su ogni animale."
+    ],
+    [
+     "E se mio figlio non parla ancora inglese?",
+     "Nessun problema. Il gioco usa sei parole semplici di animali, immagini e versi, così i bambini possono partecipare ascoltando, imitando e indicando prima di dire le parole."
+    ],
+    [
+     "Come posso usarlo in classe o a casa?",
+     "Mostra gli animali dell'episodio \"Ian's Zoo Day\" e poi fate a turno a indovinare con versi e immagini. A casa può giocare un adulto con un bambino; in classe funzionano bene i piccoli gruppi."
+    ]
+   ]
   }
  },
  {
@@ -1307,7 +1556,8 @@
    "es": "Little Garden",
    "pt": "Little Garden",
    "fr": "Little Garden",
-   "de": "Little Garden"
+   "de": "Little Garden",
+   "it": "Little Garden"
   },
   "live_from": "2026-11-27",
   "written_by": "robot",
@@ -1571,6 +1821,58 @@
     "name": "NAEYC: Play",
     "url": "https://www.naeyc.org/resources/topics/play"
    }
+  },
+  "it": {
+   "slug": "attivita-piantare-semi-bambini",
+   "topic": "Piante",
+   "title": "Piantare un seme: attività gratis per bambini | Learn with Ian",
+   "h1": "Attività per piantare semi per bambini: un orto in un bicchiere",
+   "desc": "Attività gratis per piantare semi, per bambini da 2 a 6 anni. Piantano un fagiolo in un bicchiere e imparano seed, soil, water, sun e plant in inglese.",
+   "learns": "I bambini piantano un fagiolo in un bicchiere, dicono le parole seed, soil, water, sun e plant in inglese e guardano la pianta crescere nei giorni seguenti.",
+   "words": [
+    "seed &middot; seme",
+    "soil &middot; terra",
+    "water &middot; acqua",
+    "sun &middot; sole",
+    "plant &middot; pianta"
+   ],
+   "need": [
+    "Un bicchiere trasparente e un fagiolo secco (un adulto tiene il fagiolo lontano dai bambini sotto i 3 anni e controlla che nessuno lo metta in bocca)",
+    "Un po' di terra, acqua in una piccola brocca e una finestra con il sole",
+    "L'episodio Ian&rsquo;s Little Garden (gratis su YouTube), se vuoi iniziare con una storia"
+   ],
+   "steps": [
+    "Mostra il fagiolo e chiedi: &ldquo;What do you think will grow from this <b>seed</b>?&rdquo; Prima potete guardare insieme Ian&rsquo;s Little Garden.",
+    "Lascia che ogni bambino metta la terra nel bicchiere con un cucchiaio. Di': &ldquo;Soil. We put soil in the cup.&rdquo; I bambini ripetono <b>soil</b>.",
+    "Ogni bambino preme il seme nella terra con un dito e lo copre. Di': &ldquo;The <b>seed</b> is in the soil.&rdquo;",
+    "Versate insieme un po' d'acqua (<b>water</b>) e mettete il bicchiere vicino alla finestra. Di': &ldquo;Water and <b>sun</b> help the seed grow.&rdquo;",
+    "Guardate il bicchiere ogni mattina nei giorni seguenti e chiedi: &ldquo;What changed?&rdquo; Quando spunta un germoglio verde, di': &ldquo;Look, a <b>plant</b>!&rdquo; I bambini mostrano con le mani come cresce."
+   ],
+   "easy": [
+    "<b>Più piccoli:</b> un adulto aiuta con il fagiolo. I bambini toccano la terra e l'acqua e dicono una sola parola alla volta, oppure indicano.",
+    "<b>Più grandi:</b> raccontano i passaggi in ordine: &ldquo;Seed, soil, water, sun, plant.&rdquo; Disegnano il bicchiere ogni mattina per mostrare che cosa è cambiato.",
+    "<b>Gruppo misto:</b> metti insieme un bambino piccolo e uno più grande. Il più grande dice la parola e il più piccolo fa il gesto."
+   ],
+   "answer": "L'attività Piantare un Seme è un piccolo orto con un fagiolo in un bicchiere: è gratis, per bambini da 2 a 6 anni e dura circa 15 minuti. I bambini imparano in inglese seed, soil, water, sun e plant mentre guardano crescere la loro pianta.",
+   "faq": [
+    [
+     "Un bambino di 2 anni può fare l'attività del bicchiere con il fagiolo?",
+     "Sì. Con il tuo aiuto, un bambino di 2 anni può mettere la terra, posare il seme e versare un po' d'acqua. Basta che indichi e provi a dire una parola, come seed o water."
+    ],
+    [
+     "E se mio figlio non parla ancora inglese?",
+     "Nessun problema. Mostra ogni oggetto mentre dici la sua parola: seed, soil, water, sun, plant. I bambini possono indicare, imitare e ascoltare prima di parlare. Anche il cartone animato ripete le parole."
+    ],
+    [
+     "Come posso usare l'attività in classe o a casa?",
+     "In classe, dai un bicchiere a ogni bambino e piantate insieme in circa 15 minuti. A casa, piantate uno accanto all'altro, guardate il bicchiere ogni giorno e ripetete le parole."
+    ]
+   ],
+   "fact": "Il gioco con le mani, come piantare un seme, aiuta i bambini piccoli a esplorare il loro mondo, a esercitarsi con parole nuove e a sviluppare le prime abilità insieme ad adulti che parlano con loro.",
+   "fact_src": {
+    "name": "NAEYC: Play",
+    "url": "https://www.naeyc.org/resources/topics/play"
+   }
   }
  },
  {
@@ -1583,7 +1885,8 @@
    "es": "Number Walk",
    "pt": "Number Walk",
    "fr": "Number Walk",
-   "de": "Number Walk"
+   "de": "Number Walk",
+   "it": "Number Walk"
   },
   "live_from": "2026-11-28",
   "written_by": "robot",
@@ -1861,6 +2164,59 @@
     "name": "NAEYC: Play",
     "url": "https://www.naeyc.org/resources/topics/play"
    }
+  },
+  "it": {
+   "slug": "contare-fino-a-5-in-inglese",
+   "topic": "Contare",
+   "title": "Contare fino a 5 in inglese: attività gratis | Learn with Ian",
+   "h1": "Contare fino a 5 in inglese per bambini: la passeggiata dei numeri",
+   "desc": "Attività gratis per contare fino a 5 in inglese, per bambini da 2 a 6 anni. Cercano da 1 a 5 oggetti in casa o in giardino. Include giochi stampabili gratis.",
+   "learns": "I bambini contano oggetti da 1 a 5 in inglese, dicendo un numero per ogni oggetto.",
+   "words": [
+    "one &middot; uno",
+    "two &middot; due",
+    "three &middot; tre",
+    "four &middot; quattro",
+    "five &middot; cinque",
+    "count &middot; contare"
+   ],
+   "need": [
+    "5 fogli di carta con i numeri da 1 a 5 scritti in grande, uno su ogni foglio",
+    "Un cestino o una borsa per quello che trovano (usa oggetti grandi e sicuri, e resta vicino se ci sono bambini sotto i 3 anni)",
+    "L&rsquo;episodio Ian&rsquo;s Number Walk (gratis su YouTube), se vuoi iniziare con una storia"
+   ],
+   "steps": [
+    "Guarda prima Ian&rsquo;s Number Walk insieme al bambino, oppure alza le dita una alla volta e conta fino a cinque: one, two, three, four, five.",
+    "Metti i cinque fogli con i numeri in posti diversi, come le tappe di una passeggiata: nella stanza, in casa o in giardino. Dì: &ldquo;Let&rsquo;s go on a counting walk!&rdquo;",
+    "Camminate insieme fino alla prima tappa. Chiedi: &ldquo;Can you find <b>one</b> thing?&rdquo; Il bambino porta una cosa e la mette sul foglio. Poi andate al numero 2 e chiedi due cose, e così via fino a cinque.",
+    "A ogni tappa, toccate ogni cosa e contate ad alta voce, un numero per ogni cosa: &ldquo;One, two, three. <b>Three</b> blocks!&rdquo;",
+    "Alla fine, mettete tutto insieme e contate. Poi togli una cosa e chiedi: &ldquo;How many now?&rdquo; Contate di nuovo insieme."
+   ],
+   "easy": [
+    "<b>Più piccoli:</b> andate solo a tre tappe (1, 2 e 3). Lascia che indichino e tocchino mentre conti con loro.",
+    "<b>Più grandi:</b> dì un numero senza il foglio e chiedi: &ldquo;Can you find <b>four</b> things?&rdquo; Poi chiedi: &ldquo;How many?&rdquo;",
+    "<b>Gruppo misto:</b> metti insieme un bambino più piccolo e uno più grande. Il più grande conta ad alta voce e il più piccolo tocca ogni cosa."
+   ],
+   "answer": "Counting Walk Activity for Toddlers è un&rsquo;attività gratis per bambini da 2 a 6 anni, di circa 15 minuti. I bambini contano oggetti da 1 a 5 in inglese, dicendo un numero per ogni oggetto.",
+   "faq": [
+    [
+     "Un bambino di 2 anni può fare questa passeggiata dei numeri?",
+     "Sì. Un bambino di 2 anni può partecipare indicando, ripetendo le parole o contando solo uno o due oggetti. Arrivare a contare fino a cinque è un traguardo per più avanti, quindi lascia che vada al suo ritmo."
+    ],
+    [
+     "E se mio figlio non parla ancora inglese?",
+     "Non c&rsquo;è problema. L&rsquo;attività usa solo sei parole semplici: one, two, three, four, five e count. Dì ogni numero mentre tocchi un oggetto, e tuo figlio può ascoltare e ripetere quando è pronto."
+    ],
+    [
+     "Come la uso a casa o in classe?",
+     "Guarda l&rsquo;episodio animato \"Ian's Number Walk\", poi fai una breve passeggiata contando le cose che trovate, come sassi o foglie. In classe, i bambini possono contare giocattoli o libri. I giochi stampabili sono gratis."
+    ]
+   ],
+   "fact": "I bambini piccoli imparano meglio le prime idee di matematica, come il contare, attraverso il gioco di ogni giorno e le esperienze con oggetti reali, accompagnati da adulti che partecipano e parlano con loro.",
+   "fact_src": {
+    "name": "NAEYC: Play",
+    "url": "https://www.naeyc.org/resources/topics/play"
+   }
   }
  },
  {
@@ -1873,7 +2229,8 @@
    "es": "New Year Countdown",
    "pt": "New Year Countdown",
    "fr": "New Year Countdown",
-   "de": "New Year Countdown"
+   "de": "New Year Countdown",
+   "it": "New Year Countdown"
   },
   "live_from": "2026-11-29",
   "written_by": "robot",
@@ -2117,6 +2474,54 @@
      "Legt zehn Kissen aus, zählt gemeinsam von 10 bis 1 rückwärts und nehmt bei jeder Zahl ein Kissen weg. Zum Schluss gibt es einen großen Sprung und den Ruf \"Happy New Year!\". Das dauert etwa 15 Minuten."
     ]
    ]
+  },
+  "it": {
+   "slug": "gioco-conto-alla-rovescia-bambini-inglese",
+   "topic": "Conto alla rovescia",
+   "title": "Gioco del conto alla rovescia in inglese per bambini | Learn with Ian",
+   "h1": "Gioco del conto alla rovescia in inglese per bambini in età prescolare",
+   "desc": "Un gioco gratis di conto alla rovescia in inglese, da 2 a 6 anni. Costruiscono un razzo, contano da 10 a 1 e gridano Happy New Year. Con stampabili gratis.",
+   "learns": "I bambini contano da 10 a 1 in inglese, togliendo un cuscino alla volta, e poi saltano e gridano &ldquo;Happy New Year!&rdquo;",
+   "words": [
+    "ten &middot; dieci",
+    "nine &middot; nove",
+    "eight &middot; otto",
+    "seven &middot; sette",
+    "six &middot; sei",
+    "Happy New Year &middot; Buon Anno"
+   ],
+   "need": [
+    "10 cuscini, quadrati di carta piatti o bicchieri di plastica (senza pezzi piccoli)",
+    "Uno spazio sgombro e morbido sul pavimento, lontano dai mobili",
+    "L&rsquo;episodio Ian&rsquo;s New Year Countdown (gratis su YouTube), se vuoi iniziare con una storia"
+   ],
+   "steps": [
+    "Guardate prima insieme Ian&rsquo;s New Year Countdown, oppure alza le dieci dita e contate fino a dieci: &ldquo;One, two, three&hellip; <b>ten</b>!&rdquo;",
+    "Metti i dieci cuscini in una lunga fila sul pavimento. Di&rsquo;: &ldquo;This is our rocket. Let&rsquo;s count: <b>ten</b> cushions!&rdquo; Indica ogni cuscino mentre contate.",
+    "Chiedi: &ldquo;Can we count down?&rdquo; Tutti dicono &ldquo;<b>Ten</b>!&rdquo; e un bambino toglie un cuscino. Poi &ldquo;Nine!&rdquo; e se ne toglie un altro. Continuate a scendere.",
+    "Dite i numeri piano e a voce bassa mentre la fila si accorcia: &ldquo;Three&hellip; two&hellip; <b>one</b>&hellip;&rdquo; Lascia che i bambini sussurrino, per creare la sorpresa.",
+    "Arrivati a 1, tutti saltano e gridano: &ldquo;<b>Happy New Year</b>!&rdquo; Rimettete i cuscini in fila e giocate ancora, con un altro bambino che li toglie."
+   ],
+   "easy": [
+    "<b>Più piccoli:</b> usa solo cinque cuscini, contate da 5 e lascia che tolgano il cuscino senza dover dire il numero.",
+    "<b>Più grandi:</b> lascia che guidino il conto alla rovescia e lo dicano da soli, oppure chiedi: &ldquo;What number comes after seven?&rdquo;",
+    "<b>Gruppo misto:</b> il bambino più grande dice il numero e il più piccolo toglie il cuscino. Poi scambiatevi i ruoli."
+   ],
+   "answer": "Countdown Game for Preschoolers è un&rsquo;attività gratis per bambini da 2 a 6 anni, di circa 15 minuti, in cui si conta alla rovescia da 10 a 1 in inglese, si toglie un cuscino alla volta e si salta gridando \"Happy New Year!\"",
+   "faq": [
+    [
+     "Un bambino di 2 anni può fare il gioco del conto alla rovescia?",
+     "Sì. Un bambino di 2 anni può togliere un cuscino, saltare e gridare \"Happy New Year!\" senza dire ancora tutti i numeri. Ascolta i numeri in inglese mentre l&rsquo;adulto e i bambini più grandi contano."
+    ],
+    [
+     "E se mio figlio non parla ancora inglese?",
+     "Nessun problema. Ogni numero accompagna un cuscino che viene tolto, così il gesto mostra il significato. Il bambino può ascoltare prima e unirsi con parole come \"six\" o \"Happy New Year\" quando se la sente."
+    ],
+    [
+     "Come uso il gioco del conto alla rovescia in classe o a casa?",
+     "Mettete dieci cuscini, contate insieme da 10 a 1 e togliete un cuscino a ogni numero. Finite con un grande salto e il grido \"Happy New Year!\". Dura circa 15 minuti."
+    ]
+   ]
   }
  },
  {
@@ -2129,7 +2534,8 @@
    "es": "Supermarket Trip",
    "pt": "Supermarket Trip",
    "fr": "Supermarket Trip",
-   "de": "Supermarket Trip"
+   "de": "Supermarket Trip",
+   "it": "Supermarket Trip"
   },
   "live_from": "2026-11-29",
   "written_by": "robot",
@@ -2398,6 +2804,58 @@
     ]
    ],
    "fact": "Spielen ist eine der wichtigsten Arten, wie kleine Kinder lernen. Spiele mit echten Gegenständen helfen ihnen, Sprache und Denken zu entwickeln.",
+   "fact_src": {
+    "name": "NAEYC: Play",
+    "url": "https://www.naeyc.org/resources/topics/play"
+   }
+  },
+  "it": {
+   "slug": "gioco-vocabolario-cibo-in-inglese-per-bambini",
+   "topic": "Cibo",
+   "title": "Gioco di vocabolario del cibo in inglese per bambini | Learn with Ian",
+   "h1": "Gioco di vocabolario del cibo in inglese per bambini con cestino e borsa",
+   "desc": "Un gioco gratis sul cibo in inglese per bambini da 2 a 6 anni. Dicono apple, banana, bread, milk ed egg e li mettono in the basket e in the bag.",
+   "learns": "I bambini dicono i cibi in inglese (apple, banana, bread, milk ed egg) e dicono dove li mettono: in the basket e in the bag.",
+   "words": [
+    "apple &middot; mela",
+    "banana &middot; banana",
+    "bread &middot; pane",
+    "milk &middot; latte",
+    "egg &middot; uovo"
+   ],
+   "need": [
+    "Cibo giocattolo, oppure semplici disegni di cibo su carta (apple, banana, bread, milk, egg). Gli eventuali ritagli li fa un adulto, e il cibo giocattolo piccolo richiede un adulto vicino con i bambini sotto i 3 anni.",
+    "Un cestino e una borsa (vanno bene anche una scatola e una borsa di stoffa)",
+    "L&rsquo;episodio Ian&rsquo;s Supermarket Trip (gratis su YouTube), se vuoi iniziare con una storia"
+   ],
+   "steps": [
+    "Guarda prima Ian&rsquo;s Supermarket Trip insieme ai bambini, oppure di&rsquo; semplicemente i cibi ad alta voce: apple, banana, bread, milk, egg.",
+    "Metti i cibi sul pavimento. Mostrane uno e di&rsquo;: &ldquo;This is an <b>apple</b>.&rdquo; I bambini lo ripetono. Ripeti con tutti e cinque i cibi.",
+    "Scegli un bambino per iniziare. Chiedi: &ldquo;Can you find a <b>banana</b> and an <b>egg</b>?&rdquo; Il bambino prende due cibi e dice i loro nomi.",
+    "Metti i due cibi nel cestino e di&rsquo;: &ldquo;<b>In the basket</b>!&rdquo; Poi spostali nella borsa e di&rsquo;: &ldquo;<b>In the bag</b>!&rdquo; I bambini lo dicono con te.",
+    "Fai giocare tutti a turno. Alla fine chiedi: &ldquo;What is in the <b>bag</b>?&rdquo; e dite insieme i nomi dei cibi."
+   ],
+   "easy": [
+    "<b>Più piccoli:</b> usa solo tre cibi (apple, banana, milk), fai scegliere un cibo alla volta e lascia che indichino invece di parlare.",
+    "<b>Più grandi:</b> chiedi due cibi in una frase: &ldquo;An apple and milk, please.&rdquo; Poi dicono da soli &ldquo;In the basket&rdquo;.",
+    "<b>Gruppo misto:</b> metti insieme un bambino piccolo e uno più grande. Il più grande dice i nomi e il più piccolo mette le cose nella borsa."
+   ],
+   "answer": "Il gioco del cestino e della borsa è un&rsquo;attività gratis sul vocabolario del cibo, per bambini da 2 a 6 anni, di circa 15 minuti. I bambini dicono in inglese apple, banana, bread, milk ed egg, e se va nel cestino o nella borsa.",
+   "faq": [
+    [
+     "Può fare questa attività un bambino di 2 anni?",
+     "Sì. Un bambino di 2 anni può indicare un cibo, dire una parola come \"apple\" o metterlo nel cestino. I turni brevi funzionano bene e non servono frasi complete."
+    ],
+    [
+     "E se mio figlio non parla ancora inglese?",
+     "Nessun problema. L'episodio mostra ogni cibo mentre viene nominato, così i bambini possono ascoltare, indicare e ripetere solo cinque parole: apple, banana, bread, milk ed egg."
+    ],
+    [
+     "Come la uso in classe o a casa?",
+     "Guarda prima l'episodio \"Ian's Supermarket Trip\", poi stampa le schede gratis del gioco. A turno, ogni bambino nomina un cibo e lo mette nel cestino o nella borsa. Dura circa 15 minuti."
+    ]
+   ],
+   "fact": "Il gioco è uno dei modi principali in cui i bambini piccoli imparano, e i giochi con oggetti veri li aiutano a sviluppare il linguaggio e il pensiero.",
    "fact_src": {
     "name": "NAEYC: Play",
     "url": "https://www.naeyc.org/resources/topics/play"

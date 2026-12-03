@@ -46,5 +46,29 @@
    "Die ersten 100 Wörter auf Englisch"
   ],
   "cards": "Karten zum Ausdrucken"
+ },
+ "it": {
+  "home": "Home",
+  "free": "GRATIS",
+  "age": "Da 2 a 6 anni",
+  "h_words": "Le {n} parole",
+  "cols": [
+   "Inglese",
+   "Italiano",
+   "Come si dice"
+  ],
+  "h_phr": "Frasi facili",
+  "h_tip": "Come fare pratica a casa",
+  "h_watch": "Ascolta le parole nell'episodio",
+  "watch": "Guarda l'episodio completo gratis su YouTube",
+  "more": "Per giocare con queste parole:",
+  "faq": "Domande dei genitori",
+  "upd": "Aggiornato",
+  "other": "Altre parole in inglese per bambini",
+  "fw": [
+   "/es/primeras-100-palabras-en-ingles.html",
+   "Prime 100 parole in inglese"
+  ],
+  "cards": "Schede da stampare"
  }
 }
