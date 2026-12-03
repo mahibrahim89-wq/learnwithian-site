@@ -36,10 +36,13 @@ W, H = 1000, 1500
 RGB = {k: tuple(int(v[i:i + 2], 16) for i in (1, 3, 5)) for k, v in dict(
     navy="#1d2b45", blue="#2f8fe6", green="#3fae5a", pink="#ec4f7b", sand="#ecdcbc", yel="#ffb321", cream="#fff9ef", white="#ffffff").items()}
 T = {
-    "en": dict(sub="Free 15-minute activity  ·  ages 2 to 6", words="Words to practice", btn="FREE ACTIVITY", foot="Steps + free video  ·  learnwithian.com"),
-    "es": dict(sub="Actividad gratis de 15 minutos  ·  2 a 6 años", words="Palabras en inglés", btn="ACTIVIDAD GRATIS", foot="Pasos + video gratis  ·  learnwithian.com"),
-    "pt": dict(sub="Atividade grátis de 15 minutos  ·  2 a 6 anos", words="Palavras em inglês", btn="ATIVIDADE GRÁTIS", foot="Passo a passo + vídeo grátis  ·  learnwithian.com"),
-}
+    "en": dict(sub="Free 15-minute activity  ·  ages 2 to 6", words="Words to practice", btn="FREE ACTIVITY", foot="Steps + free video  ·  learnwithian.com",
+               sub_w="Free word list  ·  ages 2 to 6", btn_w="FREE WORD LIST", foot_w="Words + how to say them + video  ·  learnwithian.com"),
+    "es": dict(sub="Actividad gratis de 15 minutos  ·  2 a 6 años", words="Palabras en inglés", btn="ACTIVIDAD GRATIS", foot="Pasos + video gratis  ·  learnwithian.com",
+               sub_w="Lista de palabras gratis  ·  2 a 6 años", btn_w="LISTA GRATIS", foot_w="Palabras + pronunciación + video  ·  learnwithian.com"),
+    "pt": dict(sub="Atividade grátis de 15 minutos  ·  2 a 6 anos", words="Palavras em inglês", btn="ATIVIDADE GRÁTIS", foot="Passo a passo + vídeo grátis  ·  learnwithian.com",
+               sub_w="Lista de palavras grátis  ·  2 a 6 anos", btn_w="LISTA GRÁTIS", foot_w="Palavras + pronúncia + vídeo  ·  learnwithian.com"),
+}  # the _w words are for the Pins of the word pages
 
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -158,7 +161,7 @@ def make_picture(topic, lang, hero, dest):
 
 
 def draw_picture(topic, lang, hero, spare):
-    d0, t = topic[lang], T[lang]
+    d0, t = topic[lang], topic.get("_t") or T[lang]
     im = Image.new("RGB", (W, H), RGB["cream"])
     d = ImageDraw.Draw(im)
     centre(d, 22, "Learn with Ian", B(40), RGB["pink"])
@@ -230,6 +233,39 @@ def sheet_boards():
         return {}
 
 
+def word_pins(doc, have, last, start):
+    """One Pin for every word page of a translated language (Spanish and Portuguese word pages get theirs from Claude's task)."""
+    p, made = ROOT / "data" / "words.json", 0
+    if not MORE or not p.exists():
+        return 0
+    for e in json.loads(p.read_text(encoding="utf-8")):
+        for lang in MORE:
+            d, t = e.get(lang), T[lang]
+            if not isinstance(d, dict) or not t.get("btn_w") or e.get("live_from", "0") > today().isoformat():
+                continue
+            pid = f'words-{e["es"]["slug"]}-{lang}'
+            if pid in have or not (ROOT / langs.words_dir(lang) / (d["slug"] + ".html")).exists():
+                continue
+            hero = episode_picture(e["episode"])
+            if hero is None:
+                continue
+            fake = {"episode": e["episode"], "_t": dict(t, sub=t["sub_w"], btn=t["btn_w"], foot=t["foot_w"]),
+                    lang: {"h1": d["h1"], "words": [f'{w["en"]} · {w["tr"]}' for w in d["words"]]}}
+            try:
+                make_picture(fake, lang, hero, IMG / f"{pid}.jpg")
+            except Exception as ex:
+                print(f"pins_auto: could not make {pid}: {ex!r}")
+                continue
+            day = start if not last.get(lang) else max(start, (datetime.date.fromisoformat(last[lang]) + datetime.timedelta(days=1)).isoformat())
+            last[lang] = day
+            doc["pins"].append({"id": pid, "lang": lang, "date": day, "topic": "words-" + e["es"]["slug"], "episode": e["episode"],
+                                "board": LANG_BOARD[lang], "title": text(d["h1"])[:100], "description": text(d["desc"])[:480],
+                                "link": f'{SITE}/{langs.words_dir(lang)}/{d["slug"]}.html?pin=words', "img": f"/img/pins/{pid}.jpg"})
+            have.add(pid)
+            made += 1
+    return made
+
+
 def main():
     if (ROOT / "data" / "PAUSE_PINS_AUTO").exists():
         print("pins_auto: paused (data/PAUSE_PINS_AUTO)")
@@ -277,6 +313,7 @@ def main():
                 "img": f"/img/pins/{pid}.jpg"})
             have.add(pid)
             made += 1
+    made += word_pins(doc, have, last, start)
     if made or not PLAN.exists():
         PLAN.write_text(json.dumps(doc, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     waiting = sum(1 for p in doc["pins"] if p["date"] > today().isoformat())

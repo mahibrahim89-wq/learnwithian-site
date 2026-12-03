@@ -41,10 +41,13 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: python3 scripts/guides_write.py
       - name: The translator robot fills the other languages with today's new texts (never stops the site)
+        # Pillow is needed to read the words on the Pinterest pictures (scripts/pins_auto.py)
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           LANG_FILL_MINUTES: "8"
-        run: python3 scripts/lang_fill.py || true
+        run: |
+          python3 -m pip install --quiet pillow || true
+          python3 scripts/lang_fill.py || true
       - name: Build the pages and the sitemap
         run: python3 scripts/pages.py || true
       - name: Word pages in Spanish and Portuguese (never stops the site)

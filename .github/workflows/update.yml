@@ -24,9 +24,12 @@ jobs:
       - name: Build the search pages (one page per episode, sitemap, robots.txt)
         run: python3 scripts/seo_pages.py
       - name: The translator robot fills the other languages - French first (never stops the site)
+        # Pillow is needed to read the words on the Pinterest pictures (scripts/pins_auto.py)
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-        run: python3 scripts/lang_fill.py || true
+        run: |
+          python3 -m pip install --quiet pillow || true
+          python3 scripts/lang_fill.py || true
       - name: Free printables, topic, teachers and Spanish/Portuguese pages
         run: python3 scripts/extras.py
       - name: Point episode clicks to the episode pages
