@@ -77,10 +77,14 @@ def gsc_session():
 
 
 def query(sess, prop, dims, days=28, limit=1000):
-    end = datetime.date.today() - datetime.timedelta(days=2)
+    # dataState "all" includes the last two or three days, which Google has not finished counting.
+    # On a young site that is half of everything we know, so we use it (3 Dec 2026: 65 impressions
+    # without it, about 130 with it).
+    end = datetime.date.today()
     start = end - datetime.timedelta(days=days - 1)
     url = "https://searchconsole.googleapis.com/webmasters/v3/sites/%s/searchAnalytics/query" % requests_quote(prop)
-    r = sess.post(url, json={"startDate": start.isoformat(), "endDate": end.isoformat(), "dimensions": dims, "rowLimit": limit})
+    r = sess.post(url, json={"startDate": start.isoformat(), "endDate": end.isoformat(), "dimensions": dims,
+                             "rowLimit": limit, "dataState": "all"})
     if r.status_code != 200:
         raise RuntimeError(f"{r.status_code} {r.text[:200]}")
     return r.json().get("rows", [])
