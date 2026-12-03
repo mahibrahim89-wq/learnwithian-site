@@ -225,6 +225,18 @@ def check_content_flow():
         last = max((e.get("live_from", "") for e in json.loads(w.read_text())), default="")
         if last and (today - _dt.date.fromisoformat(last)).days > 3:
             add("words-stalled", f"صفحات الكلمات بالإسباني والبرتغالي وقفت: آخر صفحة جديدة يوم {last}.")
+    # Activity pages were missing from this check, so a four-day stall went unseen (3 Dec 2026).
+    p = ROOT / "data" / "pages.json"
+    plan = ROOT / "data" / "page_plan.json"
+    if p.exists() and plan.exists() and not (ROOT / "data" / "PAUSE_WRITER").exists():
+        pages = json.loads(p.read_text())
+        done = {e.get("id") for e in pages}
+        topics = json.loads(plan.read_text()).get("topics", [])
+        waiting = [t for t in topics if t.get("id") not in done and not t.get("done_by_hand") and t.get("idea") and not t.get("failed")]
+        last = max((e.get("live_from", "") for e in pages), default="")
+        if waiting and last and (today - _dt.date.fromisoformat(last)).days > 3:
+            add("pages-stalled", f"صفحات الأنشطة المجانية وقفت: آخر صفحة يوم {last}، و{len(waiting)} موضوع مستني في الطابور. السبب مكتوب في data/writer_log.json.")
+
     g = ROOT / "data" / "guides.json"
     if g.exists() and not (ROOT / "data" / "PAUSE_GUIDES").exists():
         dates = [x.get("written") or x.get("live_from") or x.get("added") or "" for x in json.loads(g.read_text())]

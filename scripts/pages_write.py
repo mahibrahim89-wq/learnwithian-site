@@ -289,9 +289,12 @@ def main():
             print(f"writer: could not plan a topic for {ep}: {e}")
     save(PLAN, plan_doc)
 
-    # 2) weekly limit
+    # 2) weekly limit. It exists to cap what the ROBOT spends, so pages Claude made by hand
+    # must not count: on 27 Nov six hand-made pages filled the week's quota by themselves and
+    # the robot wrote nothing for four days while still reporting success (found 3 Dec 2026).
     week_ago = (today() - datetime.timedelta(days=6)).isoformat()
-    this_week = sum(1 for t in pages if t.get("live_from", "") >= week_ago)
+    by_hand = {t["id"] for t in plan if t.get("done_by_hand")}
+    this_week = sum(1 for t in pages if t.get("live_from", "") >= week_ago and t.get("id") not in by_hand)
     room = max(0, min(MAX_TOPICS_PER_RUN, MAX_TOPICS_PER_WEEK - this_week))
     todo = [t for t in plan if t["id"] not in written and not t.get("done_by_hand") and t.get("idea") and not t.get("failed")]
     # New episodes go first (newest first): a page is most useful while the episode is new.
@@ -301,6 +304,11 @@ def main():
     older = [t for t in todo if t.get("added_by") == "doctor"] + [t for t in todo if t.get("added_by") not in ("robot", "doctor")]
     picks = (fresh + older[:max(0, room - len(fresh))])[:MAX_TOPICS_PER_RUN]
     print(f"writer: {len(todo)} topics waiting ({len(fresh)} for new episodes), {this_week} written in the last 7 days, room for {room} now")
+    # A run that writes nothing has to say why, or a stall looks like a success.
+    if todo and not picks:
+        run["reason"] = f"{len(todo)} topics waiting but no room: {this_week} written in the last 7 days against a weekly limit of {MAX_TOPICS_PER_WEEK}"
+    elif not todo:
+        run["reason"] = "no topic is waiting"
 
     # 3) write
     for ptp in picks:
