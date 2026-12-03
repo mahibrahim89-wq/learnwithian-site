@@ -47,6 +47,10 @@ BOOST_MIN_IMPRESSIONS = 1  # the whole site sees about 60 impressions a day: one
 BOOST_MIN_POSITION, BOOST_MAX_POSITION = 3.5, 35.0
 TOPIC_MIN_IMPRESSIONS = 3
 TOPIC_MIN_WORDS = 4  # "cores em ingles para criancas" is winnable, "cores em ingles" is not
+# A new page is only worth writing for a search in this band: nearer than that and we are already
+# competing with a page of our own (boost it instead), farther and it is a broad word that old
+# dictionary sites own, where one more page of ours would change nothing.
+TOPIC_MIN_POSITION, TOPIC_MAX_POSITION = 22.0, 50.0
 BANNED = ("$", "precio", "preco", "comprar", "price", "buy ", "shop", "store", "loja", "tienda")
 
 
@@ -279,7 +283,7 @@ def main():
         known = plain(" ".join([v for t in plan if t.get("phrases") for v in t["phrases"].values()] +
                                [t[l]["title"] for t in pages for l in ("en", "es", "pt") if t.get(l)]))
         # searches where one of our pages already shows on the first two Google pages
-        ranked = {plain(x["keys"][1]) for x in by_pq if x["position"] <= 25}  # any page of ours already near the top
+        ranked = {plain(x["keys"][1]) for x in by_pq if x["position"] <= TOPIC_MAX_POSITION}  # a page of ours is already on it
         added = 0
         for r in sorted(by_q, key=lambda r: -r["impressions"]):
             if added >= MAX_NEW_TOPICS or not budget.can_call():
@@ -287,6 +291,8 @@ def main():
             q = r["keys"][0].lower().strip()
             if r["impressions"] < TOPIC_MIN_IMPRESSIONS or "learn with ian" in q or "ian" == q or len(q.split()) < TOPIC_MIN_WORDS:
                 continue  # short, broad searches are owned by old big sites: we do not spend a page on them
+            if not TOPIC_MIN_POSITION <= r["position"] <= TOPIC_MAX_POSITION:
+                continue
             if plain(q) in ranked:
                 continue  # we already have a page that shows for it
             if all(word in known for word in re.findall(r"[a-z]+", plain(q)) if len(word) > 3):
