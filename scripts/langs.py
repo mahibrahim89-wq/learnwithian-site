@@ -17,7 +17,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 
-EXTRA = ["es", "pt", "fr", "de"]  # besides English, in the order of the language bar
+EXTRA = ["es", "pt", "fr", "de", "it"]  # besides English, in the order of the language bar
 ALL = ["en"] + EXTRA
 WRITTEN = ("en", "es", "pt")  # written by the writer robots themselves, not by lang_fill
 NAME = {"en": "English", "es": "Español", "pt": "Português", "fr": "Français", "it": "Italiano", "de": "Deutsch"}
@@ -34,9 +34,10 @@ CFG = {
                short="French", english_name="French (France, also read in Canada, Belgium and French-speaking Africa)", words="mots", guides="guides",
                cards="cartes", about="a-propos.html", first="100-premiers-mots-en-anglais.html", age="2 à 6 ans", in_english="en anglais",
                board="fr-anglais"),  # board: the Pinterest feed of this language (pins-<board>.xml); set it once the board exists
-    "it": dict(voice="Address the adult reader (parent or teacher) with the informal tu, in a warm tone. Words that an adult says to the child use tu.",
+    "it": dict(voice="Address the adult reader (parent or teacher) with the informal tu, in a warm tone. Words that an adult says to the child use tu. The age range is written \"da 2 a 6 anni\" when a preposition comes first, \"2 a 6 anni\" on its own. A lesson plan is \"piano della lezione\", never \"programma\" or \"orario\". There are no colouring pages: never write \"disegni da colorare\". Free is \"gratis\", not \"libero\".",
                short="Italian", english_name="Italian", words="parole", guides="guide", cards="flashcard", about="chi-siamo.html",
-               first="prime-100-parole-in-inglese.html", age="2 a 6 anni", in_english="in inglese"),
+               first="prime-100-parole-in-inglese.html", age="2 a 6 anni", in_english="in inglese",
+               board="it-inglese"),
     "de": dict(voice="Address the adult reader (parent or teacher) with the informal du (lowercase), in a warm tone. Words that an adult says to the child use du. Grammar: after \"von\" the age range takes the dative, \"Kinder von 2 bis 6 Jahren\". A lesson plan is \"Unterrichtsplan\", never \"Stundenplan\". There are no colouring pages: never write \"Ausmalbilder\".",
                short="German", english_name="German (Germany, Austria, Switzerland)", words="woerter", guides="ratgeber", cards="lernkarten", about="ueber-uns.html",
                first="erste-100-englische-woerter.html", age="2 bis 6 Jahre", in_english="auf Englisch",
