@@ -1,0 +1,35 @@
+name: Next episode words (never teach a word twice)
+
+# Keeps 10 ready word sets for the Grok channel bot in data/next_words.json and in
+# next-words.txt (served at https://learnwithian.com/next-words.txt). Mahmoud asked on
+# 3 Dec 2026 for this to live on GitHub so it runs around the clock on its own.
+# Off switch: add an empty file data/PAUSE_NEXT_WORDS.
+on:
+  schedule:
+    - cron: "33 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: site-writes
+  cancel-in-progress: false
+
+jobs:
+  words:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Keep the word stock full (never stops the site)
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python3 scripts/next_words.py
+      - name: Save
+        run: |
+          git config user.name "learnwithian-bot"
+          git config user.email "bot@learnwithian.com"
+          git add data/next_words.json data/writer_log.json next-words.txt
+          git diff --cached --quiet || git commit -m "next episode words: keep the stock full"
+          git push

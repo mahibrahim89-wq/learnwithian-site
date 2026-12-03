@@ -1,0 +1,13 @@
+NEXT EPISODE WORDS (for ian youtube master)
+Kept by the robot on GitHub. Updated 2026-12-03.
+
+HOW TO USE THIS
+- Take the top READY set for your next episode. Teach exactly those words as the new words.
+- One topic per episode. Do not add words from any earlier episode, not even as review.
+- You do not have to tick anything off: once the episode is published the robot sees its
+  words and moves that set out of the list by itself, then writes a new one.
+- The story, the scenes, the dialogue, the songs and the EPISODE PLAN stay yours.
+  This file is only the word list.
+
+ALREADY TAUGHT - never use any of these again
+animal, apple, bag, banana, bell, big, black, blue, boots, bow, bread, brown, cart, circle, coat, cold, corner, count, count down, egg, eight, five, four, gloves, green, grow, hat, hop, juice, lights, milk, nine, one, orange, pink, plant, present, purple, red, ribbon, scarf, seed, seven, shape, six, small, snow, soil, square, star, stomp, sun, swing, ten, three, tree, triangle, two, waddle, water, white, yellow, zoo
