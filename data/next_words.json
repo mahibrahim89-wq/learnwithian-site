@@ -99,7 +99,9 @@
     "sink",
     "smile"
    ]
-  },
+  }
+ ],
+ "used": [
   {
    "topic": "bedtime",
    "words": [
@@ -109,8 +111,9 @@
     "teddy",
     "yawn",
     "sleep"
-   ]
+   ],
+   "taught": "2026-12-03",
+   "note": "dropped: bed and blanket were already taught (Drive info.txt of New Year Countdown and Snowy Day)"
   }
- ],
- "used": []
+ ]
 }
