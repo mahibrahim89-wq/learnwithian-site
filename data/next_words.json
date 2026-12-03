@@ -99,6 +99,17 @@
     "sink",
     "smile"
    ]
+  },
+  {
+   "topic": "bedtime",
+   "words": [
+    "bed",
+    "pillow",
+    "blanket",
+    "teddy",
+    "yawn",
+    "sleep"
+   ]
   }
  ],
  "used": []
