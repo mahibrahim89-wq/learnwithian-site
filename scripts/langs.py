@@ -17,7 +17,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 
-EXTRA = ["es", "pt", "fr"]  # besides English, in the order of the language bar
+EXTRA = ["es", "pt", "fr", "de"]  # besides English, in the order of the language bar
 ALL = ["en"] + EXTRA
 WRITTEN = ("en", "es", "pt")  # written by the writer robots themselves, not by lang_fill
 NAME = {"en": "English", "es": "Español", "pt": "Português", "fr": "Français", "it": "Italiano", "de": "Deutsch"}
