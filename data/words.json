@@ -315,6 +315,110 @@
      "a": "Jouez à demander What color is it? en regardant des jouets, des vêtements ou des fruits. Laissez votre enfant répondre avec un seul mot, comme <b>red</b>, et encouragez chaque essai, même si la prononciation n'est pas parfaite."
     }
    ]
+  },
+  "de": {
+   "slug": "farben-auf-englisch-fuer-kinder",
+   "topic": "Farben",
+   "title": "Farben auf Englisch: 10 Wörter mit Aussprache | Learn with Ian",
+   "h1": "Farben auf Englisch für Kinder",
+   "desc": "Farben auf Englisch für Kinder, 2 bis 6 Jahre: 10 Wörter mit Bedeutung und Aussprache, einfache Sätze und ein kostenloser Cartoon zum Anhören.",
+   "lead": "Zehn Farben auf Englisch, mit Bedeutung und Aussprache. Lies die Liste mit deinem Kind, schaut euch die Folge an und sprecht gemeinsam nach.",
+   "words": [
+    {
+     "en": "red",
+     "tr": "rot",
+     "say": "redd",
+     "color": "#e5484d"
+    },
+    {
+     "en": "blue",
+     "tr": "blau",
+     "say": "blu",
+     "color": "#2f8fe6"
+    },
+    {
+     "en": "yellow",
+     "tr": "gelb",
+     "say": "JE-lou",
+     "color": "#ffb321"
+    },
+    {
+     "en": "orange",
+     "tr": "orange",
+     "say": "O-rindsch",
+     "color": "#f76b15"
+    },
+    {
+     "en": "green",
+     "tr": "grün",
+     "say": "grien",
+     "color": "#3fae5a"
+    },
+    {
+     "en": "purple",
+     "tr": "lila",
+     "say": "PÖR-pel",
+     "color": "#8e4ec6"
+    },
+    {
+     "en": "pink",
+     "tr": "rosa",
+     "say": "pink",
+     "color": "#f2a7c3"
+    },
+    {
+     "en": "black",
+     "tr": "schwarz",
+     "say": "bläck",
+     "color": "#1f1f1f"
+    },
+    {
+     "en": "white",
+     "tr": "weiß",
+     "say": "wait",
+     "color": "#ffffff"
+    },
+    {
+     "en": "brown",
+     "tr": "braun",
+     "say": "braun",
+     "color": "#8b5a2b"
+    }
+   ],
+   "phrases": [
+    [
+     "It is red.",
+     "Es ist rot."
+    ],
+    [
+     "What color is it?",
+     "Welche Farbe ist das?"
+    ],
+    [
+     "I see something blue.",
+     "Ich sehe etwas Blaues."
+    ]
+   ],
+   "tips": [
+    "Sag das Wort auf Englisch und zeig auf etwas in dieser Farbe. Dein Kind spricht es nach.",
+    "Eine Farbe pro Tag: Heute heißt alles Rote <b>red</b>.",
+    "Verbessere die Aussprache nicht. Sag das Wort selbst noch einmal in Ruhe und spielt weiter."
+   ],
+   "answer": "Die Farben auf Englisch heißen so: <b>red</b> ist rot, <b>blue</b> ist blau, <b>yellow</b> ist gelb und <b>green</b> ist grün. Ian zeigt sie mit bunten Bildern und kurzen Sätzen, damit dein Kind sie in Ruhe nachsprechen kann.",
+   "faq": [
+    {
+     "q": "Ab welchem Alter können Kinder die Farben auf Englisch lernen?",
+     "a": "Diese Seite ist für die Altersgruppe 2 bis 6 Jahre gedacht. Die Kleinsten zeigen zuerst auf etwas und sprechen ein oder zwei Wörter nach. Die Größeren können schon Sätze sagen wie It is red."
+    },
+    {
+     "q": "Wie viele Farben sollte ich am Anfang zeigen?",
+     "a": "Fang mit drei oder vier Farben an, zum Beispiel <b>red</b>, <b>blue</b>, <b>yellow</b> und <b>green</b>. Wenn dein Kind sie sicher erkennt, nimmst du alle paar Tage eine neue dazu, ganz ohne Eile."
+    },
+    {
+     "q": "Wie übe ich die Farben auf Englisch zu Hause?",
+     "a": "Frag zum Beispiel What color is it?, während ihr Spielsachen, Kleidung oder Obst anschaut. Lass dein Kind mit einem einzigen Wort antworten, etwa <b>red</b>, und freu dich über jeden Versuch, auch wenn die Aussprache noch nicht perfekt ist."
+    }
+   ]
   }
  },
  {
@@ -556,6 +660,85 @@
     {
      "q": "Comment se prononcent bow et present pour que mon enfant les dise bien ?",
      "a": "<b>Bow</b> sonne ici comme « bô », comme le nœud d'un cadeau. <b>Present</b> se dit PRÈ-zènt, en appuyant sur la première partie. Dites-les lentement et plusieurs fois, et votre enfant les imitera peu à peu."
+    }
+   ]
+  },
+  "de": {
+   "slug": "weihnachten-auf-englisch-fuer-kinder",
+   "topic": "Weihnachten",
+   "title": "Weihnachten auf Englisch: 7 Wörter mit Aussprache | Learn with Ian",
+   "h1": "Weihnachten auf Englisch für Kinder",
+   "desc": "Sieben Weihnachtswörter auf Englisch für Kinder (2 bis 6 Jahre) mit Bedeutung und Aussprache, einfachen Sätzen und einem kostenlosen Cartoon.",
+   "lead": "Sieben Weihnachtswörter auf Englisch, mit Bedeutung und Aussprache. Lies die Liste mit deinem Kind, schaut euch die Folge an und sprecht gemeinsam nach.",
+   "words": [
+    {
+     "en": "star",
+     "tr": "Stern",
+     "say": "stahr"
+    },
+    {
+     "en": "bell",
+     "tr": "Glocke",
+     "say": "bell"
+    },
+    {
+     "en": "tree",
+     "tr": "Baum",
+     "say": "trih"
+    },
+    {
+     "en": "bow",
+     "tr": "Schleife",
+     "say": "boh"
+    },
+    {
+     "en": "lights",
+     "tr": "Lichter",
+     "say": "leits"
+    },
+    {
+     "en": "present",
+     "tr": "Geschenk",
+     "say": "PRÄ-sent"
+    },
+    {
+     "en": "ribbon",
+     "tr": "Band, Geschenkband",
+     "say": "RIB-ben"
+    }
+   ],
+   "phrases": [
+    [
+     "I see a star.",
+     "Ich sehe einen Stern."
+    ],
+    [
+     "A present with a bow.",
+     "Ein Geschenk mit einer Schleife."
+    ],
+    [
+     "Lights on the tree.",
+     "Lichter am Baum."
+    ]
+   ],
+   "tips": [
+    "Sag das Wort auf Englisch und mach dazu eine Geste: Hände nach oben für <b>tree</b>, die Hand schütteln für <b>bell</b>. Dein Kind macht es dir nach.",
+    "Ein Wort pro Tag: Heute suchen wir etwas, das glitzert wie ein <b>star</b>.",
+    "Verbessere die Aussprache nicht. Sag das Wort selbst noch einmal in Ruhe und spielt weiter."
+   ],
+   "answer": "Weihnachten heißt auf Englisch <b>Christmas</b>. Die einfachsten Wörter zum Anfangen sind <b>star</b> (Stern), <b>bell</b> (Glocke), <b>tree</b> (Baum) und <b>present</b> (Geschenk). Damit kann dein Kind schon kurze Sätze sagen wie I see a star (Ich sehe einen Stern).",
+   "faq": [
+    {
+     "q": "Ab welchem Alter können Kinder die Weihnachtswörter auf Englisch lernen?",
+     "a": "Es passt sehr gut für 2 bis 6 Jahre. Die Kleinsten merken sich ein oder zwei einzelne Wörter, zum Beispiel star oder tree. Die Größeren können schon kurze Sätze bilden. Die Aussprache muss nicht perfekt sein. Wichtig ist, dass dein Kind die Wörter hört und Spaß hat."
+    },
+    {
+     "q": "Wie übe ich diese Wörter zu Hause, ohne dass es wie eine Aufgabe wirkt?",
+     "a": "Nutze, was in dieser Zeit sowieso zu Hause ist. Wenn ihr den Baum schmückt, zeig darauf und sag tree, lights oder star. Dein Kind darf es mit dir wiederholen. Zwei oder drei Wörter pro Tag, in Ruhe, bringen mehr als eine lange Liste."
+    },
+    {
+     "q": "Wie spricht man bow und present aus, damit mein Kind sie richtig sagt?",
+     "a": "<b>Bow</b> klingt hier wie boh, so wie die Schleife an einem Geschenk. <b>Present</b> sagt man PRÄ-sent, mit der Betonung auf dem ersten Teil. Sprich die Wörter langsam und mehrmals vor, dann ahmt dein Kind sie nach und nach nach."
     }
    ]
   }
@@ -801,6 +984,85 @@
      "a": "Pratiquez quelques minutes par jour, avec un seul mot à la fois, par exemple hat ou cold. Répétez la phrase It is cold en faisant semblant de trembler, et laissez votre enfant vous imiter. Les jeux courts et répétés marchent mieux que les longues leçons."
     }
    ]
+  },
+  "de": {
+   "slug": "winter-auf-englisch-fuer-kinder",
+   "topic": "Winter",
+   "title": "Winter auf Englisch: 7 Wörter mit Aussprache | Learn with Ian",
+   "h1": "Winter auf Englisch für Kinder",
+   "desc": "Winter auf Englisch für Kinder (2 bis 6 Jahre): 7 Wörter mit Bedeutung und Aussprache, einfache Sätze und ein kostenloser Cartoon zum Anhören.",
+   "lead": "Sieben Wörter rund um Winterkleidung und Winterwetter auf Englisch, mit Bedeutung und Aussprache. Lies die Liste gemeinsam mit deinem Kind, schaut euch die Folge an und sprecht zusammen nach.",
+   "words": [
+    {
+     "en": "hat",
+     "tr": "Mütze",
+     "say": "hät"
+    },
+    {
+     "en": "coat",
+     "tr": "Mantel",
+     "say": "koht"
+    },
+    {
+     "en": "boots",
+     "tr": "Stiefel",
+     "say": "buhts"
+    },
+    {
+     "en": "scarf",
+     "tr": "Schal",
+     "say": "skarf"
+    },
+    {
+     "en": "gloves",
+     "tr": "Handschuhe",
+     "say": "glavs"
+    },
+    {
+     "en": "snow",
+     "tr": "Schnee",
+     "say": "snoh"
+    },
+    {
+     "en": "cold",
+     "tr": "kalt",
+     "say": "kohld"
+    }
+   ],
+   "phrases": [
+    [
+     "I wear a hat.",
+     "Ich trage eine Mütze."
+    ],
+    [
+     "It is cold.",
+     "Es ist kalt."
+    ],
+    [
+     "Look at the snow!",
+     "Schau dir den Schnee an!"
+    ]
+   ],
+   "tips": [
+    "Tippe dir auf den Kopf und sag <b>hat</b>. Dein Kind tippt sich auch auf den Kopf und spricht das Wort nach.",
+    "Wenn ihr euch zum Rausgehen anzieht, nennt jedes Kleidungsstück auf Englisch: <b>coat</b>, <b>boots</b>.",
+    "Verbessere die Aussprache nicht. Sag das Wort selbst noch einmal in Ruhe und spielt einfach weiter."
+   ],
+   "answer": "Winter heißt auf Englisch <b>winter</b>. Die Kleidung und das Wetter dazu heißen so: <b>hat</b> (Mütze), <b>coat</b> (Mantel), <b>boots</b> (Stiefel) und <b>snow</b> (Schnee). Du kannst auch <b>scarf</b> (Schal), <b>gloves</b> (Handschuhe) und <b>cold</b> (kalt) üben.",
+   "faq": [
+    {
+     "q": "Ab welchem Alter können Kinder diese Winterwörter lernen?",
+     "a": "Sie passen gut für Kinder von 2 bis 6 Jahren. Die Kleinsten zeigen auf die Mütze oder die Stiefel und sprechen ein Wort nach. Die Größeren bilden schon kurze Sätze wie I wear a hat."
+    },
+    {
+     "q": "Wie übe ich diese Wörter zu Hause, wenn wir in einer warmen Gegend wohnen?",
+     "a": "Nimm echte Kleidung: Wenn dein Kind eine Mütze oder einen Schal anzieht, sag das Wort in Ruhe auf Englisch. Ihr könnt auch eine Puppe anziehen und jedes Kleidungsstück benennen oder Schneefotos anschauen und dazu Look at the snow! sagen."
+    },
+    {
+     "q": "Wie bleibt mein Kind dabei und langweilt sich nicht?",
+     "a": "Übe jeden Tag nur wenige Minuten und immer nur ein Wort, zum Beispiel hat oder cold. Sag den Satz It is cold und zittere dabei ein bisschen, dann macht dein Kind es nach. Kurze Spiele, die sich wiederholen, helfen mehr als lange Lerneinheiten."
+    }
+   ]
   }
  },
  {
@@ -1027,6 +1289,80 @@
     {
      "q": "Comment aider mon enfant à retenir <b>grow</b> et <b>seed</b> ?",
      "a": "Utilisez des gestes : accroupissez-vous pour <b>seed</b>, puis étirez-vous peu à peu en disant <b>grow</b>. Ensuite, répétez la phrase <b>The sun helps it grow</b> comme un petit jeu d'une minute. Avec quelques répétitions chaque jour, les mots restent mieux en mémoire."
+    }
+   ]
+  },
+  "de": {
+   "slug": "garten-auf-englisch-fuer-kinder",
+   "topic": "Garten",
+   "title": "Garten auf Englisch: 6 Wörter mit Aussprache | Learn with Ian",
+   "h1": "Der Garten auf Englisch für Kinder",
+   "desc": "Garten und Pflanzen auf Englisch: 6 Wörter mit Bedeutung und Aussprache, einfache Sätze und ein kostenloser Cartoon für Kinder (2 bis 6 Jahre).",
+   "lead": "Sechs englische Wörter, mit denen du erzählen kannst, wie eine Pflanze wächst, mit Bedeutung und Aussprache. Lies die Liste gemeinsam mit deinem Kind, schaut euch die Folge an und sprecht die Wörter zusammen nach.",
+   "words": [
+    {
+     "en": "sun",
+     "tr": "Sonne",
+     "say": "ssan"
+    },
+    {
+     "en": "seed",
+     "tr": "Samen",
+     "say": "ssiid"
+    },
+    {
+     "en": "water",
+     "tr": "Wasser",
+     "say": "WOH-ter"
+    },
+    {
+     "en": "soil",
+     "tr": "Erde",
+     "say": "ssoil"
+    },
+    {
+     "en": "plant",
+     "tr": "Pflanze",
+     "say": "plännt"
+    },
+    {
+     "en": "grow",
+     "tr": "wachsen",
+     "say": "grou"
+    }
+   ],
+   "phrases": [
+    [
+     "I see a seed.",
+     "Ich sehe einen Samen."
+    ],
+    [
+     "The plant needs water.",
+     "Die Pflanze braucht Wasser."
+    ],
+    [
+     "The sun helps it grow.",
+     "Die Sonne hilft ihr beim Wachsen."
+    ]
+   ],
+   "tips": [
+    "Hock dich wie ein Samen hin und sag <b>seed</b>. Steh langsam auf, die Arme nach oben, und sag <b>grow</b>.",
+    "Zähle die Reihenfolge an den Fingern ab: seed, soil, water, sun, plant. Dein Kind spricht sie mit dir nach.",
+    "Verbessere die Aussprache nicht. Sag das Wort noch einmal ruhig selbst und spielt weiter."
+   ],
+   "answer": "Der Garten heißt auf Englisch <b>garden</b>. Die wichtigsten Wörter dazu sind <b>sun</b> (Sonne), <b>seed</b> (Samen), <b>water</b> (Wasser) und <b>plant</b> (Pflanze). Du kannst auch <b>soil</b> (Erde) und <b>grow</b> (wachsen) beibringen, um zu erzählen, wie eine Pflanze entsteht.",
+   "faq": [
+    {
+     "q": "Ab welchem Alter können Kinder die Gartenwörter auf Englisch lernen?",
+     "a": "Diese Wörter passen gut für 2 bis 6 Jahre, weil Kinder diese Dinge sehen und anfassen können. Die Kleinsten starten mit <b>sun</b> und <b>water</b>, die Größeren können Sätze wie <b>The plant needs water</b> sagen."
+    },
+    {
+     "q": "Wie übe ich diese Wörter zu Hause, wenn mein Englisch nicht gut ist?",
+     "a": "Sag das englische Wort, wenn du einen Blumentopf gießt, die Erde anschaust oder ihr in die Sonne geht. Sag dasselbe Wort immer im selben Moment und lass dein Kind es ohne Druck nachsprechen. Eine ungefähre Aussprache, wie WOH-ter für <b>water</b>, reicht völlig."
+    },
+    {
+     "q": "Wie merkt sich mein Kind <b>grow</b> und <b>seed</b>?",
+     "a": "Nimm Gesten zu Hilfe: Hock dich für <b>seed</b> hin und streck dich langsam, während du <b>grow</b> sagst. Sprecht dann den Satz <b>The sun helps it grow</b> als kurzes Spiel von einer Minute. Wenige Wiederholungen jeden Tag helfen am meisten."
     }
    ]
   }
@@ -1257,6 +1593,80 @@
      "a": "<b>One</b> se prononce « ouane », et non comme il s'écrit. <b>Three</b> se prononce « thri », avec la langue placée doucement entre les dents. Répétez-les lentement et sans mettre de pression. À cet âge, les enfants apprennent mieux en imitant le son qu'en se faisant corriger."
     }
    ]
+  },
+  "de": {
+   "slug": "zahlen-auf-englisch-lernen-kinder",
+   "topic": "Zahlen",
+   "title": "Zahlen auf Englisch für Kinder: 6 Wörter | Learn with Ian",
+   "h1": "Zahlen auf Englisch für Kinder",
+   "desc": "Die Zahlen von 1 bis 5 auf Englisch für Kinder, 2 bis 6 Jahre: 6 Wörter mit Bedeutung und Aussprache, einfache Sätze und ein kostenloser Cartoon.",
+   "lead": "Die Zahlen von 1 bis 5 auf Englisch und das Wort count, mit Bedeutung und Aussprache. Lies die Liste mit deinem Kind, schaut die Folge an und zählt zusammen.",
+   "words": [
+    {
+     "en": "one",
+     "tr": "eins",
+     "say": "wann"
+    },
+    {
+     "en": "two",
+     "tr": "zwei",
+     "say": "tuu"
+    },
+    {
+     "en": "three",
+     "tr": "drei",
+     "say": "thrii"
+    },
+    {
+     "en": "four",
+     "tr": "vier",
+     "say": "for"
+    },
+    {
+     "en": "five",
+     "tr": "fünf",
+     "say": "faiw"
+    },
+    {
+     "en": "count",
+     "tr": "zählen",
+     "say": "kaunt"
+    }
+   ],
+   "phrases": [
+    [
+     "Let us count!",
+     "Lass uns zählen!"
+    ],
+    [
+     "How many can you see?",
+     "Wie viele kannst du sehen?"
+    ],
+    [
+     "I see five.",
+     "Ich sehe fünf."
+    ]
+   ],
+   "tips": [
+    "Zeig nacheinander deine Finger und sag <b>one</b>, <b>two</b>, <b>three</b>. Dein Kind macht es dir nach.",
+    "Zähle die Schritte, wenn du durchs Haus gehst: eine Zahl für jeden Schritt.",
+    "Verbessere die Aussprache nicht. Sag die Zahl selbst noch einmal in Ruhe und zähle weiter."
+   ],
+   "answer": "Die Zahlen von 1 bis 5 auf Englisch sind <b>one</b> (eins), <b>two</b> (zwei), <b>three</b> (drei), <b>four</b> (vier) und <b>five</b> (fünf). Zum Üben nimm auch <b>count</b> (zählen) und sag laut: Let us count!",
+   "faq": [
+    {
+     "q": "Ab welchem Alter können Kinder die Zahlen auf Englisch lernen?",
+     "a": "Dieser Inhalt ist für 2 bis 6 Jahre gedacht. Mit 2 Jahren reicht es, zuzuhören und immer eine Zahl nachzusprechen. Mit 5 oder 6 Jahren können Kinder oft schon allein bis fünf zählen."
+    },
+    {
+     "q": "Wie übe ich die Zahlen auf Englisch zu Hause, wenn ich selbst nicht gut Englisch spreche?",
+     "a": "Fang mit Dingen an, die du schon zur Hand hast: Spielzeug, Obst oder die Finger. Sag <b>one</b>, <b>two</b>, <b>three</b>, während du darauf zeigst, und nutze den Satz How many can you see?, damit dein Kind antwortet. Es ist nicht schlimm, wenn deine Aussprache nicht perfekt ist. Wichtig ist, in Ruhe und mit guter Laune zu wiederholen."
+    },
+    {
+     "q": "Wie spricht man one und three aus? Sie sind am schwierigsten.",
+     "a": "<b>One</b> klingt wie „wann“ und nicht wie das deutsche „one“. <b>Three</b> klingt wie „thrii“, mit der Zunge locker zwischen den Zähnen. Sagt sie langsam und ohne Druck. In diesem Alter lernen Kinder besser, wenn sie den Klang nachahmen, als wenn man sie verbessert."
+    }
+   ]
   }
  },
  {
@@ -1468,6 +1878,75 @@
     {
      "q": "Comment aider mon enfant à répéter le mot triangle s'il a du mal ?",
      "a": "Dites-le lentement, en plusieurs parties : TRAÏ, ang, keul, puis assemblez le tout. Inutile de le corriger à chaque fois. Si vous répétez bien le mot dans la phrase suivante, il l'entend de nouveau sans pression. Vous pouvez aussi tracer un triangle dans l'air avec le doigt en le disant."
+    }
+   ]
+  },
+  "de": {
+   "slug": "formen-auf-englisch-fuer-kinder",
+   "topic": "Formen",
+   "title": "Formen auf Englisch: 5 Wörter mit Aussprache | Learn with Ian",
+   "h1": "Formen auf Englisch für Kinder",
+   "desc": "Formen auf Englisch für Kinder, 2 bis 6 Jahre: 5 Wörter mit Bedeutung und Aussprache, einfache Sätze und ein kostenloser Cartoon zum Anhören.",
+   "lead": "Fünf englische Wörter, um über Formen zu sprechen, mit Bedeutung und Aussprache. Lies die Liste mit deinem Kind, schaut euch die Episode an und sprecht gemeinsam nach.",
+   "words": [
+    {
+     "en": "circle",
+     "tr": "Kreis",
+     "say": "SÖR-kel"
+    },
+    {
+     "en": "square",
+     "tr": "Quadrat",
+     "say": "skwär"
+    },
+    {
+     "en": "triangle",
+     "tr": "Dreieck",
+     "say": "TRAI-äng-gel"
+    },
+    {
+     "en": "shape",
+     "tr": "Form",
+     "say": "scheip"
+    },
+    {
+     "en": "corner",
+     "tr": "Ecke",
+     "say": "KOR-ner"
+    }
+   ],
+   "phrases": [
+    [
+     "It is a circle.",
+     "Das ist ein Kreis."
+    ],
+    [
+     "What shape is that?",
+     "Was für eine Form ist das?"
+    ],
+    [
+     "I see a square.",
+     "Ich sehe ein Quadrat."
+    ]
+   ],
+   "tips": [
+    "Such zu Hause eine Form, zeig darauf und sag das Wort auf Englisch. Dein Kind spricht es nach.",
+    "Zeichne mit dem Finger diese Formen in die Luft: <b>circle</b>, <b>square</b> und <b>triangle</b>. Dein Kind macht es nach.",
+    "Verbessere die Aussprache nicht. Sag das Wort selbst noch einmal in Ruhe und spielt weiter."
+   ],
+   "answer": "Die Formen heißen auf Englisch so: <b>circle</b> (Kreis), <b>square</b> (Quadrat) und <b>triangle</b> (Dreieck). Außerdem helfen dir <b>shape</b> (Form) und <b>corner</b> (Ecke), wenn ihr über Formen sprecht.",
+   "faq": [
+    {
+     "q": "Ab welchem Alter kann mein Kind Formen auf Englisch lernen?",
+     "a": "Formen passen gut für Kinder von 2 bis 6 Jahren. Die Kleinsten merken sich ein oder zwei Wörter, zum Beispiel circle und square. Die Größeren können schon kurze Sätze sagen wie It is a circle. Jedes Kind lernt in seinem eigenen Tempo, also keine Eile."
+    },
+    {
+     "q": "Wie übe ich circle, square und triangle zu Hause ohne besonderes Material?",
+     "a": "Sucht Formen in dem, was ihr schon um euch habt: Ein Teller ist ein circle, ein Fenster kann ein square sein und ein diagonal geschnittenes Stück Brot ist ein triangle. Zeig auf den Gegenstand und sag das Wort auf Englisch in ruhiger Stimme. Es reicht, das Wort ein paarmal am Tag zu wiederholen."
+    },
+    {
+     "q": "Wie helfe ich meinem Kind, das Wort triangle zu wiederholen, wenn es ihm schwerfällt?",
+     "a": "Sprich es langsam in Teilen: TRAI, äng, gel, und setze dann alles zusammen. Du musst dein Kind nicht jedes Mal verbessern. Wenn du das Wort im nächsten Satz richtig sagst, hört es dein Kind noch einmal ohne Druck. Ihr könnt auch mit dem Finger ein triangle in die Luft zeichnen, während ihr das Wort sagt."
     }
    ]
   }
@@ -1728,6 +2207,90 @@
      "a": "Utilisez des objets que vous avez déjà à la maison : une grande peluche et une petite, ou deux fruits de tailles différentes. Montrez chacun et dites <b>It is big</b> ou <b>It is small</b> (C'est grand, C'est petit), puis laissez votre enfant le dire avec vous."
     }
    ]
+  },
+  "de": {
+   "slug": "zoo-auf-englisch-fuer-kinder",
+   "topic": "Zoo",
+   "title": "Zoo auf Englisch für Kinder: 8 Wörter mit Aussprache | Learn with Ian",
+   "h1": "Zoo auf Englisch für Kinder",
+   "desc": "Zoo auf Englisch für Kinder (2 bis 6 Jahre): 8 Wörter mit Bedeutung und Aussprache, einfache Sätze und ein kostenloser Cartoon zum Anhören.",
+   "lead": "Acht Wörter aus Ians Tag im Zoo, mit ihrer Bedeutung und der Aussprache. Lies die Liste gemeinsam mit deinem Kind, schau die Folge an und sprich die Wörter zusammen mit ihm nach.",
+   "words": [
+    {
+     "en": "zoo",
+     "tr": "Zoo",
+     "say": "su"
+    },
+    {
+     "en": "animal",
+     "tr": "Tier",
+     "say": "Ä-ni-mel"
+    },
+    {
+     "en": "big",
+     "tr": "groß",
+     "say": "big"
+    },
+    {
+     "en": "small",
+     "tr": "klein",
+     "say": "smohl"
+    },
+    {
+     "en": "hop",
+     "tr": "hüpfen",
+     "say": "hop"
+    },
+    {
+     "en": "swing",
+     "tr": "schaukeln",
+     "say": "suing"
+    },
+    {
+     "en": "stomp",
+     "tr": "stampfen",
+     "say": "stomp"
+    },
+    {
+     "en": "waddle",
+     "tr": "watscheln",
+     "say": "WOD-el"
+    }
+   ],
+   "phrases": [
+    [
+     "It is big.",
+     "Es ist groß."
+    ],
+    [
+     "Which animal is that?",
+     "Welches Tier ist das?"
+    ],
+    [
+     "I can hop.",
+     "Ich kann hüpfen."
+    ]
+   ],
+   "tips": [
+    "Sag das Wort auf Englisch und mach die Bewegung dazu. Dein Kind macht dich nach und wiederholt das Wort.",
+    "Spiel Groß und klein: Breite die Arme aus für <b>big</b> und mach dich ganz klein für <b>small</b>.",
+    "Verbessere die Aussprache nicht. Sag das Wort selbst noch einmal in Ruhe und spiel einfach weiter."
+   ],
+   "answer": "Auf Englisch heißt Zoo <b>zoo</b>, groß heißt <b>big</b> und klein heißt <b>small</b>. Auch die Bewegungen der Tiere sind leicht zu lernen: <b>hop</b> heißt hüpfen und <b>stomp</b> heißt stampfen.",
+   "faq": [
+    {
+     "q": "Ab welchem Alter können Kinder die Zoo-Wörter auf Englisch lernen?",
+     "a": "Dieses Thema passt sehr gut für 2 bis 6 Jahre, weil Kinder Tiere lieben. Die Kleinsten starten mit <b>zoo</b>, <b>big</b> und <b>small</b>, und die Größeren können <b>hop</b>, <b>swing</b>, <b>stomp</b> und <b>waddle</b> dazunehmen."
+    },
+    {
+     "q": "Wie übe ich diese Wörter zu Hause, ohne dass es langweilig wird?",
+     "a": "Mach aus den Bewegungswörtern ein Spiel: Sag <b>hop</b> und hüpf wie ein Hase, sag <b>stomp</b> und stampf wie ein Elefant. Kinder lernen viel schneller, wenn sie sich bewegen und lachen, während sie das Wort wiederholen."
+    },
+    {
+     "q": "Wie zeige ich den Unterschied zwischen big und small?",
+     "a": "Nimm Dinge, die du zu Hause hast: ein großes und ein kleines Kuscheltier oder zwei verschieden große Früchte. Zeig auf jedes und sag <b>It is big</b> oder <b>It is small</b> (Es ist groß, Es ist klein). Dann lass dein Kind den Satz mit dir sagen."
+    }
+   ]
   }
  },
  {
@@ -1969,6 +2532,85 @@
     {
      "q": "Comment se prononcent seven et eight ?",
      "a": "<b>Seven</b> se dit SÈ-vène, en insistant sur la première partie. <b>Eight</b> sonne comme èït, court et clair. Dites-les lentement plusieurs fois et laissez votre enfant les imiter sans le reprendre sur chaque détail."
+    }
+   ]
+  },
+  "de": {
+   "slug": "rueckwaerts-zaehlen-auf-englisch-kinder",
+   "topic": "Countdown",
+   "title": "Rückwärts zählen auf Englisch für Kinder | Learn with Ian",
+   "h1": "Rückwärts zählen auf Englisch für Kinder",
+   "desc": "Zählen von 6 bis 10 und rückwärts zählen auf Englisch: 7 Wörter mit Bedeutung und Aussprache für Kinder (2 bis 6 Jahre), dazu ein kostenloser Cartoon.",
+   "lead": "Sieben Wörter, um von 6 bis 10 zu zählen und auf Englisch rückwärts zu zählen. Lies die Liste mit deinem Kind, schaut euch die Folge an und sprecht gemeinsam nach.",
+   "words": [
+    {
+     "en": "star",
+     "tr": "Stern",
+     "say": "staar"
+    },
+    {
+     "en": "six",
+     "tr": "sechs",
+     "say": "siks"
+    },
+    {
+     "en": "seven",
+     "tr": "sieben",
+     "say": "SÄ-wen"
+    },
+    {
+     "en": "eight",
+     "tr": "acht",
+     "say": "ejt"
+    },
+    {
+     "en": "nine",
+     "tr": "neun",
+     "say": "nain"
+    },
+    {
+     "en": "ten",
+     "tr": "zehn",
+     "say": "ten"
+    },
+    {
+     "en": "count down",
+     "tr": "rückwärts zählen",
+     "say": "kaunt DAUN"
+    }
+   ],
+   "phrases": [
+    [
+     "I see six stars.",
+     "Ich sehe sechs Sterne."
+    ],
+    [
+     "Ten, nine, eight!",
+     "Zehn, neun, acht!"
+    ],
+    [
+     "Count down with me.",
+     "Zähl mit mir rückwärts."
+    ]
+   ],
+   "tips": [
+    "Zeig deine Finger und sag <b>six</b>, <b>seven</b>, <b>eight</b>. Dein Kind zählt mit dir.",
+    "Zählt von <b>ten</b> bis eins rückwärts und springt am Ende zusammen.",
+    "Verbessere die Aussprache nicht. Wiederhole die Zahl ruhig selbst und spielt einfach weiter."
+   ],
+   "answer": "Rückwärts zählen heißt auf Englisch <b>count down</b>. So zählt man: <b>ten</b> (zehn), <b>nine</b> (neun), <b>eight</b> (acht). Zählt mit den Fingern von zehn bis sechs herunter und zeigt am Ende auf einen Stern.",
+   "faq": [
+    {
+     "q": "Ab welchem Alter können Kinder auf Englisch rückwärts zählen lernen?",
+     "a": "Am besten passt es für 2 bis 6 Jahre. Die Kleinsten merken sich den Rhythmus und einige Zahlen, die Größeren zählen schon allein rückwärts. Es muss nicht vom ersten Tag an perfekt klingen."
+    },
+    {
+     "q": "Wie übe ich das Rückwärtszählen zu Hause?",
+     "a": "Mach daraus einen lustigen Moment im Tag, zum Beispiel vor dem Lichtausmachen oder vor dem Gang zum Spielplatz. Sag <b>Count down with me</b> und zähle gemeinsam mit deinem Kind von <b>ten</b> bis <b>six</b> herunter. Bei jeder Zahl klappt ihr einen Finger ein. Wiederhole es in Ruhe, immer mit demselben Lied oder demselben Spiel."
+    },
+    {
+     "q": "Wie spricht man seven und eight aus?",
+     "a": "<b>Seven</b> spricht man SÄ-wen, mit der Betonung auf dem ersten Teil. <b>Eight</b> klingt wie ejt, kurz und klar. Sag die Wörter langsam mehrmals vor und lass dein Kind sie nachsprechen, ohne jedes Detail zu verbessern."
     }
    ]
   }
@@ -2227,6 +2869,90 @@
     {
      "q": "Que faire si mon enfant mélange l'anglais et le français ?",
      "a": "C'est tout à fait normal à cet âge, et ce n'est pas un problème. Répétez le bon mot en anglais, calmement, sans corriger fermement, et encouragez chaque essai. Avec le temps, il distinguera les deux langues tout seul."
+    }
+   ]
+  },
+  "de": {
+   "slug": "supermarkt-auf-englisch-fuer-kinder",
+   "topic": "Supermarkt",
+   "title": "Supermarkt auf Englisch: 8 Wörter mit Aussprache | Learn with Ian",
+   "h1": "Supermarkt auf Englisch für Kinder",
+   "desc": "Englische Supermarkt-Wörter für Kinder (2 bis 6 Jahre): 8 Wörter mit Bedeutung und Aussprache, einfache Sätze und ein kostenloser Cartoon.",
+   "lead": "Acht Wörter rund um den Supermarkt auf Englisch, mit Bedeutung und Aussprache. Lies die Liste mit deinem Kind, schaut euch die Folge an und sprecht gemeinsam nach.",
+   "words": [
+    {
+     "en": "egg",
+     "tr": "Ei",
+     "say": "eg"
+    },
+    {
+     "en": "milk",
+     "tr": "Milch",
+     "say": "milk"
+    },
+    {
+     "en": "bag",
+     "tr": "Tüte, Tasche",
+     "say": "bäg"
+    },
+    {
+     "en": "cart",
+     "tr": "Einkaufswagen",
+     "say": "kahrt"
+    },
+    {
+     "en": "apple",
+     "tr": "Apfel",
+     "say": "Ä-pel"
+    },
+    {
+     "en": "bread",
+     "tr": "Brot",
+     "say": "bred"
+    },
+    {
+     "en": "juice",
+     "tr": "Saft",
+     "say": "dschuhs"
+    },
+    {
+     "en": "banana",
+     "tr": "Banane",
+     "say": "be-NA-ne"
+    }
+   ],
+   "phrases": [
+    [
+     "I want an apple.",
+     "Ich möchte einen Apfel."
+    ],
+    [
+     "The milk is in the cart.",
+     "Die Milch ist im Einkaufswagen."
+    ],
+    [
+     "The bread is in the bag.",
+     "Das Brot ist in der Tüte."
+    ]
+   ],
+   "tips": [
+    "Sag beim Essen das Wort auf Englisch: <b>apple</b>, <b>bread</b>. Dein Kind spricht es nach.",
+    "Wenn ihr im Supermarkt seid, bitte dein Kind, dir ein Obst auf Englisch zu nennen, bevor es in den Einkaufswagen kommt.",
+    "Verbessere die Aussprache nicht. Sag das Wort selbst noch einmal in Ruhe und spielt weiter."
+   ],
+   "answer": "Im Supermarkt kannst du <b>egg</b> (Ei), <b>milk</b> (Milch), <b>bread</b> (Brot) und <b>apple</b> (Apfel) sagen. Zum Spielen beim Einkaufen nimmst du noch <b>cart</b> (Einkaufswagen) und <b>bag</b> (Tüte) dazu.",
+   "faq": [
+    {
+     "q": "Ab welchem Alter kann man diese Supermarkt-Wörter auf Englisch lernen?",
+     "a": "Sie passen gut für Kinder von 2 bis 6 Jahre. Die Kleinsten zeigen und sprechen einzelne Wörter wie milk oder egg nach, die Größeren können schon kurze Sätze wie I want an apple sagen."
+    },
+    {
+     "q": "Wie übe ich die Wörter beim echten Einkaufen?",
+     "a": "Nenne auf Englisch, was dein Kind anfasst oder in den Einkaufswagen legt, zum Beispiel: Look, bread! Ein bis zwei Wörter pro Einkauf reichen. Lass dein Kind dir helfen, bag oder cart zu sagen, wenn es sie sieht."
+    },
+    {
+     "q": "Was mache ich, wenn mein Kind Englisch und Deutsch mischt?",
+     "a": "Das ist in diesem Alter ganz normal und kein Problem. Sag das richtige englische Wort in Ruhe noch einmal, ohne streng zu verbessern, und freu dich über jeden Versuch. Mit der Zeit trennt dein Kind die beiden Sprachen von selbst."
     }
    ]
   }
@@ -2488,6 +3214,90 @@
      "a": "Commencez par les animaux que votre enfant connaît déjà et qu'il aime, comme <b>dog</b>, <b>cat</b> et <b>cow</b>. Quand il les reconnaît, ajoutez un nouveau mot à la fois et utilisez des phrases courtes comme <b>I see a duck</b> pendant que vous jouez ou que vous regardez des images."
     }
    ]
+  },
+  "de": {
+   "slug": "tiere-auf-englisch-fuer-kinder",
+   "topic": "Tiere",
+   "title": "Tiere auf Englisch lernen: 8 Wörter mit Aussprache | Learn with Ian",
+   "h1": "Tiere auf Englisch für Kinder",
+   "desc": "Tiere auf Englisch für Kinder (2 bis 6 Jahre): 8 Wörter mit Bedeutung und Aussprache, einfache Sätze und ein kostenloser Cartoon zum Anhören.",
+   "lead": "Acht Tiere auf Englisch, mit Bedeutung und Aussprache. Lies die Liste mit deinem Kind, schaut euch die Folge an und sprecht gemeinsam nach.",
+   "words": [
+    {
+     "en": "dog",
+     "tr": "Hund",
+     "say": "dogg"
+    },
+    {
+     "en": "cat",
+     "tr": "Katze",
+     "say": "kät"
+    },
+    {
+     "en": "fish",
+     "tr": "Fisch",
+     "say": "fisch"
+    },
+    {
+     "en": "cow",
+     "tr": "Kuh",
+     "say": "kau"
+    },
+    {
+     "en": "duck",
+     "tr": "Ente",
+     "say": "dack"
+    },
+    {
+     "en": "bird",
+     "tr": "Vogel",
+     "say": "börd"
+    },
+    {
+     "en": "lion",
+     "tr": "Löwe",
+     "say": "LAI-en"
+    },
+    {
+     "en": "monkey",
+     "tr": "Affe",
+     "say": "MANG-ki"
+    }
+   ],
+   "phrases": [
+    [
+     "I see a duck.",
+     "Ich sehe eine Ente."
+    ],
+    [
+     "The cow says moo.",
+     "Die Kuh macht muh."
+    ],
+    [
+     "I like the monkey.",
+     "Ich mag den Affen."
+    ]
+   ],
+   "tips": [
+    "Mach das Geräusch des Tieres und sag seinen Namen auf Englisch. Dein Kind ahmt es nach und wiederholt es.",
+    "Ein Tier pro Tag: Immer wenn du heute einen Hund siehst, sag <b>dog</b>.",
+    "Verbessere die Aussprache nicht. Sag das Wort noch einmal ganz in Ruhe und spielt einfach weiter."
+   ],
+   "answer": "So heißen Tiere auf Englisch: <b>dog</b> ist der Hund, <b>cat</b> ist die Katze, <b>cow</b> ist die Kuh und <b>duck</b> ist die Ente. Mit Ian kannst du außerdem <b>fish</b>, <b>bird</b>, <b>lion</b> und <b>monkey</b> ganz in Ruhe und mit viel Spaß lernen.",
+   "faq": [
+    {
+     "q": "Ab welchem Alter können Kinder Tiere auf Englisch lernen?",
+     "a": "Diese Seite ist für Kinder von 2 bis 6 Jahre gedacht. Die Kleinsten merken sich vor allem das Geräusch und das Bild des Tieres. Die Größeren trauen sich schon, das Wort allein zu sagen."
+    },
+    {
+     "q": "Wie bringe ich meinem Kind Tiere auf Englisch bei, wenn ich selbst nicht gut Englisch spreche?",
+     "a": "Du brauchst kein perfektes Englisch. Sag das Wort ruhig und langsam, so wie in der Aussprachehilfe (zum Beispiel sagt man <b>dog</b> \"dogg\" und <b>cat</b> \"kät\"). Zeig das Tier in einem Buch oder auf einem Kuscheltier und sag das Wort ein- oder zweimal, ohne dein Kind zu drängen."
+    },
+    {
+     "q": "Mit welchen Wörtern fange ich am besten an?",
+     "a": "Fang mit den Tieren an, die dein Kind schon kennt und mag, zum Beispiel <b>dog</b>, <b>cat</b> und <b>cow</b>. Wenn es sie erkennt, nimm nach und nach ein neues Wort dazu. Nutze kurze Sätze wie <b>I see a duck</b>, wenn ihr spielt oder Bilder anschaut."
+    }
+   ]
   }
  },
  {
@@ -2745,6 +3555,90 @@
     {
      "q": "Comment se prononce mouth et pourquoi est-ce difficile ?",
      "a": "Cela ressemble à maouz, mais le son final se fait avec la langue placée doucement entre les dents. Ce son n'existe pas en français, il est donc normal que les enfants disent maouz au début. Répétez le mot calmement, sans trop corriger : avec le temps, ils vont l'ajuster tout seuls."
+    }
+   ]
+  },
+  "de": {
+   "slug": "koerperteile-auf-englisch-fuer-kinder",
+   "topic": "Mein Körper",
+   "title": "Körperteile auf Englisch: 8 Wörter mit Aussprache | Learn with Ian",
+   "h1": "Körperteile auf Englisch für Kinder",
+   "desc": "Körperteile auf Englisch für Kinder (2 bis 6 Jahre): 8 Wörter mit Bedeutung und Aussprache, einfache Sätze und ein kostenloser Cartoon.",
+   "lead": "Acht Körperteile auf Englisch, mit Bedeutung und Aussprache. Lies die Liste mit deinem Kind, schaut euch die Folge an und sprecht gemeinsam nach.",
+   "words": [
+    {
+     "en": "nose",
+     "tr": "Nase",
+     "say": "nohs"
+    },
+    {
+     "en": "eyes",
+     "tr": "Augen",
+     "say": "ais"
+    },
+    {
+     "en": "ears",
+     "tr": "Ohren",
+     "say": "iers"
+    },
+    {
+     "en": "mouth",
+     "tr": "Mund",
+     "say": "mauth"
+    },
+    {
+     "en": "head",
+     "tr": "Kopf",
+     "say": "hed"
+    },
+    {
+     "en": "hands",
+     "tr": "Hände",
+     "say": "hends"
+    },
+    {
+     "en": "feet",
+     "tr": "Füße",
+     "say": "fiit"
+    },
+    {
+     "en": "tummy",
+     "tr": "Bauch",
+     "say": "TAM-mi"
+    }
+   ],
+   "phrases": [
+    [
+     "Touch your nose.",
+     "Fass deine Nase an."
+    ],
+    [
+     "Clap your hands!",
+     "Klatsch in die Hände!"
+    ],
+    [
+     "I have two eyes.",
+     "Ich habe zwei Augen."
+    ]
+   ],
+   "tips": [
+    "Zeig auf einen Körperteil an dir und sag das Wort auf Englisch. Dein Kind wiederholt es und zeigt auf seinen eigenen.",
+    "Spielt Anfassen: Du sagst <b>nose</b> und dein Kind fasst sich an die Nase. Danach tauscht ihr die Rollen.",
+    "Verbessere die Aussprache nicht. Sprich das Wort selbst noch einmal in Ruhe und spielt einfach weiter."
+   ],
+   "answer": "Die Körperteile heißen auf Englisch <b>nose</b> (Nase), <b>eyes</b> (Augen), <b>ears</b> (Ohren) und <b>mouth</b> (Mund). Mit Ian lernen Kinder sie, indem sie die Körperteile anfassen und kurze Sätze wie Touch your nose nachsprechen.",
+   "faq": [
+    {
+     "q": "Ab welchem Alter können Kinder die Körperteile auf Englisch lernen?",
+     "a": "Das Thema passt gut für Kinder von 2 bis 6 Jahren. Die Jüngsten zeigen auf den Körperteil und sprechen ein einzelnes Wort nach, zum Beispiel <b>nose</b> oder <b>feet</b>. Mit 5 oder 6 Jahren können sie schon kurze Sätze bilden wie I have two eyes."
+    },
+    {
+     "q": "Wie übe ich diese Wörter zu Hause ohne großen Aufwand?",
+     "a": "Fasst gemeinsam jeden Körperteil an und sagt dabei das englische Wort: <b>head</b>, <b>hands</b>, <b>tummy</b>. Ihr könnt Sätze wie Touch your nose oder Clap your hands im Bad, beim Anziehen oder beim Spielen nutzen. Schon ein paar Minuten am Tag reichen."
+    },
+    {
+     "q": "Wie spricht man mouth aus, und warum fällt es so schwer?",
+     "a": "Es klingt ungefähr wie mauth, aber das th am Ende sprichst du mit der Zungenspitze sanft zwischen den Zähnen. Diesen Laut gibt es im Deutschen nicht, deshalb sagen viele am Anfang einfach mauss. Das ist ganz normal. Sprecht das Wort in Ruhe vor und korrigiert nicht zu viel: Mit der Zeit klappt es von allein."
     }
    ]
   }
@@ -3006,6 +3900,90 @@
      "a": "Oui, c'est très normal à cet âge, par exemple dire je veux milk. Il n'est pas nécessaire de le corriger. Répétez simplement la phrase complète en anglais, comme I want milk, et avec le temps votre enfant séparera les deux langues."
     }
    ]
+  },
+  "de": {
+   "slug": "essen-auf-englisch-fuer-kinder",
+   "topic": "Essen",
+   "title": "Essen auf Englisch: 8 Wörter mit Aussprache | Learn with Ian",
+   "h1": "Essen auf Englisch für Kinder",
+   "desc": "Essen auf Englisch für Kinder, 2 bis 6 Jahre: 8 Wörter mit Bedeutung und Aussprache, einfache Sätze und ein kostenloser Zeichentrickfilm zum Zuhören.",
+   "lead": "Acht Wörter rund ums Essen auf Englisch, mit Bedeutung und Aussprache. Lies die Liste gemeinsam mit deinem Kind, schaut euch die Folge an und sprecht die Wörter zusammen nach.",
+   "words": [
+    {
+     "en": "apple",
+     "tr": "Apfel",
+     "say": "Ä-pel"
+    },
+    {
+     "en": "milk",
+     "tr": "Milch",
+     "say": "milk"
+    },
+    {
+     "en": "egg",
+     "tr": "Ei",
+     "say": "äg"
+    },
+    {
+     "en": "water",
+     "tr": "Wasser",
+     "say": "WOH-ter"
+    },
+    {
+     "en": "banana",
+     "tr": "Banane",
+     "say": "be-NÄ-ne"
+    },
+    {
+     "en": "bread",
+     "tr": "Brot",
+     "say": "bred"
+    },
+    {
+     "en": "juice",
+     "tr": "Saft",
+     "say": "dschuhs"
+    },
+    {
+     "en": "cookie",
+     "tr": "Keks",
+     "say": "KUK-ki"
+    }
+   ],
+   "phrases": [
+    [
+     "I like milk.",
+     "Ich mag Milch."
+    ],
+    [
+     "I want an apple.",
+     "Ich möchte einen Apfel."
+    ],
+    [
+     "Water, please.",
+     "Wasser, bitte."
+    ]
+   ],
+   "tips": [
+    "Sag beim Essen das Wort auf Englisch und zeige auf das Essen. Dein Kind spricht es nach.",
+    "Ein Wort pro Mahlzeit: Beim Frühstück heißt die Milch <b>milk</b>.",
+    "Verbessere die Aussprache nicht. Sprich das Wort einfach noch einmal ruhig vor und spielt weiter."
+   ],
+   "answer": "Essen auf Englisch heißt so: <b>apple</b> ist Apfel, <b>milk</b> ist Milch, <b>bread</b> ist Brot und <b>cookie</b> ist Keks. Kinder lernen die Wörter am besten, wenn sie sie beim Essen hören und nachsprechen, zum Beispiel in kurzen Sätzen wie I like milk.",
+   "faq": [
+    {
+     "q": "Ab welchem Alter können Kinder Essen auf Englisch lernen?",
+     "a": "Diese Liste ist für die Altersgruppe 2 bis 6 Jahre gedacht. Mit 2 Jahren reicht es, wenn dein Kind das Essen erkennt und darauf zeigt. Ab 4 oder 5 Jahren spricht es die Wörter oft nach und bildet kurze Sätze wie I want an apple."
+    },
+    {
+     "q": "Wie übe ich diese Wörter zu Hause ohne großen Aufwand?",
+     "a": "Nutze die Essenszeit: Wenn du den Saft einschenkst, sag juice, und wenn du das Brot gibst, sag bread. Nimm jedes Mal nur ein englisches Wort, sprich ruhig und lächle dabei. Wiederhole es an verschiedenen Tagen ganz natürlich."
+    },
+    {
+     "q": "Kann mein Kind beim Sprechen Englisch und Deutsch mischen?",
+     "a": "Ja, das ist in diesem Alter ganz normal, zum Beispiel wenn dein Kind sagt: Ich will milk. Du musst es nicht verbessern. Sprich den ganzen Satz noch einmal auf Englisch, zum Beispiel I want milk. Mit der Zeit trennt dein Kind die beiden Sprachen."
+    }
+   ]
   }
  },
  {
@@ -3248,6 +4226,85 @@
     {
      "q": "Pourquoi shoes, socks, boots et gloves se terminent-ils par un s ?",
      "a": "Parce que ce sont des vêtements qui vont par paires, et en anglais on les utilise au pluriel. C'est pourquoi on dit shoes, socks, boots et gloves, alors que hat, coat et scarf sont au singulier. Pas besoin d'expliquer des règles : il suffit de les répéter toujours de la même façon pour que l'oreille s'habitue."
+    }
+   ]
+  },
+  "de": {
+   "slug": "kleidung-auf-englisch-fuer-kinder",
+   "topic": "Kleidung",
+   "title": "Kleidung auf Englisch: 7 Wörter mit Aussprache | Learn with Ian",
+   "h1": "Kleidung auf Englisch für Kinder",
+   "desc": "Kleidung auf Englisch für Kinder (2 bis 6 Jahre): 7 Wörter mit Bedeutung und Aussprache, einfache Sätze und ein kostenloser Cartoon zum Anhören.",
+   "lead": "Sieben Kleidungsstücke auf Englisch, mit Bedeutung und Aussprache. Lies die Liste mit deinem Kind, schau dir die Episode an und sprecht gemeinsam nach.",
+   "words": [
+    {
+     "en": "hat",
+     "tr": "Mütze",
+     "say": "hät"
+    },
+    {
+     "en": "shoes",
+     "tr": "Schuhe",
+     "say": "schuhs"
+    },
+    {
+     "en": "socks",
+     "tr": "Socken",
+     "say": "soks"
+    },
+    {
+     "en": "coat",
+     "tr": "Mantel",
+     "say": "kout"
+    },
+    {
+     "en": "boots",
+     "tr": "Stiefel",
+     "say": "buhts"
+    },
+    {
+     "en": "scarf",
+     "tr": "Schal",
+     "say": "skarf"
+    },
+    {
+     "en": "gloves",
+     "tr": "Handschuhe",
+     "say": "glaws"
+    }
+   ],
+   "phrases": [
+    [
+     "Put on your hat.",
+     "Zieh deine Mütze auf."
+    ],
+    [
+     "Where are my socks?",
+     "Wo sind meine Socken?"
+    ],
+    [
+     "I have warm gloves.",
+     "Ich habe warme Handschuhe."
+    ]
+   ],
+   "tips": [
+    "Sag beim Anziehen am Morgen das englische Wort und zeig auf das Kleidungsstück. Dein Kind spricht es nach.",
+    "Ein Kleidungsstück pro Tag: Heute tragen die Füße <b>socks</b> und <b>shoes</b>.",
+    "Verbessere die Aussprache nicht. Sag das Wort selbst noch einmal in Ruhe und spielt weiter."
+   ],
+   "answer": "Kleidung heißt auf Englisch <b>hat</b> (Mütze), <b>shoes</b> (Schuhe), <b>socks</b> (Socken) und <b>coat</b> (Mantel). Kinder lernen die Wörter leicht beim Anziehen und beim Spielen mit Ian.",
+   "faq": [
+    {
+     "q": "Ab welchem Alter können Kinder Kleidung auf Englisch lernen?",
+     "a": "Diese Wörter eignen sich sehr gut für Kinder von 2 bis 6 Jahre, weil Kleidung etwas ist, das Kinder jeden Tag anfassen und anziehen. Die Kleinsten sprechen zuerst ein oder zwei Wörter nach, die Größeren bilden schon kurze Sätze wie Put on your hat."
+    },
+    {
+     "q": "Wie übe ich diese Wörter zu Hause, ohne Unterricht zu spielen?",
+     "a": "Nutze den Moment des Anziehens: Wenn du die Socken reichst, sag socks, und vor der Haustür coat und boots. Sag immer denselben kurzen Satz, zum Beispiel Put on your hat, und lass dein Kind mitsprechen, wann es möchte."
+    },
+    {
+     "q": "Warum enden shoes, socks, boots und gloves auf s?",
+     "a": "Weil diese Kleidungsstücke paarweise vorkommen und im Englischen im Plural stehen. Deshalb sagt man shoes, socks, boots und gloves, aber hat, coat und scarf im Singular. Du musst das nicht mit Regeln erklären: Wiederhole die Wörter einfach immer gleich, dann gewöhnt sich das Ohr daran."
     }
    ]
   }
@@ -3507,6 +4564,90 @@
     {
      "q": "Comment pratiquer ces mots à la maison sans en faire une leçon ?",
      "a": "Prenez des photos de la famille et montrez chaque personne en disant son mot en anglais : This is my sister. Quelques minutes par jour suffisent. Si votre enfant répond en français, répétez simplement le mot en anglais, calmement, et continuez à jouer."
+    }
+   ]
+  },
+  "de": {
+   "slug": "familie-auf-englisch-fuer-kinder",
+   "topic": "Familie",
+   "title": "Familie auf Englisch: 8 Wörter mit Aussprache | Learn with Ian",
+   "h1": "Familie auf Englisch für Kinder",
+   "desc": "Familie auf Englisch für Kinder (2 bis 6 Jahre): 8 Wörter mit Bedeutung und Aussprache, einfache Sätze und ein kostenloser Zeichentrickfilm.",
+   "lead": "Acht englische Wörter, um über die Familie und andere Menschen zu sprechen, mit Bedeutung und Aussprache. Lies die Liste zusammen mit deinem Kind, schaut euch die Folge an und sprecht gemeinsam nach.",
+   "words": [
+    {
+     "en": "mom",
+     "tr": "Mama",
+     "say": "mamm"
+    },
+    {
+     "en": "dad",
+     "tr": "Papa",
+     "say": "dädd"
+    },
+    {
+     "en": "baby",
+     "tr": "Baby",
+     "say": "BEI-bi"
+    },
+    {
+     "en": "boy",
+     "tr": "Junge",
+     "say": "boi"
+    },
+    {
+     "en": "girl",
+     "tr": "Mädchen",
+     "say": "görl"
+    },
+    {
+     "en": "friend",
+     "tr": "Freund, Freundin",
+     "say": "frend"
+    },
+    {
+     "en": "brother",
+     "tr": "Bruder",
+     "say": "BRA-der"
+    },
+    {
+     "en": "sister",
+     "tr": "Schwester",
+     "say": "SIS-ter"
+    }
+   ],
+   "phrases": [
+    [
+     "I love my mom.",
+     "Ich habe meine Mama lieb."
+    ],
+    [
+     "She is my sister.",
+     "Sie ist meine Schwester."
+    ],
+    [
+     "He is my friend.",
+     "Er ist mein Freund."
+    ]
+   ],
+   "tips": [
+    "Zeig auf jede Person in der Familie und sag das Wort auf Englisch. Dein Kind spricht es nach.",
+    "Nenne einen Tag lang in einem Spiel Mama <b>mom</b> und Papa <b>dad</b>.",
+    "Verbessere die Aussprache nicht. Sag das Wort selbst noch einmal in Ruhe und spielt weiter."
+   ],
+   "answer": "So sagst du Familie auf Englisch: <b>mom</b> ist Mama, <b>dad</b> ist Papa, <b>baby</b> ist Baby und <b>sister</b> ist Schwester. Du kannst auch <b>brother</b> (Bruder), <b>boy</b> (Junge), <b>girl</b> (Mädchen) und <b>friend</b> (Freund, Freundin) üben.",
+   "faq": [
+    {
+     "q": "Ab welchem Alter können Kinder die Familienmitglieder auf Englisch lernen?",
+     "a": "Diese Liste passt gut für Kinder von 2 bis 6 Jahre. Die Kleinsten merken sich einzelne Wörter wie mom, dad und baby, die Größeren können schon kurze Sätze sagen wie I love my mom."
+    },
+    {
+     "q": "Mit welchem Wort fange ich bei meinem Kind am besten an?",
+     "a": "Fang mit den Wörtern an, die dein Kind jeden Tag benutzt: mom, dad und baby. Sag sie auf Englisch, wenn du dein Kind in den Arm nimmst, ihm etwas zu essen gibst oder ihr Familienfotos anschaut, ohne dass es nachsprechen muss."
+    },
+    {
+     "q": "Wie übe ich diese Wörter zu Hause, ohne dass es wie Unterricht wirkt?",
+     "a": "Nimm Familienfotos, zeig auf jede Person und sag das Wort auf Englisch: This is my sister. Ein paar Minuten am Tag reichen. Wenn dein Kind auf Deutsch antwortet, sag das englische Wort in Ruhe noch einmal und spielt weiter."
     }
    ]
   }

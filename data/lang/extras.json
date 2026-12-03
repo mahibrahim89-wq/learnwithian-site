@@ -90,5 +90,97 @@
    "tips": "Au supermarché, laissez votre enfant trouver les pommes, les bananes ou le pain et dire leurs noms. | Jouez à la marchande à la maison avec de la nourriture de la cuisine : votre enfant demande chaque chose par son nom. | Avant de sortir, nommez chaque vêtement que l'on met : manteau, bonnet, écharpe, bottes.",
    "words": "apple = pomme | bread = pain | milk = lait"
   }
+ },
+ "de": {
+  "baG8fJsSXFg": {
+   "title": "Ians Tag im Zoo",
+   "goal": "Die Kinder nennen Tiere aus dem Zoo und sagen eine Sache zu jedem Tier.",
+   "before": "Frag: Wer war schon einmal im Zoo? Welche Tiere leben dort?",
+   "pause": "Welches Tier ist das? | Welches Geräusch macht es? | Ist es groß oder klein?",
+   "after": "Frag jedes Kind: Welches war dein Lieblingstier und warum?",
+   "activity": "Tierspaziergang. Nenne ein Tier aus der Folge, und die Kinder bewegen sich wie dieses Tier: kräftig stampfen, hüpfen, wie eine Ente watscheln oder sich schwingen. Du brauchst kein Material.",
+   "tips": "Spiel das Geräusche-Spiel: Du machst das Geräusch, und dein Kind sagt das Tier. | Schau dir mit deinem Kind ein Tierbuch an und zeig auf die Tiere aus der Folge. | Such bei einem Spaziergang nach Vögeln, Katzen oder Hunden und sag zu jedem eine Sache.",
+   "words": "zoo = Zoo | big = groß | small = klein"
+  },
+  "E2k4atUZDsg": {
+   "title": "Ians Formensuche",
+   "goal": "Die Kinder erkennen und benennen einen Kreis, ein Quadrat und ein Dreieck.",
+   "before": "Zeichne einen Kreis, ein Quadrat und ein Dreieck. Frage: Kennst du diese Formen?",
+   "pause": "Welche Form ist das? | Wie viele Ecken hat ein Dreieck? | Siehst du diese Form in unserem Raum?",
+   "after": "Frage: Welche Form hat keine Ecken? Welche Form hat vier Ecken?",
+   "activity": "Formensuche im Gruppenraum. Zeichne auf drei Blätter je eine große Form. Die Kinder suchen im Raum passende Gegenstände und legen sie auf das richtige Blatt.",
+   "tips": "Suche zu Hause nach Formen: ein runder Teller, ein quadratisches Fenster, ein Sandwich in Dreiecksform. | Schneide Formen aus Karton aus und lass dein Kind sie sortieren. | Zeichne mit dem Finger eine Form auf den Rücken deines Kindes. Es soll erraten, welche Form es ist.",
+   "words": "circle = Kreis | square = Quadrat | triangle = Dreieck"
+  },
+  "5Cwxl4TWipE": {
+   "title": "Ians Farbentag",
+   "goal": "Die Kinder nennen sechs Farben: rot, blau, gelb, orange, grün und lila.",
+   "before": "Zeig einen roten, einen blauen und einen gelben Buntstift. Frag: Wer kennt diese Farben?",
+   "pause": "Welche Farbe ist das? | Findest du im Raum etwas in derselben Farbe? | Was ist bis jetzt deine Lieblingsfarbe?",
+   "after": "Bitte jedes Kind, eine Farbe aus der Folge zu nennen und auf etwas in dieser Farbe zu zeigen.",
+   "activity": "Nach Farben sortieren. Lege Buntstifte, Bausteine oder kleine Papierschnipsel in die Mitte. Die Kinder sortieren sie in sechs Gruppen, eine pro Farbe, und nennen jede Gruppe gemeinsam.",
+   "tips": "Spielt „Ich sehe was, was du nicht siehst“ mit Farben: Ich sehe etwas Rotes. | Sortiert Socken, Bausteine oder Buntstifte nach Farben. | Nennt beim Abendessen die Farben der Speisen auf dem Teller.",
+   "words": "red = rot | blue = blau | yellow = gelb"
+  },
+  "oUq2iLSBxUU": {
+   "title": "Ians kleiner Garten",
+   "goal": "Die Kinder nennen die Reihenfolge: Samen, Erde, Wasser, Sonne, Pflanze.",
+   "before": "Zeige einen echten Samen. Frage: Was glaubst du, was daraus wachsen wird?",
+   "pause": "Was braucht eine Pflanze, um zu wachsen? | Was hat Ian getan, um zu helfen? | Was wächst aus einem Samen?",
+   "after": "Bitte die Kinder, die Schritte der Reihe nach zu erzählen und mit den Händen zu zeigen, wie die Pflanze wächst.",
+   "activity": "Garten im Glas. Jedes Kind legt einen Bohnensamen auf feuchte Watte in ein durchsichtiges Glas am Fenster. Schau mit den Kindern jeden Morgen nach und sprich darüber, was sich verändert hat.",
+   "tips": "Pflanze mit deinem Kind eine Bohne in ein Glas mit feuchter Watte und beobachte sie jeden Morgen gemeinsam mit ihm. | Lass dein Kind eine Pflanze gießen und sagen, was sie braucht: Wasser, Sonne und Erde. | Zähle die Schritte gemeinsam mit deinem Kind an den Händen ab: Samen, Keim, Pflanze, Blume.",
+   "words": "seed = Samen | water = Wasser | sun = Sonne"
+  },
+  "_5Jwth51cnc": {
+   "title": "Ians Zahlenspaziergang",
+   "goal": "Die Kinder zählen Gegenstände von 1 bis 5, eine Zahl für jeden Gegenstand.",
+   "before": "Hebe einen Finger nach dem anderen und zähle gemeinsam mit den Kindern bis fünf.",
+   "pause": "Wie viele siehst du? | Kannst du mit Ian an den Fingern zählen? | Welche Zahl kommt nach der 3?",
+   "after": "Stelle fünf Spielsachen in eine Reihe und zähle sie gemeinsam mit den Kindern. Nimm eines weg und zähle noch einmal.",
+   "activity": "Zählspaziergang. Gehe mit den Kindern über den Hof. Jedes Kind sammelt fünf Blätter, Steine oder Stöckchen. Setze dich mit den Kindern in einen Kreis und zähle die Fundstücke laut mit ihnen.",
+   "tips": "Zähle alles gemeinsam mit deinem Kind: Treppenstufen, Löffel, Spielzeugautos, bis fünf. | Hebe die Finger und frage: „Wie viele?“ Danach wechseln die Rollen: Dein Kind hebt die Finger, und du zählst. | Lege fünf Häppchen auf einen Teller. Iss mit deinem Kind eines davon und zähle dann noch einmal.",
+   "words": "one = eins | two = zwei | three = drei"
+  },
+  "6GWbhQzhfSY": {
+   "title": "Ians Countdown zum neuen Jahr",
+   "goal": "Die Kinder zählen Gegenstände von 6 bis 10 und zählen gemeinsam von 10 bis 1 rückwärts.",
+   "before": "Halte alle zehn Finger hoch und zählt gemeinsam bis zehn. Frage dann: Wer weiß, wie man rückwärts zählt?",
+   "pause": "Wie viele Sterne siehst du? | Welche Zahl kommt nach der 7? | Kannst du mit Ian von 10 rückwärts zählen?",
+   "after": "Zählt gemeinsam von 10 bis 1 rückwärts. Dann springen alle und rufen „Happy New Year!“",
+   "activity": "Sterne zählen. Gib jedem Kind zehn Bausteine, Knöpfe oder Papiersterne. Sag eine Zahl von 6 bis 10. Die Kinder zählen diese Menge ab und legen die Teile dann einzeln zurück, während sie rückwärts bis 1 zählen.",
+   "tips": "Zählt vor dem Baden oder Schlafengehen von 10 bis 1 rückwärts und feiert dann gemeinsam. | Legt 6 bis 10 Löffel, Socken oder Spielsachen hin und zählt sie einzeln ab. | Schaut abends aus dem Fenster und sprecht über den Mond und die Sterne.",
+   "words": "star = Stern | moon = Mond | clock = Uhr"
+  },
+  "TAyFj_YT8KM": {
+   "title": "Ians Heiligabend",
+   "goal": "Die Kinder nennen Dinge, die zu Weihnachten gehören, wie Baum, Stern, Glocke, Lichter, Geschenk, Band und Schleife, und sagen, wofür man sie braucht.",
+   "before": "Zeige eine kleine eingepackte Schachtel oder ein Stück Band. Frage: Was ist das? Wann verschenkt man Geschenke?",
+   "pause": "Was hängt Ian an den Baum? | Findest du einen Stern oder eine Glocke? | Womit packen wir ein Geschenk ein?",
+   "after": "Bitte jedes Kind, eine Sache aus der Folge zu nennen, die es an einen Weihnachtsbaum hängen würde.",
+   "activity": "Ein Geschenk einpacken. Gib jedem Paar eine kleine Schachtel oder einen Bauklotz, ein Blatt Papier und ein Stück Schnur. Die Kinder packen es zusammen ein, binden eine Schleife und sagen jeden Schritt: Schachtel, Papier, Schnur, Schleife.",
+   "tips": "Schmücke einen Papierbaum und nenne jedes Teil, das du dazuhängst: Stern, Glocke, Lichter. | Packe mit deinem Kind zusammen eine kleine Schachtel ein und sagt dabei die Schritte: Schachtel, Papier, Band, Schleife. | Zähle die Lichter oder den Schmuck an einem Baum, bis zehn.",
+   "words": "tree = Baum | star = Stern | bell = Glocke"
+  },
+  "g-E2RaXlU0s": {
+   "title": "Ians Schneetag",
+   "goal": "Die Kinder nennen Winterkleidung (Mütze, Schal, Handschuhe, Stiefel, Mantel) und sagen, warum wir sie anziehen, wenn es kalt ist.",
+   "before": "Zeige eine Mütze, einen Schal oder einen Handschuh. Frage: Wann tragen wir das? An einem warmen oder an einem kalten Tag?",
+   "pause": "Was fällt am Fenster vorbei? | Was zieht Ian an, damit ihm nicht kalt ist? | Was haben sie mit dem Schnee gemacht?",
+   "after": "Bitte jedes Kind, eine Sache zu nennen, die Ian im Schnee getragen hat, und zu zeigen, wo am Körper man sie trägt.",
+   "activity": "Anziehen für den Schnee. Lege Mützen, Schals, Handschuhe und Mäntel in die Mitte. Reihum zieht jedes Kind ein Kleidungsstück an und sagt, wie es heißt. Danach zählt die Gruppe, wie viele Kleidungsstücke das Kind anhat.",
+   "tips": "Lass dein Kind vor dem Hinausgehen jedes warme Kleidungsstück nennen, das es anzieht. | Mach „Schnee“ aus Wattebäuschen und zähle sie zusammen mit deinem Kind bis fünf. | Sprich jeden Morgen über das Wetter: Ist es heute warm oder kalt?",
+   "words": "hat = Mütze | scarf = Schal | boots = Stiefel"
+  },
+  "4j1E2-drJls": {
+   "title": "Ians Besuch im Supermarkt",
+   "goal": "Die Kinder nennen Lebensmittel aus dem Supermarkt wie Apfel, Banane, Orange, Brot, Milch, Ei und Saft. Sie sagen auch, wohin wir sie legen: in den Einkaufswagen und in die Tasche.",
+   "before": "Zeig eine Einkaufstasche. Frag: Was kaufen wir im Supermarkt? Wohin legen wir das Essen?",
+   "pause": "Worin sitzt Ian? | Kannst du ein Obst nennen, das du siehst? | Was legen wir in die Tasche?",
+   "after": "Bitte jedes Kind, ein Lebensmittel aus der Folge zu nennen, das es in den Einkaufswagen legen würde.",
+   "activity": "Kaufladen spielen. Leg Spielzeuglebensmittel oder Bilder von Lebensmitteln auf Papier, einen Korb und eine Tasche bereit. Reihum ist jedes Kind der Käufer: Es nennt zwei Lebensmittel beim Namen, legt sie in den Korb und füllt dann die Tasche.",
+   "tips": "Lass dein Kind im Supermarkt die Äpfel, die Bananen oder das Brot suchen und ihre Namen sagen. | Spielt zu Hause Kaufladen mit Lebensmitteln aus der Küche: Dein Kind nennt jede Sache beim Namen. | Nennt vor dem Rausgehen jedes Kleidungsstück, das dein Kind anzieht: Mantel, Mütze, Schal, Stiefel.",
+   "words": "apple = Apfel | bread = Brot | milk = Milch"
+  }
  }
 }

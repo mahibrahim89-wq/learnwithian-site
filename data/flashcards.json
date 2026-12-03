@@ -11,70 +11,80 @@
     "es": "rojo",
     "pt": "vermelho",
     "v": "#e5484d",
-    "fr": "rouge"
+    "fr": "rouge",
+    "de": "rot"
    },
    {
     "en": "blue",
     "es": "azul",
     "pt": "azul",
     "v": "#2f8fe6",
-    "fr": "bleu"
+    "fr": "bleu",
+    "de": "blau"
    },
    {
     "en": "yellow",
     "es": "amarillo",
     "pt": "amarelo",
     "v": "#ffcf33",
-    "fr": "jaune"
+    "fr": "jaune",
+    "de": "gelb"
    },
    {
     "en": "green",
     "es": "verde",
     "pt": "verde",
     "v": "#3fae5a",
-    "fr": "vert"
+    "fr": "vert",
+    "de": "grün"
    },
    {
     "en": "orange",
     "es": "naranja",
     "pt": "laranja",
     "v": "#f76b15",
-    "fr": "orange"
+    "fr": "orange",
+    "de": "orange"
    },
    {
     "en": "purple",
     "es": "morado",
     "pt": "roxo",
     "v": "#8e5ce6",
-    "fr": "violet"
+    "fr": "violet",
+    "de": "lila"
    },
    {
     "en": "pink",
     "es": "rosa",
     "pt": "rosa",
     "v": "#f2a7c3",
-    "fr": "rose"
+    "fr": "rose",
+    "de": "rosa"
    },
    {
     "en": "brown",
     "es": "marrón",
     "pt": "marrom",
     "v": "#8b5a2b",
-    "fr": "marron"
+    "fr": "marron",
+    "de": "braun"
    },
    {
     "en": "black",
     "es": "negro",
     "pt": "preto",
     "v": "#1f1f1f",
-    "fr": "noir"
+    "fr": "noir",
+    "de": "schwarz"
    },
    {
     "en": "white",
     "es": "blanco",
     "pt": "branco",
     "v": "#ffffff",
-    "fr": "blanc"
+    "fr": "blanc",
+    "de": "weiß"
    }
   ],
   "en": {
@@ -136,6 +146,21 @@
     "<b>Laquelle manque ?</b> Montrez quatre cartes, cachez-en une et demandez quelle couleur a disparu.",
     "<b>Regarder et lever.</b> Lancez le dessin animé et levez la carte chaque fois qu'Ian dit sa couleur."
    ]
+  },
+  "de": {
+   "slug": "farben-englisch-lernkarten-kostenlos",
+   "file": "farben-englisch-lernkarten-kostenlos-zum-ausdrucken",
+   "topic": "Farben",
+   "title": "Farben auf Englisch: Lernkarten zum Ausdrucken (PDF) | Learn with Ian",
+   "h1": "Farben auf Englisch: Lernkarten zum Ausdrucken",
+   "desc": "Kostenlose Farben-Lernkarten auf Englisch für Kinder, 2 bis 6 Jahre: 10 große Karten als PDF, mit englischem und deutschem Wort und Cartoon zum Zuhören.",
+   "lead": "Zehn große Farbkarten zum Ausdrucken, Ausschneiden und Spielen. Auf jeder Karte steht das Wort auf Englisch und auf Deutsch. Ein PDF, ohne Anmeldung.",
+   "answer": "Das Set enthält 10 Karten: <b>red</b> (rot), <b>blue</b> (blau), <b>yellow</b> (gelb), <b>green</b> (grün), <b>orange</b> (orange), <b>purple</b> (lila), <b>pink</b> (rosa), <b>brown</b> (braun), <b>black</b> (schwarz) und <b>white</b> (weiß). Das englische Wort steht groß auf der Karte, damit dein Kind (2 bis 6 Jahre) verbinden kann, was es sieht und hört.",
+   "tips": [
+    "<b>Farbensuche.</b> Leg drei Karten auf den Boden. Sag eine Farbe auf Englisch und lass dein Kind etwas in dieser Farbe in der Wohnung suchen.",
+    "<b>Welche fehlt?</b> Zeig vier Karten, versteck eine und frag, welche Farbe verschwunden ist.",
+    "<b>Schauen und hochhalten.</b> Starte den Cartoon und haltet jedes Mal die Karte hoch, wenn Ian die Farbe sagt."
+   ]
   }
  },
  {
@@ -150,56 +175,64 @@
     "es": "círculo",
     "pt": "círculo",
     "v": "circle",
-    "fr": "cercle"
+    "fr": "cercle",
+    "de": "Kreis"
    },
    {
     "en": "square",
     "es": "cuadrado",
     "pt": "quadrado",
     "v": "square",
-    "fr": "carré"
+    "fr": "carré",
+    "de": "Quadrat"
    },
    {
     "en": "triangle",
     "es": "triángulo",
     "pt": "triângulo",
     "v": "triangle",
-    "fr": "triangle"
+    "fr": "triangle",
+    "de": "Dreieck"
    },
    {
     "en": "rectangle",
     "es": "rectángulo",
     "pt": "retângulo",
     "v": "rectangle",
-    "fr": "rectangle"
+    "fr": "rectangle",
+    "de": "Rechteck"
    },
    {
     "en": "star",
     "es": "estrella",
     "pt": "estrela",
     "v": "star",
-    "fr": "étoile"
+    "fr": "étoile",
+    "de": "Stern"
    },
    {
     "en": "heart",
     "es": "corazón",
     "pt": "coração",
     "v": "heart",
-    "fr": "cœur"
+    "fr": "cœur",
+    "de": "Herz"
    },
    {
     "en": "oval",
     "es": "óvalo",
     "pt": "oval",
     "v": "oval",
-    "fr": "ovale"
+    "fr": "ovale",
+    "de": "Oval"
    },
    {
     "en": "diamond",
     "es": "rombo",
     "pt": "losango",
     "v": "diamond",
-    "fr": "losange"
+    "fr": "losange",
+    "de": "Raute"
    }
   ],
   "en": {
@@ -261,6 +294,21 @@
     "<b>Suivez le contour.</b> Laissez votre enfant suivre le contour de la forme du doigt pendant que vous dites son nom en anglais.",
     "<b>Triez les cartes.</b> Faites deux tas : les formes avec des coins et les formes sans coins."
    ]
+  },
+  "de": {
+   "slug": "formen-auf-englisch-lernkarten",
+   "file": "formen-auf-englisch-lernkarten-fuer-kinder-zum-ausdrucken",
+   "topic": "Formen",
+   "title": "Formen auf Englisch: Lernkarten zum Ausdrucken (PDF) | Learn with Ian",
+   "h1": "Lernkarten mit Formen auf Englisch zum Ausdrucken",
+   "desc": "Lernkarten (Flashcards) mit Formen auf Englisch für Kinder (2 bis 6 Jahre): 8 große Karten in einem kostenlosen PDF, mit dem Wort auf Englisch und auf Deutsch.",
+   "lead": "Acht große Formenkarten zum Ausdrucken, Ausschneiden und Spielen. Auf jeder Karte steht das Wort auf Englisch und auf Deutsch. Ein einziges PDF, ohne Anmeldung.",
+   "answer": "Das Set enthält 8 Karten: <b>circle</b> (Kreis), <b>square</b> (Quadrat), <b>triangle</b> (Dreieck), <b>rectangle</b> (Rechteck), <b>star</b> (Stern), <b>heart</b> (Herz), <b>oval</b> (Oval) und <b>diamond</b> (Raute). Jede Form hat eine leuchtende Farbe und ihren englischen Namen in großen Buchstaben. Die Karten sind für die Altersgruppe 2 bis 6 Jahre gedacht.",
+   "tips": [
+    "<b>Formen-Suche.</b> Halte eine Karte hoch und suche gemeinsam mit deinem Kind diese Form im Haus: ein runder Teller, ein quadratisches Fenster.",
+    "<b>Den Rand nachfahren.</b> Lass dein Kind mit dem Finger den Rand der Form nachfahren, während ihr den Namen auf Englisch sagt.",
+    "<b>Karten sortieren.</b> Macht zwei Stapel: Formen mit Ecken und Formen ohne Ecken."
+   ]
   }
  },
  {
@@ -275,70 +323,80 @@
     "es": "uno",
     "pt": "um",
     "v": 1,
-    "fr": "un"
+    "fr": "un",
+    "de": "eins"
    },
    {
     "en": "two",
     "es": "dos",
     "pt": "dois",
     "v": 2,
-    "fr": "deux"
+    "fr": "deux",
+    "de": "zwei"
    },
    {
     "en": "three",
     "es": "tres",
     "pt": "três",
     "v": 3,
-    "fr": "trois"
+    "fr": "trois",
+    "de": "drei"
    },
    {
     "en": "four",
     "es": "cuatro",
     "pt": "quatro",
     "v": 4,
-    "fr": "quatre"
+    "fr": "quatre",
+    "de": "vier"
    },
    {
     "en": "five",
     "es": "cinco",
     "pt": "cinco",
     "v": 5,
-    "fr": "cinq"
+    "fr": "cinq",
+    "de": "fünf"
    },
    {
     "en": "six",
     "es": "seis",
     "pt": "seis",
     "v": 6,
-    "fr": "six"
+    "fr": "six",
+    "de": "sechs"
    },
    {
     "en": "seven",
     "es": "siete",
     "pt": "sete",
     "v": 7,
-    "fr": "sept"
+    "fr": "sept",
+    "de": "sieben"
    },
    {
     "en": "eight",
     "es": "ocho",
     "pt": "oito",
     "v": 8,
-    "fr": "huit"
+    "fr": "huit",
+    "de": "acht"
    },
    {
     "en": "nine",
     "es": "nueve",
     "pt": "nove",
     "v": 9,
-    "fr": "neuf"
+    "fr": "neuf",
+    "de": "neun"
    },
    {
     "en": "ten",
     "es": "diez",
     "pt": "dez",
     "v": 10,
-    "fr": "dix"
+    "fr": "dix",
+    "de": "zehn"
    }
   ],
   "en": {
@@ -399,6 +457,21 @@
     "<b>Touche et compte.</b> Laissez votre enfant toucher chaque point de la carte pendant que vous comptez ensemble en anglais.",
     "<b>Apporte-moi autant.</b> Montrez une carte et demandez autant de cuillères, de cubes ou de chaussettes.",
     "<b>La file des chiffres.</b> Mélangez les cartes et remettez-les dans l'ordre sur le sol, de one à ten."
+   ]
+  },
+  "de": {
+   "slug": "englische-zahlen-karten-1-bis-10",
+   "file": "englische-zahlen-karten-1-bis-10-kostenlos-zum-ausdrucken",
+   "topic": "Zahlen",
+   "title": "Zahlenkarten auf Englisch 1 bis 10 zum Ausdrucken | Learn with Ian",
+   "h1": "Zahlenkarten auf Englisch von 1 bis 10 zum Ausdrucken",
+   "desc": "Zahlenkarten (Flashcards) auf Englisch von 1 bis 10 für Kinder (2 bis 6 Jahre): mit Zahl, englischem und deutschem Wort und Punkten zum Zählen. Gratis-PDF.",
+   "lead": "Zehn große Zahlenkarten zum Ausdrucken, Ausschneiden und Spielen. Auf jeder Karte stehen die Zahl, das Wort auf Englisch und auf Deutsch und Punkte zum Zählen. Ein einziges PDF, ohne Anmeldung.",
+   "answer": "Das Set enthält 10 Karten, von <b>one</b> (eins) bis <b>ten</b> (zehn). Jede Karte zeigt die Zahl, das englische Wort in großer Schrift und genauso viele Punkte, damit dein Kind (2 bis 6 Jahre) die Punkte antippen und zählen kann: ein Punkt für <b>one</b>, zehn Punkte für <b>ten</b>.",
+   "tips": [
+    "<b>Antippen und zählen.</b> Lass dein Kind jeden Punkt auf der Karte antippen, während ihr zusammen auf Englisch zählt.",
+    "<b>Bring mir so viele.</b> Zeig eine Karte und bitte um so viele Löffel, Bausteine oder Socken.",
+    "<b>Zahlenreihe.</b> Mischt die Karten und legt sie auf dem Boden wieder der Reihe nach hin, von one bis ten."
    ]
   }
  }

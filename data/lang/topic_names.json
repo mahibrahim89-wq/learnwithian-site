@@ -16,5 +16,23 @@
   "Mi cuerpo": "Mon corps",
   "Ropa": "Vêtements",
   "Familia": "Famille"
+ },
+ "de": {
+  "Colores": "Farben",
+  "Formas": "Formen",
+  "Animales": "Tiere",
+  "Navidad": "Weihnachten",
+  "Invierno": "Winter",
+  "Cuenta regresiva": "Countdown",
+  "Contar": "Zählen",
+  "Comida": "Essen",
+  "Plantas": "Pflanzen",
+  "Jardín": "Garten",
+  "Números": "Zahlen",
+  "Supermercado": "Supermarkt",
+  "Zoológico": "Zoo",
+  "Mi cuerpo": "Mein Körper",
+  "Familia": "Familie",
+  "Ropa": "Kleidung"
  }
 }
