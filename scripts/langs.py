@@ -37,7 +37,7 @@ CFG = {
     "it": dict(voice="Address the adult reader (parent or teacher) with the informal tu, in a warm tone. Words that an adult says to the child use tu.",
                short="Italian", english_name="Italian", words="parole", guides="guide", cards="flashcard", about="chi-siamo.html",
                first="prime-100-parole-in-inglese.html", age="2 a 6 anni", in_english="in inglese"),
-    "de": dict(voice="Address the adult reader (parent or teacher) with the informal du (lowercase), in a warm tone. Words that an adult says to the child use du.",
+    "de": dict(voice="Address the adult reader (parent or teacher) with the informal du (lowercase), in a warm tone. Words that an adult says to the child use du. Grammar: after \"von\" the age range takes the dative, \"Kinder von 2 bis 6 Jahren\". A lesson plan is \"Unterrichtsplan\", never \"Stundenplan\". There are no colouring pages: never write \"Ausmalbilder\".",
                short="German", english_name="German (Germany, Austria, Switzerland)", words="woerter", guides="ratgeber", cards="lernkarten", about="ueber-uns.html",
                first="erste-100-englische-woerter.html", age="2 bis 6 Jahre", in_english="auf Englisch"),
 }

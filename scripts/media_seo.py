@@ -79,7 +79,8 @@ def free_files(names):
         # Latin plan (2 Dec 2026): the same free page with Spanish / Portuguese instructions, named in that language
         for lang, tail, alt in (("es", "hoja-para-imprimir-gratis-ingles-para-ninos", "Hoja para imprimir gratis – {t} (inglés para niños de 2 a 6 años)"),
                                 ("pt", "folha-para-imprimir-gratis-ingles-para-criancas", "Folha para imprimir grátis – {t} (inglês para crianças de 2 a 6 anos)"),
-                                ("fr", "feuille-a-imprimer-gratuite-anglais-pour-enfants", "Feuille à imprimer gratuite – {t} (anglais pour enfants de 2 à 6 ans)")):
+                                ("fr", "feuille-a-imprimer-gratuite-anglais-pour-enfants", "Feuille à imprimer gratuite – {t} (anglais pour enfants de 2 à 6 ans)"),
+                                ("de", "arbeitsblatt-kostenlos-ausdrucken-englisch-fuer-kinder", "Kostenloses Arbeitsblatt zum Ausdrucken – {t} (Englisch für Kinder von 2 bis 6 Jahren)")):
             ml = re.search(r"/d/([A-Za-z0-9_-]{20,})", r.get(f"free_pdf_{lang}") or "")
             if not ml:
                 continue
