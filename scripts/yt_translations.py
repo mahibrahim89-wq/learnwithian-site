@@ -111,6 +111,7 @@ Portuguese page: title "{bits['pt'][0]}", description "{bits['pt'][1]}"
 
 Write, for YouTube search in each language:
 1. phrase: what the episode teaches as parents search it, ending exactly with "en inglés para niños" (es) or "em inglês para crianças" (pt). 3 to 8 words. Natural Latin-American Spanish / Brazilian Portuguese.
+   The words BEFORE that ending must be the episode's own main topic as a parent would type it (christmas, animals, colors, numbers, bath, shapes), never a description of the episode and never an invented phrase. Say "Los colores en inglés para niños", not "Palabras de colores en inglés para niños". Do not add words like "palabras", "vocabulario", "palavras" or "vocabulário" in front of the topic.
 2. learn: ONE short sentence starting "Los niños" (es) / "As crianças" (pt) saying what children learn, true to the episode text. If it lists the English words, keep those words in English.
 Titles already used for other episodes (do not repeat their phrase):
 {ex}
@@ -126,6 +127,7 @@ English page text (what it teaches): {w.episode_text(slug)[:1200]}
 
 Write, for YouTube search in {t['lang']}:
 1. phrase: what the episode teaches as parents search it, ending exactly with "{t.get('must_show', t['must'])}". 3 to 8 words. Natural {t['lang']}, with its normal capital letters.
+   The words BEFORE that ending must be the episode's own main topic as a parent would type it (christmas, animals, colors, numbers, bath, shapes), never a description of the episode and never an invented phrase. Do not put a word meaning "words" or "vocabulary" in front of the topic.
 2. learn: ONE short sentence starting "{t['learner']}" saying what children learn, true to the episode text. If it lists the English words, keep those words in English.
 Titles already used for other episodes (do not repeat their phrase):
 {ex}
