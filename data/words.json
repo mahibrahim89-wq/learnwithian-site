@@ -2158,9 +2158,9 @@
   "es": {
    "slug": "formas-en-ingles",
    "topic": "Formas",
-   "title": "Las formas en inglés para niños: 5 palabras con pronunciación | Learn with Ian",
+   "title": "Formas en inglés: circle, square, triangle y más, con pronunciación | Learn with Ian",
    "h1": "Las formas en inglés para niños",
-   "desc": "Las formas en inglés para niños de 2 a 6 años: 5 palabras con su significado y cómo se pronuncian, frases fáciles y un dibujo animado gratis para escucharlas.",
+   "desc": "Formas en inglés para niños de 2 a 6 años: circle, square, triangle, shape y corner con su significado y pronunciación. Gratis, con frases fáciles y un dibujo animado.",
    "lead": "Cinco palabras en inglés para hablar de formas, con lo que significan y cómo se dicen. Lee la lista con tu hijo, mira el episodio y repitan juntos.",
    "words": [
     {
@@ -2208,7 +2208,7 @@
     "Dibuja con el dedo en el aire un <b>circle</b>, un <b>square</b> y un <b>triangle</b>. Tu hijo te imita.",
     "No corrijas la pronunciación. Repite tú la palabra con calma y sigue jugando."
    ],
-   "answer": "Las formas en inglés se dicen así: <b>circle</b> (círculo), <b>square</b> (cuadrado) y <b>triangle</b> (triángulo). Para hablar de ellas también sirven <b>shape</b> (forma) y <b>corner</b> (esquina).",
+   "answer": "Las formas en inglés son <b>circle</b> (círculo), <b>square</b> (cuadrado) y <b>triangle</b> (triángulo). Para hablar de ellas también sirven <b>shape</b> (forma) y <b>corner</b> (esquina). Aquí tienes las 5 palabras con su pronunciación.",
    "faq": [
     {
      "q": "¿A qué edad puede aprender las formas en inglés mi hijo?",
@@ -2221,6 +2221,15 @@
     {
      "q": "¿Cómo ayudo a mi hijo a repetir la palabra triangle si le cuesta?",
      "a": "Dígala por partes y despacio: TRÁI, an, gol, y luego junta todo. No hace falta corregirlo cada vez; si usted la repite bien en la siguiente frase, él la escucha de nuevo sin presión. Pueden jugar a trazar el triangle en el aire con el dedo mientras la dicen."
+    }
+   ],
+   "boosted": "2026-12-04",
+   "title_history": [
+    {
+     "date": "2026-12-04",
+     "old": "Las formas en inglés para niños: 5 palabras con pronunciación | Learn with Ian",
+     "impressions": 4,
+     "position": 22.8
     }
    ]
   },
@@ -2593,9 +2602,9 @@
   "pt": {
    "slug": "zoologico-em-ingles",
    "topic": "Zoológico",
-   "title": "O zoológico em inglês para crianças: 8 palavras com pronúncia | Learn with Ian",
+   "title": "Zoológico em inglês: 8 palavras com pronúncia para crianças | Learn with Ian",
    "h1": "O zoológico em inglês para crianças",
-   "desc": "O zoológico em inglês para crianças de 2 a 6 anos: 8 palavras com o significado e como se pronunciam, frases fáceis e um desenho animado grátis para ouvir.",
+   "desc": "Zoológico em inglês para crianças de 2 a 6 anos: veja 8 palavras com significado e pronúncia, frases fáceis e um desenho animado para ouvir. Tudo grátis.",
    "lead": "Oito palavras do dia de Ian no zoológico, com o que significam e como se falam. Leia a lista com seu filho, assistam ao episódio e repitam juntos.",
    "words": [
     {
@@ -2658,7 +2667,7 @@
     "Brinque de grande e pequeno: abra os braços para <b>big</b> e se encolha para <b>small</b>.",
     "Não corrija a pronúncia. Repita a palavra com calma e continue brincando."
    ],
-   "answer": "Em inglês, zoológico se diz <b>zoo</b>, grande se diz <b>big</b> e pequeno se diz <b>small</b>. Os movimentos dos bichos também são fáceis de aprender: <b>hop</b> é pular e <b>stomp</b> é pisar forte.",
+   "answer": "Zoológico em inglês se diz <b>zoo</b>. Grande é <b>big</b> e pequeno é <b>small</b>. Para os movimentos dos bichos, <b>hop</b> é pular e <b>stomp</b> é pisar forte.",
    "faq": [
     {
      "q": "Com que idade as crianças podem aprender as palavras do zoológico em inglês?",
@@ -2671,6 +2680,15 @@
     {
      "q": "Como ensino a diferença entre big e small?",
      "a": "Use coisas que vocês já têm em casa: um bicho de pelúcia grande e outro pequeno, ou duas frutas de tamanhos diferentes. Aponte para cada uma e diga <b>It is big</b> ou <b>It is small</b> (É grande, É pequeno), e depois deixe seu filho repetir junto com você."
+    }
+   ],
+   "boosted": "2026-12-04",
+   "title_history": [
+    {
+     "date": "2026-12-04",
+     "old": "O zoológico em inglês para crianças: 8 palavras com pronúncia | Learn with Ian",
+     "impressions": 1,
+     "position": 13
     }
    ]
   },
@@ -3429,9 +3447,9 @@
   "pt": {
    "slug": "supermercado-em-ingles",
    "topic": "Supermercado",
-   "title": "O supermercado em inglês para crianças: 8 palavras com pronúncia | Learn with Ian",
+   "title": "Palavras do supermercado em inglês para crianças: 8 com pronúncia | Learn with Ian",
    "h1": "O supermercado em inglês para crianças",
-   "desc": "Palavras do supermercado em inglês para crianças de 2 a 6 anos: 8 palavras com o significado e como se pronunciam, frases fáceis e um desenho animado grátis.",
+   "desc": "Aprenda 8 palavras do supermercado em inglês, com significado e pronúncia, frases fáceis e desenho animado. Grátis, para crianças de 2 a 6 anos.",
    "lead": "Oito palavras do supermercado em inglês, com o que significam e como se falam. Leia a lista com seu filho, assistam ao episódio e repitam juntos.",
    "words": [
     {
@@ -3494,7 +3512,7 @@
     "Se forem ao supermercado, peça que ele diga uma fruta em inglês antes de pôr no carrinho.",
     "Não corrija a pronúncia. Repita a palavra com calma e continue brincando."
    ],
-   "answer": "No supermercado você pode dizer <b>egg</b> (ovo), <b>milk</b> (leite), <b>bread</b> (pão) e <b>apple</b> (maçã). Para brincar durante as compras, acrescente também <b>cart</b> (carrinho) e <b>bag</b> (sacola).",
+   "answer": "No supermercado você pode dizer <b>egg</b> (ovo), <b>milk</b> (leite), <b>bread</b> (pão) e <b>apple</b> (maçã). Para brincar, acrescente também <b>cart</b> (carrinho) e <b>bag</b> (sacola). A página tem 8 palavras com pronúncia.",
    "faq": [
     {
      "q": "A partir de que idade dá para ensinar essas palavras do supermercado em inglês?",
@@ -3507,6 +3525,15 @@
     {
      "q": "E se meu filho misturar inglês com português?",
      "a": "Isso é totalmente normal nessa idade e não é problema. Repita a palavra certa em inglês com calma, sem corrigir de forma dura, e comemore cada tentativa. Com o tempo ele vai separar os dois idiomas sozinho."
+    }
+   ],
+   "boosted": "2026-12-04",
+   "title_history": [
+    {
+     "date": "2026-12-04",
+     "old": "O supermercado em inglês para crianças: 8 palavras com pronúncia | Learn with Ian",
+     "impressions": 2,
+     "position": 3.5
     }
    ]
   },
