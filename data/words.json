@@ -2306,9 +2306,9 @@
   "fr": {
    "slug": "les-formes-en-anglais-pour-enfants",
    "topic": "Formes",
-   "title": "Les formes en anglais : 5 mots et prononciation | Learn with Ian",
+   "title": "Formes en anglais : circle, square, triangle | Learn with Ian",
    "h1": "Les formes en anglais pour les enfants",
-   "desc": "Les formes en anglais pour les enfants de 2 à 6 ans : 5 mots avec leur sens et leur prononciation, des phrases faciles et un dessin animé gratuit.",
+   "desc": "Formes en anglais pour enfants de 2 à 6 ans : circle, square, triangle, shape, corner, avec sens et prononciation. Gratuit, avec un dessin animé.",
    "lead": "Cinq mots en anglais pour parler des formes, avec leur sens et leur prononciation. Lisez la liste avec votre enfant, regardez l'épisode et répétez ensemble.",
    "words": [
     {
@@ -2319,12 +2319,12 @@
     {
      "en": "square",
      "tr": "carré",
-     "say": "skwèr"
+     "say": "skouèr"
     },
     {
      "en": "triangle",
      "tr": "triangle",
-     "say": "TRAÏ-ang-keul"
+     "say": "TRAÏ-ang-gueul"
     },
     {
      "en": "shape",
@@ -2352,33 +2352,42 @@
     ]
    ],
    "tips": [
-    "Cherchez une forme à la maison, montrez-la du doigt et dites son nom en anglais. Votre enfant le répète.",
-    "Dessinez dans l'air avec le doigt un <b>circle</b>, un <b>square</b> et un <b>triangle</b>. Votre enfant vous imite.",
-    "Ne corrigez pas la prononciation. Répétez simplement le mot calmement et continuez à jouer."
+    "Cherchez une forme à la maison, montrez-la et dites son nom en anglais. Votre enfant le répète.",
+    "Dessinez avec le doigt dans l'air un <b>circle</b>, un <b>square</b> et un <b>triangle</b>. Votre enfant vous imite.",
+    "Ne corrigez pas la prononciation. Répétez le mot calmement et continuez à jouer."
    ],
-   "answer": "Voici les formes en anglais : <b>circle</b> (cercle), <b>square</b> (carré) et <b>triangle</b> (triangle). Pour en parler, on utilise aussi <b>shape</b> (forme) et <b>corner</b> (coin).",
+   "answer": "Les formes en anglais sont <b>circle</b> (cercle), <b>square</b> (carré) et <b>triangle</b> (triangle). Pour en parler, on utilise aussi <b>shape</b> (forme) et <b>corner</b> (coin). Voici les 5 mots avec leur prononciation.",
    "faq": [
     {
      "q": "À quel âge mon enfant peut-il apprendre les formes en anglais ?",
-     "a": "Les formes conviennent bien de 2 à 6 ans. Les plus petits retiennent un ou deux mots, comme circle et square. Les plus grands peuvent déjà dire des phrases courtes comme It is a circle. Chaque enfant avance à son rythme, il n'y a donc aucune urgence."
+     "a": "Les formes conviennent bien de 2 à 6 ans. Les plus petits retiennent un ou deux mots, comme circle et square, et les plus grands peuvent déjà dire des phrases courtes comme It is a circle. Chaque enfant avance à son rythme, il n'y a donc aucune urgence."
     },
     {
      "q": "Comment pratiquer circle, square et triangle à la maison sans matériel spécial ?",
-     "a": "Cherchez les formes dans ce qui vous entoure : une assiette est un circle, une fenêtre peut être un square et un morceau de sandwich coupé en diagonale est un triangle. Montrez l'objet du doigt et dites le mot en anglais d'une voix tranquille. Le répéter deux ou trois fois par jour suffit."
+     "a": "Cherchez des formes dans ce qui vous entoure : une assiette est un circle, une fenêtre peut être un square et un morceau de sandwich coupé en diagonale est un triangle. Montrez l'objet et dites le mot en anglais d'une voix tranquille. Le répéter deux ou trois fois par jour suffit."
     },
     {
-     "q": "Comment aider mon enfant à répéter le mot triangle s'il a du mal ?",
-     "a": "Dites-le lentement, en plusieurs parties : TRAÏ, ang, keul, puis assemblez le tout. Inutile de le corriger à chaque fois. Si vous répétez bien le mot dans la phrase suivante, il l'entend de nouveau sans pression. Vous pouvez aussi tracer un triangle dans l'air avec le doigt en le disant."
+     "q": "Comment aider mon enfant à répéter le mot triangle s'il trouve cela difficile ?",
+     "a": "Dites-le par parties et lentement : TRAÏ, ang, gueul, puis assemblez le tout. Il n'est pas nécessaire de le corriger à chaque fois : si vous le répétez bien dans la phrase suivante, il l'entend de nouveau sans pression. Vous pouvez aussi tracer le triangle dans l'air avec le doigt en le disant."
+    }
+   ],
+   "boosted": "2026-12-04",
+   "title_history": [
+    {
+     "date": "2026-12-04",
+     "old": "Las formas en inglés para niños: 5 palabras con pronunciación | Learn with Ian",
+     "impressions": 4,
+     "position": 22.8
     }
    ]
   },
   "de": {
    "slug": "formen-auf-englisch-fuer-kinder",
    "topic": "Formen",
-   "title": "Formen auf Englisch: 5 Wörter mit Aussprache | Learn with Ian",
+   "title": "Formen auf Englisch: circle, square, triangle | Learn with Ian",
    "h1": "Formen auf Englisch für Kinder",
-   "desc": "Formen auf Englisch für Kinder, 2 bis 6 Jahre: 5 Wörter mit Bedeutung und Aussprache, einfache Sätze und ein kostenloser Cartoon zum Anhören.",
-   "lead": "Fünf englische Wörter, um über Formen zu sprechen, mit Bedeutung und Aussprache. Lies die Liste mit deinem Kind, schaut euch die Episode an und sprecht gemeinsam nach.",
+   "desc": "Formen auf Englisch für Kinder von 2 bis 6 Jahren: circle, square, triangle, shape und corner mit Aussprache. Gratis, mit leichten Sätzen und Cartoon.",
+   "lead": "Fünf englische Wörter, um über Formen zu sprechen, mit Bedeutung und Aussprache. Lies die Liste mit deinem Kind, schaut euch die Folge an und sprecht gemeinsam nach.",
    "words": [
     {
      "en": "circle",
@@ -2393,7 +2402,7 @@
     {
      "en": "triangle",
      "tr": "Dreieck",
-     "say": "TRAI-äng-gel"
+     "say": "TRAI-ang-gel"
     },
     {
      "en": "shape",
@@ -2413,7 +2422,7 @@
     ],
     [
      "What shape is that?",
-     "Was für eine Form ist das?"
+     "Welche Form ist das?"
     ],
     [
      "I see a square.",
@@ -2421,33 +2430,42 @@
     ]
    ],
    "tips": [
-    "Such zu Hause eine Form, zeig darauf und sag das Wort auf Englisch. Dein Kind spricht es nach.",
-    "Zeichne mit dem Finger diese Formen in die Luft: <b>circle</b>, <b>square</b> und <b>triangle</b>. Dein Kind macht es nach.",
-    "Verbessere die Aussprache nicht. Sag das Wort selbst noch einmal in Ruhe und spielt weiter."
+    "Such zu Hause eine Form, zeig darauf und sag den Namen auf Englisch. Dein Kind spricht ihn nach.",
+    "Zeichne mit dem Finger einen <b>circle</b>, ein <b>square</b> und einen <b>triangle</b> in die Luft. Dein Kind macht es dir nach.",
+    "Korrigiere die Aussprache nicht. Sprich das Wort selbst ruhig noch einmal und spielt weiter."
    ],
-   "answer": "Die Formen heißen auf Englisch so: <b>circle</b> (Kreis), <b>square</b> (Quadrat) und <b>triangle</b> (Dreieck). Außerdem helfen dir <b>shape</b> (Form) und <b>corner</b> (Ecke), wenn ihr über Formen sprecht.",
+   "answer": "Die Formen auf Englisch sind <b>circle</b> (Kreis), <b>square</b> (Quadrat) und <b>triangle</b> (Dreieck). Dazu passen auch <b>shape</b> (Form) und <b>corner</b> (Ecke). Hier findest du die 5 Wörter mit Aussprache.",
    "faq": [
     {
      "q": "Ab welchem Alter kann mein Kind Formen auf Englisch lernen?",
-     "a": "Formen passen gut für Kinder von 2 bis 6 Jahren. Die Kleinsten merken sich ein oder zwei Wörter, zum Beispiel circle und square. Die Größeren können schon kurze Sätze sagen wie It is a circle. Jedes Kind lernt in seinem eigenen Tempo, also keine Eile."
+     "a": "Formen passen gut für Kinder von 2 bis 6 Jahren. Die Kleinsten merken sich ein oder zwei Wörter, zum Beispiel circle und square. Größere Kinder können schon kurze Sätze sagen, wie It is a circle. Jedes Kind lernt in seinem Tempo, es gibt keine Eile."
     },
     {
      "q": "Wie übe ich circle, square und triangle zu Hause ohne besonderes Material?",
-     "a": "Sucht Formen in dem, was ihr schon um euch habt: Ein Teller ist ein circle, ein Fenster kann ein square sein und ein diagonal geschnittenes Stück Brot ist ein triangle. Zeig auf den Gegenstand und sag das Wort auf Englisch in ruhiger Stimme. Es reicht, das Wort ein paarmal am Tag zu wiederholen."
+     "a": "Sucht Formen in dem, was ihr schon um euch habt: Ein Teller ist ein circle, ein Fenster kann ein square sein, und ein diagonal geschnittenes Sandwich ist ein triangle. Zeig auf den Gegenstand und sag das Wort auf Englisch mit ruhiger Stimme. Ein paar Wiederholungen am Tag reichen."
     },
     {
-     "q": "Wie helfe ich meinem Kind, das Wort triangle zu wiederholen, wenn es ihm schwerfällt?",
-     "a": "Sprich es langsam in Teilen: TRAI, äng, gel, und setze dann alles zusammen. Du musst dein Kind nicht jedes Mal verbessern. Wenn du das Wort im nächsten Satz richtig sagst, hört es dein Kind noch einmal ohne Druck. Ihr könnt auch mit dem Finger ein triangle in die Luft zeichnen, während ihr das Wort sagt."
+     "q": "Wie helfe ich meinem Kind, das Wort triangle nachzusprechen, wenn es ihm schwerfällt?",
+     "a": "Sprich es langsam in Teilen: TRAI, ang, gel, und setz dann alles zusammen. Du musst es nicht jedes Mal verbessern. Wenn du es im nächsten Satz richtig sagst, hört dein Kind es noch einmal ohne Druck. Ihr könnt auch den triangle mit dem Finger in die Luft zeichnen, während ihr das Wort sagt."
+    }
+   ],
+   "boosted": "2026-12-04",
+   "title_history": [
+    {
+     "date": "2026-12-04",
+     "old": "Las formas en inglés para niños: 5 palabras con pronunciación | Learn with Ian",
+     "impressions": 4,
+     "position": 22.8
     }
    ]
   },
   "it": {
    "slug": "forme-in-inglese-per-bambini",
    "topic": "Forme",
-   "title": "Forme in inglese per bambini: 5 parole e pronuncia | Learn with Ian",
+   "title": "Forme in inglese: circle, square, triangle e altre | Learn with Ian",
    "h1": "Le forme in inglese per bambini",
-   "desc": "Le forme in inglese per bambini da 2 a 6 anni: 5 parole con significato e pronuncia, frasi facili e un cartone animato gratis per ascoltarle.",
-   "lead": "Cinque parole in inglese per parlare di forme, con il loro significato e come si pronunciano. Leggi la lista con il tuo bambino, guarda l'episodio e ripetete insieme.",
+   "desc": "Forme in inglese da 2 a 6 anni: circle, square, triangle, shape e corner, con significato e pronuncia. Gratis, con frasi facili e un cartone animato.",
+   "lead": "Cinque parole in inglese per parlare di forme, con il loro significato e come si pronunciano. Leggi l'elenco con il tuo bambino, guarda l'episodio e ripetete insieme.",
    "words": [
     {
      "en": "circle",
@@ -2467,7 +2485,7 @@
     {
      "en": "shape",
      "tr": "forma",
-     "say": "scèip"
+     "say": "sceip"
     },
     {
      "en": "corner",
@@ -2490,23 +2508,32 @@
     ]
    ],
    "tips": [
-    "Cerca una forma in casa, indicala e dillo in inglese. Il tuo bambino lo ripete.",
+    "Cerca una forma in casa, indicala e dì il suo nome in inglese. Il tuo bambino lo ripete.",
     "Disegna con il dito nell'aria un <b>circle</b>, un <b>square</b> e un <b>triangle</b>. Il tuo bambino ti imita.",
     "Non correggere la pronuncia. Ripeti tu la parola con calma e continua a giocare."
    ],
-   "answer": "Le forme in inglese si dicono così: <b>circle</b> (cerchio), <b>square</b> (quadrato) e <b>triangle</b> (triangolo). Per parlarne servono anche <b>shape</b> (forma) e <b>corner</b> (angolo).",
+   "answer": "Le forme in inglese sono <b>circle</b> (cerchio), <b>square</b> (quadrato) e <b>triangle</b> (triangolo). Per parlarne servono anche <b>shape</b> (forma) e <b>corner</b> (angolo). Qui trovi le 5 parole con la pronuncia.",
    "faq": [
     {
-     "q": "A che età il mio bambino può imparare le forme in inglese?",
-     "a": "Le forme funzionano bene da 2 a 6 anni. I più piccoli si fermano a una o due parole, come circle e square, e i più grandi possono già dire frasi brevi come It is a circle. Ogni bambino ha i suoi tempi, quindi non c'è fretta."
+     "q": "A che età mio figlio può imparare le forme in inglese?",
+     "a": "Le forme vanno bene da 2 a 6 anni. I più piccoli imparano una o due parole, come circle e square, e i più grandi possono già dire frasi brevi come It is a circle. Ogni bambino ha i suoi tempi, quindi niente fretta."
     },
     {
      "q": "Come posso far praticare circle, square e triangle a casa senza materiali speciali?",
-     "a": "Cerca le forme in ciò che avete intorno: un piatto è un circle, una finestra può essere un square e un pezzo di panino tagliato in diagonale è un triangle. Indica l'oggetto e di' la parola in inglese con voce tranquilla. Basta ripeterla un paio di volte al giorno."
+     "a": "Cercate le forme in ciò che avete intorno: un piatto è un circle, una finestra può essere un square e un pezzo di tramezzino tagliato in diagonale è un triangle. Indicate l'oggetto e dite la parola in inglese con voce tranquilla. Ripeterla un paio di volte al giorno basta."
     },
     {
-     "q": "Come aiuto il mio bambino a ripetere la parola triangle se fa fatica?",
-     "a": "Dilla a pezzetti e piano: TRÀI, an, gol, poi metti insieme tutto. Non serve correggerlo ogni volta: se tu la ripeti bene nella frase dopo, lui la sente di nuovo senza pressione. Puoi giocare a tracciare il triangle nell'aria con il dito mentre la dite insieme."
+     "q": "Come aiuto mio figlio a ripetere la parola triangle se fa fatica?",
+     "a": "Dilla a pezzetti e piano: TRÀI, an, gol, e poi metti insieme tutto. Non serve correggerlo ogni volta: se tu la ripeti bene nella frase dopo, lui la sente di nuovo senza pressione. Potete giocare a tracciare il triangle nell'aria con il dito mentre la dite."
+    }
+   ],
+   "boosted": "2026-12-04",
+   "title_history": [
+    {
+     "date": "2026-12-04",
+     "old": "Las formas en inglés para niños: 5 palabras con pronunciación | Learn with Ian",
+     "impressions": 4,
+     "position": 22.8
     }
    ]
   }
@@ -6749,6 +6776,858 @@
     {
      "q": "Come posso praticare il meteo in inglese a casa?",
      "a": "Guarda dalla finestra e chiedi con calma com'è la giornata. Lascia che il tuo bambino risponda con una sola parola, come <b>rain</b> o <b>sun</b>, e festeggia ogni tentativo anche se la pronuncia non è perfetta."
+    }
+   ]
+  }
+ },
+ {
+  "episode": "zoo-day",
+  "group": "actions",
+  "live_from": "2026-12-04",
+  "written_by": "robot",
+  "es": {
+   "slug": "verbos-en-ingles",
+   "topic": "Verbos de acción",
+   "title": "Verbos en inglés para niños: 8 palabras con pronunciación | Learn with Ian",
+   "h1": "Verbos en inglés para niños",
+   "desc": "Verbos de acción en inglés para niños de 2 a 6 años: 8 palabras con su significado y cómo se pronuncian, frases fáciles y un dibujo animado gratis para escucharlas.",
+   "lead": "Ocho verbos de acción en inglés, con lo que significan y cómo se dicen. Léanlos juntos, mira el episodio y muévanse con cada palabra.",
+   "words": [
+    {
+     "en": "run",
+     "tr": "correr",
+     "say": "ran"
+    },
+    {
+     "en": "jump",
+     "tr": "saltar",
+     "say": "yamp"
+    },
+    {
+     "en": "clap",
+     "tr": "aplaudir",
+     "say": "klap"
+    },
+    {
+     "en": "sit",
+     "tr": "sentarse",
+     "say": "sit"
+    },
+    {
+     "en": "eat",
+     "tr": "comer",
+     "say": "iit"
+    },
+    {
+     "en": "drink",
+     "tr": "beber",
+     "say": "drink"
+    },
+    {
+     "en": "sleep",
+     "tr": "dormir",
+     "say": "sliip"
+    },
+    {
+     "en": "look",
+     "tr": "mirar",
+     "say": "luk"
+    }
+   ],
+   "phrases": [
+    [
+     "I can jump.",
+     "Yo puedo saltar."
+    ],
+    [
+     "Let us clap!",
+     "¡Vamos a aplaudir!"
+    ],
+    [
+     "Sit down, please.",
+     "Siéntate, por favor."
+    ]
+   ],
+   "tips": [
+    "Di la palabra en inglés y haz el movimiento. Tu hijo lo imita y la repite.",
+    "Juega a las estatuas: dices <b>run</b> y corren, dices <b>sit</b> y se sientan.",
+    "No corrijas la pronunciación. Repite tú la palabra con calma y sigue jugando."
+   ],
+   "answer": "Los verbos de acción en inglés se dicen así: <b>run</b> es correr, <b>jump</b> es saltar, <b>eat</b> es comer y <b>sleep</b> es dormir. Ian los enseña con dibujos y frases cortas, para que tu hijo los repita con calma y se mueva mientras aprende.",
+   "faq": [
+    {
+     "q": "¿A qué edad pueden aprender los verbos en inglés?",
+     "a": "Esta página está pensada para niños de 2 a 6 años. Los más pequeños hacen el movimiento y repiten una palabra, y los mayores ya pueden decir frases como I can jump."
+    },
+    {
+     "q": "¿Cuántos verbos conviene enseñar al principio?",
+     "a": "Empieza con tres o cuatro que ya haga todos los días, por ejemplo <b>run</b>, <b>jump</b>, <b>eat</b> y <b>sleep</b>. Cuando los reconozca sin dudar, agrega uno nuevo, sin apuro."
+    },
+    {
+     "q": "¿Cómo practico los verbos en inglés en casa?",
+     "a": "Usa el cuerpo: di <b>clap</b> y aplaudan, di <b>jump</b> y salten. Después deja que tu hijo sea quien dé la orden, y celebra cada intento aunque la pronunciación no sea perfecta."
+    }
+   ]
+  },
+  "pt": {
+   "slug": "verbos-em-ingles",
+   "topic": "Verbos de ação",
+   "title": "Verbos em inglês para crianças: 8 palavras com pronúncia | Learn with Ian",
+   "h1": "Verbos em inglês para crianças",
+   "desc": "Verbos de ação em inglês para crianças de 2 a 6 anos: 8 palavras com o significado e como se pronunciam, frases fáceis e um desenho animado grátis para ouvir.",
+   "lead": "Oito verbos de ação em inglês, com o que significam e como se falam. Leiam juntos, assistam ao episódio e se movimentem a cada palavra.",
+   "words": [
+    {
+     "en": "run",
+     "tr": "correr",
+     "say": "rân"
+    },
+    {
+     "en": "jump",
+     "tr": "pular",
+     "say": "djâmp"
+    },
+    {
+     "en": "clap",
+     "tr": "bater palmas",
+     "say": "klép"
+    },
+    {
+     "en": "sit",
+     "tr": "sentar",
+     "say": "sit"
+    },
+    {
+     "en": "eat",
+     "tr": "comer",
+     "say": "it"
+    },
+    {
+     "en": "drink",
+     "tr": "beber",
+     "say": "drínk"
+    },
+    {
+     "en": "sleep",
+     "tr": "dormir",
+     "say": "slip"
+    },
+    {
+     "en": "look",
+     "tr": "olhar",
+     "say": "lúk"
+    }
+   ],
+   "phrases": [
+    [
+     "I can jump.",
+     "Eu sei pular."
+    ],
+    [
+     "Let us clap!",
+     "Vamos bater palmas!"
+    ],
+    [
+     "Sit down, please.",
+     "Sente, por favor."
+    ]
+   ],
+   "tips": [
+    "Fale a palavra em inglês e faça o movimento. Seu filho imita e repete.",
+    "Brinque de estátua: você diz <b>run</b> e todos correm, diz <b>sit</b> e todos sentam.",
+    "Não corrija a pronúncia. Repita a palavra com calma e continue brincando."
+   ],
+   "answer": "Os verbos de ação em inglês se dizem assim: <b>run</b> é correr, <b>jump</b> é pular, <b>eat</b> é comer e <b>sleep</b> é dormir. O Ian ensina com desenhos e frases curtas, para a criança repetir com calma e se mexer enquanto aprende.",
+   "faq": [
+    {
+     "q": "Com que idade a criança pode aprender os verbos em inglês?",
+     "a": "Esta página foi feita para crianças de 2 a 6 anos. Os menores fazem o movimento e repetem uma palavra, e os maiores já conseguem dizer frases como I can jump."
+    },
+    {
+     "q": "Quantos verbos devo ensinar no começo?",
+     "a": "Comece com três ou quatro que a criança já faz todo dia, por exemplo <b>run</b>, <b>jump</b>, <b>eat</b> e <b>sleep</b>. Quando ela reconhecer sem hesitar, acrescente um novo, sem pressa."
+    },
+    {
+     "q": "Como praticar os verbos em inglês em casa?",
+     "a": "Use o corpo: diga <b>clap</b> e batam palmas, diga <b>jump</b> e pulem. Depois deixe a criança dar o comando, e comemore cada tentativa, mesmo que a pronúncia não saia perfeita."
+    }
+   ]
+  },
+  "fr": {
+   "slug": "verbes-en-anglais-pour-enfants",
+   "topic": "Verbes d'action",
+   "title": "Verbes en anglais pour enfants : 8 mots | Learn with Ian",
+   "h1": "Verbes en anglais pour enfants",
+   "desc": "Verbes d'action en anglais pour les enfants de 2 à 6 ans : 8 mots avec leur sens et leur prononciation, des phrases simples et un dessin animé gratuit.",
+   "lead": "Huit verbes d'action en anglais, avec leur sens et leur prononciation. Lisez-les ensemble, regardez l'épisode et bougez avec chaque mot.",
+   "words": [
+    {
+     "en": "run",
+     "tr": "courir",
+     "say": "reune"
+    },
+    {
+     "en": "jump",
+     "tr": "sauter",
+     "say": "djeumpe"
+    },
+    {
+     "en": "clap",
+     "tr": "applaudir",
+     "say": "klap"
+    },
+    {
+     "en": "sit",
+     "tr": "s'asseoir",
+     "say": "sitt"
+    },
+    {
+     "en": "eat",
+     "tr": "manger",
+     "say": "îte"
+    },
+    {
+     "en": "drink",
+     "tr": "boire",
+     "say": "drinke"
+    },
+    {
+     "en": "sleep",
+     "tr": "dormir",
+     "say": "slîpe"
+    },
+    {
+     "en": "look",
+     "tr": "regarder",
+     "say": "louk"
+    }
+   ],
+   "phrases": [
+    [
+     "I can jump.",
+     "Je peux sauter."
+    ],
+    [
+     "Let us clap!",
+     "Applaudissons !"
+    ],
+    [
+     "Sit down, please.",
+     "Assieds-toi, s'il te plaît."
+    ]
+   ],
+   "tips": [
+    "Dites le mot en anglais et faites le geste. Votre enfant vous imite et répète le mot.",
+    "Jouez à « Statue » : vous dites <b>run</b> et les enfants courent, vous dites <b>sit</b> et ils s'assoient.",
+    "Ne corrigez pas la prononciation. Répétez simplement le mot, calmement, et continuez à jouer."
+   ],
+   "answer": "Voici les verbes d'action en anglais : <b>run</b> veut dire courir, <b>jump</b> veut dire sauter, <b>eat</b> veut dire manger et <b>sleep</b> veut dire dormir. Ian les enseigne avec des images et des phrases courtes, pour que votre enfant les répète sans se presser et bouge pendant qu'il apprend.",
+   "faq": [
+    {
+     "q": "À quel âge un enfant peut-il apprendre les verbes en anglais ?",
+     "a": "Cette page est pensée pour les enfants de 2 à 6 ans. Les plus petits font le geste et répètent un mot, et les plus grands peuvent déjà dire des phrases comme I can jump."
+    },
+    {
+     "q": "Combien de verbes faut-il enseigner au début ?",
+     "a": "Commencez par trois ou quatre verbes que votre enfant fait déjà tous les jours, par exemple <b>run</b>, <b>jump</b>, <b>eat</b> et <b>sleep</b>. Quand il les reconnaît sans hésiter, ajoutez-en un nouveau, sans vous presser."
+    },
+    {
+     "q": "Comment pratiquer les verbes en anglais à la maison ?",
+     "a": "Utilisez le corps : dites <b>clap</b> et applaudissez, dites <b>jump</b> et sautez. Ensuite, laissez votre enfant donner la consigne, et félicitez chaque essai, même si la prononciation n'est pas parfaite."
+    }
+   ]
+  },
+  "de": {
+   "slug": "englische-verben-fuer-kinder",
+   "topic": "Verben: Tätigkeiten",
+   "title": "Englische Verben für Kinder: 8 Wörter mit Aussprache | Learn with Ian",
+   "h1": "Englische Verben für Kinder",
+   "desc": "Englische Verben für Kinder von 2 bis 6 Jahren: 8 Wörter mit Bedeutung und Aussprache, einfache Sätze und ein kostenloser Cartoon zum Zuhören.",
+   "lead": "Acht englische Verben mit Bedeutung und Aussprache. Lies sie gemeinsam mit deinem Kind, schau dir die Folge an und bewegt euch bei jedem Wort.",
+   "words": [
+    {
+     "en": "run",
+     "tr": "rennen",
+     "say": "ran"
+    },
+    {
+     "en": "jump",
+     "tr": "springen",
+     "say": "dschamp"
+    },
+    {
+     "en": "clap",
+     "tr": "klatschen",
+     "say": "kläpp"
+    },
+    {
+     "en": "sit",
+     "tr": "sitzen",
+     "say": "sit"
+    },
+    {
+     "en": "eat",
+     "tr": "essen",
+     "say": "iet"
+    },
+    {
+     "en": "drink",
+     "tr": "trinken",
+     "say": "drink"
+    },
+    {
+     "en": "sleep",
+     "tr": "schlafen",
+     "say": "sliep"
+    },
+    {
+     "en": "look",
+     "tr": "schauen",
+     "say": "luk"
+    }
+   ],
+   "phrases": [
+    [
+     "I can jump.",
+     "Ich kann springen."
+    ],
+    [
+     "Let us clap!",
+     "Los, wir klatschen!"
+    ],
+    [
+     "Sit down, please.",
+     "Setz dich bitte hin."
+    ]
+   ],
+   "tips": [
+    "Sag das Wort auf Englisch und mach die Bewegung dazu. Dein Kind macht sie nach und wiederholt das Wort.",
+    "Spielt Statuen: Du sagst <b>run</b> und ihr rennt, du sagst <b>sit</b> und ihr setzt euch.",
+    "Verbessere die Aussprache nicht. Sprich das Wort selbst noch einmal in Ruhe und spielt weiter."
+   ],
+   "answer": "So heißen diese Verben auf Englisch: <b>run</b> heißt rennen, <b>jump</b> springen, <b>eat</b> essen und <b>sleep</b> schlafen. Ian zeigt sie mit Bildern und kurzen Sätzen, damit dein Kind sie in Ruhe wiederholen kann und sich beim Lernen bewegt.",
+   "faq": [
+    {
+     "q": "Ab welchem Alter können Kinder englische Verben lernen?",
+     "a": "Diese Seite ist für Kinder von 2 bis 6 Jahren gedacht. Die Kleinsten machen die Bewegung und wiederholen ein Wort, die Größeren können schon Sätze sagen wie I can jump."
+    },
+    {
+     "q": "Wie viele Verben sollte ich am Anfang beibringen?",
+     "a": "Beginne mit drei oder vier Verben, die dein Kind jeden Tag macht, zum Beispiel <b>run</b>, <b>jump</b>, <b>eat</b> und <b>sleep</b>. Wenn dein Kind sie sicher erkennt, nimm ein neues dazu, ganz ohne Eile."
+    },
+    {
+     "q": "Wie übe ich englische Verben zu Hause?",
+     "a": "Nutzt den Körper: Sag <b>clap</b> und ihr klatscht, sag <b>jump</b> und ihr springt. Danach darf dein Kind die Ansage machen. Freu dich über jeden Versuch, auch wenn die Aussprache nicht perfekt ist."
+    }
+   ]
+  },
+  "it": {
+   "slug": "verbi-in-inglese-per-bambini",
+   "topic": "Verbi di azione",
+   "title": "Verbi in inglese per bambini: 8 parole e pronuncia | Learn with Ian",
+   "h1": "Verbi in inglese per bambini",
+   "desc": "Verbi di azione in inglese per bambini da 2 a 6 anni: 8 parole con significato e pronuncia, frasi facili e un cartone animato gratis per ascoltarle.",
+   "lead": "Otto verbi di azione in inglese, con il loro significato e il modo di dirli. Leggili insieme al tuo bambino, guarda l'episodio e muoviti con ogni parola.",
+   "words": [
+    {
+     "en": "run",
+     "tr": "correre",
+     "say": "ran"
+    },
+    {
+     "en": "jump",
+     "tr": "saltare",
+     "say": "giamp"
+    },
+    {
+     "en": "clap",
+     "tr": "applaudire",
+     "say": "clap"
+    },
+    {
+     "en": "sit",
+     "tr": "sedersi",
+     "say": "sit"
+    },
+    {
+     "en": "eat",
+     "tr": "mangiare",
+     "say": "iit"
+    },
+    {
+     "en": "drink",
+     "tr": "bere",
+     "say": "drink"
+    },
+    {
+     "en": "sleep",
+     "tr": "dormire",
+     "say": "sliip"
+    },
+    {
+     "en": "look",
+     "tr": "guardare",
+     "say": "luk"
+    }
+   ],
+   "phrases": [
+    [
+     "I can jump.",
+     "Io posso saltare."
+    ],
+    [
+     "Let us clap!",
+     "Applaudiamo!"
+    ],
+    [
+     "Sit down, please.",
+     "Siediti, per favore."
+    ]
+   ],
+   "tips": [
+    "Di' la parola in inglese e fai il movimento. Il tuo bambino lo imita e ripete la parola.",
+    "Gioca a fare le statue: dici <b>run</b> e il bambino corre, dici <b>sit</b> e si siede.",
+    "Non correggere la pronuncia. Ripeti tu la parola con calma e continua a giocare."
+   ],
+   "answer": "I verbi di azione in inglese si dicono così: <b>run</b> è correre, <b>jump</b> è saltare, <b>eat</b> è mangiare e <b>sleep</b> è dormire. Ian li insegna con disegni e frasi brevi, così il tuo bambino li ripete con calma e si muove mentre impara.",
+   "faq": [
+    {
+     "q": "A che età si possono imparare i verbi in inglese?",
+     "a": "Questa pagina è pensata per bambini da 2 a 6 anni. I più piccoli fanno il movimento e ripetono una parola, mentre i più grandi possono già dire frasi come I can jump."
+    },
+    {
+     "q": "Quanti verbi conviene insegnare all'inizio?",
+     "a": "Comincia con tre o quattro verbi che il tuo bambino fa già ogni giorno, per esempio <b>run</b>, <b>jump</b>, <b>eat</b> e <b>sleep</b>. Quando li riconosce senza esitare, aggiungine uno nuovo, senza fretta."
+    },
+    {
+     "q": "Come pratico i verbi in inglese a casa?",
+     "a": "Usa il corpo: di' <b>clap</b> e applaudi con lui, di' <b>jump</b> e salta con lui. Poi lascia che sia il tuo bambino a dare il comando, e festeggia ogni tentativo anche se la pronuncia non è perfetta."
+    }
+   ]
+  }
+ },
+ {
+  "episode": "ian-s-supermarket-trip",
+  "group": "fruits",
+  "live_from": "2026-12-04",
+  "written_by": "robot",
+  "es": {
+   "slug": "frutas-en-ingles",
+   "topic": "Frutas",
+   "title": "Las frutas en inglés para niños: 8 palabras con pronunciación | Learn with Ian",
+   "h1": "Las frutas en inglés para niños",
+   "desc": "Las frutas en inglés para niños de 2 a 6 años: 8 palabras con su significado y cómo se pronuncian, frases fáciles y un dibujo animado gratis para escucharlas.",
+   "lead": "Ocho frutas en inglés, con lo que significan y cómo se dicen. Lee la lista con tu hijo, mira el episodio y repitan juntos.",
+   "words": [
+    {
+     "en": "apple",
+     "tr": "manzana",
+     "say": "Á-pol"
+    },
+    {
+     "en": "banana",
+     "tr": "banana",
+     "say": "ba-NÁ-na"
+    },
+    {
+     "en": "orange",
+     "tr": "naranja",
+     "say": "Ó-rinch"
+    },
+    {
+     "en": "pear",
+     "tr": "pera",
+     "say": "per"
+    },
+    {
+     "en": "lemon",
+     "tr": "limón",
+     "say": "LÉ-mon"
+    },
+    {
+     "en": "grapes",
+     "tr": "uvas",
+     "say": "greips"
+    },
+    {
+     "en": "strawberry",
+     "tr": "fresa",
+     "say": "STRÓ-be-ri"
+    },
+    {
+     "en": "watermelon",
+     "tr": "sandía",
+     "say": "UÓ-ter-me-lon"
+    }
+   ],
+   "phrases": [
+    [
+     "I like apples.",
+     "Me gustan las manzanas."
+    ],
+    [
+     "This is a banana.",
+     "Esta es una banana."
+    ],
+    [
+     "I want an orange.",
+     "Quiero una naranja."
+    ]
+   ],
+   "tips": [
+    "Muestra una fruta de verdad, di la palabra en inglés y deja que tu hijo la repita.",
+    "Una fruta por día: hoy la manzana es <b>apple</b>. Díganlo juntos antes de comer.",
+    "No corrijas la pronunciación. Repite tú la palabra con calma y sigue jugando."
+   ],
+   "answer": "Las frutas en inglés se dicen así: <b>apple</b> es manzana, <b>banana</b> es banana, <b>orange</b> es naranja y <b>grapes</b> son uvas. Ian las enseña con dibujos y frases cortas, para que tu hijo las repita con calma.",
+   "faq": [
+    {
+     "q": "¿A qué edad pueden aprender las frutas en inglés?",
+     "a": "Esta página está pensada para niños de 2 a 6 años. Los más pequeños empiezan repitiendo una o dos palabras, y los mayores ya pueden decir frases como I like apples."
+    },
+    {
+     "q": "¿Qué frutas conviene enseñar primero?",
+     "a": "Empieza con las que tu hijo ya conoce y come seguido, por ejemplo <b>apple</b>, <b>banana</b> y <b>orange</b>. Después agrega una fruta nueva cada pocos días, sin apuro."
+    },
+    {
+     "q": "¿Cómo practico las frutas en inglés en casa?",
+     "a": "Aprovecha la hora de la merienda o las compras. Señala una fruta y pregunta What is it? Deja que tu hijo responda con una sola palabra, como <b>pear</b>, y celebra cada intento aunque la pronunciación no sea perfecta."
+    }
+   ]
+  },
+  "pt": {
+   "slug": "frutas-em-ingles",
+   "topic": "Frutas",
+   "title": "As frutas em inglês para crianças: 8 palavras com pronúncia | Learn with Ian",
+   "h1": "As frutas em inglês para crianças",
+   "desc": "As frutas em inglês para crianças de 2 a 6 anos: 8 palavras com o significado e como se pronunciam, frases fáceis e um desenho animado grátis para ouvir.",
+   "lead": "Oito frutas em inglês, com o que significam e como se falam. Leia a lista com seu filho, assistam ao episódio e repitam juntos.",
+   "words": [
+    {
+     "en": "apple",
+     "tr": "maçã",
+     "say": "É-pou"
+    },
+    {
+     "en": "banana",
+     "tr": "banana",
+     "say": "be-NÉ-ne"
+    },
+    {
+     "en": "orange",
+     "tr": "laranja",
+     "say": "Ó-rindj"
+    },
+    {
+     "en": "pear",
+     "tr": "pera",
+     "say": "pér"
+    },
+    {
+     "en": "lemon",
+     "tr": "limão",
+     "say": "LÉ-men"
+    },
+    {
+     "en": "grapes",
+     "tr": "uvas",
+     "say": "gréips"
+    },
+    {
+     "en": "strawberry",
+     "tr": "morango",
+     "say": "STRÓ-be-ri"
+    },
+    {
+     "en": "watermelon",
+     "tr": "melancia",
+     "say": "UÓ-ter-mé-len"
+    }
+   ],
+   "phrases": [
+    [
+     "I like apples.",
+     "Eu gosto de maçãs."
+    ],
+    [
+     "This is a banana.",
+     "Esta é uma banana."
+    ],
+    [
+     "I want an orange.",
+     "Eu quero uma laranja."
+    ]
+   ],
+   "tips": [
+    "Mostre uma fruta de verdade, fale a palavra em inglês e deixe seu filho repetir.",
+    "Uma fruta por dia: hoje a maçã é <b>apple</b>. Digam juntos antes de comer.",
+    "Não corrija a pronúncia. Repita a palavra com calma e continue brincando."
+   ],
+   "answer": "As frutas em inglês se dizem assim: <b>apple</b> é maçã, <b>banana</b> é banana, <b>orange</b> é laranja e <b>grapes</b> são uvas. O Ian ensina com desenhos e frases curtas, para a criança repetir com calma.",
+   "faq": [
+    {
+     "q": "Com que idade a criança pode aprender as frutas em inglês?",
+     "a": "Esta página foi feita para crianças de 2 a 6 anos. Os menores começam repetindo uma ou duas palavras, e os maiores já conseguem dizer frases como I like apples."
+    },
+    {
+     "q": "Quais frutas devo ensinar primeiro?",
+     "a": "Comece pelas que seu filho já conhece e come sempre, por exemplo <b>apple</b>, <b>banana</b> e <b>orange</b>. Depois acrescente uma fruta nova a cada poucos dias, sem pressa."
+    },
+    {
+     "q": "Como praticar as frutas em inglês em casa?",
+     "a": "Aproveite a hora do lanche ou das compras. Aponte uma fruta e pergunte What is it? Deixe a criança responder com uma palavra só, como <b>pear</b>, e comemore cada tentativa, mesmo que a pronúncia não saia perfeita."
+    }
+   ]
+  },
+  "fr": {
+   "slug": "fruits-en-anglais-pour-enfants",
+   "topic": "Fruits",
+   "title": "Les fruits en anglais pour enfants : 8 mots | Learn with Ian",
+   "h1": "Les fruits en anglais pour enfants",
+   "desc": "Les fruits en anglais pour enfants de 2 à 6 ans : 8 mots avec leur sens et leur prononciation, des phrases simples et un dessin animé gratuit.",
+   "lead": "Huit fruits en anglais, avec leur sens et leur prononciation. Lisez la liste avec votre enfant, regardez l'épisode et répétez ensemble.",
+   "words": [
+    {
+     "en": "apple",
+     "tr": "pomme",
+     "say": "AP-eul"
+    },
+    {
+     "en": "banana",
+     "tr": "banane",
+     "say": "beu-NA-neu"
+    },
+    {
+     "en": "orange",
+     "tr": "orange",
+     "say": "OR-inj"
+    },
+    {
+     "en": "pear",
+     "tr": "poire",
+     "say": "père"
+    },
+    {
+     "en": "lemon",
+     "tr": "citron",
+     "say": "LÈ-meun"
+    },
+    {
+     "en": "grapes",
+     "tr": "raisin",
+     "say": "grèïps"
+    },
+    {
+     "en": "strawberry",
+     "tr": "fraise",
+     "say": "STRO-beu-ri"
+    },
+    {
+     "en": "watermelon",
+     "tr": "pastèque",
+     "say": "OUO-teur-mè-leun"
+    }
+   ],
+   "phrases": [
+    [
+     "I like apples.",
+     "J'aime les pommes."
+    ],
+    [
+     "This is a banana.",
+     "Ceci est une banane."
+    ],
+    [
+     "I want an orange.",
+     "Je veux une orange."
+    ]
+   ],
+   "tips": [
+    "Montrez un vrai fruit, dites le mot en anglais et laissez votre enfant le répéter.",
+    "Un fruit par jour : aujourd'hui, la pomme, c'est <b>apple</b>. Dites-le ensemble avant de manger.",
+    "Ne corrigez pas la prononciation. Répétez le mot calmement et continuez à jouer."
+   ],
+   "answer": "Voici les fruits en anglais : <b>apple</b> veut dire pomme, <b>banana</b> banane, <b>orange</b> orange et <b>grapes</b> raisin. Ian les présente avec des images et des phrases courtes, pour que votre enfant les répète sans se presser.",
+   "faq": [
+    {
+     "q": "À partir de quel âge peut-on apprendre les fruits en anglais ?",
+     "a": "Cette page est pensée pour les enfants de 2 à 6 ans. Les plus petits commencent par répéter un ou deux mots, et les plus grands peuvent déjà dire des phrases comme I like apples."
+    },
+    {
+     "q": "Quels fruits faut-il enseigner en premier ?",
+     "a": "Commencez par ceux que votre enfant connaît déjà et mange souvent, par exemple <b>apple</b>, <b>banana</b> et <b>orange</b>. Ajoutez ensuite un nouveau fruit tous les quelques jours, sans vous presser."
+    },
+    {
+     "q": "Comment pratiquer les fruits en anglais à la maison ?",
+     "a": "Profitez du goûter ou des courses. Montrez un fruit et demandez What is it? Laissez votre enfant répondre avec un seul mot, comme <b>pear</b>, et félicitez chaque essai, même si la prononciation n'est pas parfaite."
+    }
+   ]
+  },
+  "de": {
+   "slug": "obst-auf-englisch-fuer-kinder",
+   "topic": "Obst",
+   "title": "Obst auf Englisch für Kinder: 8 Wörter | Learn with Ian",
+   "h1": "Obst auf Englisch für Kinder",
+   "desc": "Obst auf Englisch für Kinder von 2 bis 6 Jahren: 8 Wörter mit Bedeutung und Aussprache, einfache Sätze und ein kostenloser Cartoon zum Mitsprechen.",
+   "lead": "Acht Obstsorten auf Englisch, mit Bedeutung und Aussprache. Lies die Liste mit deinem Kind, schaut euch die Folge an und sprecht gemeinsam nach.",
+   "words": [
+    {
+     "en": "apple",
+     "tr": "Apfel",
+     "say": "Ä-pl"
+    },
+    {
+     "en": "banana",
+     "tr": "Banane",
+     "say": "be-NA-ne"
+    },
+    {
+     "en": "orange",
+     "tr": "Orange",
+     "say": "O-rindsch"
+    },
+    {
+     "en": "pear",
+     "tr": "Birne",
+     "say": "pär"
+    },
+    {
+     "en": "lemon",
+     "tr": "Zitrone",
+     "say": "LE-men"
+    },
+    {
+     "en": "grapes",
+     "tr": "Weintrauben",
+     "say": "greips"
+    },
+    {
+     "en": "strawberry",
+     "tr": "Erdbeere",
+     "say": "STRO-be-ri"
+    },
+    {
+     "en": "watermelon",
+     "tr": "Wassermelone",
+     "say": "WO-ter-me-len"
+    }
+   ],
+   "phrases": [
+    [
+     "I like apples.",
+     "Ich mag Äpfel."
+    ],
+    [
+     "This is a banana.",
+     "Das ist eine Banane."
+    ],
+    [
+     "I want an orange.",
+     "Ich möchte eine Orange."
+    ]
+   ],
+   "tips": [
+    "Zeig eine echte Frucht, sag das Wort auf Englisch und lass dein Kind es nachsprechen.",
+    "Eine Frucht pro Tag: Heute ist der Apfel dran, <b>apple</b>. Sagt das Wort zusammen, bevor ihr esst.",
+    "Verbessere die Aussprache nicht. Sag das Wort selbst noch einmal in Ruhe und spielt weiter."
+   ],
+   "answer": "Obst auf Englisch heißt so: <b>apple</b> ist Apfel, <b>banana</b> ist Banane, <b>orange</b> ist Orange und <b>grapes</b> sind Weintrauben. Ian zeigt sie mit Bildern und kurzen Sätzen, damit dein Kind sie in Ruhe nachsprechen kann.",
+   "faq": [
+    {
+     "q": "Ab welchem Alter können Kinder Obst auf Englisch lernen?",
+     "a": "Diese Seite ist für Kinder von 2 bis 6 Jahren gedacht. Die Kleinsten sprechen zuerst ein oder zwei Wörter nach, die Größeren können schon Sätze sagen wie I like apples."
+    },
+    {
+     "q": "Welche Obstsorten bringe ich zuerst bei?",
+     "a": "Fang mit den Sorten an, die dein Kind schon kennt und oft isst, zum Beispiel <b>apple</b>, <b>banana</b> und <b>orange</b>. Danach kommt alle paar Tage eine neue Frucht dazu, ohne Eile."
+    },
+    {
+     "q": "Wie übe ich Obst auf Englisch zu Hause?",
+     "a": "Nutze die Essenszeit oder den Einkauf. Zeig auf eine Frucht und frag What is it? Lass dein Kind mit einem Wort antworten, zum Beispiel <b>pear</b>, und freu dich über jeden Versuch, auch wenn die Aussprache nicht perfekt ist."
+    }
+   ]
+  },
+  "it": {
+   "slug": "frutta-in-inglese-per-bambini",
+   "topic": "Frutta",
+   "title": "Frutta in inglese per bambini: 8 parole e pronuncia | Learn with Ian",
+   "h1": "La frutta in inglese per bambini",
+   "desc": "La frutta in inglese per bambini da 2 a 6 anni: 8 parole con significato e pronuncia, frasi facili e un cartone animato gratis per ascoltarle.",
+   "lead": "Otto frutti in inglese, con il loro significato e come si pronunciano. Leggi l'elenco con il tuo bambino, guarda l'episodio e ripetete insieme.",
+   "words": [
+    {
+     "en": "apple",
+     "tr": "mela",
+     "say": "EP-pol"
+    },
+    {
+     "en": "banana",
+     "tr": "banana",
+     "say": "be-NA-na"
+    },
+    {
+     "en": "orange",
+     "tr": "arancia",
+     "say": "OR-indg"
+    },
+    {
+     "en": "pear",
+     "tr": "pera",
+     "say": "pèa"
+    },
+    {
+     "en": "lemon",
+     "tr": "limone",
+     "say": "LE-mon"
+    },
+    {
+     "en": "grapes",
+     "tr": "uva",
+     "say": "greips"
+    },
+    {
+     "en": "strawberry",
+     "tr": "fragola",
+     "say": "STRO-be-ri"
+    },
+    {
+     "en": "watermelon",
+     "tr": "anguria",
+     "say": "UO-ta-me-lon"
+    }
+   ],
+   "phrases": [
+    [
+     "I like apples.",
+     "Mi piacciono le mele."
+    ],
+    [
+     "This is a banana.",
+     "Questa è una banana."
+    ],
+    [
+     "I want an orange.",
+     "Voglio un'arancia."
+    ]
+   ],
+   "tips": [
+    "Mostra un frutto vero, dillo in inglese e lascia che il tuo bambino lo ripeta.",
+    "Un frutto al giorno: oggi la mela è <b>apple</b>. Ditelo insieme prima di mangiare.",
+    "Non correggere la pronuncia. Ripeti tu la parola con calma e continua a giocare."
+   ],
+   "answer": "Ecco la frutta in inglese: <b>apple</b> è mela, <b>banana</b> è banana, <b>orange</b> è arancia e <b>grapes</b> è uva. Ian la insegna con disegni e frasi brevi, così il tuo bambino la ripete con calma.",
+   "faq": [
+    {
+     "q": "A che età si può imparare la frutta in inglese?",
+     "a": "Questa pagina è pensata per bambini da 2 a 6 anni. I più piccoli iniziano ripetendo una o due parole, i più grandi possono già dire frasi come I like apples."
+    },
+    {
+     "q": "Quali frutti conviene insegnare per primi?",
+     "a": "Parti da quelli che il tuo bambino conosce già e mangia spesso, per esempio <b>apple</b>, <b>banana</b> e <b>orange</b>. Poi aggiungi un frutto nuovo ogni pochi giorni, senza fretta."
+    },
+    {
+     "q": "Come posso far praticare la frutta in inglese a casa?",
+     "a": "Approfitta della merenda o della spesa. Indica un frutto e chiedi What is it? Lascia che il tuo bambino risponda con una sola parola, come <b>pear</b>, e festeggia ogni tentativo, anche se la pronuncia non è perfetta."
     }
    ]
   }

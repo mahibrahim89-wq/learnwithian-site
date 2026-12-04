@@ -7,10 +7,10 @@
    "out": 76960
   },
   "2026-12": {
-   "usd": 11.0665,
-   "calls": 315,
-   "in": 621034,
-   "out": 613546
+   "usd": 13.1121,
+   "calls": 348,
+   "in": 716852,
+   "out": 730746
   }
  },
  "runs": [
@@ -106,6 +106,20 @@
    "written": [],
    "skipped": [],
    "planned": []
+  },
+  {
+   "date": "2026-12-04",
+   "written": [
+    "color-sorting-activity",
+    "number-hop-game"
+   ],
+   "skipped": [],
+   "planned": []
+  },
+  {
+   "date": "2026-12-04",
+   "robot": "geo",
+   "topics": 2
   }
  ]
 }

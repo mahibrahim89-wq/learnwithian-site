@@ -27,7 +27,7 @@
   "pages:food-vocabulary-activities-for-toddlers": "c53dca2a4cd1a8d4",
   "words:ian-s-snowy-day:invierno-en-ingles": "5dec46523c318c3b",
   "words:little-garden:jardin-en-ingles": "3edd4c9ef8eb5074",
-  "words:shape-hunt:formas-en-ingles": "ff316eab31c87801",
+  "words:shape-hunt:formas-en-ingles": "7813496e729ea793",
   "words:number-walk:numeros-en-ingles": "4806fe5e8a499bf4",
   "words:zoo-day:zoologico-en-ingles": "e61680b5e43e38bf",
   "words:ian-s-new-year-countdown:cuenta-regresiva-en-ingles": "5e263a43c4c97b98",
@@ -63,7 +63,14 @@
   "words:little-garden:naturaleza-y-clima-en-ingles": "aff465e0f2df5606",
   "guides:cartoons-learn-english": "21a9a1dc94172f6e",
   "guides:english-at-home-no-english": "858543cc275de6b8",
-  "guides:bilingual-confusion": "2bd4f7feabebc33a"
+  "guides:bilingual-confusion": "2bd4f7feabebc33a",
+  "words:ian-s-supermarket-trip:frutas-en-ingles": "a14c3fa0d11316aa",
+  "words:zoo-day:verbos-en-ingles": "b4a38af5f7320b63",
+  "pages:color-sorting-activity": "412cd81775ad090b",
+  "pages:number-hop-game": "54f51e78647abaf9",
+  "guides:teach-animals-english": "dcbfb5e2402934cb",
+  "guides:english-routine-daily": "dbbd3a7b9cf49601",
+  "guides:screen-time-english": "475d64265674830a"
  },
  "de": {
   "ui:extras_nav": "48e3c518b20b396f",
@@ -102,7 +109,7 @@
   "words:ian-s-color-day:colores-en-ingles": "8fbfedca501f0c33",
   "words:ian-s-christmas-eve:navidad-en-ingles": "90fb2d6222c87537",
   "words:ian-s-snowy-day:invierno-en-ingles": "5dec46523c318c3b",
-  "words:shape-hunt:formas-en-ingles": "ff316eab31c87801",
+  "words:shape-hunt:formas-en-ingles": "7813496e729ea793",
   "words:little-garden:jardin-en-ingles": "3edd4c9ef8eb5074",
   "words:number-walk:numeros-en-ingles": "4806fe5e8a499bf4",
   "words:ian-s-supermarket-trip:supermercado-en-ingles": "d1fdee986ce3b807",
@@ -129,7 +136,14 @@
   "words:little-garden:naturaleza-y-clima-en-ingles": "aff465e0f2df5606",
   "guides:cartoons-learn-english": "21a9a1dc94172f6e",
   "guides:english-at-home-no-english": "858543cc275de6b8",
-  "guides:bilingual-confusion": "2bd4f7feabebc33a"
+  "guides:bilingual-confusion": "2bd4f7feabebc33a",
+  "pages:number-hop-game": "54f51e78647abaf9",
+  "pages:color-sorting-activity": "412cd81775ad090b",
+  "words:zoo-day:verbos-en-ingles": "b4a38af5f7320b63",
+  "words:ian-s-supermarket-trip:frutas-en-ingles": "a14c3fa0d11316aa",
+  "guides:english-routine-daily": "dbbd3a7b9cf49601",
+  "guides:screen-time-english": "475d64265674830a",
+  "guides:teach-animals-english": "dcbfb5e2402934cb"
  },
  "it": {
   "_fails": {},
@@ -170,7 +184,7 @@
   "words:ian-s-christmas-eve:navidad-en-ingles": "90fb2d6222c87537",
   "words:ian-s-snowy-day:invierno-en-ingles": "5dec46523c318c3b",
   "words:number-walk:numeros-en-ingles": "4806fe5e8a499bf4",
-  "words:shape-hunt:formas-en-ingles": "ff316eab31c87801",
+  "words:shape-hunt:formas-en-ingles": "7813496e729ea793",
   "words:ian-s-supermarket-trip:supermercado-en-ingles": "d1fdee986ce3b807",
   "words:zoo-day:animales-en-ingles": "8115d95409782339",
   "words:ian-s-new-year-countdown:cuenta-regresiva-en-ingles": "5e263a43c4c97b98",
@@ -195,6 +209,13 @@
   "flashcards:shapes": "1bd5f1b110ca14eb",
   "guides:bilingual-confusion": "2bd4f7feabebc33a",
   "flashcards:numbers": "012dac871d8e6bb4",
-  "guides:english-at-home-no-english": "858543cc275de6b8"
+  "guides:english-at-home-no-english": "858543cc275de6b8",
+  "words:zoo-day:verbos-en-ingles": "b4a38af5f7320b63",
+  "pages:number-hop-game": "54f51e78647abaf9",
+  "words:ian-s-supermarket-trip:frutas-en-ingles": "a14c3fa0d11316aa",
+  "pages:color-sorting-activity": "412cd81775ad090b",
+  "guides:teach-animals-english": "dcbfb5e2402934cb",
+  "guides:english-routine-daily": "dbbd3a7b9cf49601",
+  "guides:screen-time-english": "475d64265674830a"
  }
 }
