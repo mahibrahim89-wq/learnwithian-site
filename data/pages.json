@@ -3501,5 +3501,639 @@
     ]
    ]
   }
+ },
+ {
+  "id": "animal-moves-game",
+  "episode": "zoo-day",
+  "ytid": "baG8fJsSXFg",
+  "ep_title": "Ian's Zoo Day",
+  "game_title": {
+   "en": "Zoo Day",
+   "es": "Zoo Day",
+   "pt": "Zoo Day",
+   "fr": "Zoo Day",
+   "de": "Zoo Day",
+   "it": "Zoo Day"
+  },
+  "live_from": "2026-12-05",
+  "written_by": "robot",
+  "en": {
+   "slug": "move-like-animals-game",
+   "topic": "Animal moves",
+   "title": "Move Like Animals Game for Toddlers: Free 15-Minute Zoo Walk | Learn with Ian",
+   "h1": "Move Like Animals Game for Toddlers: a 15-Minute Zoo Walk",
+   "desc": "A free move like animals game for toddlers and preschoolers, ages 2 to 6. Stomp, swing and waddle like zoo animals and say the English words. No materials needed.",
+   "learns": "Children move like zoo animals and say animal names (for example elephant, monkey and penguin) and action words (stomp, swing and waddle).",
+   "words": [
+    "elephant",
+    "stomp",
+    "monkey",
+    "swing",
+    "penguin",
+    "waddle"
+   ],
+   "need": [
+    "A clear space on the floor, away from sharp corners",
+    "Optional: a soft toy for each animal, or just your imagination",
+    "The episode Ian&rsquo;s Zoo Day (free on YouTube), if you want to start with a story"
+   ],
+   "steps": [
+    "Watch Ian&rsquo;s Zoo Day together first, or just ask: &ldquo;Which animals live at the zoo?&rdquo; Choose three animals to play, for example elephant, monkey and penguin.",
+    "Show the first move. Say: &ldquo;I am an <b>elephant</b>. Stomp, stomp, stomp!&rdquo; Children copy you and say <b>stomp</b> with you.",
+    "Call out the next animal: &ldquo;Now you are a <b>monkey</b>. Swing, swing!&rdquo; Swing your arms from side to side. Then try: &ldquo;Now you are a <b>penguin</b>. Waddle, waddle!&rdquo;",
+    "Play stop and go. Call &ldquo;<b>Elephant</b>!&rdquo; and children stomp. Say &ldquo;Freeze!&rdquo; and everyone stops. Then call another animal. Let a child be the caller too.",
+    "Finish calmly. Say &ldquo;Sleepy animals&rdquo; and everyone lies down. Ask each child: &ldquo;Which animal was your favourite?&rdquo;"
+   ],
+   "easy": [
+    "<b>Younger children:</b> play with just two animals and let them copy your moves without speaking.",
+    "<b>Older children:</b> ask for the whole sentence: &ldquo;I am a monkey. I swing.&rdquo; Add new moves like hop and jump.",
+    "<b>Mixed group:</b> let an older child be the caller while the younger ones move."
+   ],
+   "answer": "Move Like Animals Game for Toddlers is a free 15-minute zoo walk for ages 2 to 6. Children stomp like elephants, swing like monkeys and waddle like penguins, learning animal names and action words in English.",
+   "faq": [
+    [
+     "Can a 2-year-old do this zoo walk?",
+     "Yes. A 2-year-old can simply copy your stomping, swinging and waddling. Joining in the movements counts, and saying the words can come later, so there is no pressure to speak."
+    ],
+    [
+     "What if my child does not speak English yet?",
+     "That is fine, because the actions show the meaning. Say each word as you move, such as stomp or waddle, and your child will connect the sound to the movement."
+    ],
+    [
+     "How can I use it in a class or at home?",
+     "Walk around the room as a zoo path and call out one animal at a time. Everyone moves together. At home, watch the free episode \"Ian's Zoo Day\" first, then play."
+    ]
+   ]
+  },
+  "es": {
+   "slug": "moverse-como-animales-en-ingles",
+   "topic": "Movimiento animal",
+   "title": "Moverse como Animales en Inglés para Niños: Juego Gratis de 15 Minutos | Learn with Ian",
+   "h1": "Moverse como Animales en Inglés: Juego para Niños de 2 a 6 Años",
+   "desc": "Un juego gratis para moverse como animales en inglés, de 2 a 6 años. Los niños pisan, se balancean y dicen los nombres de animales del zoo. Sin materiales.",
+   "learns": "Los niños se mueven como animales del zoo y dicen nombres de animales (por ejemplo elephant, monkey y penguin) y palabras de acción (stomp, swing y waddle) en inglés.",
+   "words": [
+    "elephant &middot; elefante",
+    "stomp &middot; pisar fuerte",
+    "monkey &middot; mono",
+    "swing &middot; balancearse",
+    "penguin &middot; pingüino",
+    "waddle &middot; caminar como pingüino"
+   ],
+   "need": [
+    "Un espacio libre en el suelo, lejos de esquinas con filo",
+    "Opcional: un peluche para cada animal, o solo la imaginación",
+    "El episodio Ian&rsquo;s Zoo Day (gratis en YouTube), si quieres empezar con una historia"
+   ],
+   "steps": [
+    "Miren primero Ian&rsquo;s Zoo Day juntos, o simplemente pregunta: &ldquo;Which animals live at the zoo?&rdquo; Elijan tres animales para jugar, por ejemplo elephant, monkey y penguin.",
+    "Muestra el primer movimiento. Di: &ldquo;I am an <b>elephant</b>. Stomp, stomp, stomp!&rdquo; Los niños te copian y dicen <b>stomp</b> contigo.",
+    "Anuncia el siguiente animal: &ldquo;Now you are a <b>monkey</b>. Swing, swing!&rdquo; Balancea los brazos de lado a lado. Luego prueba: &ldquo;Now you are a <b>penguin</b>. Waddle, waddle!&rdquo;",
+    "Jueguen a parar y seguir. Di &ldquo;<b>Elephant</b>!&rdquo; y los niños pisan fuerte. Di &ldquo;Freeze!&rdquo; y todos se quedan quietos. Luego anuncia otro animal. Deja que un niño también sea quien anuncia.",
+    "Terminen con calma. Di &ldquo;Sleepy animals&rdquo; y todos se acuestan. Pregunta a cada niño: &ldquo;Which animal was your favourite?&rdquo;"
+   ],
+   "easy": [
+    "<b>Más pequeños:</b> jueguen con solo dos animales y deja que copien tus movimientos sin hablar.",
+    "<b>Mayores:</b> pide la frase completa: &ldquo;I am a monkey. I swing.&rdquo; Agrega movimientos nuevos como hop y jump.",
+    "<b>Grupo mixto:</b> deja que un niño mayor anuncie los animales mientras los más pequeños se mueven."
+   ],
+   "answer": "Move Like Animals Game for Toddlers es un paseo por el zoológico, gratis y de unos 15 minutos, para niños de 2 a 6 años. Los niños pisan fuerte como elefantes, se balancean como monos y caminan como pingüinos, aprendiendo nombres de animales y verbos en inglés.",
+   "faq": [
+    [
+     "¿Un niño de 2 años puede hacer este paseo por el zoológico?",
+     "Sí. A los 2 años basta con imitar tus movimientos de pisar fuerte, balancearse y caminar como pingüino. Participar ya cuenta, y las palabras pueden llegar después, sin presión para hablar."
+    ],
+    [
+     "¿Qué pasa si mi hijo todavía no habla inglés?",
+     "No hay problema, porque los movimientos muestran el significado. Di cada palabra mientras te mueves, como stomp o waddle, y tu hijo unirá el sonido con la acción."
+    ],
+    [
+     "¿Cómo lo uso en clase o en casa?",
+     "Recorran el salón como si fuera el camino del zoológico y nombra un animal a la vez. Todos se mueven juntos. En casa, vean primero el episodio gratis \"Ian's Zoo Day\" y luego jueguen."
+    ]
+   ]
+  },
+  "pt": {
+   "slug": "mover-como-animais-em-ingles",
+   "topic": "Movimento animal",
+   "title": "Mover como os Animais em Inglês para Crianças: Jogo Grátis de 15 Minutos | Learn with Ian",
+   "h1": "Mover como os Animais em Inglês: Jogo para Crianças",
+   "desc": "Um jogo grátis para mover como os animais em inglês, de 2 a 6 anos. As crianças pisam, balançam e dizem nomes de animais do zoo. Não precisa de materiais.",
+   "learns": "As crianças se movem como animais do zoo e dizem nomes de animais (por exemplo elephant, monkey e penguin) e palavras de ação (stomp, swing e waddle) em inglês.",
+   "words": [
+    "elephant &middot; elefante",
+    "stomp &middot; pisar forte",
+    "monkey &middot; macaco",
+    "swing &middot; balançar",
+    "penguin &middot; pinguim",
+    "waddle &middot; andar como pinguim"
+   ],
+   "need": [
+    "Um espaço livre no chão, longe de quinas pontudas",
+    "Opcional: uma pelúcia para cada animal, ou só a imaginação",
+    "O episódio Ian&rsquo;s Zoo Day (grátis no YouTube), se quiser começar com uma história"
+   ],
+   "steps": [
+    "Assistam primeiro a Ian&rsquo;s Zoo Day juntos, ou simplesmente pergunte: &ldquo;Which animals live at the zoo?&rdquo; Escolham três animais para brincar, por exemplo elephant, monkey e penguin.",
+    "Mostre o primeiro movimento. Diga: &ldquo;I am an <b>elephant</b>. Stomp, stomp, stomp!&rdquo; As crianças copiam você e dizem <b>stomp</b> junto.",
+    "Chame o próximo animal: &ldquo;Now you are a <b>monkey</b>. Swing, swing!&rdquo; Balance os braços de um lado para o outro. Depois tente: &ldquo;Now you are a <b>penguin</b>. Waddle, waddle!&rdquo;",
+    "Brinquem de parar e continuar. Diga &ldquo;<b>Elephant</b>!&rdquo; e as crianças pisam forte. Diga &ldquo;Freeze!&rdquo; e todos ficam parados. Depois chame outro animal. Deixe uma criança também ser a que chama.",
+    "Terminem com calma. Diga &ldquo;Sleepy animals&rdquo; e todos se deitam. Pergunte a cada criança: &ldquo;Which animal was your favourite?&rdquo;"
+   ],
+   "easy": [
+    "<b>Menores:</b> brinquem com só dois animais e deixe copiarem seus movimentos sem falar.",
+    "<b>Maiores:</b> peça a frase completa: &ldquo;I am a monkey. I swing.&rdquo; Acrescente movimentos novos como hop e jump.",
+    "<b>Grupo misto:</b> deixe uma criança maior chamar os animais enquanto as menores se movem."
+   ],
+   "answer": "Move Like Animals Game for Toddlers é um passeio pelo zoológico, grátis e de cerca de 15 minutos, para crianças de 2 a 6 anos. As crianças pisam forte como elefantes, balançam como macacos e andam como pinguins, aprendendo nomes de animais e verbos em inglês.",
+   "faq": [
+    [
+     "Uma criança de 2 anos consegue fazer este passeio pelo zoológico?",
+     "Sim. Aos 2 anos basta imitar seus movimentos de pisar forte, balançar e andar como pinguim. Participar já conta, e as palavras podem vir depois, sem pressão para falar."
+    ],
+    [
+     "E se meu filho ainda não fala inglês?",
+     "Tudo bem, porque os movimentos mostram o significado. Diga cada palavra enquanto se move, como stomp ou waddle, e seu filho vai ligar o som à ação."
+    ],
+    [
+     "Como usar em sala de aula ou em casa?",
+     "Caminhem pela sala como se fosse o caminho do zoológico e chame um animal de cada vez. Todos se movem juntos. Em casa, assistam primeiro ao episódio grátis \"Ian's Zoo Day\" e depois brinquem."
+    ]
+   ]
+  },
+  "geo": "2026-12-05",
+  "fr": {
+   "slug": "jeu-bouger-comme-les-animaux-en-anglais",
+   "topic": "Mouvements d'animaux",
+   "title": "Bouger comme les animaux en anglais : jeu gratuit | Learn with Ian",
+   "h1": "Bouger comme les animaux en anglais : jeu pour enfants de 2 à 6 ans",
+   "desc": "Un jeu gratuit pour bouger comme les animaux en anglais, pour enfants de 2 à 6 ans. Ils piétinent, se balancent et disent les animaux du zoo. Sans matériel.",
+   "learns": "Les enfants bougent comme des animaux du zoo et disent en anglais des noms d'animaux (par exemple elephant, monkey et penguin) et des mots d'action (stomp, swing et waddle).",
+   "words": [
+    "elephant &middot; éléphant",
+    "stomp &middot; taper fort des pieds",
+    "monkey &middot; singe",
+    "swing &middot; se balancer",
+    "penguin &middot; pingouin",
+    "waddle &middot; se dandiner"
+   ],
+   "need": [
+    "Un espace dégagé au sol, loin des coins pointus",
+    "Facultatif : une peluche pour chaque animal, ou simplement l'imagination",
+    "L'épisode Ian&rsquo;s Zoo Day (gratuit sur YouTube), si vous voulez commencer par une histoire"
+   ],
+   "steps": [
+    "Regardez d'abord Ian&rsquo;s Zoo Day ensemble, ou demandez simplement : &ldquo;Which animals live at the zoo?&rdquo; Choisissez trois animaux pour jouer, par exemple elephant, monkey et penguin.",
+    "Montrez le premier mouvement. Dites : &ldquo;I am an <b>elephant</b>. Stomp, stomp, stomp!&rdquo; Les enfants vous imitent et disent <b>stomp</b> avec vous.",
+    "Annoncez l'animal suivant : &ldquo;Now you are a <b>monkey</b>. Swing, swing!&rdquo; Balancez les bras d'un côté à l'autre. Essayez ensuite : &ldquo;Now you are a <b>penguin</b>. Waddle, waddle!&rdquo;",
+    "Jouez à s'arrêter et à repartir. Dites &ldquo;<b>Elephant</b>!&rdquo; et les enfants tapent fort des pieds. Dites &ldquo;Freeze!&rdquo; et tout le monde reste immobile. Annoncez ensuite un autre animal. Laissez aussi un enfant annoncer les animaux.",
+    "Terminez dans le calme. Dites &ldquo;Sleepy animals&rdquo; et tout le monde s'allonge. Demandez à chaque enfant : &ldquo;Which animal was your favourite?&rdquo;"
+   ],
+   "easy": [
+    "<b>Plus petits :</b> jouez avec seulement deux animaux et laissez-les copier vos mouvements sans parler.",
+    "<b>Plus grands :</b> demandez la phrase entière : &ldquo;I am a monkey. I swing.&rdquo; Ajoutez de nouveaux mouvements comme hop et jump.",
+    "<b>Groupe d'âges mixtes :</b> laissez un grand annoncer les animaux pendant que les plus petits bougent."
+   ],
+   "answer": "Move Like Animals Game for Toddlers est une promenade au zoo gratuite d'environ 15 minutes, pour les enfants de 2 à 6 ans. Les enfants tapent des pieds comme des éléphants, se balancent comme des singes et se dandinent comme des pingouins. Ils apprennent ainsi des noms d'animaux et des verbes d'action en anglais.",
+   "faq": [
+    [
+     "Un enfant de 2 ans peut-il faire cette promenade au zoo ?",
+     "Oui. À 2 ans, il suffit d'imiter vos mouvements : taper des pieds, se balancer et se dandiner. Participer compte déjà, et les mots viendront plus tard, sans pression pour parler."
+    ],
+    [
+     "Et si mon enfant ne parle pas encore anglais ?",
+     "Ce n'est pas un problème, car les mouvements montrent le sens. Dites chaque mot en bougeant, comme stomp ou waddle, et votre enfant associera le son au geste."
+    ],
+    [
+     "Comment l'utiliser en classe ou à la maison ?",
+     "Parcourez la salle comme un chemin du zoo et annoncez un animal à la fois. Tout le monde bouge ensemble. À la maison, regardez d'abord l'épisode gratuit \"Ian's Zoo Day\", puis jouez."
+    ]
+   ]
+  },
+  "de": {
+   "slug": "bewegen-wie-tiere-auf-englisch",
+   "topic": "Tierbewegungen",
+   "title": "Bewegen wie Tiere auf Englisch: Gratis-Spiel | Learn with Ian",
+   "h1": "Bewegen wie Tiere auf Englisch: Spiel für Kinder von 2 bis 6 Jahren",
+   "desc": "Ein kostenloses Spiel für Kinder von 2 bis 6 Jahren: Sie bewegen sich wie Zootiere und sagen die Wörter auf Englisch. Ohne Material.",
+   "learns": "Die Kinder bewegen sich wie Tiere im Zoo und sagen Tiernamen (zum Beispiel elephant, monkey und penguin) und Bewegungswörter (stomp, swing und waddle) auf Englisch.",
+   "words": [
+    "elephant &middot; Elefant",
+    "stomp &middot; stampfen",
+    "monkey &middot; Affe",
+    "swing &middot; schwingen",
+    "penguin &middot; Pinguin",
+    "waddle &middot; watscheln"
+   ],
+   "need": [
+    "Ein freier Platz auf dem Boden, weit weg von spitzen Ecken",
+    "Optional: ein Kuscheltier für jedes Tier oder einfach nur Fantasie",
+    "Die Folge Ian&rsquo;s Zoo Day (kostenlos auf YouTube), wenn du mit einer Geschichte beginnen möchtest"
+   ],
+   "steps": [
+    "Sieh dir zuerst mit den Kindern Ian&rsquo;s Zoo Day an oder frag einfach: &ldquo;Which animals live at the zoo?&rdquo; Such mit den Kindern drei Tiere zum Spielen aus, zum Beispiel elephant, monkey und penguin.",
+    "Zeig die erste Bewegung. Sag: &ldquo;I am an <b>elephant</b>. Stomp, stomp, stomp!&rdquo; Die Kinder machen dich nach und sagen <b>stomp</b> mit dir.",
+    "Kündige das nächste Tier an: &ldquo;Now you are a <b>monkey</b>. Swing, swing!&rdquo; Schwing die Arme von einer Seite zur anderen. Probiere dann: &ldquo;Now you are a <b>penguin</b>. Waddle, waddle!&rdquo;",
+    "Spiel mit den Kindern Stopp und Los. Ruf &ldquo;<b>Elephant</b>!&rdquo;, und die Kinder stampfen. Sag &ldquo;Freeze!&rdquo;, und alle bleiben stehen. Ruf dann ein anderes Tier. Lass auch mal ein Kind die Tiere ansagen.",
+    "Beende das Spiel ruhig. Sag &ldquo;Sleepy animals&rdquo;, und alle legen sich hin. Frag jedes Kind: &ldquo;Which animal was your favourite?&rdquo;"
+   ],
+   "easy": [
+    "<b>Jüngere Kinder:</b> Spiel nur mit zwei Tieren und lass die Kinder deine Bewegungen nachmachen, ohne zu sprechen.",
+    "<b>Ältere Kinder:</b> Bitte um den ganzen Satz: &ldquo;I am a monkey. I swing.&rdquo; Füge neue Bewegungen wie hop und jump hinzu.",
+    "<b>Gemischte Gruppe:</b> Lass ein älteres Kind die Tiere ansagen, während sich die jüngeren bewegen."
+   ],
+   "answer": "Move Like Animals Game for Toddlers ist ein kostenloser Zoo-Spaziergang von etwa 15 Minuten für Kinder von 2 bis 6 Jahren. Die Kinder stampfen wie Elefanten, schwingen wie Affen und watscheln wie Pinguine. So lernen sie Tiernamen und Bewegungswörter auf Englisch.",
+   "faq": [
+    [
+     "Kann ein 2-jähriges Kind bei diesem Zoo-Spaziergang mitmachen?",
+     "Ja. Mit 2 Jahren reicht es, deine Bewegungen nachzumachen: stampfen, schwingen und watscheln. Schon das Mitmachen zählt. Die Wörter können später kommen, ganz ohne Druck zum Sprechen."
+    ],
+    [
+     "Was ist, wenn mein Kind noch kein Englisch spricht?",
+     "Das ist kein Problem, denn die Bewegungen zeigen die Bedeutung. Sag jedes Wort, während du dich bewegst, zum Beispiel stomp oder waddle. Dein Kind verbindet den Klang mit der Bewegung."
+    ],
+    [
+     "Wie nutze ich das Spiel in der Gruppe oder zu Hause?",
+     "Geh mit den Kindern wie auf einem Zooweg durch den Raum und nenne ein Tier nach dem anderen. Alle bewegen sich gemeinsam. Zu Hause schaut ihr zuerst die kostenlose Folge \"Ian's Zoo Day\" an und spielt dann."
+    ]
+   ]
+  },
+  "it": {
+   "slug": "muoversi-come-gli-animali-in-inglese",
+   "topic": "Movimenti degli animali",
+   "title": "Muoversi come gli animali in inglese: gioco gratis | Learn with Ian",
+   "h1": "Muoversi come gli animali in inglese: gioco per bambini da 2 a 6 anni",
+   "desc": "Gioco gratis per muoversi come gli animali dello zoo e dire le parole in inglese, da 2 a 6 anni. Senza materiali.",
+   "learns": "I bambini si muovono come gli animali dello zoo e dicono in inglese i nomi degli animali (per esempio elephant, monkey e penguin) e le parole di azione (stomp, swing e waddle).",
+   "words": [
+    "elephant &middot; elefante",
+    "stomp &middot; pestare i piedi",
+    "monkey &middot; scimmia",
+    "swing &middot; dondolarsi",
+    "penguin &middot; pinguino",
+    "waddle &middot; camminare come un pinguino"
+   ],
+   "need": [
+    "Uno spazio libero sul pavimento, lontano da angoli appuntiti",
+    "Facoltativo: un peluche per ogni animale, oppure solo la fantasia",
+    "L&rsquo;episodio Ian&rsquo;s Zoo Day (gratis su YouTube), se vuoi iniziare con una storia"
+   ],
+   "steps": [
+    "Guarda prima Ian&rsquo;s Zoo Day insieme ai bambini, oppure chiedi semplicemente: &ldquo;Which animals live at the zoo?&rdquo; Scegli con loro tre animali per giocare, per esempio elephant, monkey e penguin.",
+    "Mostra il primo movimento. Di&rsquo;: &ldquo;I am an <b>elephant</b>. Stomp, stomp, stomp!&rdquo; I bambini ti copiano e dicono <b>stomp</b> con te.",
+    "Annuncia l&rsquo;animale successivo: &ldquo;Now you are a <b>monkey</b>. Swing, swing!&rdquo; Dondola le braccia da un lato all&rsquo;altro. Poi prova: &ldquo;Now you are a <b>penguin</b>. Waddle, waddle!&rdquo;",
+    "Gioca a fermarsi e ripartire. Di&rsquo; &ldquo;<b>Elephant</b>!&rdquo; e i bambini pestano i piedi. Di&rsquo; &ldquo;Freeze!&rdquo; e tutti restano fermi. Poi annuncia un altro animale. Lascia che a turno anche un bambino annunci gli animali.",
+    "Finisci con calma. Di&rsquo; &ldquo;Sleepy animals&rdquo; e tutti si sdraiano. Chiedi a ogni bambino: &ldquo;Which animal was your favourite?&rdquo;"
+   ],
+   "easy": [
+    "<b>Più piccoli:</b> gioca con due soli animali e lascia che copino i tuoi movimenti senza parlare.",
+    "<b>Più grandi:</b> chiedi la frase intera: &ldquo;I am a monkey. I swing.&rdquo; Aggiungi movimenti nuovi come hop e jump.",
+    "<b>Gruppo misto:</b> lascia che un bambino più grande annunci gli animali mentre i più piccoli si muovono."
+   ],
+   "answer": "Move Like Animals Game for Toddlers è una passeggiata gratis allo zoo di circa 15 minuti, per bambini da 2 a 6 anni. I bambini pestano i piedi come elefanti, si dondolano come scimmie e camminano come pinguini, imparando in inglese nomi di animali e verbi.",
+   "faq": [
+    [
+     "Un bambino di 2 anni può fare questa passeggiata allo zoo?",
+     "Sì. A 2 anni basta imitare i tuoi movimenti: pestare i piedi, dondolarsi e camminare come un pinguino. Partecipare conta già, e le parole possono arrivare dopo, senza alcuna pressione a parlare."
+    ],
+    [
+     "E se mio figlio non parla ancora inglese?",
+     "Nessun problema, perché i movimenti mostrano il significato. Di' ogni parola mentre ti muovi, come stomp o waddle, e il tuo bambino collegherà il suono all'azione."
+    ],
+    [
+     "Come lo uso in classe o a casa?",
+     "Fai camminare i bambini per la stanza come lungo il sentiero dello zoo e nomina un animale alla volta. Tutti si muovono insieme. A casa, guarda prima l'episodio gratis \"Ian's Zoo Day\" e poi gioca con il tuo bambino."
+    ]
+   ]
+  }
+ },
+ {
+  "id": "plants-activities-for-preschoolers",
+  "episode": "little-garden",
+  "ytid": "oUq2iLSBxUU",
+  "ep_title": "Ian's Little Garden",
+  "game_title": {
+   "en": "Little Garden",
+   "es": "Little Garden",
+   "pt": "Little Garden",
+   "fr": "Little Garden",
+   "de": "Little Garden",
+   "it": "Little Garden"
+  },
+  "live_from": "2026-12-05",
+  "written_by": "robot",
+  "en": {
+   "slug": "plants-activities-for-preschoolers",
+   "topic": "Plants",
+   "title": "Plants Activities for Preschoolers: Free 15-Minute Grow Like a Plant Game | Learn with Ian",
+   "h1": "Plants Activities for Preschoolers: Act Out How a Plant Grows",
+   "desc": "Free plants activities for preschoolers, ages 2 to 6. Children act out seed, soil, water, sun, plant with their bodies and say each word in English. Free printables.",
+   "learns": "Children act out how a plant grows and say the order in English: seed, soil, water, sun, plant.",
+   "words": [
+    "seed",
+    "soil",
+    "water",
+    "sun",
+    "plant"
+   ],
+   "need": [
+    "A blanket or a large towel (it will be the soil)",
+    "A window or a bright spot in the room, and some free floor space",
+    "The episode Ian&rsquo;s Little Garden (free on YouTube), if you want to start with a story"
+   ],
+   "steps": [
+    "Watch Ian&rsquo;s Little Garden together first, or just say the five words in order: seed, soil, water, sun, plant. Children say them back.",
+    "Children curl up small on the floor. Say: &ldquo;You are a <b>seed</b>.&rdquo; Then tuck the blanket gently over their backs and say: &ldquo;Now the <b>soil</b>.&rdquo; Keep the blanket away from their faces.",
+    "Wiggle your fingers high in the air like falling rain and say: &ldquo;Here comes the <b>water</b>.&rdquo; Children wiggle their fingers and say it with you.",
+    "Slowly lift the blanket. Point to the window and say: &ldquo;Look, the <b>sun</b>!&rdquo; Children stretch their arms toward the light.",
+    "Say: &ldquo;Now stand up. You are a <b>plant</b>!&rdquo; Children stand tall with arms wide. Then play again, and this time let the children say each word before they move."
+   ],
+   "easy": [
+    "<b>Younger children:</b> do the moves with them and let them copy you. They can say just one word, like &ldquo;sun&rdquo;.",
+    "<b>Older children:</b> let them be the leader and call out each step. Or ask: &ldquo;What comes after soil?&rdquo;",
+    "<b>Mixed group:</b> an older child can say the word while a younger child does the move, then swap."
+   ],
+   "answer": "Plants Activities for Preschoolers: Act Out How a Plant Grows is a free, 15-minute activity for ages 2 to 6. Children act out a plant growing and say the order in English: seed, soil, water, sun, plant.",
+   "faq": [
+    [
+     "Can a 2-year-old do this plant activity?",
+     "Yes. A 2-year-old can curl up like a seed, stretch up like a plant, and copy one or two words. Do the movements together and don't expect the full sequence yet."
+    ],
+    [
+     "What if my child does not speak English yet?",
+     "That's fine. The actions show what each word means, so your child can crouch, pretend to pour water, and reach for the sun while listening. Speaking usually comes after enjoying the movements."
+    ],
+    [
+     "How can I use it in a class or at home?",
+     "Say each word and do its action together, in order: seed, soil, water, sun, plant. In a class, children can grow side by side. At home, repeat it a few times, then watch the episode."
+    ]
+   ],
+   "fact": "Play is one of the main ways young children learn, and moving their bodies while using new words helps them build language and understanding.",
+   "fact_src": {
+    "name": "NAEYC: Play",
+    "url": "https://www.naeyc.org/resources/topics/play"
+   }
+  },
+  "es": {
+   "slug": "juego-de-plantas-en-ingles",
+   "topic": "Plantas",
+   "title": "Juego de Plantas en Inglés para Niños: Actividad Gratis de 15 Minutos | Learn with Ian",
+   "h1": "Juego de Plantas en Inglés para Niños: Crece como una Planta",
+   "desc": "Juego de plantas en inglés para niños de 2 a 6 años. Gratis: representan seed, soil, water, sun y plant con el cuerpo y repiten cada palabra. Con imprimibles gratis.",
+   "learns": "Los niños representan cómo crece una planta y dicen el orden en inglés: seed, soil, water, sun, plant.",
+   "words": [
+    "seed &middot; semilla",
+    "soil &middot; tierra",
+    "water &middot; agua",
+    "sun &middot; sol",
+    "plant &middot; planta"
+   ],
+   "need": [
+    "Una manta o una toalla grande (será la tierra)",
+    "Una ventana o un lugar con luz en la habitación, y espacio libre en el suelo",
+    "El episodio Ian&rsquo;s Little Garden (gratis en YouTube), si quieres empezar con una historia"
+   ],
+   "steps": [
+    "Miren primero Ian&rsquo;s Little Garden juntos, o simplemente digan las cinco palabras en orden: seed, soil, water, sun, plant. Los niños las repiten.",
+    "Los niños se hacen bolita en el suelo. Di: &ldquo;You are a <b>seed</b>.&rdquo; Luego tapa suavemente sus espaldas con la manta y di: &ldquo;Now the <b>soil</b>.&rdquo; Mantén la manta lejos de sus caras.",
+    "Mueve los dedos en el aire como lluvia que cae y di: &ldquo;Here comes the <b>water</b>.&rdquo; Los niños mueven los dedos y lo dicen contigo.",
+    "Levanta la manta despacio. Señala la ventana y di: &ldquo;Look, the <b>sun</b>!&rdquo; Los niños estiran los brazos hacia la luz.",
+    "Di: &ldquo;Now stand up. You are a <b>plant</b>!&rdquo; Los niños se ponen de pie con los brazos abiertos. Luego jueguen otra vez y deja que los niños digan cada palabra antes de moverse."
+   ],
+   "easy": [
+    "<b>Más pequeños:</b> haz los movimientos con ellos y deja que te copien. Pueden decir solo una palabra, como &ldquo;sun&rdquo;.",
+    "<b>Mayores:</b> deja que sean ellos quienes guían y dicen cada paso. O pregunta: &ldquo;What comes after soil?&rdquo;",
+    "<b>Grupo mixto:</b> un niño mayor dice la palabra mientras uno más pequeño hace el movimiento, y luego cambian."
+   ],
+   "answer": "Plantas para preescolares: representa cómo crece una planta es una actividad gratis de unos 15 minutos para niños de 2 a 6 años. Los niños actúan el crecimiento y dicen en inglés el orden: seed, soil, water, sun, plant.",
+   "faq": [
+    [
+     "¿Puede hacer esta actividad un niño de 2 años?",
+     "Sí. Un niño de 2 años puede acurrucarse como una semilla, estirarse como una planta y copiar una o dos palabras. Hagan los movimientos juntos y no esperen todavía la secuencia completa."
+    ],
+    [
+     "¿Qué pasa si mi hijo todavía no habla inglés?",
+     "No hay problema. Los gestos muestran el significado de cada palabra, así que puede agacharse, fingir que echa agua y estirarse hacia el sol mientras escucha. Hablar suele llegar después de disfrutar los movimientos."
+    ],
+    [
+     "¿Cómo la uso en clase o en casa?",
+     "Digan cada palabra y hagan su gesto juntos, en orden: seed, soil, water, sun, plant. En clase, los niños pueden \"crecer\" uno al lado del otro. En casa, repítanlo unas veces y luego vean el episodio."
+    ]
+   ],
+   "fact": "El juego es una de las principales formas en que los niños pequeños aprenden, y mover el cuerpo mientras usan palabras nuevas les ayuda a desarrollar el lenguaje y la comprensión.",
+   "fact_src": {
+    "name": "NAEYC: Play",
+    "url": "https://www.naeyc.org/resources/topics/play"
+   }
+  },
+  "pt": {
+   "slug": "jogo-de-plantas-em-ingles",
+   "topic": "Plantas",
+   "title": "Jogo de Plantas em Inglês para Crianças: Atividade Grátis de 15 Minutos | Learn with Ian",
+   "h1": "Jogo de Plantas em Inglês para Crianças: Cresça como uma Planta",
+   "desc": "Jogo de plantas em inglês para crianças de 2 a 6 anos. Grátis: representam seed, soil, water, sun e plant com o corpo e repetem cada palavra. Tem imprimíveis grátis.",
+   "learns": "As crianças representam como uma planta cresce e dizem a ordem em inglês: seed, soil, water, sun, plant.",
+   "words": [
+    "seed &middot; semente",
+    "soil &middot; terra",
+    "water &middot; água",
+    "sun &middot; sol",
+    "plant &middot; planta"
+   ],
+   "need": [
+    "Um cobertor ou uma toalha grande (será a terra)",
+    "Uma janela ou um lugar com luz na sala, e espaço livre no chão",
+    "O episódio Ian&rsquo;s Little Garden (grátis no YouTube), se quiser começar com uma história"
+   ],
+   "steps": [
+    "Assistam primeiro a Ian&rsquo;s Little Garden juntos, ou simplesmente digam as cinco palavras em ordem: seed, soil, water, sun, plant. As crianças repetem.",
+    "As crianças se encolhem no chão. Diga: &ldquo;You are a <b>seed</b>.&rdquo; Depois cubra as costas delas com o cobertor, com cuidado, e diga: &ldquo;Now the <b>soil</b>.&rdquo; Mantenha o cobertor longe do rosto.",
+    "Mexa os dedos no ar como chuva caindo e diga: &ldquo;Here comes the <b>water</b>.&rdquo; As crianças mexem os dedos e dizem junto com você.",
+    "Levante o cobertor devagar. Aponte para a janela e diga: &ldquo;Look, the <b>sun</b>!&rdquo; As crianças esticam os braços em direção à luz.",
+    "Diga: &ldquo;Now stand up. You are a <b>plant</b>!&rdquo; As crianças ficam de pé com os braços abertos. Depois brinquem de novo e deixe as crianças dizerem cada palavra antes de se mexer."
+   ],
+   "easy": [
+    "<b>Menores:</b> faça os movimentos com elas e deixe que copiem você. Podem dizer só uma palavra, como &ldquo;sun&rdquo;.",
+    "<b>Maiores:</b> deixe que sejam as líderes e digam cada passo. Ou pergunte: &ldquo;What comes after soil?&rdquo;",
+    "<b>Grupo misto:</b> uma criança maior diz a palavra enquanto uma menor faz o movimento, e depois trocam."
+   ],
+   "answer": "Plantas para pré-escolares: represente como uma planta cresce é uma atividade gratuita de cerca de 15 minutos para crianças de 2 a 6 anos. As crianças encenam o crescimento e dizem em inglês a ordem: seed, soil, water, sun, plant.",
+   "faq": [
+    [
+     "Uma criança de 2 anos consegue fazer esta atividade?",
+     "Sim. Uma criança de 2 anos pode se encolher como uma semente, se esticar como uma planta e copiar uma ou duas palavras. Façam os movimentos juntos, sem esperar a sequência completa ainda."
+    ],
+    [
+     "E se meu filho ainda não fala inglês?",
+     "Tudo bem. Os gestos mostram o significado de cada palavra, então ele pode se agachar, fingir que joga água e esticar-se para o sol enquanto escuta. Falar costuma vir depois de curtir os movimentos."
+    ],
+    [
+     "Como usar em sala de aula ou em casa?",
+     "Digam cada palavra e façam o gesto juntos, em ordem: seed, soil, water, sun, plant. Na sala, as crianças podem \"crescer\" lado a lado. Em casa, repitam algumas vezes e depois assistam ao episódio."
+    ]
+   ],
+   "fact": "A brincadeira é uma das principais formas de as crianças pequenas aprenderem, e mexer o corpo enquanto usam palavras novas ajuda a desenvolver a linguagem e a compreensão.",
+   "fact_src": {
+    "name": "NAEYC: Play",
+    "url": "https://www.naeyc.org/resources/topics/play"
+   }
+  },
+  "geo": "2026-12-05",
+  "fr": {
+   "slug": "jeu-des-plantes-en-anglais-pour-enfants",
+   "topic": "Plantes",
+   "title": "Jeu des plantes en anglais pour enfants : 15 minutes | Learn with Ian",
+   "h1": "Jeu des plantes en anglais pour enfants : grandir comme une plante",
+   "desc": "Jeu des plantes en anglais pour enfants de 2 à 6 ans. Ils miment seed, soil, water, sun et plant avec le corps et répètent chaque mot. Imprimables gratuits.",
+   "learns": "Les enfants miment la pousse d'une plante et disent l'ordre en anglais : seed, soil, water, sun, plant.",
+   "words": [
+    "seed &middot; graine",
+    "soil &middot; terre",
+    "water &middot; eau",
+    "sun &middot; soleil",
+    "plant &middot; plante"
+   ],
+   "need": [
+    "Une couverture ou une grande serviette (ce sera la terre)",
+    "Une fenêtre ou un endroit lumineux dans la pièce, et de la place libre au sol",
+    "L'épisode Ian&rsquo;s Little Garden (gratuit sur YouTube), si vous voulez commencer par une histoire"
+   ],
+   "steps": [
+    "Regardez d'abord Ian&rsquo;s Little Garden ensemble, ou dites simplement les cinq mots dans l'ordre : seed, soil, water, sun, plant. Les enfants les répètent.",
+    "Les enfants se mettent en boule sur le sol. Dites : &ldquo;You are a <b>seed</b>.&rdquo; Puis couvrez doucement leur dos avec la couverture et dites : &ldquo;Now the <b>soil</b>.&rdquo; Gardez la couverture loin de leur visage.",
+    "Faites bouger vos doigts en l'air comme la pluie qui tombe et dites : &ldquo;Here comes the <b>water</b>.&rdquo; Les enfants font bouger leurs doigts et le disent avec vous.",
+    "Soulevez lentement la couverture. Montrez la fenêtre et dites : &ldquo;Look, the <b>sun</b>!&rdquo; Les enfants tendent les bras vers la lumière.",
+    "Dites : &ldquo;Now stand up. You are a <b>plant</b>!&rdquo; Les enfants se lèvent, les bras grands ouverts. Rejouez ensuite, et laissez les enfants dire chaque mot avant de bouger."
+   ],
+   "easy": [
+    "<b>Plus petits :</b> faites les mouvements avec eux et laissez-les vous imiter. Ils peuvent dire un seul mot, comme &ldquo;sun&rdquo;.",
+    "<b>Plus grands :</b> laissez-les mener le jeu et annoncer chaque étape. Ou demandez : &ldquo;What comes after soil?&rdquo;",
+    "<b>Groupe d'âges mixtes :</b> un enfant plus grand dit le mot pendant qu'un plus petit fait le mouvement, puis ils échangent."
+   ],
+   "answer": "Le jeu des plantes en anglais est une activité gratuite d'environ 15 minutes pour les enfants de 2 à 6 ans. Les enfants miment la pousse d'une plante et disent l'ordre en anglais : seed, soil, water, sun, plant.",
+   "faq": [
+    [
+     "Mon enfant de 2 ans peut-il faire cette activité ?",
+     "Oui. Un enfant de 2 ans peut se recroqueviller comme une graine, se dresser comme une plante et répéter un ou deux mots. Faites les mouvements ensemble et n'attendez pas encore toute la séquence."
+    ],
+    [
+     "Et si mon enfant ne parle pas encore anglais ?",
+     "Ce n'est pas un problème. Les gestes montrent le sens de chaque mot : votre enfant peut s'accroupir, faire semblant de verser de l'eau et se tendre vers le soleil en écoutant. Parler vient souvent après le plaisir de bouger."
+    ],
+    [
+     "Comment l'utiliser en classe ou à la maison ?",
+     "Dites chaque mot et faites son geste ensemble, dans l'ordre : seed, soil, water, sun, plant. En classe, les enfants peuvent « grandir » côte à côte. À la maison, répétez le jeu plusieurs fois, puis regardez l'épisode."
+    ]
+   ],
+   "fact": "Le jeu est l'un des principaux moyens par lesquels les jeunes enfants apprennent, et bouger leur corps en utilisant de nouveaux mots les aide à développer le langage et la compréhension.",
+   "fact_src": {
+    "name": "NAEYC: Play",
+    "url": "https://www.naeyc.org/resources/topics/play"
+   }
+  },
+  "de": {
+   "slug": "pflanzen-spiel-auf-englisch-fuer-kinder",
+   "topic": "Pflanzen",
+   "title": "Pflanzen-Spiel auf Englisch für Kinder | Learn with Ian",
+   "h1": "Pflanzen-Spiel auf Englisch für Kinder: Wachsen wie eine Pflanze",
+   "desc": "Gratis-Pflanzenspiel auf Englisch für Kinder von 2 bis 6 Jahren: seed, soil, water, sun, plant mit dem Körper spielen. Mit Vorlagen zum Ausdrucken.",
+   "learns": "Die Kinder spielen nach, wie eine Pflanze wächst, und sagen die Reihenfolge auf Englisch: seed, soil, water, sun, plant.",
+   "words": [
+    "seed &middot; Samen",
+    "soil &middot; Erde",
+    "water &middot; Wasser",
+    "sun &middot; Sonne",
+    "plant &middot; Pflanze"
+   ],
+   "need": [
+    "Eine Decke oder ein großes Handtuch (das ist die Erde)",
+    "Ein Fenster oder ein heller Platz im Raum und freier Platz auf dem Boden",
+    "Die Folge Ian&rsquo;s Little Garden (gratis auf YouTube), wenn du mit einer Geschichte beginnen möchtest"
+   ],
+   "steps": [
+    "Schaut zuerst gemeinsam Ian&rsquo;s Little Garden an, oder sagt einfach die fünf Wörter der Reihe nach: seed, soil, water, sun, plant. Die Kinder sprechen sie nach.",
+    "Die Kinder rollen sich auf dem Boden ganz klein zusammen. Sag: &ldquo;You are a <b>seed</b>.&rdquo; Deck dann ihre Rücken sanft mit der Decke zu und sag: &ldquo;Now the <b>soil</b>.&rdquo; Halte die Decke von ihren Gesichtern fern.",
+    "Bewege die Finger in der Luft wie fallender Regen und sag: &ldquo;Here comes the <b>water</b>.&rdquo; Die Kinder bewegen ihre Finger und sprechen mit dir.",
+    "Heb die Decke langsam hoch. Zeig auf das Fenster und sag: &ldquo;Look, the <b>sun</b>!&rdquo; Die Kinder strecken die Arme dem Licht entgegen.",
+    "Sag: &ldquo;Now stand up. You are a <b>plant</b>!&rdquo; Die Kinder stehen mit weit ausgebreiteten Armen auf. Spielt dann noch einmal und lass die Kinder jedes Wort sagen, bevor sie sich bewegen."
+   ],
+   "easy": [
+    "<b>Jüngere Kinder:</b> Mach die Bewegungen mit ihnen und lass sie dich nachahmen. Sie können auch nur ein Wort sagen, zum Beispiel &ldquo;sun&rdquo;.",
+    "<b>Ältere Kinder:</b> Lass sie anleiten und jeden Schritt ansagen. Oder frag: &ldquo;What comes after soil?&rdquo;",
+    "<b>Gemischte Gruppe:</b> Ein älteres Kind sagt das Wort, während ein jüngeres die Bewegung macht. Dann tauschen sie."
+   ],
+   "answer": "Pflanzen-Spiel für Vorschulkinder: Wachsen wie eine Pflanze ist eine kostenlose Aktivität von etwa 15 Minuten für Kinder von 2 bis 6 Jahren. Die Kinder spielen das Wachsen nach und sagen die Reihenfolge auf Englisch: seed, soil, water, sun, plant.",
+   "faq": [
+    [
+     "Kann ein 2-jähriges Kind bei dieser Aktivität mitmachen?",
+     "Ja. Ein 2-jähriges Kind kann sich wie ein Samen zusammenrollen, sich wie eine Pflanze strecken und ein oder zwei Wörter nachsprechen. Mach die Bewegungen gemeinsam mit ihm und erwarte noch nicht die ganze Reihenfolge."
+    ],
+    [
+     "Was ist, wenn mein Kind noch kein Englisch spricht?",
+     "Das ist kein Problem. Die Bewegungen zeigen, was jedes Wort bedeutet. Dein Kind kann sich hinhocken, so tun, als würde es Wasser gießen, und sich zur Sonne strecken, während es zuhört. Das Sprechen kommt meist danach, wenn die Bewegungen Spaß gemacht haben."
+    ],
+    [
+     "Wie nutze ich das Spiel im Unterricht oder zu Hause?",
+     "Sag jedes Wort und mach die passende Bewegung gemeinsam mit den Kindern, der Reihe nach: seed, soil, water, sun, plant. In der Gruppe können die Kinder nebeneinander „wachsen“. Zu Hause wiederholst du es ein paar Mal und schaust dann die Folge an."
+    ]
+   ],
+   "fact": "Spielen ist eine der wichtigsten Arten, wie kleine Kinder lernen. Wenn sie sich bewegen und dabei neue Wörter benutzen, fördert das ihre Sprache und ihr Verständnis.",
+   "fact_src": {
+    "name": "NAEYC: Play",
+    "url": "https://www.naeyc.org/resources/topics/play"
+   }
+  },
+  "it": {
+   "slug": "gioco-delle-piante-in-inglese-per-bambini",
+   "topic": "Piante",
+   "title": "Gioco delle piante in inglese: attività gratis | Learn with Ian",
+   "h1": "Gioco delle piante in inglese per bambini: cresci come una pianta",
+   "desc": "Gioco delle piante in inglese per bambini da 2 a 6 anni. I bambini mimano seed, soil, water, sun, plant e ripetono ogni parola. Con schede da stampare gratis.",
+   "learns": "I bambini mimano come cresce una pianta e dicono l'ordine in inglese: seed, soil, water, sun, plant.",
+   "words": [
+    "seed &middot; seme",
+    "soil &middot; terra",
+    "water &middot; acqua",
+    "sun &middot; sole",
+    "plant &middot; pianta"
+   ],
+   "need": [
+    "Una coperta o un grande asciugamano (sarà la terra)",
+    "Una finestra o un punto luminoso nella stanza, e un po' di spazio sul pavimento",
+    "L'episodio Ian&rsquo;s Little Garden (gratis su YouTube), se vuoi iniziare con una storia"
+   ],
+   "steps": [
+    "Guarda prima Ian&rsquo;s Little Garden insieme ai bambini, oppure di' semplicemente le cinque parole in ordine: seed, soil, water, sun, plant. I bambini le ripetono.",
+    "I bambini si raggomitolano sul pavimento. Di': &ldquo;You are a <b>seed</b>.&rdquo; Poi copri con delicatezza la loro schiena con la coperta e di': &ldquo;Now the <b>soil</b>.&rdquo; Tieni la coperta lontana dai loro visi.",
+    "Muovi le dita in aria come pioggia che cade e di': &ldquo;Here comes the <b>water</b>.&rdquo; I bambini muovono le dita e lo dicono con te.",
+    "Solleva piano la coperta. Indica la finestra e di': &ldquo;Look, the <b>sun</b>!&rdquo; I bambini allungano le braccia verso la luce.",
+    "Di': &ldquo;Now stand up. You are a <b>plant</b>!&rdquo; I bambini si alzano in piedi con le braccia aperte. Poi giocate ancora una volta e lascia che siano i bambini a dire ogni parola prima di muoversi."
+   ],
+   "easy": [
+    "<b>Più piccoli:</b> fai i movimenti con loro e lascia che ti copino. Possono dire anche solo una parola, come &ldquo;sun&rdquo;.",
+    "<b>Più grandi:</b> lascia che siano loro a guidare e a dire ogni passaggio. Oppure chiedi: &ldquo;What comes after soil?&rdquo;",
+    "<b>Gruppo misto:</b> un bambino più grande dice la parola mentre uno più piccolo fa il movimento, poi scambiatevi i ruoli."
+   ],
+   "answer": "Il gioco delle piante in inglese è un'attività gratis di circa 15 minuti per bambini da 2 a 6 anni. I bambini mimano la crescita di una pianta e dicono in inglese l'ordine: seed, soil, water, sun, plant.",
+   "faq": [
+    [
+     "Un bambino di 2 anni può fare questa attività?",
+     "Sì. Un bambino di 2 anni può raggomitolarsi come un seme, allungarsi come una pianta e copiare una o due parole. Fate i movimenti insieme e non aspettarti ancora la sequenza completa."
+    ],
+    [
+     "E se mio figlio non parla ancora inglese?",
+     "Nessun problema. I gesti mostrano il significato di ogni parola, quindi può accucciarsi, fingere di versare l'acqua e allungarsi verso il sole mentre ascolta. Di solito parlare arriva dopo, quando i movimenti sono piaciuti."
+    ],
+    [
+     "Come la uso in classe o a casa?",
+     "Dite ogni parola e fate il suo gesto insieme, in ordine: seed, soil, water, sun, plant. In classe i bambini possono \"crescere\" uno accanto all'altro. A casa ripetila qualche volta, poi guardate l'episodio."
+    ]
+   ],
+   "fact": "Il gioco è uno dei modi principali in cui i bambini piccoli imparano, e muovere il corpo mentre usano parole nuove li aiuta a sviluppare linguaggio e comprensione.",
+   "fact_src": {
+    "name": "NAEYC: Play",
+    "url": "https://www.naeyc.org/resources/topics/play"
+   }
+  }
  }
 ]

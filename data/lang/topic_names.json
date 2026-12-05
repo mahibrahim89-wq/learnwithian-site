@@ -19,7 +19,10 @@
   "Casa y juguetes": "Maison et jouets",
   "Naturaleza y clima": "Nature et météo",
   "Frutas": "Fruits",
-  "Verbos de acción": "Verbes d'action"
+  "Verbos de acción": "Verbes d'action",
+  "Días de la semana": "Jours de la semaine",
+  "Animales de la granja": "Animaux de la ferme",
+  "Movimiento animal": "Mouvements d'animaux"
  },
  "de": {
   "Colores": "Farben",
@@ -41,7 +44,10 @@
   "Casa y juguetes": "Haus und Spielzeug",
   "Naturaleza y clima": "Natur und Wetter",
   "Verbos de acción": "Verben: Tätigkeiten",
-  "Frutas": "Obst"
+  "Frutas": "Obst",
+  "Días de la semana": "Wochentage",
+  "Animales de la granja": "Bauernhoftiere",
+  "Movimiento animal": "Tierbewegungen"
  },
  "it": {
   "Colores": "Colori",
@@ -63,6 +69,9 @@
   "Naturaleza y clima": "Natura e meteo",
   "Familia": "Famiglia",
   "Verbos de acción": "Verbi di azione",
-  "Frutas": "Frutta"
+  "Frutas": "Frutta",
+  "Días de la semana": "Giorni della settimana",
+  "Animales de la granja": "Animali della fattoria",
+  "Movimiento animal": "Movimenti degli animali"
  }
 }

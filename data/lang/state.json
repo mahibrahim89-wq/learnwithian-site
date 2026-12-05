@@ -70,7 +70,14 @@
   "pages:number-hop-game": "54f51e78647abaf9",
   "guides:teach-animals-english": "dcbfb5e2402934cb",
   "guides:english-routine-daily": "dbbd3a7b9cf49601",
-  "guides:screen-time-english": "475d64265674830a"
+  "guides:screen-time-english": "475d64265674830a",
+  "words:ian-s-color-day:dias-de-la-semana-en-ingles": "c0e8b664ffc5a2f3",
+  "words:zoo-day:animales-de-la-granja-en-ingles": "52520cc14c09a104",
+  "pages:animal-moves-game": "97d2a2556f5f5e50",
+  "guides:teach-body-english": "5c5498c523668250",
+  "pages:plants-activities-for-preschoolers": "cd414297a2d03fc3",
+  "guides:english-songs-vs-cartoons": "d5ac25ce1431c514",
+  "guides:teach-food-english": "1f08ee00386a5eab"
  },
  "de": {
   "ui:extras_nav": "48e3c518b20b396f",
@@ -143,7 +150,14 @@
   "words:ian-s-supermarket-trip:frutas-en-ingles": "a14c3fa0d11316aa",
   "guides:english-routine-daily": "dbbd3a7b9cf49601",
   "guides:screen-time-english": "475d64265674830a",
-  "guides:teach-animals-english": "dcbfb5e2402934cb"
+  "guides:teach-animals-english": "dcbfb5e2402934cb",
+  "guides:teach-body-english": "5c5498c523668250",
+  "words:ian-s-color-day:dias-de-la-semana-en-ingles": "c0e8b664ffc5a2f3",
+  "words:zoo-day:animales-de-la-granja-en-ingles": "52520cc14c09a104",
+  "pages:plants-activities-for-preschoolers": "cd414297a2d03fc3",
+  "pages:animal-moves-game": "97d2a2556f5f5e50",
+  "guides:teach-food-english": "1f08ee00386a5eab",
+  "guides:english-songs-vs-cartoons": "d5ac25ce1431c514"
  },
  "it": {
   "_fails": {},
@@ -216,6 +230,13 @@
   "pages:color-sorting-activity": "412cd81775ad090b",
   "guides:teach-animals-english": "dcbfb5e2402934cb",
   "guides:english-routine-daily": "dbbd3a7b9cf49601",
-  "guides:screen-time-english": "475d64265674830a"
+  "guides:screen-time-english": "475d64265674830a",
+  "words:ian-s-color-day:dias-de-la-semana-en-ingles": "c0e8b664ffc5a2f3",
+  "words:zoo-day:animales-de-la-granja-en-ingles": "52520cc14c09a104",
+  "pages:plants-activities-for-preschoolers": "cd414297a2d03fc3",
+  "pages:animal-moves-game": "97d2a2556f5f5e50",
+  "guides:teach-body-english": "5c5498c523668250",
+  "guides:english-songs-vs-cartoons": "d5ac25ce1431c514",
+  "guides:teach-food-english": "1f08ee00386a5eab"
  }
 }

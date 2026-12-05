@@ -7,10 +7,10 @@
    "out": 76960
   },
   "2026-12": {
-   "usd": 13.1298,
-   "calls": 350,
-   "in": 719084,
-   "out": 731479
+   "usd": 15.0256,
+   "calls": 380,
+   "in": 809108,
+   "out": 839871
   }
  },
  "runs": [
@@ -118,6 +118,20 @@
   },
   {
    "date": "2026-12-04",
+   "robot": "geo",
+   "topics": 2
+  },
+  {
+   "date": "2026-12-05",
+   "written": [
+    "animal-moves-game",
+    "plants-activities-for-preschoolers"
+   ],
+   "skipped": [],
+   "planned": []
+  },
+  {
+   "date": "2026-12-05",
    "robot": "geo",
    "topics": 2
   }

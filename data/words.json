@@ -7631,5 +7631,832 @@
     }
    ]
   }
+ },
+ {
+  "episode": "ian-s-color-day",
+  "group": "days",
+  "live_from": "2026-12-05",
+  "written_by": "robot",
+  "es": {
+   "slug": "dias-de-la-semana-en-ingles",
+   "topic": "Días de la semana",
+   "title": "Los días de la semana en inglés para niños: 7 palabras con pronunciación | Learn with Ian",
+   "h1": "Los días de la semana en inglés para niños",
+   "desc": "Los días de la semana en inglés para niños de 2 a 6 años: 7 palabras con su significado y cómo se pronuncian, frases fáciles y un dibujo animado gratis.",
+   "lead": "Siete días de la semana en inglés, con lo que significan y cómo se dicen. Lee la lista con tu hijo, mira el episodio y repitan juntos.",
+   "words": [
+    {
+     "en": "sunday",
+     "tr": "domingo",
+     "say": "SÁN-dei"
+    },
+    {
+     "en": "monday",
+     "tr": "lunes",
+     "say": "MÁN-dei"
+    },
+    {
+     "en": "friday",
+     "tr": "viernes",
+     "say": "FRÁI-dei"
+    },
+    {
+     "en": "saturday",
+     "tr": "sábado",
+     "say": "SÁ-ter-dei"
+    },
+    {
+     "en": "tuesday",
+     "tr": "martes",
+     "say": "TIÚS-dei"
+    },
+    {
+     "en": "thursday",
+     "tr": "jueves",
+     "say": "SÉRS-dei"
+    },
+    {
+     "en": "wednesday",
+     "tr": "miércoles",
+     "say": "UÉNS-dei"
+    }
+   ],
+   "phrases": [
+    [
+     "Today is Monday.",
+     "Hoy es lunes."
+    ],
+    [
+     "What day is it?",
+     "¿Qué día es hoy?"
+    ],
+    [
+     "I like Saturday.",
+     "Me gusta el sábado."
+    ]
+   ],
+   "tips": [
+    "Cada mañana di el día en inglés: <b>Today is Monday</b>. Tu hijo repite la palabra.",
+    "Elige un día especial de la semana, como <b>sunday</b>, y cada vez que llegue díganlo juntos con una sonrisa.",
+    "No corrijas la pronunciación. Repite tú la palabra con calma y sigue jugando."
+   ],
+   "answer": "Los días de la semana en inglés se dicen así: <b>monday</b> es lunes, <b>tuesday</b> es martes, <b>wednesday</b> es miércoles, <b>thursday</b> es jueves, <b>friday</b> es viernes, <b>saturday</b> es sábado y <b>sunday</b> es domingo. Ian los enseña con dibujos y frases cortas, para que tu hijo los repita con calma.",
+   "faq": [
+    {
+     "q": "¿A qué edad pueden aprender los días de la semana en inglés?",
+     "a": "Esta página está pensada para niños de 2 a 6 años. Los más pequeños empiezan repitiendo uno o dos días, y los mayores ya pueden decir frases como Today is Monday."
+    },
+    {
+     "q": "¿Por cuál día conviene empezar?",
+     "a": "Empieza con los más fáciles de decir, como <b>sunday</b>, <b>monday</b> y <b>friday</b>. Los días más largos, como <b>wednesday</b>, pueden esperar unos días, sin apuro."
+    },
+    {
+     "q": "¿Cómo practico los días de la semana en inglés en casa?",
+     "a": "Pregunta What day is it? por la mañana y responde tú la primera vez: <b>Monday</b>. Después deja que tu hijo diga el día, y celebra cada intento aunque la pronunciación no sea perfecta."
+    }
+   ]
+  },
+  "pt": {
+   "slug": "dias-da-semana-em-ingles",
+   "topic": "Dias da semana",
+   "title": "Os dias da semana em inglês para crianças: 7 palavras com pronúncia | Learn with Ian",
+   "h1": "Os dias da semana em inglês para crianças",
+   "desc": "Os dias da semana em inglês para crianças de 2 a 6 anos: 7 palavras com o significado e como se pronunciam, frases fáceis e um desenho animado grátis.",
+   "lead": "Sete dias da semana em inglês, com o que significam e como se falam. Leia a lista com seu filho, assistam ao episódio e repitam juntos.",
+   "words": [
+    {
+     "en": "sunday",
+     "tr": "domingo",
+     "say": "SÂN-dei"
+    },
+    {
+     "en": "monday",
+     "tr": "segunda-feira",
+     "say": "MÂN-dei"
+    },
+    {
+     "en": "friday",
+     "tr": "sexta-feira",
+     "say": "FRÁI-dei"
+    },
+    {
+     "en": "saturday",
+     "tr": "sábado",
+     "say": "SÁ-ter-dei"
+    },
+    {
+     "en": "tuesday",
+     "tr": "terça-feira",
+     "say": "TIÚZ-dei"
+    },
+    {
+     "en": "thursday",
+     "tr": "quinta-feira",
+     "say": "SÂRZ-dei"
+    },
+    {
+     "en": "wednesday",
+     "tr": "quarta-feira",
+     "say": "UÉNZ-dei"
+    }
+   ],
+   "phrases": [
+    [
+     "Today is Monday.",
+     "Hoje é segunda-feira."
+    ],
+    [
+     "What day is it?",
+     "Que dia é hoje?"
+    ],
+    [
+     "I like Saturday.",
+     "Eu gosto do sábado."
+    ]
+   ],
+   "tips": [
+    "Toda manhã fale o dia em inglês: <b>Today is Monday</b>. Seu filho repete a palavra.",
+    "Escolha um dia especial da semana, como <b>sunday</b>, e toda vez que ele chegar digam juntos com um sorriso.",
+    "Não corrija a pronúncia. Repita a palavra com calma e continue brincando."
+   ],
+   "answer": "Os dias da semana em inglês se dizem assim: <b>monday</b> é segunda-feira, <b>tuesday</b> é terça-feira, <b>wednesday</b> é quarta-feira, <b>thursday</b> é quinta-feira, <b>friday</b> é sexta-feira, <b>saturday</b> é sábado e <b>sunday</b> é domingo. O Ian ensina com desenhos e frases curtas, para a criança repetir com calma.",
+   "faq": [
+    {
+     "q": "Com que idade a criança pode aprender os dias da semana em inglês?",
+     "a": "Esta página foi feita para crianças de 2 a 6 anos. Os menores começam repetindo um ou dois dias, e os maiores já conseguem dizer frases como Today is Monday."
+    },
+    {
+     "q": "Por qual dia devo começar?",
+     "a": "Comece pelos mais fáceis de falar, como <b>sunday</b>, <b>monday</b> e <b>friday</b>. Os dias mais compridos, como <b>wednesday</b>, podem esperar alguns dias, sem pressa."
+    },
+    {
+     "q": "Como praticar os dias da semana em inglês em casa?",
+     "a": "Pergunte What day is it? de manhã e responda você na primeira vez: <b>Monday</b>. Depois deixe a criança dizer o dia, e comemore cada tentativa, mesmo que a pronúncia não saia perfeita."
+    }
+   ]
+  },
+  "fr": {
+   "slug": "jours-de-la-semaine-en-anglais",
+   "topic": "Jours de la semaine",
+   "title": "Les jours de la semaine en anglais : 7 mots | Learn with Ian",
+   "h1": "Les jours de la semaine en anglais pour enfants",
+   "desc": "Les jours de la semaine en anglais pour enfants de 2 à 6 ans : 7 mots avec leur sens et leur prononciation, des phrases faciles et un dessin animé gratuit.",
+   "lead": "Sept jours de la semaine en anglais, avec leur sens et la façon de les dire. Lisez la liste avec votre enfant, regardez l'épisode et répétez ensemble.",
+   "words": [
+    {
+     "en": "sunday",
+     "tr": "dimanche",
+     "say": "SEUN-dé"
+    },
+    {
+     "en": "monday",
+     "tr": "lundi",
+     "say": "MEUN-dé"
+    },
+    {
+     "en": "friday",
+     "tr": "vendredi",
+     "say": "FRAÏ-dé"
+    },
+    {
+     "en": "saturday",
+     "tr": "samedi",
+     "say": "SA-teur-dé"
+    },
+    {
+     "en": "tuesday",
+     "tr": "mardi",
+     "say": "TIOUZ-dé"
+    },
+    {
+     "en": "thursday",
+     "tr": "jeudi",
+     "say": "THEURZ-dé"
+    },
+    {
+     "en": "wednesday",
+     "tr": "mercredi",
+     "say": "OUÈNZ-dé"
+    }
+   ],
+   "phrases": [
+    [
+     "Today is Monday.",
+     "Aujourd'hui, c'est lundi."
+    ],
+    [
+     "What day is it?",
+     "Quel jour sommes-nous ?"
+    ],
+    [
+     "I like Saturday.",
+     "J'aime le samedi."
+    ]
+   ],
+   "tips": [
+    "Chaque matin, dites le jour en anglais : <b>Today is Monday</b>. Votre enfant répète le mot.",
+    "Choisissez un jour spécial de la semaine, comme <b>sunday</b>, et chaque fois qu'il arrive, dites-le ensemble avec un sourire.",
+    "Ne corrigez pas la prononciation. Répétez le mot calmement et continuez à jouer."
+   ],
+   "answer": "Voici les jours de la semaine en anglais : <b>monday</b>, c'est lundi, <b>tuesday</b>, c'est mardi, <b>wednesday</b>, c'est mercredi, <b>thursday</b>, c'est jeudi, <b>friday</b>, c'est vendredi, <b>saturday</b>, c'est samedi et <b>sunday</b>, c'est dimanche. Ian les enseigne avec des dessins et des phrases courtes, pour que votre enfant les répète tranquillement.",
+   "faq": [
+    {
+     "q": "À quel âge peut-on apprendre les jours de la semaine en anglais ?",
+     "a": "Cette page est pensée pour les enfants de 2 à 6 ans. Les plus petits commencent par répéter un ou deux jours, et les plus grands peuvent déjà dire des phrases comme Today is Monday."
+    },
+    {
+     "q": "Par quel jour faut-il commencer ?",
+     "a": "Commencez par les jours les plus faciles à dire, comme <b>sunday</b>, <b>monday</b> et <b>friday</b>. Les jours plus longs, comme <b>wednesday</b>, peuvent attendre quelques jours, sans se presser."
+    },
+    {
+     "q": "Comment pratiquer les jours de la semaine en anglais à la maison ?",
+     "a": "Demandez What day is it? le matin et répondez vous-même la première fois : <b>Monday</b>. Ensuite, laissez votre enfant dire le jour, et félicitez chaque essai, même si la prononciation n'est pas parfaite."
+    }
+   ]
+  },
+  "de": {
+   "slug": "wochentage-auf-englisch-fuer-kinder",
+   "topic": "Wochentage",
+   "title": "Wochentage auf Englisch für Kinder mit Aussprache | Learn with Ian",
+   "h1": "Die Wochentage auf Englisch für Kinder",
+   "desc": "Die Wochentage auf Englisch für Kinder von 2 bis 6 Jahren: 7 Wörter mit Bedeutung und Aussprache, einfache Sätze und ein kostenloser Cartoon.",
+   "lead": "Sieben Wochentage auf Englisch, mit ihrer Bedeutung und der Aussprache. Lies die Liste mit deinem Kind, schau die Folge an und sprecht die Wörter zusammen nach.",
+   "words": [
+    {
+     "en": "sunday",
+     "tr": "Sonntag",
+     "say": "SANN-dei"
+    },
+    {
+     "en": "monday",
+     "tr": "Montag",
+     "say": "MANN-dei"
+    },
+    {
+     "en": "friday",
+     "tr": "Freitag",
+     "say": "FREI-dei"
+    },
+    {
+     "en": "saturday",
+     "tr": "Samstag",
+     "say": "SÄ-ter-dei"
+    },
+    {
+     "en": "tuesday",
+     "tr": "Dienstag",
+     "say": "TJUS-dei"
+    },
+    {
+     "en": "thursday",
+     "tr": "Donnerstag",
+     "say": "SÖRS-dei"
+    },
+    {
+     "en": "wednesday",
+     "tr": "Mittwoch",
+     "say": "WENS-dei"
+    }
+   ],
+   "phrases": [
+    [
+     "Today is Monday.",
+     "Heute ist Montag."
+    ],
+    [
+     "What day is it?",
+     "Welcher Tag ist heute?"
+    ],
+    [
+     "I like Saturday.",
+     "Ich mag den Samstag."
+    ]
+   ],
+   "tips": [
+    "Sag jeden Morgen den Tag auf Englisch: <b>Today is Monday</b>. Dein Kind wiederholt das Wort.",
+    "Wähle einen besonderen Tag der Woche, zum Beispiel <b>sunday</b>. Immer wenn er da ist, sagt ihr ihn zusammen mit einem Lächeln.",
+    "Verbessere die Aussprache nicht. Sag das Wort selbst noch einmal ruhig und spielt einfach weiter."
+   ],
+   "answer": "Die Wochentage auf Englisch heißen so: <b>monday</b> ist Montag, <b>tuesday</b> ist Dienstag, <b>wednesday</b> ist Mittwoch, <b>thursday</b> ist Donnerstag, <b>friday</b> ist Freitag, <b>saturday</b> ist Samstag und <b>sunday</b> ist Sonntag. Ian zeigt sie mit Bildern und kurzen Sätzen, damit dein Kind sie in Ruhe nachsprechen kann.",
+   "faq": [
+    {
+     "q": "Ab welchem Alter können Kinder die Wochentage auf Englisch lernen?",
+     "a": "Diese Seite ist für Kinder von 2 bis 6 Jahren gedacht. Die Kleinsten beginnen damit, ein oder zwei Tage nachzusprechen, und die Größeren können schon Sätze sagen wie Today is Monday."
+    },
+    {
+     "q": "Mit welchem Tag fängt man am besten an?",
+     "a": "Fang mit den Tagen an, die leicht auszusprechen sind, zum Beispiel <b>sunday</b>, <b>monday</b> und <b>friday</b>. Längere Tage wie <b>wednesday</b> können ein paar Tage warten, ganz ohne Eile."
+    },
+    {
+     "q": "Wie übe ich die Wochentage auf Englisch zu Hause?",
+     "a": "Frag morgens What day is it? und antworte beim ersten Mal selbst: <b>Monday</b>. Danach darf dein Kind den Tag sagen. Freu dich über jeden Versuch, auch wenn die Aussprache nicht perfekt ist."
+    }
+   ]
+  },
+  "it": {
+   "slug": "giorni-della-settimana-in-inglese-per-bambini",
+   "topic": "Giorni della settimana",
+   "title": "Giorni della settimana in inglese per bambini | Learn with Ian",
+   "h1": "I giorni della settimana in inglese per bambini",
+   "desc": "I giorni della settimana in inglese per bambini da 2 a 6 anni: 7 parole con significato e pronuncia, frasi facili e un cartone animato gratis.",
+   "lead": "Sette giorni della settimana in inglese, con il loro significato e il modo di dirli. Leggi la lista con il tuo bambino, guarda l'episodio e ripetete insieme.",
+   "words": [
+    {
+     "en": "sunday",
+     "tr": "domenica",
+     "say": "SAN-dei"
+    },
+    {
+     "en": "monday",
+     "tr": "lunedì",
+     "say": "MAN-dei"
+    },
+    {
+     "en": "friday",
+     "tr": "venerdì",
+     "say": "FRAI-dei"
+    },
+    {
+     "en": "saturday",
+     "tr": "sabato",
+     "say": "SA-ter-dei"
+    },
+    {
+     "en": "tuesday",
+     "tr": "martedì",
+     "say": "TIUS-dei"
+    },
+    {
+     "en": "thursday",
+     "tr": "giovedì",
+     "say": "SERS-dei"
+    },
+    {
+     "en": "wednesday",
+     "tr": "mercoledì",
+     "say": "UENS-dei"
+    }
+   ],
+   "phrases": [
+    [
+     "Today is Monday.",
+     "Oggi è lunedì."
+    ],
+    [
+     "What day is it?",
+     "Che giorno è oggi?"
+    ],
+    [
+     "I like Saturday.",
+     "Mi piace il sabato."
+    ]
+   ],
+   "tips": [
+    "Ogni mattina di' il giorno in inglese: <b>Today is Monday</b>. Il tuo bambino ripete la parola.",
+    "Scegli un giorno speciale della settimana, come <b>sunday</b>, e ogni volta che arriva dite il suo nome insieme con un sorriso.",
+    "Non correggere la pronuncia. Ripeti tu la parola con calma e continua a giocare."
+   ],
+   "answer": "I giorni della settimana in inglese si dicono così: <b>monday</b> è lunedì, <b>tuesday</b> è martedì, <b>wednesday</b> è mercoledì, <b>thursday</b> è giovedì, <b>friday</b> è venerdì, <b>saturday</b> è sabato e <b>sunday</b> è domenica. Ian li insegna con disegni e frasi brevi, perché il tuo bambino li ripeta con calma.",
+   "faq": [
+    {
+     "q": "A che età si possono imparare i giorni della settimana in inglese?",
+     "a": "Questa pagina è pensata per bambini da 2 a 6 anni. I più piccoli iniziano ripetendo uno o due giorni, mentre i più grandi possono già dire frasi come Today is Monday."
+    },
+    {
+     "q": "Da quale giorno conviene iniziare?",
+     "a": "Inizia dai giorni più facili da dire, come <b>sunday</b>, <b>monday</b> e <b>friday</b>. I giorni più lunghi, come <b>wednesday</b>, possono aspettare qualche giorno, senza fretta."
+    },
+    {
+     "q": "Come posso praticare i giorni della settimana in inglese a casa?",
+     "a": "Chiedi What day is it? la mattina e rispondi tu la prima volta: <b>Monday</b>. Poi lascia che sia il tuo bambino a dire il giorno e festeggia ogni tentativo, anche se la pronuncia non è perfetta."
+    }
+   ]
+  }
+ },
+ {
+  "episode": "zoo-day",
+  "group": "farm",
+  "live_from": "2026-12-05",
+  "written_by": "robot",
+  "es": {
+   "slug": "animales-de-la-granja-en-ingles",
+   "topic": "Animales de la granja",
+   "title": "Animales de la granja en inglés para niños: 8 palabras con pronunciación | Learn with Ian",
+   "h1": "Animales de la granja en inglés para niños",
+   "desc": "Los animales de la granja en inglés para niños de 2 a 6 años: 8 palabras con su significado y cómo se pronuncian, frases fáciles y un dibujo animado gratis.",
+   "lead": "Ocho animales de la granja en inglés, con lo que significan y cómo se dicen. Lee la lista con tu hijo, mira el episodio y repitan juntos.",
+   "words": [
+    {
+     "en": "dog",
+     "tr": "perro",
+     "say": "dog"
+    },
+    {
+     "en": "cow",
+     "tr": "vaca",
+     "say": "cau"
+    },
+    {
+     "en": "pig",
+     "tr": "cerdo",
+     "say": "pig"
+    },
+    {
+     "en": "duck",
+     "tr": "pato",
+     "say": "dak"
+    },
+    {
+     "en": "goat",
+     "tr": "cabra",
+     "say": "gout"
+    },
+    {
+     "en": "horse",
+     "tr": "caballo",
+     "say": "jors"
+    },
+    {
+     "en": "sheep",
+     "tr": "oveja",
+     "say": "chiip"
+    },
+    {
+     "en": "chicken",
+     "tr": "gallina",
+     "say": "CHI-kin"
+    }
+   ],
+   "phrases": [
+    [
+     "It is a cow.",
+     "Es una vaca."
+    ],
+    [
+     "I see a duck.",
+     "Veo un pato."
+    ],
+    [
+     "The dog is happy.",
+     "El perro está contento."
+    ]
+   ],
+   "tips": [
+    "Di el nombre del animal en inglés y haz su sonido. Tu hijo lo repite contigo.",
+    "Juega a adivinar: haz el sonido de un animal y tu hijo dice <b>cow</b>, <b>pig</b> o <b>duck</b>.",
+    "No corrijas la pronunciación. Repite tú la palabra con calma y sigue jugando."
+   ],
+   "answer": "Los animales de la granja en inglés se dicen así: <b>cow</b> es vaca, <b>pig</b> es cerdo, <b>duck</b> es pato y <b>horse</b> es caballo. Ian los presenta con dibujos y frases cortas, para que tu hijo los repita con calma.",
+   "faq": [
+    {
+     "q": "¿A qué edad pueden aprender los animales de la granja en inglés?",
+     "a": "Esta página está pensada para niños de 2 a 6 años. Los más pequeños empiezan repitiendo el nombre de un animal, y los mayores ya pueden decir frases como It is a cow."
+    },
+    {
+     "q": "¿Cuántos animales conviene enseñar al principio?",
+     "a": "Empieza con tres o cuatro, por ejemplo <b>dog</b>, <b>cow</b>, <b>pig</b> y <b>duck</b>. Cuando los reconozca sin dudar, agrega uno nuevo cada pocos días, sin apuro."
+    },
+    {
+     "q": "¿Cómo practico estos animales en inglés en casa?",
+     "a": "Mira fotos o dibujos de animales y pregunta qué animal es. Deja que tu hijo responda con una sola palabra, como <b>horse</b>, y celebra cada intento aunque la pronunciación no sea perfecta."
+    }
+   ]
+  },
+  "pt": {
+   "slug": "animais-da-fazenda-em-ingles",
+   "topic": "Animais da fazenda",
+   "title": "Animais da fazenda em inglês para crianças: 8 palavras com pronúncia | Learn with Ian",
+   "h1": "Animais da fazenda em inglês para crianças",
+   "desc": "Os animais da fazenda em inglês para crianças de 2 a 6 anos: 8 palavras com o significado e como se pronunciam, frases fáceis e um desenho animado grátis.",
+   "lead": "Oito animais da fazenda em inglês, com o que significam e como se falam. Leia a lista com seu filho, assistam ao episódio e repitam juntos.",
+   "words": [
+    {
+     "en": "dog",
+     "tr": "cachorro",
+     "say": "dóg"
+    },
+    {
+     "en": "cow",
+     "tr": "vaca",
+     "say": "cáu"
+    },
+    {
+     "en": "pig",
+     "tr": "porco",
+     "say": "pig"
+    },
+    {
+     "en": "duck",
+     "tr": "pato",
+     "say": "dâk"
+    },
+    {
+     "en": "goat",
+     "tr": "cabra",
+     "say": "gôut"
+    },
+    {
+     "en": "horse",
+     "tr": "cavalo",
+     "say": "hórs"
+    },
+    {
+     "en": "sheep",
+     "tr": "ovelha",
+     "say": "xip"
+    },
+    {
+     "en": "chicken",
+     "tr": "galinha",
+     "say": "TCHI-kin"
+    }
+   ],
+   "phrases": [
+    [
+     "It is a cow.",
+     "É uma vaca."
+    ],
+    [
+     "I see a duck.",
+     "Eu vejo um pato."
+    ],
+    [
+     "The dog is happy.",
+     "O cachorro está feliz."
+    ]
+   ],
+   "tips": [
+    "Fale o nome do animal em inglês e faça o som dele. Seu filho repete com você.",
+    "Brinque de adivinhar: faça o som de um animal e seu filho diz <b>cow</b>, <b>pig</b> ou <b>duck</b>.",
+    "Não corrija a pronúncia. Repita a palavra com calma e continue brincando."
+   ],
+   "answer": "Os animais da fazenda em inglês se dizem assim: <b>cow</b> é vaca, <b>pig</b> é porco, <b>duck</b> é pato e <b>horse</b> é cavalo. O Ian apresenta cada um com desenhos e frases curtas, para a criança repetir com calma.",
+   "faq": [
+    {
+     "q": "Com que idade a criança pode aprender os animais da fazenda em inglês?",
+     "a": "Esta página foi feita para crianças de 2 a 6 anos. Os menores começam repetindo o nome de um animal, e os maiores já conseguem dizer frases como It is a cow."
+    },
+    {
+     "q": "Quantos animais devo ensinar no começo?",
+     "a": "Comece com três ou quatro, por exemplo <b>dog</b>, <b>cow</b>, <b>pig</b> e <b>duck</b>. Quando a criança reconhecer sem hesitar, acrescente um animal novo a cada poucos dias, sem pressa."
+    },
+    {
+     "q": "Como praticar esses animais em inglês em casa?",
+     "a": "Olhem fotos ou desenhos de animais e pergunte qual animal é. Deixe a criança responder com uma palavra só, como <b>horse</b>, e comemore cada tentativa, mesmo que a pronúncia não saia perfeita."
+    }
+   ]
+  },
+  "fr": {
+   "slug": "animaux-de-la-ferme-en-anglais",
+   "topic": "Animaux de la ferme",
+   "title": "Animaux de la ferme en anglais : 8 mots à prononcer | Learn with Ian",
+   "h1": "Animaux de la ferme en anglais pour enfants",
+   "desc": "Les animaux de la ferme en anglais pour enfants de 2 à 6 ans : 8 mots, leur sens et leur prononciation, des phrases faciles et un dessin animé gratuit.",
+   "lead": "Huit animaux de la ferme en anglais, avec leur sens et leur prononciation. Lisez la liste avec votre enfant, regardez l'épisode et répétez ensemble.",
+   "words": [
+    {
+     "en": "dog",
+     "tr": "chien",
+     "say": "dog"
+    },
+    {
+     "en": "cow",
+     "tr": "vache",
+     "say": "caou"
+    },
+    {
+     "en": "pig",
+     "tr": "cochon",
+     "say": "pigue"
+    },
+    {
+     "en": "duck",
+     "tr": "canard",
+     "say": "deuk"
+    },
+    {
+     "en": "goat",
+     "tr": "chèvre",
+     "say": "gôt"
+    },
+    {
+     "en": "horse",
+     "tr": "cheval",
+     "say": "horss"
+    },
+    {
+     "en": "sheep",
+     "tr": "mouton",
+     "say": "chîpe"
+    },
+    {
+     "en": "chicken",
+     "tr": "poule",
+     "say": "TCHI-kine"
+    }
+   ],
+   "phrases": [
+    [
+     "It is a cow.",
+     "C'est une vache."
+    ],
+    [
+     "I see a duck.",
+     "Je vois un canard."
+    ],
+    [
+     "The dog is happy.",
+     "Le chien est content."
+    ]
+   ],
+   "tips": [
+    "Dites le nom de l'animal en anglais et faites son cri. Votre enfant le répète avec vous.",
+    "Jouez à deviner : faites le cri d'un animal et votre enfant dit <b>cow</b>, <b>pig</b> ou <b>duck</b>.",
+    "Ne corrigez pas la prononciation. Répétez simplement le mot calmement et continuez à jouer."
+   ],
+   "answer": "Voici les animaux de la ferme en anglais : <b>cow</b> est la vache, <b>pig</b> le cochon, <b>duck</b> le canard et <b>horse</b> le cheval. Ian les présente avec des images et des phrases courtes, pour que votre enfant les répète tranquillement.",
+   "faq": [
+    {
+     "q": "À quel âge peut-on apprendre les animaux de la ferme en anglais ?",
+     "a": "Cette page est faite pour les enfants de 2 à 6 ans. Les plus petits commencent par répéter le nom d'un animal, et les plus grands peuvent déjà dire des phrases comme It is a cow."
+    },
+    {
+     "q": "Combien d'animaux faut-il apprendre au début ?",
+     "a": "Commencez par trois ou quatre, par exemple <b>dog</b>, <b>cow</b>, <b>pig</b> et <b>duck</b>. Quand votre enfant les reconnaît sans hésiter, ajoutez un nouvel animal tous les quelques jours, sans vous presser."
+    },
+    {
+     "q": "Comment pratiquer ces animaux en anglais à la maison ?",
+     "a": "Regardez des photos ou des dessins d'animaux et demandez quel est cet animal. Laissez votre enfant répondre avec un seul mot, comme <b>horse</b>, et encouragez chaque essai, même si la prononciation n'est pas parfaite."
+    }
+   ]
+  },
+  "de": {
+   "slug": "bauernhoftiere-auf-englisch-fuer-kinder",
+   "topic": "Bauernhoftiere",
+   "title": "Bauernhoftiere auf Englisch: 8 Wörter mit Aussprache | Learn with Ian",
+   "h1": "Bauernhoftiere auf Englisch für Kinder",
+   "desc": "Bauernhoftiere auf Englisch für Kinder von 2 bis 6 Jahren: 8 Wörter mit Bedeutung und Aussprache, einfache Sätze und ein kostenloser Cartoon.",
+   "lead": "Acht Bauernhoftiere auf Englisch, mit Bedeutung und Aussprache. Lies die Liste gemeinsam mit deinem Kind, schau die Folge an und sprecht die Wörter zusammen nach.",
+   "words": [
+    {
+     "en": "dog",
+     "tr": "Hund",
+     "say": "dogg"
+    },
+    {
+     "en": "cow",
+     "tr": "Kuh",
+     "say": "kau"
+    },
+    {
+     "en": "pig",
+     "tr": "Schwein",
+     "say": "pigg"
+    },
+    {
+     "en": "duck",
+     "tr": "Ente",
+     "say": "dack"
+    },
+    {
+     "en": "goat",
+     "tr": "Ziege",
+     "say": "goht"
+    },
+    {
+     "en": "horse",
+     "tr": "Pferd",
+     "say": "hors"
+    },
+    {
+     "en": "sheep",
+     "tr": "Schaf",
+     "say": "schiep"
+    },
+    {
+     "en": "chicken",
+     "tr": "Huhn",
+     "say": "TSCHI-kin"
+    }
+   ],
+   "phrases": [
+    [
+     "It is a cow.",
+     "Das ist eine Kuh."
+    ],
+    [
+     "I see a duck.",
+     "Ich sehe eine Ente."
+    ],
+    [
+     "The dog is happy.",
+     "Der Hund ist fröhlich."
+    ]
+   ],
+   "tips": [
+    "Sag den Namen des Tieres auf Englisch und mach sein Geräusch. Dein Kind spricht es mit dir nach.",
+    "Spielt Raten: Mach das Geräusch eines Tieres, und dein Kind sagt <b>cow</b>, <b>pig</b> oder <b>duck</b>.",
+    "Verbessere die Aussprache nicht. Sag das Wort in Ruhe noch einmal und spielt weiter."
+   ],
+   "answer": "Die Bauernhoftiere heißen auf Englisch so: <b>cow</b> ist die Kuh, <b>pig</b> ist das Schwein, <b>duck</b> ist die Ente und <b>horse</b> ist das Pferd. Ian zeigt sie mit Bildern und kurzen Sätzen, damit dein Kind sie in Ruhe nachsprechen kann.",
+   "faq": [
+    {
+     "q": "Ab welchem Alter können Kinder Bauernhoftiere auf Englisch lernen?",
+     "a": "Diese Seite ist für Kinder von 2 bis 6 Jahren gedacht. Die Kleinsten sprechen zuerst nur den Namen eines Tieres nach, die Größeren können schon Sätze sagen wie It is a cow."
+    },
+    {
+     "q": "Wie viele Tiere sollte ich am Anfang zeigen?",
+     "a": "Fang mit drei oder vier an, zum Beispiel <b>dog</b>, <b>cow</b>, <b>pig</b> und <b>duck</b>. Wenn dein Kind sie sicher erkennt, nimm alle paar Tage ein neues dazu, ohne Eile."
+    },
+    {
+     "q": "Wie übe ich die Bauernhoftiere zu Hause auf Englisch?",
+     "a": "Schaut euch Fotos oder Bilder von Tieren an und frag, welches Tier es ist. Lass dein Kind mit einem einzigen Wort antworten, zum Beispiel <b>horse</b>, und freu dich über jeden Versuch, auch wenn die Aussprache nicht perfekt ist."
+    }
+   ]
+  },
+  "it": {
+   "slug": "animali-della-fattoria-in-inglese-per-bambini",
+   "topic": "Animali della fattoria",
+   "title": "Animali della fattoria in inglese per bambini | Learn with Ian",
+   "h1": "Animali della fattoria in inglese per bambini",
+   "desc": "Gli animali della fattoria in inglese per bambini da 2 a 6 anni: 8 parole con significato e pronuncia, frasi facili e un cartone animato gratis.",
+   "lead": "Otto animali della fattoria in inglese, con il loro significato e il modo di dirli. Leggi la lista con il tuo bambino, guarda l'episodio e ripetete insieme.",
+   "words": [
+    {
+     "en": "dog",
+     "tr": "cane",
+     "say": "dog"
+    },
+    {
+     "en": "cow",
+     "tr": "mucca",
+     "say": "cau"
+    },
+    {
+     "en": "pig",
+     "tr": "maiale",
+     "say": "pig"
+    },
+    {
+     "en": "duck",
+     "tr": "anatra",
+     "say": "dac"
+    },
+    {
+     "en": "goat",
+     "tr": "capra",
+     "say": "gout"
+    },
+    {
+     "en": "horse",
+     "tr": "cavallo",
+     "say": "ors"
+    },
+    {
+     "en": "sheep",
+     "tr": "pecora",
+     "say": "sciip"
+    },
+    {
+     "en": "chicken",
+     "tr": "gallina",
+     "say": "CIC-chin"
+    }
+   ],
+   "phrases": [
+    [
+     "It is a cow.",
+     "È una mucca."
+    ],
+    [
+     "I see a duck.",
+     "Vedo un'anatra."
+    ],
+    [
+     "The dog is happy.",
+     "Il cane è contento."
+    ]
+   ],
+   "tips": [
+    "Dì il nome dell'animale in inglese e fai il suo verso. Il tuo bambino lo ripete con te.",
+    "Gioca a indovinare: fai il verso di un animale e il tuo bambino dice <b>cow</b>, <b>pig</b> o <b>duck</b>.",
+    "Non correggere la pronuncia. Ripeti tu la parola con calma e continua a giocare."
+   ],
+   "answer": "Gli animali della fattoria in inglese si dicono così: <b>cow</b> è mucca, <b>pig</b> è maiale, <b>duck</b> è anatra e <b>horse</b> è cavallo. Ian li presenta con disegni e frasi brevi, perché il tuo bambino li ripeta con calma.",
+   "faq": [
+    {
+     "q": "A che età si possono imparare gli animali della fattoria in inglese?",
+     "a": "Questa pagina è pensata per bambini da 2 a 6 anni. I più piccoli iniziano ripetendo il nome di un animale, i più grandi riescono già a dire frasi come It is a cow."
+    },
+    {
+     "q": "Quanti animali conviene insegnare all'inizio?",
+     "a": "Comincia con tre o quattro, per esempio <b>dog</b>, <b>cow</b>, <b>pig</b> e <b>duck</b>. Quando li riconosce senza esitare, aggiungine uno nuovo ogni pochi giorni, senza fretta."
+    },
+    {
+     "q": "Come faccio esercitare questi animali in inglese a casa?",
+     "a": "Guarda foto o disegni di animali e chiedi che animale è. Lascia che il tuo bambino risponda con una sola parola, come <b>horse</b>, e festeggia ogni tentativo, anche se la pronuncia non è perfetta."
+    }
+   ]
+  }
  }
 ]
