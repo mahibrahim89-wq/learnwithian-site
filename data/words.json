@@ -2236,9 +2236,9 @@
   "pt": {
    "slug": "formas-em-ingles",
    "topic": "Formas",
-   "title": "As formas em inglês para crianças: 5 palavras com pronúncia | Learn with Ian",
+   "title": "Formas em inglês: circle, square, triangle e mais 2 palavras | Learn with Ian",
    "h1": "As formas em inglês para crianças",
-   "desc": "As formas em inglês para crianças de 2 a 6 anos: 5 palavras com o significado e como se pronunciam, frases fáceis e um desenho animado grátis para ouvir.",
+   "desc": "Aprenda as formas em inglês com 5 palavras para crianças de 2 a 6 anos: significado, pronúncia e frases fáceis. Grátis, com desenho animado para ouvir.",
    "lead": "Cinco palavras em inglês para falar de formas, com o que significam e como se falam. Leia a lista com seu filho, assistam ao episódio e repitam juntos.",
    "words": [
     {
@@ -2286,7 +2286,7 @@
     "Desenhe com o dedo no ar um <b>circle</b>, um <b>square</b> e um <b>triangle</b>. Seu filho imita você.",
     "Não corrija a pronúncia. Repita a palavra com calma e continue brincando."
    ],
-   "answer": "As formas em inglês se dizem assim: <b>circle</b> (círculo), <b>square</b> (quadrado) e <b>triangle</b> (triângulo). Para falar delas também servem <b>shape</b> (forma) e <b>corner</b> (canto).",
+   "answer": "Em inglês, as formas se dizem <b>circle</b> (círculo), <b>square</b> (quadrado) e <b>triangle</b> (triângulo). Para falar delas, use também <b>shape</b> (forma) e <b>corner</b> (canto). Cada palavra vem com a pronúncia e uma frase fácil.",
    "faq": [
     {
      "q": "Com que idade meu filho pode aprender as formas em inglês?",
@@ -2299,6 +2299,15 @@
     {
      "q": "Como ajudar meu filho a repetir a palavra triangle se ele tiver dificuldade?",
      "a": "Fale por partes e devagar: TRÁI, an, gou, e depois junte tudo. Não precisa corrigir toda vez; se você repetir direitinho na frase seguinte, ele ouve de novo sem pressão. Vocês podem brincar de desenhar o triangle no ar com o dedo enquanto dizem a palavra."
+    }
+   ],
+   "boosted": "2026-12-05",
+   "title_history": [
+    {
+     "date": "2026-12-05",
+     "old": "As formas em inglês para crianças: 5 palavras com pronúncia | Learn with Ian",
+     "impressions": 1,
+     "position": 11
     }
    ]
   },
@@ -2980,9 +2989,9 @@
   "es": {
    "slug": "cuenta-regresiva-en-ingles",
    "topic": "Cuenta regresiva",
-   "title": "La cuenta regresiva en inglés para niños: 7 palabras con pronunciación | Learn with Ian",
+   "title": "Cuenta regresiva en inglés: count down y contar de 10 a 6 para niños | Learn with Ian",
    "h1": "La cuenta regresiva en inglés para niños",
-   "desc": "Contar del 6 al 10 y la cuenta regresiva en inglés para niños de 2 a 6 años: 7 palabras con significado y pronunciación, y un dibujo animado gratis.",
+   "desc": "Cómo se dice cuenta regresiva en inglés: count down. Aprende 7 palabras con pronunciación, cuenta de 10 a 6 y mira un dibujo animado gratis. Para niños de 2 a 6 años.",
    "lead": "Siete palabras para contar del 6 al 10 y hacer la cuenta regresiva en inglés. Lee la lista con tu hijo, mira el episodio y repitan juntos.",
    "words": [
     {
@@ -3040,7 +3049,7 @@
     "Haz la cuenta regresiva desde <b>ten</b> hasta uno y al final salten juntos.",
     "No corrijas la pronunciación. Repite tú el número con calma y sigue jugando."
    ],
-   "answer": "La cuenta regresiva en inglés se dice <b>count down</b>, y se cuenta así: <b>ten</b> (diez), <b>nine</b> (nueve), <b>eight</b> (ocho). Prueben a bajar con los dedos de diez hasta seis, y al final señalen una estrella.",
+   "answer": "La cuenta regresiva en inglés se dice <b>count down</b>. Se cuenta así: <b>ten</b> (diez), <b>nine</b> (nueve), <b>eight</b> (ocho). Prueben a bajar con los dedos de diez hasta seis, y al final señalen una estrella.",
    "faq": [
     {
      "q": "¿A qué edad pueden aprender la cuenta regresiva en inglés?",
@@ -3053,6 +3062,15 @@
     {
      "q": "¿Cómo se pronuncian seven y eight?",
      "a": "<b>Seven</b> se dice SÉ-ven, con la fuerza en la primera parte. <b>Eight</b> suena como eit, corto y claro. Díganlo despacio varias veces y dejen que su hijo o hija los imite sin corregirle cada detalle."
+    }
+   ],
+   "boosted": "2026-12-05",
+   "title_history": [
+    {
+     "date": "2026-12-05",
+     "old": "La cuenta regresiva en inglés para niños: 7 palabras con pronunciación | Learn with Ian",
+     "impressions": 1,
+     "position": 8
     }
    ]
   },
