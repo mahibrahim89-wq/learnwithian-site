@@ -530,5 +530,59 @@
         "store": "TPT"
       }
     ]
+  },
+  {
+    "id": "LZlH-ahGnH0",
+    "title": "Bath Time for Toddlers | Ian's Bubble Bath | Learn with Ian",
+    "published": "2026-12-05T13:43:52+00:00",
+    "links": [
+      {
+        "label": "Zoo Animals Coloring Book with Ian (Amazon paperback)",
+        "url": "https://www.amazon.com/dp/B0HRRWB3TR",
+        "store": "Amazon"
+      },
+      {
+        "label": "\nAll Ian books in one bundle",
+        "url": "https://learnwithian.gumroad.com/l/jwxgyp",
+        "store": "Gumroad"
+      },
+      {
+        "label": "\nAll Ian printables & eBooks",
+        "url": "https://payhip.com/LearnWithIan",
+        "store": "Payhip"
+      },
+      {
+        "label": "\nZazzle kids T-shirts",
+        "url": "https://www.zazzle.com/store/learnwithian",
+        "store": "Zazzle"
+      }
+    ]
+  },
+  {
+    "id": "omAcwqbfriE",
+    "title": "Getting Dressed for Toddlers | Ian's Red Shoes | Learn with Ian",
+    "published": "2026-12-05T16:15:50+00:00",
+    "links": [
+      {
+        "label": "Zoo Animals Coloring Book with Ian (Amazon paperback)",
+        "url": "https://www.amazon.com/dp/B0HRRWB3TR",
+        "store": "Amazon"
+      },
+      {
+        "label": "\nAll Ian books in one bundle",
+        "url": "https://learnwithian.gumroad.com/l/jwxgyp",
+        "store": "Gumroad"
+      },
+      {
+        "label": "\nAll Ian printables & eBooks",
+        "url": "https://payhip.com/LearnWithIan",
+        "store": "Payhip"
+      },
+      {
+        "label": "\nZazzle kids T-shirts",
+        "url": "https://www.zazzle.com/store/learnwithian",
+        "store": "Zazzle"
+      }
+    ]
   }
 ]

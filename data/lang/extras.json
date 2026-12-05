@@ -99,6 +99,16 @@
    "activity": "L'ordre du bain. Posez une serviette, un savon, un verre et un petit canard en plastique, ou un canard dessiné sur du papier. À tour de rôle, chaque enfant choisit un objet et dit son nom. Ensuite, ensemble, ils placent les quatre objets dans l'ordre du bain : entrer, se laver, jouer, se sécher.",
    "tips": "Laissez votre enfant nommer chaque objet de la salle de bain pendant que vous les utilisez : baignoire, savon, canard, serviette. | Faites des bulles avec de l'eau et du savon dans un verre, et comptez-les ensemble. | Après le bain, enveloppez-vous dans une serviette et dites les étapes : se laver, éclabousser, se sécher, se blottir.",
    "words": "duck = canard | soap = savon | towel = serviette"
+  },
+  "omAcwqbfriE": {
+   "title": "Les chaussures rouges d'Ian",
+   "goal": "Les enfants nomment les vêtements (chemise, pantalon, chaussettes, chaussures, robe, bouton) et disent l'ordre pour s'habiller le matin.",
+   "before": "Montrez une chaussette ou une chaussure. Demandez : « Qu'est-ce que c'est ? Qu'est-ce que tu mets le matin ? »",
+   "pause": "De quelle couleur est la chemise d'Ian ? | Qu'est-ce qu'Ian met sur ses pieds avant les chaussures ? | De quelle couleur sont les chaussures d'Ian ?",
+   "after": "Demandez à chaque enfant de dire un vêtement qu'il porte aujourd'hui et de le montrer du doigt.",
+   "activity": "L'ordre pour s'habiller. Posez au centre une chemise, un pantalon, une paire de chaussettes et des chaussures, pris dans le coffre à déguisements ou dans les objets trouvés. À tour de rôle, chaque enfant choisit un vêtement, dit son nom et le pose par terre dans l'ordre pour s'habiller : chemise, pantalon, chaussettes, chaussures.",
+   "tips": "Laissez votre enfant nommer chaque vêtement pendant qu'il l'enfile : chemise, pantalon, chaussettes, chaussures. | Posez les vêtements du lendemain sur le lit, dans l'ordre, et demandez à votre enfant de montrer lequel vient en premier. | Jouez avec les boutons : comptez ensemble les boutons d'un manteau ou d'une chemise.",
+   "words": "shirt = chemise | socks = chaussettes | shoes = chaussures"
   }
  },
  "de": {
@@ -201,6 +211,16 @@
    "activity": "Reihenfolge beim Baden. Leg ein Handtuch, eine Seife, einen Becher und eine Spielzeugente oder eine auf Papier gemalte Ente bereit. Reihum sucht sich jedes Kind eine Sache aus und sagt ihren Namen. Dann legt ihr gemeinsam alle vier in die Reihenfolge des Bades: einsteigen, waschen, spielen, abtrocknen.",
    "tips": "Lass dein Kind jede Sache im Bad benennen, während ihr sie benutzt: Badewanne, Seife, Ente, Handtuch. | Macht mit Wasser und Seife Blasen in einem Becher und zählt sie gemeinsam. | Wickelt euch nach dem Bad in ein Handtuch und sagt die Schritte: waschen, spritzen, abtrocknen, einkuscheln.",
    "words": "duck = Ente | soap = Seife | towel = Handtuch"
+  },
+  "omAcwqbfriE": {
+   "title": "Ians rote Schuhe",
+   "goal": "Die Kinder benennen Kleidungsstücke (shirt, pants, socks, shoes, dress, button) und sagen, in welcher Reihenfolge man sich morgens anzieht.",
+   "before": "Zeig eine Socke oder einen Schuh. Frag: Was ist das? Was ziehst du morgens an?",
+   "pause": "Welche Farbe hat Ians Hemd? | Was zieht Ian an die Füße, bevor er die Schuhe anzieht? | Welche Farbe haben Ians Schuhe?",
+   "after": "Bitte jedes Kind, ein Kleidungsstück zu nennen, das es heute trägt, und darauf zu zeigen.",
+   "activity": "Die Reihenfolge beim Anziehen. Leg ein Hemd, eine Hose, ein Paar Socken und ein Paar Schuhe aus der Verkleidungskiste oder der Fundkiste in die Mitte. Jedes Kind wählt der Reihe nach ein Kleidungsstück, sagt den Namen und legt es in der richtigen Reihenfolge zum Anziehen auf den Boden: shirt, pants, socks, shoes.",
+   "tips": "Lass dein Kind jedes Kleidungsstück benennen, während es sich anzieht: shirt, pants, socks, shoes. | Legt die Kleidung für morgen der Reihe nach aufs Bett. Dein Kind zeigt, was zuerst drankommt. | Spielt mit den Knöpfen: Zählt gemeinsam die Knöpfe an einer Jacke oder einem Hemd.",
+   "words": "shirt = Hemd | socks = Socken | shoes = Schuhe"
   }
  },
  "it": {
@@ -303,6 +323,16 @@
    "activity": "L'ordine del bagnetto. Metti un asciugamano, un sapone, un bicchiere e una paperella di gomma o una papera disegnata su un foglio. A turno, ogni bambino sceglie una cosa e dice il suo nome; poi insieme mettete le quattro cose nell'ordine del bagnetto: entrare, lavarsi, giocare, asciugarsi.",
    "tips": "Lascia che tuo figlio dica il nome di ogni cosa del bagno mentre la usate: vasca, sapone, papera, asciugamano. | Fate le bolle con acqua e sapone in un bicchiere e contatele insieme. | Dopo il bagnetto, avvolgetevi in un asciugamano e dite i passaggi: lavarsi, schizzare, asciugarsi, accoccolarsi.",
    "words": "duck = papera | soap = sapone | towel = asciugamano"
+  },
+  "omAcwqbfriE": {
+   "title": "Le scarpe rosse di Ian",
+   "goal": "I bambini dicono il nome dei vestiti (camicia, pantaloni, calzini, scarpe, vestito, bottone) e l'ordine in cui ci si veste la mattina.",
+   "before": "Mostra un calzino o una scarpa. Chiedi: che cos'è questo? Che cosa ti metti la mattina?",
+   "pause": "Di che colore è la camicia di Ian? | Che cosa si mette Ian ai piedi prima delle scarpe? | Di che colore sono le scarpe di Ian?",
+   "after": "Chiedi a ogni bambino di dire un capo che indossa oggi e di indicarlo.",
+   "activity": "L'ordine per vestirsi. Metti al centro una camicia, un paio di pantaloni, un paio di calzini e un paio di scarpe, presi dal baule dei travestimenti o dagli oggetti smarriti. A turno, ogni bambino sceglie un capo, dice il suo nome e lo appoggia per terra nell'ordine in cui ci si veste: camicia, pantaloni, calzini, scarpe.",
+   "tips": "Lascia che tuo figlio dica il nome di ogni capo mentre lo indossa: camicia, pantaloni, calzini, scarpe. | Metti i vestiti del giorno dopo sul letto, in ordine, e chiedi a tuo figlio di indicare quale va per primo. | Gioca con i bottoni: conta insieme a lui i bottoni di un cappotto o di una camicia.",
+   "words": "shirt = camicia | socks = calzini | shoes = scarpe"
   }
  }
 }
