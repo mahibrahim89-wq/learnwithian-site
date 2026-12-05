@@ -22,7 +22,10 @@
   "Verbos de acción": "Verbes d'action",
   "Días de la semana": "Jours de la semaine",
   "Animales de la granja": "Animaux de la ferme",
-  "Movimiento animal": "Mouvements d'animaux"
+  "Movimiento animal": "Mouvements d'animaux",
+  "Saludos y cortesía": "Salutations et politesse",
+  "Sentimientos": "Émotions",
+  "Figuras": "Formes"
  },
  "de": {
   "Colores": "Farben",
@@ -47,7 +50,10 @@
   "Frutas": "Obst",
   "Días de la semana": "Wochentage",
   "Animales de la granja": "Bauernhoftiere",
-  "Movimiento animal": "Tierbewegungen"
+  "Movimiento animal": "Tierbewegungen",
+  "Sentimientos": "Gefühle",
+  "Saludos y cortesía": "Begrüßungen und Höflichkeit",
+  "Figuras": "Formen"
  },
  "it": {
   "Colores": "Colori",
@@ -72,6 +78,9 @@
   "Frutas": "Frutta",
   "Días de la semana": "Giorni della settimana",
   "Animales de la granja": "Animali della fattoria",
-  "Movimiento animal": "Movimenti degli animali"
+  "Movimiento animal": "Movimenti degli animali",
+  "Saludos y cortesía": "Saluti e buone maniere",
+  "Sentimientos": "Emozioni",
+  "Figuras": "Figure"
  }
 }

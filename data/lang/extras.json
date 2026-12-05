@@ -89,6 +89,16 @@
    "activity": "Jeu de la marchande. Mettez de la nourriture en jouet ou des dessins d'aliments sur papier, un panier et un sac. À tour de rôle, chaque enfant est l'acheteur : il demande deux aliments par leur nom, les met dans le panier, puis remplit le sac.",
    "tips": "Au supermarché, laissez votre enfant trouver les pommes, les bananes ou le pain et dire leurs noms. | Jouez à la marchande à la maison avec de la nourriture de la cuisine : votre enfant demande chaque chose par son nom. | Avant de sortir, nommez chaque vêtement que l'on met : manteau, bonnet, écharpe, bottes.",
    "words": "apple = pomme | bread = pain | milk = lait"
+  },
+  "LZlH-ahGnH0": {
+   "title": "Le bain de bulles d'Ian",
+   "goal": "Les enfants nomment des objets de la salle de bain (baignoire, bulles, canard, savon, éclabousser, serviette) et disent les étapes d'un bain tranquille : se laver, se rincer, se sécher et se mettre à l'aise.",
+   "before": "Montrez une serviette ou un savon. Demandez : où est-ce qu'on utilise ça ? Que fais-tu à l'heure du bain ?",
+   "pause": "Qu'y a-t-il dans la baignoire avec Ian ? | Qu'est-ce qu'on utilise pour se laver ? | Dans quoi Ian s'enveloppe-t-il après le bain ?",
+   "after": "Mimez ensemble les étapes du bain sans eau : entrer dans la baignoire, se laver avec du savon, éclabousser, se sécher avec la serviette et se blottir.",
+   "activity": "L'ordre du bain. Posez une serviette, un savon, un verre et un petit canard en plastique, ou un canard dessiné sur du papier. À tour de rôle, chaque enfant choisit un objet et dit son nom. Ensuite, ensemble, ils placent les quatre objets dans l'ordre du bain : entrer, se laver, jouer, se sécher.",
+   "tips": "Laissez votre enfant nommer chaque objet de la salle de bain pendant que vous les utilisez : baignoire, savon, canard, serviette. | Faites des bulles avec de l'eau et du savon dans un verre, et comptez-les ensemble. | Après le bain, enveloppez-vous dans une serviette et dites les étapes : se laver, éclabousser, se sécher, se blottir.",
+   "words": "duck = canard | soap = savon | towel = serviette"
   }
  },
  "de": {
@@ -181,6 +191,16 @@
    "activity": "Kaufladen spielen. Leg Spielzeuglebensmittel oder Bilder von Lebensmitteln auf Papier, einen Korb und eine Tasche bereit. Reihum ist jedes Kind der Käufer: Es nennt zwei Lebensmittel beim Namen, legt sie in den Korb und füllt dann die Tasche.",
    "tips": "Lass dein Kind im Supermarkt die Äpfel, die Bananen oder das Brot suchen und ihre Namen sagen. | Spielt zu Hause Kaufladen mit Lebensmitteln aus der Küche: Dein Kind nennt jede Sache beim Namen. | Nennt vor dem Rausgehen jedes Kleidungsstück, das dein Kind anzieht: Mantel, Mütze, Schal, Stiefel.",
    "words": "apple = Apfel | bread = Brot | milk = Milch"
+  },
+  "LZlH-ahGnH0": {
+   "title": "Ians Schaumbad",
+   "goal": "Die Kinder benennen Dinge im Badezimmer (Badewanne, Seifenblasen, Ente, Seife, spritzen, Handtuch) und sagen die Schritte eines ruhigen Bades: waschen, abspülen, abtrocknen und es sich gemütlich machen.",
+   "before": "Zeig ein Handtuch oder ein Stück Seife. Frag: Wo benutzen wir das? Was machst du zur Badezeit?",
+   "pause": "Was ist mit Ian in der Badewanne? | Womit machen wir uns sauber? | Worin wird Ian nach dem Bad eingewickelt?",
+   "after": "Spielt gemeinsam die Schritte des Bades ohne Wasser nach: in die Badewanne steigen, sich mit Seife waschen, spritzen, sich mit dem Handtuch abtrocknen und sich einkuscheln.",
+   "activity": "Reihenfolge beim Baden. Leg ein Handtuch, eine Seife, einen Becher und eine Spielzeugente oder eine auf Papier gemalte Ente bereit. Reihum sucht sich jedes Kind eine Sache aus und sagt ihren Namen. Dann legt ihr gemeinsam alle vier in die Reihenfolge des Bades: einsteigen, waschen, spielen, abtrocknen.",
+   "tips": "Lass dein Kind jede Sache im Bad benennen, während ihr sie benutzt: Badewanne, Seife, Ente, Handtuch. | Macht mit Wasser und Seife Blasen in einem Becher und zählt sie gemeinsam. | Wickelt euch nach dem Bad in ein Handtuch und sagt die Schritte: waschen, spritzen, abtrocknen, einkuscheln.",
+   "words": "duck = Ente | soap = Seife | towel = Handtuch"
   }
  },
  "it": {
@@ -273,6 +293,16 @@
    "activity": "Gioco del negozietto. Metti cibo giocattolo o disegni di cibo su carta, un cestino e una borsa. A turno, ogni bambino fa il cliente: chiede due alimenti per nome, li mette nel cestino e poi riempie la borsa.",
    "tips": "Al supermercato, lascia che tuo figlio trovi le mele, le banane o il pane e ne dica i nomi. | Giocate al negozietto a casa con il cibo della cucina: tuo figlio chiede ogni cosa per nome. | Prima di uscire, nominate ogni capo che si indossa: cappotto, cappello, sciarpa, stivali.",
    "words": "apple = mela | bread = pane | milk = latte"
+  },
+  "LZlH-ahGnH0": {
+   "title": "Il bagnetto con le bolle di Ian",
+   "goal": "I bambini nominano le cose del bagno (vasca, bolle, papera, sapone, schizzare, asciugamano) e dicono i passaggi di un bagnetto tranquillo: lavarsi, sciacquarsi, asciugarsi e mettersi comodi.",
+   "before": "Mostra un asciugamano o un sapone. Chiedi: dove lo usiamo? Che cosa fai all'ora del bagnetto?",
+   "pause": "Che cosa c'è nella vasca con Ian? | Che cosa usiamo per pulirci? | Con che cosa si avvolge Ian dopo il bagnetto?",
+   "after": "Mimate insieme i passaggi del bagnetto senza acqua: entrare nella vasca, lavarsi con il sapone, schizzare, asciugarsi con l'asciugamano e accoccolarsi.",
+   "activity": "L'ordine del bagnetto. Metti un asciugamano, un sapone, un bicchiere e una paperella di gomma o una papera disegnata su un foglio. A turno, ogni bambino sceglie una cosa e dice il suo nome; poi insieme mettete le quattro cose nell'ordine del bagnetto: entrare, lavarsi, giocare, asciugarsi.",
+   "tips": "Lascia che tuo figlio dica il nome di ogni cosa del bagno mentre la usate: vasca, sapone, papera, asciugamano. | Fate le bolle con acqua e sapone in un bicchiere e contatele insieme. | Dopo il bagnetto, avvolgetevi in un asciugamano e dite i passaggi: lavarsi, schizzare, asciugarsi, accoccolarsi.",
+   "words": "duck = papera | soap = sapone | towel = asciugamano"
   }
  }
 }

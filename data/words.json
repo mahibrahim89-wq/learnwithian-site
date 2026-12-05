@@ -3166,15 +3166,15 @@
   "fr": {
    "slug": "compte-a-rebours-en-anglais-enfants",
    "topic": "Compte à rebours",
-   "title": "Compte à rebours en anglais pour enfants : 7 mots | Learn with Ian",
-   "h1": "Le compte à rebours en anglais pour enfants",
-   "desc": "Compter de 6 à 10 et faire le compte à rebours en anglais, pour enfants de 2 à 6 ans : 7 mots avec sens et prononciation, et un dessin animé gratuit.",
+   "title": "Compte à rebours en anglais : count down de 10 à 6 | Learn with Ian",
+   "h1": "Le compte à rebours en anglais pour les enfants",
+   "desc": "Compte à rebours en anglais : count down. 7 mots avec prononciation, de 10 à 6, et un dessin animé gratuit. Pour les enfants de 2 à 6 ans.",
    "lead": "Sept mots pour compter de 6 à 10 et faire le compte à rebours en anglais. Lisez la liste avec votre enfant, regardez l'épisode et répétez ensemble.",
    "words": [
     {
      "en": "star",
      "tr": "étoile",
-     "say": "star"
+     "say": "staar"
     },
     {
      "en": "six",
@@ -3189,22 +3189,22 @@
     {
      "en": "eight",
      "tr": "huit",
-     "say": "èït"
+     "say": "éït"
     },
     {
      "en": "nine",
      "tr": "neuf",
-     "say": "naïne"
+     "say": "naïn"
     },
     {
      "en": "ten",
      "tr": "dix",
-     "say": "tène"
+     "say": "tèn"
     },
     {
      "en": "count down",
      "tr": "compte à rebours",
-     "say": "kaount daoune"
+     "say": "kaount DAOUN"
     }
    ],
    "phrases": [
@@ -3222,38 +3222,47 @@
     ]
    ],
    "tips": [
-    "Montrez vos doigts et dites <b>six</b>, <b>seven</b>, <b>eight</b>. Votre enfant compte avec vous.",
+    "Montrez les doigts de vos mains et dites <b>six</b>, <b>seven</b>, <b>eight</b>. Votre enfant compte avec vous.",
     "Faites le compte à rebours de <b>ten</b> jusqu'à un, puis sautez ensemble à la fin.",
     "Ne corrigez pas la prononciation. Répétez le nombre calmement et continuez à jouer."
    ],
-   "answer": "Le compte à rebours en anglais se dit <b>count down</b>, et on compte ainsi : <b>ten</b> (dix), <b>nine</b> (neuf), <b>eight</b> (huit). Essayez de descendre avec les doigts de dix à six, puis montrez une étoile du doigt.",
+   "answer": "Le compte à rebours se dit <b>count down</b> en anglais. On compte ainsi : <b>ten</b> (dix), <b>nine</b> (neuf), <b>eight</b> (huit). Essayez de descendre avec les doigts de dix à six, puis montrez une étoile du doigt à la fin.",
    "faq": [
     {
      "q": "À quel âge peut-on apprendre le compte à rebours en anglais ?",
-     "a": "C'est idéal de 2 à 6 ans. Les plus petits retiennent le rythme et quelques nombres, et les plus grands comptent déjà à l'envers tout seuls. Il n'est pas nécessaire qu'ils le disent parfaitement dès le premier jour."
+     "a": "C'est idéal de 2 à 6 ans. Les plus petits retiennent le rythme et quelques nombres. Les plus grands comptent déjà à l'envers tout seuls. Il n'est pas nécessaire que votre enfant parle parfaitement dès le premier jour."
     },
     {
      "q": "Comment pratiquer le compte à rebours à la maison ?",
-     "a": "Faites-en un moment amusant de la journée, par exemple avant d'éteindre la lumière ou de partir au parc. Dites <b>Count down with me</b> et descendez ensemble de <b>ten</b> à <b>six</b>, en baissant un doigt à chaque nombre. Répétez calmement, toujours avec la même chanson ou le même jeu."
+     "a": "Faites-en un moment amusant de la journée, par exemple avant d'éteindre la lumière ou de partir au parc. Dites <b>Count down with me</b> et descendez ensemble de <b>ten</b> à <b>six</b>, en baissant un doigt à chaque nombre. Recommencez calmement, toujours avec la même chanson ou le même jeu."
     },
     {
-     "q": "Comment se prononcent seven et eight ?",
-     "a": "<b>Seven</b> se dit SÈ-vène, en insistant sur la première partie. <b>Eight</b> sonne comme èït, court et clair. Dites-les lentement plusieurs fois et laissez votre enfant les imiter sans le reprendre sur chaque détail."
+     "q": "Comment prononce-t-on seven et eight ?",
+     "a": "<b>Seven</b> se dit SÈ-vène, avec l'accent sur la première partie. <b>Eight</b> se prononce éït, court et net. Dites-les lentement plusieurs fois et laissez votre enfant vous imiter, sans corriger chaque détail."
+    }
+   ],
+   "boosted": "2026-12-05",
+   "title_history": [
+    {
+     "date": "2026-12-05",
+     "old": "La cuenta regresiva en inglés para niños: 7 palabras con pronunciación | Learn with Ian",
+     "impressions": 1,
+     "position": 8
     }
    ]
   },
   "de": {
    "slug": "rueckwaerts-zaehlen-auf-englisch-kinder",
    "topic": "Countdown",
-   "title": "Rückwärts zählen auf Englisch für Kinder | Learn with Ian",
+   "title": "Rückwärts zählen auf Englisch: count down | Learn with Ian",
    "h1": "Rückwärts zählen auf Englisch für Kinder",
-   "desc": "Zählen von 6 bis 10 und rückwärts zählen auf Englisch: 7 Wörter mit Bedeutung und Aussprache für Kinder (2 bis 6 Jahre), dazu ein kostenloser Cartoon.",
-   "lead": "Sieben Wörter, um von 6 bis 10 zu zählen und auf Englisch rückwärts zu zählen. Lies die Liste mit deinem Kind, schaut euch die Folge an und sprecht gemeinsam nach.",
+   "desc": "Rückwärts zählen heißt auf Englisch count down. 7 Wörter mit Aussprache, zählen von 10 bis 6 und ein kostenloser Cartoon. Für Kinder von 2 bis 6 Jahren.",
+   "lead": "Sieben Wörter, mit denen ihr von 6 bis 10 zählt und auf Englisch rückwärts zählt. Lies die Liste mit deinem Kind, seht euch die Folge an und sprecht gemeinsam nach.",
    "words": [
     {
      "en": "star",
      "tr": "Stern",
-     "say": "staar"
+     "say": "staa"
     },
     {
      "en": "six",
@@ -3278,7 +3287,7 @@
     {
      "en": "ten",
      "tr": "zehn",
-     "say": "ten"
+     "say": "tän"
     },
     {
      "en": "count down",
@@ -3303,30 +3312,39 @@
    "tips": [
     "Zeig deine Finger und sag <b>six</b>, <b>seven</b>, <b>eight</b>. Dein Kind zählt mit dir.",
     "Zählt von <b>ten</b> bis eins rückwärts und springt am Ende zusammen.",
-    "Verbessere die Aussprache nicht. Wiederhole die Zahl ruhig selbst und spielt einfach weiter."
+    "Verbessere die Aussprache nicht. Sag die Zahl selbst noch einmal in Ruhe und spielt weiter."
    ],
    "answer": "Rückwärts zählen heißt auf Englisch <b>count down</b>. So zählt man: <b>ten</b> (zehn), <b>nine</b> (neun), <b>eight</b> (acht). Zählt mit den Fingern von zehn bis sechs herunter und zeigt am Ende auf einen Stern.",
    "faq": [
     {
-     "q": "Ab welchem Alter können Kinder auf Englisch rückwärts zählen lernen?",
-     "a": "Am besten passt es für Kinder von 2 bis 6 Jahren. Die Kleinsten merken sich den Rhythmus und einige Zahlen, die Größeren zählen schon allein rückwärts. Es muss nicht vom ersten Tag an perfekt klingen."
+     "q": "Ab welchem Alter können Kinder auf Englisch rückwärts zählen?",
+     "a": "Ideal ist das Alter von 2 bis 6 Jahren. Die Kleinsten merken sich den Rhythmus und ein paar Zahlen, die Größeren zählen schon allein rückwärts. Es muss nicht vom ersten Tag an perfekt klingen."
     },
     {
      "q": "Wie übe ich das Rückwärtszählen zu Hause?",
-     "a": "Mach daraus einen lustigen Moment im Tag, zum Beispiel vor dem Lichtausmachen oder vor dem Gang zum Spielplatz. Sag <b>Count down with me</b> und zähle gemeinsam mit deinem Kind von <b>ten</b> bis <b>six</b> herunter. Bei jeder Zahl klappt ihr einen Finger ein. Wiederhole es in Ruhe, immer mit demselben Lied oder demselben Spiel."
+     "a": "Macht daraus einen lustigen Moment am Tag, zum Beispiel bevor das Licht ausgeht oder bevor ihr auf den Spielplatz geht. Sagt <b>Count down with me</b> und zählt zusammen von <b>ten</b> bis <b>six</b>. Mit jeder Zahl geht ein Finger runter. Wiederholt es in Ruhe, immer mit demselben Lied oder demselben Spiel."
     },
     {
      "q": "Wie spricht man seven und eight aus?",
-     "a": "<b>Seven</b> spricht man SÄ-wen, mit der Betonung auf dem ersten Teil. <b>Eight</b> klingt wie ejt, kurz und klar. Sag die Wörter langsam mehrmals vor und lass dein Kind sie nachsprechen, ohne jedes Detail zu verbessern."
+     "a": "<b>Seven</b> sagt man SÄ-wen, mit der Betonung auf dem ersten Teil. <b>Eight</b> klingt wie ejt, kurz und klar. Sagt es langsam mehrmals und lass dein Kind es nachsprechen, ohne jedes Detail zu verbessern."
+    }
+   ],
+   "boosted": "2026-12-05",
+   "title_history": [
+    {
+     "date": "2026-12-05",
+     "old": "La cuenta regresiva en inglés para niños: 7 palabras con pronunciación | Learn with Ian",
+     "impressions": 1,
+     "position": 8
     }
    ]
   },
   "it": {
    "slug": "conto-alla-rovescia-in-inglese-per-bambini",
    "topic": "Conto alla rovescia",
-   "title": "Conto alla rovescia in inglese: 7 parole e pronuncia | Learn with Ian",
+   "title": "Conto alla rovescia in inglese: count down | Learn with Ian",
    "h1": "Il conto alla rovescia in inglese per bambini",
-   "desc": "Contare da 6 a 10 e fare il conto alla rovescia in inglese, per bambini da 2 a 6 anni: 7 parole con significato e pronuncia, più un cartone animato gratis.",
+   "desc": "Come si dice conto alla rovescia in inglese: count down. Impara 7 parole con pronuncia, conta da 10 a 6 e guarda un cartone gratis. Per bambini da 2 a 6 anni.",
    "lead": "Sette parole per contare da 6 a 10 e fare il conto alla rovescia in inglese. Leggi la lista con il tuo bambino, guarda l'episodio e ripetete insieme.",
    "words": [
     {
@@ -3362,7 +3380,7 @@
     {
      "en": "count down",
      "tr": "conto alla rovescia",
-     "say": "kaunt daun"
+     "say": "KAUNT daun"
     }
    ],
    "phrases": [
@@ -3376,27 +3394,36 @@
     ],
     [
      "Count down with me.",
-     "Fai il conto alla rovescia con me."
+     "Conta alla rovescia con me."
     ]
    ],
    "tips": [
-    "Mostra le dita delle mani e di' <b>six</b>, <b>seven</b>, <b>eight</b>. Il tuo bambino conta con te.",
+    "Mostra le dita delle mani e di' <b>six</b>, <b>seven</b>, <b>eight</b>. Il tuo bambino le conta con te.",
     "Fai il conto alla rovescia da <b>ten</b> a uno e alla fine saltate insieme.",
     "Non correggere la pronuncia. Ripeti tu il numero con calma e continua a giocare."
    ],
-   "answer": "Il conto alla rovescia in inglese si dice <b>count down</b> e si conta così: <b>ten</b> (dieci), <b>nine</b> (nove), <b>eight</b> (otto). Prova a scendere con le dita da dieci a sei e alla fine indica una stella.",
+   "answer": "In inglese il conto alla rovescia si dice <b>count down</b>. Si conta così: <b>ten</b> (dieci), <b>nine</b> (nove), <b>eight</b> (otto). Prova a scendere con le dita da dieci a sei e alla fine indica una stella.",
    "faq": [
     {
      "q": "A che età si può imparare il conto alla rovescia in inglese?",
-     "a": "È l'ideale da 2 a 6 anni. I più piccoli ricordano il ritmo e qualche numero, i più grandi contano già all'indietro da soli. Non serve che lo dicano in modo perfetto fin dal primo giorno."
+     "a": "È ideale da 2 a 6 anni. I più piccoli ricordano il ritmo e qualche numero, mentre i più grandi contano già all'indietro da soli. Non serve dirlo alla perfezione dal primo giorno."
     },
     {
-     "q": "Come posso fare pratica con il conto alla rovescia a casa?",
-     "a": "Fallo diventare un momento divertente della giornata, per esempio prima di spegnere la luce o di uscire per andare al parco. Di' <b>Count down with me</b> e scendete insieme da <b>ten</b> a <b>six</b>, abbassando un dito per ogni numero. Ripetilo con calma, sempre con la stessa canzone o lo stesso gioco."
+     "q": "Come posso fare il conto alla rovescia a casa?",
+     "a": "Fanne un momento divertente della giornata, per esempio prima di spegnere la luce o di uscire per andare al parco. Di' <b>Count down with me</b> e scendete insieme da <b>ten</b> a <b>six</b>, abbassando un dito per ogni numero. Ripetilo con calma, sempre con la stessa canzone o lo stesso gioco."
     },
     {
      "q": "Come si pronunciano seven ed eight?",
-     "a": "<b>Seven</b> si dice SÈ-ven, con l'accento sulla prima parte. <b>Eight</b> suona come eit, breve e chiaro. Dillo piano più volte e lascia che il tuo bambino o la tua bambina ti imiti, senza correggere ogni dettaglio."
+     "a": "<b>Seven</b> si dice SÈ-ven, con l'accento sulla prima parte. <b>Eight</b> suona come eit, breve e chiaro. Dillo piano più volte e lascia che il tuo bambino ti imiti, senza correggerlo in ogni dettaglio."
+    }
+   ],
+   "boosted": "2026-12-05",
+   "title_history": [
+    {
+     "date": "2026-12-05",
+     "old": "La cuenta regresiva en inglés para niños: 7 palabras con pronunciación | Learn with Ian",
+     "impressions": 1,
+     "position": 8
     }
    ]
   }
@@ -8473,6 +8500,858 @@
     {
      "q": "Come faccio esercitare questi animali in inglese a casa?",
      "a": "Guarda foto o disegni di animali e chiedi che animale è. Lascia che il tuo bambino risponda con una sola parola, come <b>horse</b>, e festeggia ogni tentativo, anche se la pronuncia non è perfetta."
+    }
+   ]
+  }
+ },
+ {
+  "episode": "ian-s-supermarket-trip",
+  "group": "greetings",
+  "live_from": "2026-12-05",
+  "written_by": "robot",
+  "es": {
+   "slug": "saludos-en-ingles",
+   "topic": "Saludos y cortesía",
+   "title": "Saludos en inglés para niños: 8 palabras con pronunciación | Learn with Ian",
+   "h1": "Saludos en inglés para niños",
+   "desc": "Saludos y palabras amables en inglés para niños de 2 a 6 años: 8 palabras con su significado y pronunciación, frases fáciles y un dibujo animado gratis.",
+   "lead": "Ocho palabras para saludar y ser amable en inglés, con lo que significan y cómo se dicen. Léelas con tu hijo, mira el episodio y repitan juntos.",
+   "words": [
+    {
+     "en": "hello",
+     "tr": "hola",
+     "say": "je-LOU"
+    },
+    {
+     "en": "goodbye",
+     "tr": "adiós",
+     "say": "gud-BAI"
+    },
+    {
+     "en": "please",
+     "tr": "por favor",
+     "say": "pliis"
+    },
+    {
+     "en": "thank you",
+     "tr": "gracias",
+     "say": "SANK-iu"
+    },
+    {
+     "en": "sorry",
+     "tr": "perdón",
+     "say": "SO-ri"
+    },
+    {
+     "en": "good morning",
+     "tr": "buenos días",
+     "say": "gud MOR-nin"
+    },
+    {
+     "en": "good night",
+     "tr": "buenas noches",
+     "say": "gud nait"
+    },
+    {
+     "en": "you're welcome",
+     "tr": "de nada",
+     "say": "iur UEL-kam"
+    }
+   ],
+   "phrases": [
+    [
+     "Hello! Good morning.",
+     "¡Hola! Buenos días."
+    ],
+    [
+     "Please, and thank you.",
+     "Por favor, y gracias."
+    ],
+    [
+     "Sorry! Goodbye.",
+     "¡Perdón! Adiós."
+    ]
+   ],
+   "tips": [
+    "Saluda a tu hijo con <b>hello</b> cada mañana y espera a que te responda igual.",
+    "Usa <b>please</b> y <b>thank you</b> en la mesa. Son palabras que se aprenden usándolas todos los días.",
+    "No corrijas la pronunciación. Repite tú la palabra con calma y sigue jugando."
+   ],
+   "answer": "Los saludos básicos en inglés se dicen así: <b>hello</b> es hola, <b>goodbye</b> es adiós, <b>please</b> es por favor y <b>thank you</b> es gracias. Ian los usa en situaciones de todos los días, con frases cortas, para que tu hijo los repita con calma.",
+   "faq": [
+    {
+     "q": "¿A qué edad pueden aprender los saludos en inglés?",
+     "a": "Esta página está pensada para niños de 2 a 6 años. Los más pequeños empiezan diciendo <b>hello</b> y <b>bye</b> con la mano, y los mayores ya pueden decir frases como Thank you."
+    },
+    {
+     "q": "¿Qué palabras conviene enseñar primero?",
+     "a": "Empieza con <b>hello</b>, <b>goodbye</b>, <b>please</b> y <b>thank you</b>. Cuando tu hijo las use sin dudar, suma <b>sorry</b>, <b>good morning</b> y <b>good night</b>, sin apuro."
+    },
+    {
+     "q": "¿Cómo practico las palabras de cortesía en inglés en casa?",
+     "a": "Úsalas en momentos reales: al despertar di <b>good morning</b>, al pedir algo di <b>please</b> y al recibirlo di <b>thank you</b>. Celebra cada intento aunque la pronunciación no sea perfecta."
+    }
+   ]
+  },
+  "pt": {
+   "slug": "cumprimentos-em-ingles",
+   "topic": "Cumprimentos e gentileza",
+   "title": "Cumprimentos em inglês para crianças: 8 palavras com pronúncia | Learn with Ian",
+   "h1": "Cumprimentos em inglês para crianças",
+   "desc": "Cumprimentos e palavras gentis em inglês para crianças de 2 a 6 anos: 8 palavras com significado e pronúncia, frases fáceis e um desenho animado grátis.",
+   "lead": "Oito palavras para cumprimentar e ser gentil em inglês, com o que significam e como se falam. Leia com seu filho, assistam ao episódio e repitam juntos.",
+   "words": [
+    {
+     "en": "hello",
+     "tr": "olá",
+     "say": "re-LÔU"
+    },
+    {
+     "en": "goodbye",
+     "tr": "tchau",
+     "say": "gud-BÁI"
+    },
+    {
+     "en": "please",
+     "tr": "por favor",
+     "say": "plíz"
+    },
+    {
+     "en": "thank you",
+     "tr": "obrigado",
+     "say": "SÉNK-iu"
+    },
+    {
+     "en": "sorry",
+     "tr": "desculpa",
+     "say": "SÓ-ri"
+    },
+    {
+     "en": "good morning",
+     "tr": "bom dia",
+     "say": "gud MÓR-nin"
+    },
+    {
+     "en": "good night",
+     "tr": "boa noite",
+     "say": "gud náit"
+    },
+    {
+     "en": "you're welcome",
+     "tr": "de nada",
+     "say": "iór UÉL-kam"
+    }
+   ],
+   "phrases": [
+    [
+     "Hello! Good morning.",
+     "Olá! Bom dia."
+    ],
+    [
+     "Please, and thank you.",
+     "Por favor, e obrigado."
+    ],
+    [
+     "Sorry! Goodbye.",
+     "Desculpa! Tchau."
+    ]
+   ],
+   "tips": [
+    "Cumprimente seu filho com <b>hello</b> toda manhã e espere ele responder igual.",
+    "Use <b>please</b> e <b>thank you</b> na hora da refeição. São palavras que se aprendem usando todos os dias.",
+    "Não corrija a pronúncia. Repita a palavra com calma e continue brincando."
+   ],
+   "answer": "Os cumprimentos básicos em inglês se dizem assim: <b>hello</b> é olá, <b>goodbye</b> é tchau, <b>please</b> é por favor e <b>thank you</b> é obrigado. O Ian usa essas palavras em situações do dia a dia, com frases curtas, para a criança repetir com calma.",
+   "faq": [
+    {
+     "q": "Com que idade a criança pode aprender cumprimentos em inglês?",
+     "a": "Esta página foi feita para crianças de 2 a 6 anos. Os menores começam dizendo <b>hello</b> e <b>bye</b> com a mãozinha, e os maiores já conseguem dizer frases como Thank you."
+    },
+    {
+     "q": "Quais palavras devo ensinar primeiro?",
+     "a": "Comece com <b>hello</b>, <b>goodbye</b>, <b>please</b> e <b>thank you</b>. Quando a criança usar sem hesitar, acrescente <b>sorry</b>, <b>good morning</b> e <b>good night</b>, sem pressa."
+    },
+    {
+     "q": "Como praticar as palavras de gentileza em inglês em casa?",
+     "a": "Use em momentos reais: ao acordar diga <b>good morning</b>, ao pedir algo diga <b>please</b> e ao receber diga <b>thank you</b>. Comemore cada tentativa, mesmo que a pronúncia não saia perfeita."
+    }
+   ]
+  },
+  "fr": {
+   "slug": "salutations-en-anglais-pour-enfants",
+   "topic": "Salutations et politesse",
+   "title": "Salutations en anglais pour enfants : 8 mots | Learn with Ian",
+   "h1": "Salutations en anglais pour enfants",
+   "desc": "Salutations et mots de politesse en anglais pour enfants de 2 à 6 ans : 8 mots avec sens et prononciation, phrases simples et dessin animé gratuit.",
+   "lead": "Huit mots pour dire bonjour et être poli en anglais, avec leur sens et leur prononciation. Lisez-les avec votre enfant, regardez l'épisode et répétez ensemble.",
+   "words": [
+    {
+     "en": "hello",
+     "tr": "bonjour, salut",
+     "say": "heu-LO"
+    },
+    {
+     "en": "goodbye",
+     "tr": "au revoir",
+     "say": "goud-BAÏ"
+    },
+    {
+     "en": "please",
+     "tr": "s'il vous plaît, s'il te plaît",
+     "say": "pliz"
+    },
+    {
+     "en": "thank you",
+     "tr": "merci",
+     "say": "SANK-iou"
+    },
+    {
+     "en": "sorry",
+     "tr": "pardon, désolé",
+     "say": "SO-ri"
+    },
+    {
+     "en": "good morning",
+     "tr": "bonjour (le matin)",
+     "say": "goud MOR-nine"
+    },
+    {
+     "en": "good night",
+     "tr": "bonne nuit",
+     "say": "goud naït"
+    },
+    {
+     "en": "you're welcome",
+     "tr": "de rien",
+     "say": "yor OUEL-keum"
+    }
+   ],
+   "phrases": [
+    [
+     "Hello! Good morning.",
+     "Bonjour ! Bonjour (le matin)."
+    ],
+    [
+     "Please, and thank you.",
+     "S'il vous plaît, et merci."
+    ],
+    [
+     "Sorry! Goodbye.",
+     "Pardon ! Au revoir."
+    ]
+   ],
+   "tips": [
+    "Dites <b>hello</b> à votre enfant chaque matin et attendez qu'il vous réponde de la même façon.",
+    "Utilisez <b>please</b> et <b>thank you</b> à table. Ces mots s'apprennent en les employant tous les jours.",
+    "Ne corrigez pas la prononciation. Répétez le mot calmement et continuez à jouer."
+   ],
+   "answer": "Voici comment dire les salutations de base en anglais : <b>hello</b> veut dire bonjour, <b>goodbye</b> veut dire au revoir, <b>please</b> veut dire s'il vous plaît et <b>thank you</b> veut dire merci. Ian les utilise dans des situations de tous les jours, avec des phrases courtes, pour que votre enfant les répète sans se presser.",
+   "faq": [
+    {
+     "q": "À quel âge les enfants peuvent-ils apprendre les salutations en anglais ?",
+     "a": "Cette page est pensée pour les enfants de 2 à 6 ans. Les plus petits commencent par dire <b>hello</b> et <b>bye</b> avec un signe de la main, et les plus grands peuvent déjà dire des phrases comme Thank you."
+    },
+    {
+     "q": "Quels mots faut-il enseigner en premier ?",
+     "a": "Commencez par <b>hello</b>, <b>goodbye</b>, <b>please</b> et <b>thank you</b>. Quand votre enfant les utilise sans hésiter, ajoutez <b>sorry</b>, <b>good morning</b> et <b>good night</b>, sans vous presser."
+    },
+    {
+     "q": "Comment pratiquer les mots de politesse en anglais à la maison ?",
+     "a": "Employez-les dans des moments réels : au réveil, dites <b>good morning</b>, quand vous demandez quelque chose, dites <b>please</b>, et quand vous le recevez, dites <b>thank you</b>. Félicitez chaque essai, même si la prononciation n'est pas parfaite."
+    }
+   ]
+  },
+  "de": {
+   "slug": "begruessungen-auf-englisch-fuer-kinder",
+   "topic": "Begrüßungen und Höflichkeit",
+   "title": "Begrüßungen auf Englisch: 8 Wörter mit Aussprache | Learn with Ian",
+   "h1": "Begrüßungen auf Englisch für Kinder",
+   "desc": "Begrüßungen und Höflichkeitswörter auf Englisch für Kinder von 2 bis 6 Jahren: 8 Wörter mit Aussprache, einfache Sätze und ein kostenloser Cartoon.",
+   "lead": "Acht Wörter zum Begrüßen und Höflichsein auf Englisch, mit Bedeutung und Aussprache. Lies sie mit deinem Kind, schaut euch die Episode an und sprecht die Wörter zusammen nach.",
+   "words": [
+    {
+     "en": "hello",
+     "tr": "hallo",
+     "say": "hä-LOU"
+    },
+    {
+     "en": "goodbye",
+     "tr": "tschüss",
+     "say": "gud-BAI"
+    },
+    {
+     "en": "please",
+     "tr": "bitte",
+     "say": "pliis"
+    },
+    {
+     "en": "thank you",
+     "tr": "danke",
+     "say": "SÄNK-ju"
+    },
+    {
+     "en": "sorry",
+     "tr": "Entschuldigung",
+     "say": "SO-ri"
+    },
+    {
+     "en": "good morning",
+     "tr": "guten Morgen",
+     "say": "gud MOR-nin"
+    },
+    {
+     "en": "good night",
+     "tr": "gute Nacht",
+     "say": "gud NAIT"
+    },
+    {
+     "en": "you're welcome",
+     "tr": "gern geschehen",
+     "say": "jor WÄL-kam"
+    }
+   ],
+   "phrases": [
+    [
+     "Hello! Good morning.",
+     "Hallo! Guten Morgen."
+    ],
+    [
+     "Please, and thank you.",
+     "Bitte, und danke."
+    ],
+    [
+     "Sorry! Goodbye.",
+     "Entschuldigung! Tschüss."
+    ]
+   ],
+   "tips": [
+    "Begrüße dein Kind jeden Morgen mit <b>hello</b> und warte, bis es genauso antwortet.",
+    "Benutze <b>please</b> und <b>thank you</b> am Tisch. Diese Wörter lernt man, indem man sie jeden Tag benutzt.",
+    "Verbessere die Aussprache nicht. Sprich das Wort selbst noch einmal in Ruhe und spielt weiter."
+   ],
+   "answer": "Die wichtigsten Begrüßungen auf Englisch sagt man so: <b>hello</b> heißt hallo, <b>goodbye</b> heißt tschüss, <b>please</b> heißt bitte und <b>thank you</b> heißt danke. Ian benutzt sie in Situationen aus dem Alltag, mit kurzen Sätzen, damit dein Kind sie in Ruhe nachsprechen kann.",
+   "faq": [
+    {
+     "q": "Ab welchem Alter können Kinder Begrüßungen auf Englisch lernen?",
+     "a": "Diese Seite ist für Kinder von 2 bis 6 Jahren gedacht. Die Kleinsten fangen an und sagen <b>hello</b> und <b>bye</b> mit einer Handbewegung, und die Größeren können schon Sätze wie Thank you sagen."
+    },
+    {
+     "q": "Welche Wörter bringe ich zuerst bei?",
+     "a": "Fang mit <b>hello</b>, <b>goodbye</b>, <b>please</b> und <b>thank you</b> an. Wenn dein Kind sie ohne Zögern benutzt, nimm <b>sorry</b>, <b>good morning</b> und <b>good night</b> dazu, ganz ohne Eile."
+    },
+    {
+     "q": "Wie übe ich Höflichkeitswörter auf Englisch zu Hause?",
+     "a": "Benutze sie in echten Momenten: Sag beim Aufwachen <b>good morning</b>, sag beim Bitten um etwas <b>please</b> und sag beim Bekommen <b>thank you</b>. Feiere jeden Versuch, auch wenn die Aussprache nicht perfekt ist."
+    }
+   ]
+  },
+  "it": {
+   "slug": "saluti-in-inglese-per-bambini",
+   "topic": "Saluti e buone maniere",
+   "title": "Saluti in inglese per bambini: 8 parole e pronuncia | Learn with Ian",
+   "h1": "Saluti in inglese per bambini",
+   "desc": "Saluti e parole gentili in inglese per bambini da 2 a 6 anni: 8 parole con significato e pronuncia, frasi facili e un cartone animato gratis.",
+   "lead": "Otto parole per salutare ed essere gentili in inglese, con il loro significato e il modo in cui si pronunciano. Leggile con il tuo bambino, guarda l'episodio e ripetete insieme.",
+   "words": [
+    {
+     "en": "hello",
+     "tr": "ciao",
+     "say": "he-LOU"
+    },
+    {
+     "en": "goodbye",
+     "tr": "arrivederci",
+     "say": "gud-BAI"
+    },
+    {
+     "en": "please",
+     "tr": "per favore",
+     "say": "pliiz"
+    },
+    {
+     "en": "thank you",
+     "tr": "grazie",
+     "say": "SENK-iu"
+    },
+    {
+     "en": "sorry",
+     "tr": "scusa",
+     "say": "SO-ri"
+    },
+    {
+     "en": "good morning",
+     "tr": "buongiorno",
+     "say": "gud MOR-nin"
+    },
+    {
+     "en": "good night",
+     "tr": "buonanotte",
+     "say": "gud NAIT"
+    },
+    {
+     "en": "you're welcome",
+     "tr": "prego",
+     "say": "iur UEL-kam"
+    }
+   ],
+   "phrases": [
+    [
+     "Hello! Good morning.",
+     "Ciao! Buongiorno."
+    ],
+    [
+     "Please, and thank you.",
+     "Per favore, e grazie."
+    ],
+    [
+     "Sorry! Goodbye.",
+     "Scusa! Arrivederci."
+    ]
+   ],
+   "tips": [
+    "Saluta il tuo bambino con <b>hello</b> ogni mattina e aspetta che ti risponda allo stesso modo.",
+    "Usa <b>please</b> e <b>thank you</b> a tavola. Sono parole che si imparano usandole ogni giorno.",
+    "Non correggere la pronuncia. Ripeti tu la parola con calma e continua a giocare."
+   ],
+   "answer": "I saluti di base in inglese si dicono così: <b>hello</b> significa ciao, <b>goodbye</b> significa arrivederci, <b>please</b> significa per favore e <b>thank you</b> significa grazie. Ian li usa nelle situazioni di ogni giorno, con frasi brevi, perché il tuo bambino possa ripeterli con calma.",
+   "faq": [
+    {
+     "q": "A che età si possono imparare i saluti in inglese?",
+     "a": "Questa pagina è pensata per bambini da 2 a 6 anni. I più piccoli iniziano dicendo <b>hello</b> e <b>bye</b> con la mano, mentre i più grandi sanno già dire frasi come Thank you."
+    },
+    {
+     "q": "Quali parole conviene insegnare per prime?",
+     "a": "Inizia con <b>hello</b>, <b>goodbye</b>, <b>please</b> e <b>thank you</b>. Quando il tuo bambino le usa senza esitare, aggiungi <b>sorry</b>, <b>good morning</b> e <b>good night</b>, senza fretta."
+    },
+    {
+     "q": "Come posso esercitare le parole di cortesia in inglese a casa?",
+     "a": "Usale nei momenti di ogni giorno: al risveglio di' <b>good morning</b>, quando chiedi qualcosa di' <b>please</b> e quando lo ricevi di' <b>thank you</b>. Festeggia ogni tentativo, anche se la pronuncia non è perfetta."
+    }
+   ]
+  }
+ },
+ {
+  "episode": "ian-s-christmas-eve",
+  "group": "feelings",
+  "live_from": "2026-12-05",
+  "written_by": "robot",
+  "es": {
+   "slug": "sentimientos-en-ingles",
+   "topic": "Sentimientos",
+   "title": "Los sentimientos en inglés para niños: 8 palabras con pronunciación | Learn with Ian",
+   "h1": "Los sentimientos en inglés para niños",
+   "desc": "Los sentimientos en inglés para niños de 2 a 6 años: 8 palabras con su significado y cómo se pronuncian, frases fáciles y un dibujo animado gratis para escucharlas.",
+   "lead": "Ocho palabras en inglés para decir cómo nos sentimos, con lo que significan y cómo se dicen. Lee la lista con tu hijo, mira el episodio y repitan juntos.",
+   "words": [
+    {
+     "en": "happy",
+     "tr": "feliz",
+     "say": "JÁ-pi"
+    },
+    {
+     "en": "sad",
+     "tr": "triste",
+     "say": "sad"
+    },
+    {
+     "en": "tired",
+     "tr": "cansado",
+     "say": "TÁI-erd"
+    },
+    {
+     "en": "hungry",
+     "tr": "con hambre",
+     "say": "JÁN-gri"
+    },
+    {
+     "en": "sleepy",
+     "tr": "con sueño",
+     "say": "SLÍ-pi"
+    },
+    {
+     "en": "angry",
+     "tr": "enojado",
+     "say": "ÁN-gri"
+    },
+    {
+     "en": "scared",
+     "tr": "asustado",
+     "say": "skerd"
+    },
+    {
+     "en": "excited",
+     "tr": "emocionado",
+     "say": "ek-SÁI-tid"
+    }
+   ],
+   "phrases": [
+    [
+     "I am happy.",
+     "Estoy feliz."
+    ],
+    [
+     "Are you sad?",
+     "¿Estás triste?"
+    ],
+    [
+     "I am hungry.",
+     "Tengo hambre."
+    ]
+   ],
+   "tips": [
+    "Pon cara de contento y di <b>happy</b>. Luego pon cara de triste y di <b>sad</b>. Tu hijo imita la cara y la palabra.",
+    "Pregunta cada día How are you? y deja que tu hijo responda con una sola palabra, como <b>sleepy</b> a la hora de dormir.",
+    "No corrijas la pronunciación. Repite tú la palabra con calma y sigue jugando."
+   ],
+   "answer": "Los sentimientos en inglés se dicen así: <b>happy</b> es feliz, <b>sad</b> es triste, <b>angry</b> es enojado y <b>scared</b> es asustado. Ian los enseña con dibujos y frases cortas, para que tu hijo los repita con calma.",
+   "faq": [
+    {
+     "q": "¿A qué edad pueden aprender los sentimientos en inglés?",
+     "a": "Esta página está pensada para niños de 2 a 6 años. Los más pequeños empiezan con una cara y una palabra, como <b>happy</b>, y los mayores ya pueden decir frases como I am happy."
+    },
+    {
+     "q": "¿Qué sentimientos conviene enseñar primero?",
+     "a": "Empieza con <b>happy</b>, <b>sad</b>, <b>tired</b> y <b>hungry</b>, porque tu hijo los vive todos los días. Cuando los reconozca sin dudar, agrega uno nuevo cada pocos días, sin apuro."
+    },
+    {
+     "q": "¿Cómo practico los sentimientos en inglés en casa?",
+     "a": "Pregunta How are you? en momentos de la rutina: al despertar, antes de comer o antes de dormir. Deja que tu hijo responda con una palabra, como <b>hungry</b>, y celebra cada intento aunque la pronunciación no sea perfecta."
+    }
+   ]
+  },
+  "pt": {
+   "slug": "sentimentos-em-ingles",
+   "topic": "Sentimentos",
+   "title": "Os sentimentos em inglês para crianças: 8 palavras com pronúncia | Learn with Ian",
+   "h1": "Os sentimentos em inglês para crianças",
+   "desc": "Os sentimentos em inglês para crianças de 2 a 6 anos: 8 palavras com o significado e como se pronunciam, frases fáceis e um desenho animado grátis para ouvir.",
+   "lead": "Oito palavras em inglês para dizer como a gente se sente, com o que significam e como se falam. Leia a lista com seu filho, assistam ao episódio e repitam juntos.",
+   "words": [
+    {
+     "en": "happy",
+     "tr": "feliz",
+     "say": "RÉ-pi"
+    },
+    {
+     "en": "sad",
+     "tr": "triste",
+     "say": "séd"
+    },
+    {
+     "en": "tired",
+     "tr": "cansado",
+     "say": "TÁI-erd"
+    },
+    {
+     "en": "hungry",
+     "tr": "com fome",
+     "say": "RÂN-gri"
+    },
+    {
+     "en": "sleepy",
+     "tr": "com sono",
+     "say": "SLÍ-pi"
+    },
+    {
+     "en": "angry",
+     "tr": "bravo",
+     "say": "ÉN-gri"
+    },
+    {
+     "en": "scared",
+     "tr": "assustado",
+     "say": "skérd"
+    },
+    {
+     "en": "excited",
+     "tr": "animado",
+     "say": "ek-SÁI-tid"
+    }
+   ],
+   "phrases": [
+    [
+     "I am happy.",
+     "Eu estou feliz."
+    ],
+    [
+     "Are you sad?",
+     "Você está triste?"
+    ],
+    [
+     "I am hungry.",
+     "Eu estou com fome."
+    ]
+   ],
+   "tips": [
+    "Faça cara de feliz e diga <b>happy</b>. Depois faça cara de triste e diga <b>sad</b>. Seu filho imita a cara e a palavra.",
+    "Pergunte todo dia How are you? e deixe seu filho responder com uma palavra só, como <b>sleepy</b> na hora de dormir.",
+    "Não corrija a pronúncia. Repita a palavra com calma e continue brincando."
+   ],
+   "answer": "Os sentimentos em inglês se dizem assim: <b>happy</b> é feliz, <b>sad</b> é triste, <b>angry</b> é bravo e <b>scared</b> é assustado. O Ian ensina com desenhos e frases curtas, para a criança repetir com calma.",
+   "faq": [
+    {
+     "q": "Com que idade a criança pode aprender os sentimentos em inglês?",
+     "a": "Esta página foi feita para crianças de 2 a 6 anos. Os menores começam com uma carinha e uma palavra, como <b>happy</b>, e os maiores já conseguem dizer frases como I am happy."
+    },
+    {
+     "q": "Quais sentimentos devo ensinar primeiro?",
+     "a": "Comece com <b>happy</b>, <b>sad</b>, <b>tired</b> e <b>hungry</b>, porque a criança sente isso todos os dias. Quando ela reconhecer sem hesitar, acrescente uma palavra nova a cada poucos dias, sem pressa."
+    },
+    {
+     "q": "Como praticar os sentimentos em inglês em casa?",
+     "a": "Pergunte How are you? nos momentos da rotina: ao acordar, antes de comer ou antes de dormir. Deixe a criança responder com uma palavra, como <b>hungry</b>, e comemore cada tentativa, mesmo que a pronúncia não saia perfeita."
+    }
+   ]
+  },
+  "fr": {
+   "slug": "emotions-en-anglais-pour-enfants",
+   "topic": "Émotions",
+   "title": "Les émotions en anglais pour enfants : 8 mots | Learn with Ian",
+   "h1": "Les émotions en anglais pour enfants",
+   "desc": "Les émotions en anglais pour enfants de 2 à 6 ans : 8 mots avec leur sens et leur prononciation, des phrases simples et un dessin animé gratuit.",
+   "lead": "Huit mots en anglais pour dire ce que l'on ressent, avec leur sens et leur prononciation. Lisez la liste avec votre enfant, regardez l'épisode et répétez ensemble.",
+   "words": [
+    {
+     "en": "happy",
+     "tr": "content",
+     "say": "HA-pi"
+    },
+    {
+     "en": "sad",
+     "tr": "triste",
+     "say": "sad"
+    },
+    {
+     "en": "tired",
+     "tr": "fatigué",
+     "say": "TAÏ-eurd"
+    },
+    {
+     "en": "hungry",
+     "tr": "qui a faim",
+     "say": "HEUN-gri"
+    },
+    {
+     "en": "sleepy",
+     "tr": "qui a sommeil",
+     "say": "SLI-pi"
+    },
+    {
+     "en": "angry",
+     "tr": "en colère",
+     "say": "ANG-gri"
+    },
+    {
+     "en": "scared",
+     "tr": "qui a peur",
+     "say": "skèrd"
+    },
+    {
+     "en": "excited",
+     "tr": "enthousiaste",
+     "say": "ek-SAÏ-tid"
+    }
+   ],
+   "phrases": [
+    [
+     "I am happy.",
+     "Je suis content."
+    ],
+    [
+     "Are you sad?",
+     "Es-tu triste ?"
+    ],
+    [
+     "I am hungry.",
+     "J'ai faim."
+    ]
+   ],
+   "tips": [
+    "Faites un grand sourire et dites <b>happy</b>. Faites ensuite une mine triste et dites <b>sad</b>. Votre enfant imite le visage et le mot.",
+    "Demandez chaque jour How are you? et laissez votre enfant répondre avec un seul mot, comme <b>sleepy</b> au moment du coucher.",
+    "Ne corrigez pas la prononciation. Répétez calmement le mot vous-même et continuez à jouer."
+   ],
+   "answer": "Voici les émotions en anglais : <b>happy</b> veut dire content, <b>sad</b> veut dire triste, <b>angry</b> veut dire en colère et <b>scared</b> veut dire qui a peur. Ian les enseigne avec des images et des phrases courtes, pour que votre enfant les répète sans stress.",
+   "faq": [
+    {
+     "q": "À quel âge peut-on apprendre les émotions en anglais ?",
+     "a": "Cette page est pensée pour les enfants de 2 à 6 ans. Les plus petits commencent avec un visage et un mot, comme <b>happy</b>, et les plus grands peuvent déjà dire des phrases comme I am happy."
+    },
+    {
+     "q": "Quelles émotions faut-il enseigner en premier ?",
+     "a": "Commencez par <b>happy</b>, <b>sad</b>, <b>tired</b> et <b>hungry</b>, car votre enfant les ressent tous les jours. Quand il les reconnaît sans hésiter, ajoutez un mot nouveau tous les quelques jours, sans vous presser."
+    },
+    {
+     "q": "Comment pratiquer les émotions en anglais à la maison ?",
+     "a": "Demandez How are you? à des moments de la routine : au réveil, avant le repas ou avant le coucher. Laissez votre enfant répondre avec un mot, comme <b>hungry</b>, et félicitez chaque essai, même si la prononciation n'est pas parfaite."
+    }
+   ]
+  },
+  "de": {
+   "slug": "gefuehle-auf-englisch-fuer-kinder",
+   "topic": "Gefühle",
+   "title": "Gefühle auf Englisch: 8 Wörter mit Aussprache | Learn with Ian",
+   "h1": "Gefühle auf Englisch für Kinder",
+   "desc": "Gefühle auf Englisch für Kinder von 2 bis 6 Jahren: 8 Wörter mit Bedeutung und Aussprache, einfache Sätze und ein kostenloser Cartoon zum Zuhören.",
+   "lead": "Acht englische Wörter, um zu sagen, wie wir uns fühlen, mit Bedeutung und Aussprache. Lies die Liste mit deinem Kind, seht euch die Folge an und sprecht gemeinsam nach.",
+   "words": [
+    {
+     "en": "happy",
+     "tr": "glücklich",
+     "say": "HÄ-pi"
+    },
+    {
+     "en": "sad",
+     "tr": "traurig",
+     "say": "säd"
+    },
+    {
+     "en": "tired",
+     "tr": "müde",
+     "say": "TAI-erd"
+    },
+    {
+     "en": "hungry",
+     "tr": "hungrig",
+     "say": "HANG-gri"
+    },
+    {
+     "en": "sleepy",
+     "tr": "schläfrig",
+     "say": "SLIE-pi"
+    },
+    {
+     "en": "angry",
+     "tr": "wütend",
+     "say": "ÄNG-gri"
+    },
+    {
+     "en": "scared",
+     "tr": "ängstlich",
+     "say": "skärd"
+    },
+    {
+     "en": "excited",
+     "tr": "aufgeregt",
+     "say": "ek-SAI-tid"
+    }
+   ],
+   "phrases": [
+    [
+     "I am happy.",
+     "Ich bin glücklich."
+    ],
+    [
+     "Are you sad?",
+     "Bist du traurig?"
+    ],
+    [
+     "I am hungry.",
+     "Ich habe Hunger."
+    ]
+   ],
+   "tips": [
+    "Mach ein fröhliches Gesicht und sag <b>happy</b>. Mach dann ein trauriges Gesicht und sag <b>sad</b>. Dein Kind ahmt das Gesicht und das Wort nach.",
+    "Frag jeden Tag How are you? und lass dein Kind mit nur einem Wort antworten, zum Beispiel <b>sleepy</b> zur Schlafenszeit.",
+    "Verbessere die Aussprache nicht. Sag das Wort selbst noch einmal in Ruhe und spielt einfach weiter."
+   ],
+   "answer": "Gefühle auf Englisch sagt man so: <b>happy</b> heißt glücklich, <b>sad</b> traurig, <b>angry</b> wütend und <b>scared</b> ängstlich. Ian zeigt sie mit Bildern und kurzen Sätzen, damit dein Kind sie in Ruhe nachsprechen kann.",
+   "faq": [
+    {
+     "q": "In welchem Alter können Kinder Gefühle auf Englisch lernen?",
+     "a": "Diese Seite ist für Kinder von 2 bis 6 Jahren gedacht. Die Kleinsten starten mit einem Gesicht und einem Wort wie <b>happy</b>. Die Größeren können schon Sätze sagen wie I am happy."
+    },
+    {
+     "q": "Welche Gefühle bringe ich zuerst bei?",
+     "a": "Fang mit <b>happy</b>, <b>sad</b>, <b>tired</b> und <b>hungry</b> an, denn dein Kind erlebt sie jeden Tag. Wenn es sie sicher erkennt, nimm alle paar Tage ein neues Wort dazu, ganz ohne Eile."
+    },
+    {
+     "q": "Wie übe ich Gefühle auf Englisch zu Hause?",
+     "a": "Frag How are you? in Momenten des Alltags: nach dem Aufwachen, vor dem Essen oder vor dem Schlafengehen. Lass dein Kind mit einem Wort antworten, zum Beispiel <b>hungry</b>, und freu dich über jeden Versuch, auch wenn die Aussprache nicht perfekt ist."
+    }
+   ]
+  },
+  "it": {
+   "slug": "emozioni-in-inglese-per-bambini",
+   "topic": "Emozioni",
+   "title": "Emozioni in inglese per bambini: 8 parole | Learn with Ian",
+   "h1": "Le emozioni in inglese per bambini",
+   "desc": "Le emozioni in inglese per bambini da 2 a 6 anni: 8 parole con significato e pronuncia, frasi semplici e un cartone animato gratis da ascoltare.",
+   "lead": "Otto parole in inglese per dire come ci sentiamo, con il significato e la pronuncia. Leggi la lista con il tuo bambino, guarda l'episodio e ripetete insieme.",
+   "words": [
+    {
+     "en": "happy",
+     "tr": "felice",
+     "say": "HÈ-pi"
+    },
+    {
+     "en": "sad",
+     "tr": "triste",
+     "say": "sèd"
+    },
+    {
+     "en": "tired",
+     "tr": "stanco",
+     "say": "TÀI-ed"
+    },
+    {
+     "en": "hungry",
+     "tr": "affamato, con fame",
+     "say": "HÀN-gri"
+    },
+    {
+     "en": "sleepy",
+     "tr": "assonnato, con sonno",
+     "say": "SLÌ-pi"
+    },
+    {
+     "en": "angry",
+     "tr": "arrabbiato",
+     "say": "ÈN-gri"
+    },
+    {
+     "en": "scared",
+     "tr": "spaventato",
+     "say": "scèd"
+    },
+    {
+     "en": "excited",
+     "tr": "emozionato",
+     "say": "ik-SÀI-tid"
+    }
+   ],
+   "phrases": [
+    [
+     "I am happy.",
+     "Sono felice."
+    ],
+    [
+     "Are you sad?",
+     "Sei triste?"
+    ],
+    [
+     "I am hungry.",
+     "Ho fame."
+    ]
+   ],
+   "tips": [
+    "Fai la faccia contenta e di' <b>happy</b>. Poi fai la faccia triste e di' <b>sad</b>. Il tuo bambino imita la faccia e la parola.",
+    "Chiedi ogni giorno How are you? e lascia che il tuo bambino risponda con una sola parola, come <b>sleepy</b> all'ora di dormire.",
+    "Non correggere la pronuncia. Ripeti tu la parola con calma e continua a giocare."
+   ],
+   "answer": "Le emozioni in inglese si dicono così: <b>happy</b> vuol dire felice, <b>sad</b> triste, <b>angry</b> arrabbiato e <b>scared</b> spaventato. Ian le insegna con disegni e frasi brevi, perché il tuo bambino le ripeta con calma.",
+   "faq": [
+    {
+     "q": "A che età si possono imparare le emozioni in inglese?",
+     "a": "Questa pagina è pensata per bambini da 2 a 6 anni. I più piccoli iniziano con una faccia e una parola, come <b>happy</b>, e i più grandi possono già dire frasi come I am happy."
+    },
+    {
+     "q": "Quali emozioni conviene insegnare per prime?",
+     "a": "Inizia con <b>happy</b>, <b>sad</b>, <b>tired</b> e <b>hungry</b>, perché il tuo bambino le vive ogni giorno. Quando le riconosce senza esitare, aggiungi una parola nuova ogni pochi giorni, senza fretta."
+    },
+    {
+     "q": "Come posso esercitare le emozioni in inglese a casa?",
+     "a": "Chiedi How are you? nei momenti della routine: al risveglio, prima di mangiare o prima di dormire. Lascia che il tuo bambino risponda con una parola, come <b>hungry</b>, e festeggia ogni tentativo, anche se la pronuncia non è perfetta."
     }
    ]
   }

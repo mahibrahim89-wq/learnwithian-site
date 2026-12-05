@@ -30,7 +30,7 @@
   "words:shape-hunt:formas-en-ingles": "7813496e729ea793",
   "words:number-walk:numeros-en-ingles": "4806fe5e8a499bf4",
   "words:zoo-day:zoologico-en-ingles": "e61680b5e43e38bf",
-  "words:ian-s-new-year-countdown:cuenta-regresiva-en-ingles": "5e263a43c4c97b98",
+  "words:ian-s-new-year-countdown:cuenta-regresiva-en-ingles": "9707411660ef4010",
   "words:ian-s-supermarket-trip:supermercado-en-ingles": "d1fdee986ce3b807",
   "words:zoo-day:animales-en-ingles": "8115d95409782339",
   "words:zoo-day:partes-del-cuerpo-en-ingles": "07ba937c990cc612",
@@ -77,7 +77,14 @@
   "guides:teach-body-english": "5c5498c523668250",
   "pages:plants-activities-for-preschoolers": "cd414297a2d03fc3",
   "guides:english-songs-vs-cartoons": "d5ac25ce1431c514",
-  "guides:teach-food-english": "1f08ee00386a5eab"
+  "guides:teach-food-english": "1f08ee00386a5eab",
+  "extras:LZlH-ahGnH0": "c460b8da4b31fac8",
+  "words:ian-s-supermarket-trip:saludos-en-ingles": "0ac65162c91a97b1",
+  "words:ian-s-christmas-eve:sentimientos-en-ingles": "d00edab108efa487",
+  "pages:shapes-activities-3-year-olds": "f0a4d5cb64f79470",
+  "guides:christmas-english-kids": "b729e0b23a1ced18",
+  "guides:free-english-resources-preschool": "6c472728cf574bd1",
+  "guides:pronunciation-parent": "b1a41879902c8f3e"
  },
  "de": {
   "ui:extras_nav": "48e3c518b20b396f",
@@ -122,7 +129,7 @@
   "words:ian-s-supermarket-trip:supermercado-en-ingles": "d1fdee986ce3b807",
   "words:zoo-day:zoologico-en-ingles": "e61680b5e43e38bf",
   "words:zoo-day:animales-en-ingles": "8115d95409782339",
-  "words:ian-s-new-year-countdown:cuenta-regresiva-en-ingles": "5e263a43c4c97b98",
+  "words:ian-s-new-year-countdown:cuenta-regresiva-en-ingles": "9707411660ef4010",
   "words:zoo-day:partes-del-cuerpo-en-ingles": "07ba937c990cc612",
   "words:ian-s-christmas-eve:familia-en-ingles": "ab9481a26f8e3565",
   "words:ian-s-snowy-day:ropa-en-ingles": "8e3a0da4ac3a7e03",
@@ -157,7 +164,14 @@
   "pages:plants-activities-for-preschoolers": "cd414297a2d03fc3",
   "pages:animal-moves-game": "97d2a2556f5f5e50",
   "guides:teach-food-english": "1f08ee00386a5eab",
-  "guides:english-songs-vs-cartoons": "d5ac25ce1431c514"
+  "guides:english-songs-vs-cartoons": "d5ac25ce1431c514",
+  "extras:LZlH-ahGnH0": "c460b8da4b31fac8",
+  "words:ian-s-christmas-eve:sentimientos-en-ingles": "d00edab108efa487",
+  "words:ian-s-supermarket-trip:saludos-en-ingles": "0ac65162c91a97b1",
+  "pages:shapes-activities-3-year-olds": "f0a4d5cb64f79470",
+  "guides:christmas-english-kids": "b729e0b23a1ced18",
+  "guides:pronunciation-parent": "b1a41879902c8f3e",
+  "guides:free-english-resources-preschool": "6c472728cf574bd1"
  },
  "it": {
   "_fails": {},
@@ -201,7 +215,7 @@
   "words:shape-hunt:formas-en-ingles": "7813496e729ea793",
   "words:ian-s-supermarket-trip:supermercado-en-ingles": "d1fdee986ce3b807",
   "words:zoo-day:animales-en-ingles": "8115d95409782339",
-  "words:ian-s-new-year-countdown:cuenta-regresiva-en-ingles": "5e263a43c4c97b98",
+  "words:ian-s-new-year-countdown:cuenta-regresiva-en-ingles": "9707411660ef4010",
   "words:zoo-day:zoologico-en-ingles": "e61680b5e43e38bf",
   "words:zoo-day:partes-del-cuerpo-en-ingles": "07ba937c990cc612",
   "words:ian-s-supermarket-trip:comida-en-ingles": "1dcf3f1778174a0a",
@@ -237,6 +251,13 @@
   "pages:animal-moves-game": "97d2a2556f5f5e50",
   "guides:teach-body-english": "5c5498c523668250",
   "guides:english-songs-vs-cartoons": "d5ac25ce1431c514",
-  "guides:teach-food-english": "1f08ee00386a5eab"
+  "guides:teach-food-english": "1f08ee00386a5eab",
+  "extras:LZlH-ahGnH0": "c460b8da4b31fac8",
+  "words:ian-s-supermarket-trip:saludos-en-ingles": "0ac65162c91a97b1",
+  "words:ian-s-christmas-eve:sentimientos-en-ingles": "d00edab108efa487",
+  "pages:shapes-activities-3-year-olds": "f0a4d5cb64f79470",
+  "guides:pronunciation-parent": "b1a41879902c8f3e",
+  "guides:free-english-resources-preschool": "6c472728cf574bd1",
+  "guides:christmas-english-kids": "b729e0b23a1ced18"
  }
 }
