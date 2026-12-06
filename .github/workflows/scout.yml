@@ -5,7 +5,7 @@ name: Scout (weekly search ideas for the writer)
 # Off switch: add an empty file data/PAUSE_SCOUT.
 on:
   schedule:
-    - cron: "23 5 * * 1"
+    - cron: "23 5 * * 1,4"
   workflow_dispatch:
     inputs:
       dry_run:

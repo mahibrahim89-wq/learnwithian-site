@@ -4,7 +4,7 @@ name: GEO radar (are AI assistants naming us?)
 # learnwithian.com is named (data/geo_report.json). Off switch: data/PAUSE_GEO_RADAR.
 on:
   schedule:
-    - cron: "33 6 * * 1"
+    - cron: "33 6 * * 1,4"
   workflow_dispatch:
 
 permissions:

@@ -4,7 +4,7 @@ name: Free activity pages writer
 # then builds them. Off switch: add an empty file data/PAUSE_WRITER.
 on:
   schedule:
-    - cron: "43 */3 * * *"
+    - cron: "43 */2 * * *"
   workflow_dispatch:
 
 permissions:
