@@ -30,11 +30,11 @@ broom, mop, sponge, bin, cloth, dustpan
 READY - a train
 train, track, tunnel, ticket, whistle, engine
 
-READY - the kitchen
-spoon, fork, cup, plate, bowl, pot
-
 READY - feelings
 happy, sad, angry, sleepy, scared, hungry
+
+READY - the kitchen
+spoon, cup, plate, bowl, pot, fridge
 
 ALREADY TAUGHT - never use any of these again
 animal, apple, bag, ball, banana, bandage, bell, bench, big, black, blue, boots, bow, bread, brown, bubbles, bucket, button, cart, circle, coat, cold, corner, cough, count, count down, crab, doctor, dress, dry, duck, egg, eight, five, four, gloves, grass, green, grow, hat, hop, juice, kite, lights, medicine, milk, nine, nurse, one, orange, pants, pink, plant, present, purple, red, ribbon, run, sand, scarf, seed, seven, shape, shell, shirt, shoes, six, slide, small, sneeze, snow, soap, socks, soil, spade, splash, square, star, stomp, sun, swing, ten, three, towel, tree, triangle, tub, two, waddle, wash, water, wave, white, yellow, zoo
