@@ -584,5 +584,86 @@
         "store": "Zazzle"
       }
     ]
+  },
+  {
+    "id": "Vm6jFMi0Dik",
+    "title": "Park Day for Toddlers | Ian's Kite Day | Learn with Ian",
+    "published": "2026-12-05T20:46:14+00:00",
+    "links": [
+      {
+        "label": "Zoo Animals Coloring Book with Ian (Amazon paperback)",
+        "url": "https://www.amazon.com/dp/B0HRRWB3TR",
+        "store": "Amazon"
+      },
+      {
+        "label": "\nAll Ian books in one bundle",
+        "url": "https://learnwithian.gumroad.com/l/jwxgyp",
+        "store": "Gumroad"
+      },
+      {
+        "label": "\nAll Ian printables & eBooks",
+        "url": "https://payhip.com/LearnWithIan",
+        "store": "Payhip"
+      },
+      {
+        "label": "\nZazzle kids T-shirts",
+        "url": "https://www.zazzle.com/store/learnwithian",
+        "store": "Zazzle"
+      }
+    ]
+  },
+  {
+    "id": "XezJoc-GCRU",
+    "title": "The Tortoise and the Hare | Bedtime Story for Kids | Learn with Ian",
+    "published": "2026-12-05T20:53:07+00:00",
+    "links": [
+      {
+        "label": "Zoo Animals Coloring Book with Ian (Amazon paperback)",
+        "url": "https://www.amazon.com/dp/B0HRRWB3TR",
+        "store": "Amazon"
+      },
+      {
+        "label": "\nAll Ian books in one bundle",
+        "url": "https://learnwithian.gumroad.com/l/jwxgyp",
+        "store": "Gumroad"
+      },
+      {
+        "label": "\nAll Ian printables & eBooks",
+        "url": "https://payhip.com/LearnWithIan",
+        "store": "Payhip"
+      },
+      {
+        "label": "\nZazzle kids T-shirts",
+        "url": "https://www.zazzle.com/store/learnwithian",
+        "store": "Zazzle"
+      }
+    ]
+  },
+  {
+    "id": "HKLPnlWnh2M",
+    "title": "Rainy Day for Toddlers | Ian's Puddle Day | Learn with Ian",
+    "published": "2026-12-05T20:54:40+00:00",
+    "links": [
+      {
+        "label": "Zoo Animals Coloring Book with Ian (Amazon paperback)",
+        "url": "https://www.amazon.com/dp/B0HRRWB3TR",
+        "store": "Amazon"
+      },
+      {
+        "label": "\nAll Ian books in one bundle",
+        "url": "https://learnwithian.gumroad.com/l/jwxgyp",
+        "store": "Gumroad"
+      },
+      {
+        "label": "\nAll Ian printables & eBooks",
+        "url": "https://payhip.com/LearnWithIan",
+        "store": "Payhip"
+      },
+      {
+        "label": "\nZazzle kids T-shirts",
+        "url": "https://www.zazzle.com/store/learnwithian",
+        "store": "Zazzle"
+      }
+    ]
   }
 ]
