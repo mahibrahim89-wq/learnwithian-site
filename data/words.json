@@ -14034,6 +14034,80 @@
      "a": "Nutze die Zeit beim Zähneputzen. Sag <b>toothbrush</b>, wenn ihr die Zahnbürste nehmt, und <b>smile</b>, wenn ihr fertig seid. Lobe jeden Versuch, auch wenn die Aussprache nicht perfekt ist."
     }
    ]
+  },
+  "it": {
+   "slug": "denti-in-inglese-per-bambini",
+   "topic": "Denti",
+   "title": "Denti in inglese per bambini: 6 parole e pronuncia | Learn with Ian",
+   "h1": "I denti in inglese per bambini",
+   "desc": "I denti in inglese per bambini da 2 a 6 anni: 6 parole con significato e pronuncia, frasi facili e un cartone animato gratis per ascoltarle.",
+   "lead": "Sei parole in inglese per lavare i denti, con il loro significato e come si pronunciano. Leggi l'elenco con il tuo bambino, guarda l'episodio e ripetete insieme.",
+   "words": [
+    {
+     "en": "teeth",
+     "tr": "denti",
+     "say": "tiis"
+    },
+    {
+     "en": "mouth",
+     "tr": "bocca",
+     "say": "maus"
+    },
+    {
+     "en": "smile",
+     "tr": "sorriso",
+     "say": "smail"
+    },
+    {
+     "en": "sink",
+     "tr": "lavandino",
+     "say": "sink"
+    },
+    {
+     "en": "toothbrush",
+     "tr": "spazzolino da denti",
+     "say": "TUUS-brash"
+    },
+    {
+     "en": "toothpaste",
+     "tr": "dentifricio",
+     "say": "TUUS-peist"
+    }
+   ],
+   "phrases": [
+    [
+     "I brush my teeth.",
+     "Mi lavo i denti."
+    ],
+    [
+     "Open your mouth.",
+     "Apri la bocca."
+    ],
+    [
+     "Big smile!",
+     "Un bel sorriso!"
+    ]
+   ],
+   "tips": [
+    "Mentre vi lavate i denti, di' <b>teeth</b> e <b>mouth</b> e indica ogni parte. Il tuo bambino ripete.",
+    "Trasforma il lavaggio dei denti in un gioco: contate fino a dieci in inglese e finite con un grande sorriso, <b>smile</b>.",
+    "Non correggere la pronuncia. Ripeti tu la parola con calma e continua a giocare."
+   ],
+   "answer": "Le parole per lavarsi i denti in inglese si dicono così: <b>toothbrush</b> è spazzolino da denti, <b>toothpaste</b> è dentifricio, <b>teeth</b> sono i denti e <b>smile</b> è sorriso. Ian le insegna con la routine del lavaggio dei denti al mattino e alla sera.",
+   "faq": [
+    {
+     "q": "A che età si possono imparare queste parole in inglese?",
+     "a": "Questa pagina è pensata per bambini da 2 a 6 anni. I più piccoli iniziano indicando e ripetendo una o due parole, mentre i più grandi possono già dire frasi come I brush my teeth."
+    },
+    {
+     "q": "Quante parole conviene insegnare all'inizio?",
+     "a": "Comincia con tre, per esempio <b>teeth</b>, <b>mouth</b> e <b>smile</b>. Quando le riconosce senza esitare, aggiungine una nuova ogni pochi giorni, senza fretta."
+    },
+    {
+     "q": "Come posso far praticare queste parole a casa?",
+     "a": "Approfitta del momento in cui vi lavate i denti. Di' <b>toothbrush</b> quando prendete lo spazzolino e <b>smile</b> alla fine. Festeggia ogni tentativo, anche se la pronuncia non è perfetta."
+    }
+   ]
   }
  },
  {

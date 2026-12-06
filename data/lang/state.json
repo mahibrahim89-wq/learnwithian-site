@@ -260,13 +260,7 @@
   "guides:teach-weather-words-english": "8e29e4952546f7ac"
  },
  "it": {
-  "_fails": {
-   "words:ian-s-sparkly-teeth:dientes-en-ingles": {
-    "day": "2026-12-06",
-    "n": 1,
-    "why": "ValueError('bad slug')"
-   }
-  },
+  "_fails": {},
   "ui:extras_nav": "48e3c518b20b396f",
   "ui:extras_signup": "661b0a6ff35f0b99",
   "ui:pages": "c28cf60fae30ba54",
@@ -392,6 +386,7 @@
   "guides:bilingual-home-one-parent-english": "68979de9542761db",
   "words:ian-s-toast-and-jam:partes-de-la-casa-en-ingles": "cde615f26a9c7766",
   "guides:english-picture-books-toddlers": "ec53e777bcd6946e",
-  "guides:teach-weather-words-english": "8e29e4952546f7ac"
+  "guides:teach-weather-words-english": "8e29e4952546f7ac",
+  "words:ian-s-sparkly-teeth:dientes-en-ingles": "a1dc652ad7b8f5f3"
  }
 }
