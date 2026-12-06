@@ -792,10 +792,10 @@
   },
   "pt": {
    "slug": "com-que-idade-crianca-pode-comecar-aprender-ingles",
-   "title": "Com que idade a criança pode começar a aprender inglês? | Learn with Ian",
+   "title": "Com que idade a criança pode começar a aprender inglês? A partir dos 2 anos | Learn with Ian",
    "h1": "Com que idade a criança pode começar a aprender inglês?",
-   "desc": "As crianças podem começar a curtir o inglês a partir dos 2 anos. Brincadeira grátis de cores de 15 minutos para crianças de 2 a 6 anos, com coisas de casa.",
-   "answer": "As crianças podem começar a ouvir e curtir o inglês a partir dos 2 anos, e de 2 a 6 anos é uma ótima fase para brincar com ele. Nessa idade, aprender é brincar: cores, músicas e conversas curtas com você. Alguns minutos tranquilos por dia bastam.",
+   "desc": "Com que idade começar inglês? Desde os 2 anos, brincando. Atividade grátis de cores, 15 minutos, para crianças de 2 a 6 anos, com coisas que você já tem em casa.",
+   "answer": "A criança pode começar a aprender inglês a partir dos 2 anos, ouvindo e brincando. De 2 a 6 anos, aprender é brincar: cores, músicas e conversas curtas com você. Poucos minutos tranquilos por dia bastam.",
    "steps": [
     "Separe uma coisa grande e segura de cada cor, por exemplo uma meia <b>red</b>, uma xícara <b>blue</b> e uma toalha <b>yellow</b>.",
     "Mostre cada coisa e diga com clareza: <b>&ldquo;Red. This is red.&rdquo;</b>",
@@ -826,7 +826,16 @@
    "fact_src": {
     "name": "Harvard Center on the Developing Child: Serve and Return",
     "url": "https://developingchild.harvard.edu/science/key-concepts/serve-and-return/"
-   }
+   },
+   "boosted": "2026-12-06",
+   "title_history": [
+    {
+     "date": "2026-12-06",
+     "old": "Com que idade a criança pode começar a aprender inglês? | Learn with Ian",
+     "impressions": 2,
+     "position": 11
+    }
+   ]
   },
   "fr": {
    "slug": "a-quel-age-commencer-apprendre-anglais-enfant",
@@ -1630,10 +1639,10 @@
   "ep_title": "Ian's Christmas Eve",
   "en": {
    "slug": "first-christmas-words-in-english-for-kids",
-   "title": "What Christmas words in English should young children learn first? | Learn with Ian",
+   "title": "First Christmas Words in English for Kids Aged 2 to 6 | Learn with Ian",
    "h1": "What Christmas words in English should young children learn first?",
-   "desc": "Easy first Christmas words in English for children aged 2 to 6, with a free 15-minute home activity using things you already have.",
-   "answer": "Start with a few things children can see and touch: <b>tree</b>, <b>star</b>, <b>gift</b>, <b>snow</b> and <b>Santa</b>. Add <b>Merry Christmas</b> as a happy greeting. Five or six words are plenty for ages 2 to 6. Say each word often, with a real object or a picture.",
+   "desc": "Which Christmas words in English come first? Try tree, star, gift, snow and Santa in a free 15-minute activity for ages 2 to 6, using things you already have.",
+   "answer": "The first Christmas words to teach are <b>tree</b>, <b>star</b>, <b>gift</b>, <b>snow</b> and <b>Santa</b>, things children can see and touch. Add <b>Merry Christmas</b> as a happy greeting. Five or six words are plenty for ages 2 to 6, so say each one often with a real object or a picture.",
    "steps": [
     "Choose five words: <b>tree</b>, <b>star</b>, <b>gift</b>, <b>snow</b> and <b>Santa</b>.",
     "Hunt for them at home: a star shape on paper, a plain box for the gift, a white towel for snow, a plant or a drawing for the tree.",
@@ -1664,7 +1673,16 @@
    "fact_src": {
     "name": "Harvard Center on the Developing Child: Serve and Return",
     "url": "https://developingchild.harvard.edu/science/key-concepts/serve-and-return/"
-   }
+   },
+   "boosted": "2026-12-06",
+   "title_history": [
+    {
+     "date": "2026-12-06",
+     "old": "What Christmas words in English should young children learn first? | Learn with Ian",
+     "impressions": 1,
+     "position": 11
+    }
+   ]
   },
   "es": {
    "slug": "palabras-de-navidad-en-ingles-para-ninos",
