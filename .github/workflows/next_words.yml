@@ -6,7 +6,7 @@ name: Next episode words (never teach a word twice)
 # Off switch: add an empty file data/PAUSE_NEXT_WORDS.
 on:
   schedule:
-    - cron: "33 6 * * *"
+    - cron: "33 */12 * * *"
   workflow_dispatch:
 
 permissions:

@@ -5,7 +5,7 @@ name: Guardian (daily check)
 # and closes it by itself when everything works again.
 on:
   schedule:
-    - cron: "13 4 * * *"
+    - cron: "13 */12 * * *"
   workflow_dispatch:
 
 permissions:

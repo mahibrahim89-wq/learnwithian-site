@@ -4,7 +4,7 @@ name: Language Ambassador (YouTube titles in Spanish and Portuguese)
 # into data/youtube_es_pt.json. The video stays in English. Off switch: data/PAUSE_TRANSLATIONS.
 on:
   schedule:
-    - cron: "13 2 * * *"
+    - cron: "13 */3 * * *"
   workflow_dispatch:
 
 permissions:
