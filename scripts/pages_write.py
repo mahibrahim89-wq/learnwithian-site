@@ -8,7 +8,7 @@
 
 Safety:
 - Stops at once if the file data/PAUSE_WRITER exists (the off switch).
-- At most MAX_TOPICS_PER_RUN topics per run and MAX_TOPICS_PER_WEEK topics in 7 days.
+- At most MAX_TOPICS_PER_RUN topics per run. No weekly limit (MAX_TOPICS_PER_WEEK = 0).
   Topics for new episodes go first and may pass the weekly limit.
 - At most MAX_CALLS_PER_RUN calls to Claude per run, and stops for the month when the
   estimated cost in data/writer_log.json reaches MONTH_BUDGET_USD (no cap since 27 Nov:
@@ -37,10 +37,12 @@ PAUSE = ROOT / "data" / "PAUSE_WRITER"
 
 MODEL = os.environ.get("WRITER_MODEL", "claude-sonnet-5-5")
 FALLBACK_MODEL = "claude-haiku-5-5"
-MAX_TOPICS_PER_RUN = int(os.environ.get("WRITER_MAX_TOPICS", "3"))
-MAX_TOPICS_PER_WEEK = 21         # raised from 7 on 6 Dec 2026: the channel now publishes 6-7 episodes a week,
-                                 # so a cap of 7 left no room to catch up and 7 episodes had no free games
-MAX_CALLS_PER_RUN = 12
+MAX_TOPICS_PER_RUN = int(os.environ.get("WRITER_MAX_TOPICS", "8"))
+MAX_TOPICS_PER_WEEK = 0          # 0 = no weekly limit (Mahmoud, 6 Dec 2026: "شيل السقف تماما").
+                                 # It used to be 7, set when the channel made 2 episodes a week; at 6-7 a week
+                                 # it left no room to catch up and 7 episodes ended up with no free games.
+                                 # MAX_TOPICS_PER_RUN still keeps one run inside the job's time.
+MAX_CALLS_PER_RUN = 30
 MONTH_BUDGET_USD = float("inf")  # no monthly cap in the code (Mahmoud, 27 Nov); the limit lives in the Anthropic Console
 PRICE_PER_MTOK = {"in": 3.0, "out": 15.0}  # used only to estimate the cost (on the high side)
 MAX_OUT_TOKENS = 8000
@@ -296,7 +298,8 @@ def main():
     week_ago = (today() - datetime.timedelta(days=6)).isoformat()
     by_hand = {t["id"] for t in plan if t.get("done_by_hand")}
     this_week = sum(1 for t in pages if t.get("live_from", "") >= week_ago and t.get("id") not in by_hand)
-    room = max(0, min(MAX_TOPICS_PER_RUN, MAX_TOPICS_PER_WEEK - this_week))
+    # MAX_TOPICS_PER_WEEK = 0 means no weekly limit; only the per-run limit applies.
+    room = MAX_TOPICS_PER_RUN if MAX_TOPICS_PER_WEEK <= 0 else max(0, min(MAX_TOPICS_PER_RUN, MAX_TOPICS_PER_WEEK - this_week))
     todo = [t for t in plan if t["id"] not in written and not t.get("done_by_hand") and t.get("idea") and not t.get("failed")]
     # New episodes go first (newest first): a page is most useful while the episode is new.
     # They may pass the weekly limit (never the per-run limit); older topics wait for room.
