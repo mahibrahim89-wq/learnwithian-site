@@ -1,5 +1,5 @@
 NEXT EPISODE WORDS (for ian youtube master)
-Kept by the robot on GitHub. Updated 2026-12-05.
+Kept by the robot on GitHub. Updated 2026-12-06.
 
 HOW TO USE THIS
 - Take the top READY set for your next episode. Teach exactly those words as the new words.
@@ -8,12 +8,6 @@ HOW TO USE THIS
   words and moves that set out of the list by itself, then writes a new one.
 - The story, the scenes, the dialogue, the songs and the EPISODE PLAN stay yours.
   This file is only the word list.
-
-READY - bath time
-soap, duck, towel, bubbles, tub, splash
-
-READY - getting dressed
-shirt, pants, socks, shoes, dress, button
 
 READY - breakfast
 toast, cereal, spoon, bowl, cup, jam
@@ -36,5 +30,14 @@ doctor, nurse, bandage, medicine, cough, sneeze
 READY - brushing teeth
 toothbrush, toothpaste, teeth, mouth, sink, smile
 
+READY - the farm
+cow, pig, sheep, horse, hen, barn
+
+READY - the car
+car, wheel, door, seat, horn, key
+
+READY - music
+drum, clap, sing, dance, piano, guitar
+
 ALREADY TAUGHT - never use any of these again
-animal, apple, bag, banana, bell, big, black, blue, boots, bow, bread, brown, cart, circle, coat, cold, corner, count, count down, egg, eight, five, four, gloves, green, grow, hat, hop, juice, lights, milk, nine, one, orange, pink, plant, present, purple, red, ribbon, scarf, seed, seven, shape, six, small, snow, soil, square, star, stomp, sun, swing, ten, three, tree, triangle, two, waddle, water, white, yellow, zoo
+animal, apple, bag, banana, bell, big, black, blue, boots, bow, bread, brown, bubbles, button, cart, circle, coat, cold, corner, count, count down, dress, dry, duck, egg, eight, five, four, gloves, green, grow, hat, hop, juice, lights, milk, nine, one, orange, pants, pink, plant, present, purple, red, ribbon, scarf, seed, seven, shape, shirt, shoes, six, small, snow, soap, socks, soil, splash, square, star, stomp, sun, swing, ten, three, towel, tree, triangle, tub, two, waddle, wash, water, white, yellow, zoo

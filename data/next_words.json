@@ -1,28 +1,6 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "ready": [
-  {
-   "topic": "bath time",
-   "words": [
-    "soap",
-    "duck",
-    "towel",
-    "bubbles",
-    "tub",
-    "splash"
-   ]
-  },
-  {
-   "topic": "getting dressed",
-   "words": [
-    "shirt",
-    "pants",
-    "socks",
-    "shoes",
-    "dress",
-    "button"
-   ]
-  },
   {
    "topic": "breakfast",
    "words": [
@@ -99,9 +77,66 @@
     "sink",
     "smile"
    ]
+  },
+  {
+   "topic": "the farm",
+   "words": [
+    "cow",
+    "pig",
+    "sheep",
+    "horse",
+    "hen",
+    "barn"
+   ]
+  },
+  {
+   "topic": "the car",
+   "words": [
+    "car",
+    "wheel",
+    "door",
+    "seat",
+    "horn",
+    "key"
+   ]
+  },
+  {
+   "topic": "music",
+   "words": [
+    "drum",
+    "clap",
+    "sing",
+    "dance",
+    "piano",
+    "guitar"
+   ]
   }
  ],
  "used": [
+  {
+   "topic": "getting dressed",
+   "words": [
+    "shirt",
+    "pants",
+    "socks",
+    "shoes",
+    "dress",
+    "button"
+   ],
+   "taught": "2026-12-06"
+  },
+  {
+   "topic": "bath time",
+   "words": [
+    "soap",
+    "duck",
+    "towel",
+    "bubbles",
+    "tub",
+    "splash"
+   ],
+   "taught": "2026-12-06"
+  },
   {
    "topic": "bedtime",
    "words": [
