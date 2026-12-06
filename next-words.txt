@@ -9,27 +9,6 @@ HOW TO USE THIS
 - The story, the scenes, the dialogue, the songs and the EPISODE PLAN stay yours.
   This file is only the word list.
 
-READY - breakfast
-toast, cereal, spoon, bowl, cup, jam
-
-READY - the park
-slide, bench, grass, kite, ball, run
-
-READY - rain
-rain, umbrella, cloud, puddle, drip, mud
-
-READY - the beach
-sand, wave, shell, bucket, spade, crab
-
-READY - pets
-dog, cat, fish, bunny, bird, bone
-
-READY - the doctor
-doctor, nurse, bandage, medicine, cough, sneeze
-
-READY - brushing teeth
-toothbrush, toothpaste, teeth, mouth, sink, smile
-
 READY - the farm
 cow, pig, sheep, horse, hen, barn
 
@@ -39,5 +18,20 @@ car, wheel, door, seat, horn, key
 READY - music
 drum, clap, sing, dance, piano, guitar
 
+READY - the kitchen
+spoon, fork, cup, plate, bowl, pot
+
+READY - my toys
+doll, teddy, blocks, truck, puzzle, robot
+
+READY - drawing
+pencil, crayon, paper, paint, chalk, marker
+
+READY - cleaning up
+broom, mop, sponge, bin, cloth, dustpan
+
+READY - a picnic
+blanket, basket, sandwich, grapes, cookie, ant
+
 ALREADY TAUGHT - never use any of these again
-animal, apple, bag, banana, bell, big, black, blue, boots, bow, bread, brown, bubbles, button, cart, circle, coat, cold, corner, count, count down, dress, dry, duck, egg, eight, five, four, gloves, green, grow, hat, hop, juice, lights, milk, nine, one, orange, pants, pink, plant, present, purple, red, ribbon, scarf, seed, seven, shape, shirt, shoes, six, small, snow, soap, socks, soil, splash, square, star, stomp, sun, swing, ten, three, towel, tree, triangle, tub, two, waddle, wash, water, white, yellow, zoo
+animal, apple, bag, ball, banana, bandage, bell, bench, big, black, blue, boots, bow, bread, brown, bubbles, bucket, button, cart, circle, coat, cold, corner, cough, count, count down, crab, doctor, dress, dry, duck, egg, eight, five, four, gloves, grass, green, grow, hat, hop, juice, kite, lights, medicine, milk, nine, nurse, one, orange, pants, pink, plant, present, purple, red, ribbon, run, sand, scarf, seed, seven, shape, shell, shirt, shoes, six, slide, small, sneeze, snow, soap, socks, soil, spade, splash, square, star, stomp, sun, swing, ten, three, towel, tree, triangle, tub, two, waddle, wash, water, wave, white, yellow, zoo

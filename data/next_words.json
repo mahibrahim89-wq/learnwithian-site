@@ -33,6 +33,61 @@
     "piano",
     "guitar"
    ]
+  },
+  {
+   "topic": "the kitchen",
+   "words": [
+    "spoon",
+    "fork",
+    "cup",
+    "plate",
+    "bowl",
+    "pot"
+   ]
+  },
+  {
+   "topic": "my toys",
+   "words": [
+    "doll",
+    "teddy",
+    "blocks",
+    "truck",
+    "puzzle",
+    "robot"
+   ]
+  },
+  {
+   "topic": "drawing",
+   "words": [
+    "pencil",
+    "crayon",
+    "paper",
+    "paint",
+    "chalk",
+    "marker"
+   ]
+  },
+  {
+   "topic": "cleaning up",
+   "words": [
+    "broom",
+    "mop",
+    "sponge",
+    "bin",
+    "cloth",
+    "dustpan"
+   ]
+  },
+  {
+   "topic": "a picnic",
+   "words": [
+    "blanket",
+    "basket",
+    "sandwich",
+    "grapes",
+    "cookie",
+    "ant"
+   ]
   }
  ],
  "used": [
