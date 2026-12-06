@@ -2,83 +2,6 @@
  "updated": "2026-12-06",
  "ready": [
   {
-   "topic": "breakfast",
-   "words": [
-    "toast",
-    "cereal",
-    "spoon",
-    "bowl",
-    "cup",
-    "jam"
-   ]
-  },
-  {
-   "topic": "the park",
-   "words": [
-    "slide",
-    "bench",
-    "grass",
-    "kite",
-    "ball",
-    "run"
-   ]
-  },
-  {
-   "topic": "rain",
-   "words": [
-    "rain",
-    "umbrella",
-    "cloud",
-    "puddle",
-    "drip",
-    "mud"
-   ]
-  },
-  {
-   "topic": "the beach",
-   "words": [
-    "sand",
-    "wave",
-    "shell",
-    "bucket",
-    "spade",
-    "crab"
-   ]
-  },
-  {
-   "topic": "pets",
-   "words": [
-    "dog",
-    "cat",
-    "fish",
-    "bunny",
-    "bird",
-    "bone"
-   ]
-  },
-  {
-   "topic": "the doctor",
-   "words": [
-    "doctor",
-    "nurse",
-    "bandage",
-    "medicine",
-    "cough",
-    "sneeze"
-   ]
-  },
-  {
-   "topic": "brushing teeth",
-   "words": [
-    "toothbrush",
-    "toothpaste",
-    "teeth",
-    "mouth",
-    "sink",
-    "smile"
-   ]
-  },
-  {
    "topic": "the farm",
    "words": [
     "cow",
@@ -113,6 +36,97 @@
   }
  ],
  "used": [
+  {
+   "topic": "breakfast",
+   "words": [
+    "toast",
+    "cereal",
+    "spoon",
+    "bowl",
+    "cup",
+    "jam"
+   ],
+   "taught": "2026-12-06",
+   "note": "moved by the daily keeper: already published on YouTube (Drive info.txt), the website had not caught up yet"
+  },
+  {
+   "topic": "the park",
+   "words": [
+    "slide",
+    "bench",
+    "grass",
+    "kite",
+    "ball",
+    "run"
+   ],
+   "taught": "2026-12-06",
+   "note": "moved by the daily keeper: already published on YouTube (Drive info.txt), the website had not caught up yet"
+  },
+  {
+   "topic": "rain",
+   "words": [
+    "rain",
+    "umbrella",
+    "cloud",
+    "puddle",
+    "drip",
+    "mud"
+   ],
+   "taught": "2026-12-06",
+   "note": "moved by the daily keeper: already published on YouTube (Drive info.txt), the website had not caught up yet"
+  },
+  {
+   "topic": "the beach",
+   "words": [
+    "sand",
+    "wave",
+    "shell",
+    "bucket",
+    "spade",
+    "crab"
+   ],
+   "taught": "2026-12-06",
+   "note": "moved by the daily keeper: already published on YouTube (Drive info.txt), the website had not caught up yet"
+  },
+  {
+   "topic": "pets",
+   "words": [
+    "dog",
+    "cat",
+    "fish",
+    "bunny",
+    "bird",
+    "bone"
+   ],
+   "taught": "2026-12-06",
+   "note": "moved by the daily keeper: already published on YouTube (Drive info.txt), the website had not caught up yet"
+  },
+  {
+   "topic": "the doctor",
+   "words": [
+    "doctor",
+    "nurse",
+    "bandage",
+    "medicine",
+    "cough",
+    "sneeze"
+   ],
+   "taught": "2026-12-06",
+   "note": "moved by the daily keeper: already published on YouTube (Drive info.txt), the website had not caught up yet"
+  },
+  {
+   "topic": "brushing teeth",
+   "words": [
+    "toothbrush",
+    "toothpaste",
+    "teeth",
+    "mouth",
+    "sink",
+    "smile"
+   ],
+   "taught": "2026-12-06",
+   "note": "moved by the daily keeper: already published on YouTube (Drive info.txt), the website had not caught up yet"
+  },
   {
    "topic": "getting dressed",
    "words": [
