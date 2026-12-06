@@ -665,5 +665,56 @@
         "store": "Zazzle"
       }
     ]
+  },
+  {
+    "id": "HPuzQkc6PZY",
+    "title": "The Lion and the Mouse | Bedtime Story for Kids | Learn with Ian",
+    "published": "2026-12-06T03:45:37+00:00",
+    "links": [
+      {
+        "label": "Zoo Animals Coloring Book with Ian (Amazon paperback)",
+        "url": "https://www.amazon.com/dp/B0HRRWB3TR",
+        "store": "Amazon"
+      },
+      {
+        "label": "\nAll Ian books in one bundle",
+        "url": "https://learnwithian.gumroad.com/l/jwxgyp",
+        "store": "Gumroad"
+      },
+      {
+        "label": "\nAll Ian printables & eBooks",
+        "url": "https://payhip.com/LearnWithIan",
+        "store": "Payhip"
+      },
+      {
+        "label": "\nZazzle kids T-shirts",
+        "url": "https://www.zazzle.com/store/learnwithian",
+        "store": "Zazzle"
+      }
+    ]
+  },
+  {
+    "id": "1PeJfRYY7AU",
+    "title": "Beach Day for Toddlers | Ian's Beach Day | Learn with Ian",
+    "published": "2026-12-06T04:31:24+00:00",
+    "links": []
+  },
+  {
+    "id": "Gu9kLGbrAzA",
+    "title": "Pets for Toddlers | Ian's Pet Friends | Learn with Ian",
+    "published": "2026-12-06T05:13:41+00:00",
+    "links": []
+  },
+  {
+    "id": "TflwfJDSJMQ",
+    "title": "Toddler Learning with Ian - Bath, Clothes, Food, Park, Rain & Beach - Learning Videos for Toddlers",
+    "published": "2026-12-06T06:07:21+00:00",
+    "links": []
+  },
+  {
+    "id": "bjCS9hr7nnA",
+    "title": "Goldilocks and the Three Bears | Bedtime Story for Kids | Learn with Ian",
+    "published": "2026-12-06T06:53:03+00:00",
+    "links": []
   }
 ]
