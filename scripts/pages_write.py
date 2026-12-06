@@ -37,9 +37,10 @@ PAUSE = ROOT / "data" / "PAUSE_WRITER"
 
 MODEL = os.environ.get("WRITER_MODEL", "claude-sonnet-5-5")
 FALLBACK_MODEL = "claude-haiku-5-5"
-MAX_TOPICS_PER_RUN = int(os.environ.get("WRITER_MAX_TOPICS", "2"))
-MAX_TOPICS_PER_WEEK = 7          # 7 topics = 21 pages a week at most (Mahmoud, 27 Nov)
-MAX_CALLS_PER_RUN = 6
+MAX_TOPICS_PER_RUN = int(os.environ.get("WRITER_MAX_TOPICS", "3"))
+MAX_TOPICS_PER_WEEK = 21         # raised from 7 on 6 Dec 2026: the channel now publishes 6-7 episodes a week,
+                                 # so a cap of 7 left no room to catch up and 7 episodes had no free games
+MAX_CALLS_PER_RUN = 12
 MONTH_BUDGET_USD = float("inf")  # no monthly cap in the code (Mahmoud, 27 Nov); the limit lives in the Anthropic Console
 PRICE_PER_MTOK = {"in": 3.0, "out": 15.0}  # used only to estimate the cost (on the high side)
 MAX_OUT_TOKENS = 8000
