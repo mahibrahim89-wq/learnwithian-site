@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "ready": [
   {
    "topic": "the farm",
@@ -87,6 +87,17 @@
     "sleepy",
     "scared",
     "hungry"
+   ]
+  },
+  {
+   "topic": "the kitchen",
+   "words": [
+    "spoon",
+    "cup",
+    "plate",
+    "bowl",
+    "fork",
+    "pot"
    ]
   }
  ],
