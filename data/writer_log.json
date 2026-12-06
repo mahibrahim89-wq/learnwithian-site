@@ -7,10 +7,10 @@
    "out": 76960
   },
   "2026-12": {
-   "usd": 20.454,
-   "calls": 497,
-   "in": 1094612,
-   "out": 1144665
+   "usd": 23.7838,
+   "calls": 555,
+   "in": 1266405,
+   "out": 1332289
   }
  },
  "runs": [
@@ -164,6 +164,29 @@
    "date": "2026-12-06",
    "robot": "geo",
    "topics": 2
+  },
+  {
+   "date": "2026-12-06",
+   "written": [
+    "sensory-beach-play-ideas-for-toddlers-at-home",
+    "doctor-role-play-for-toddlers",
+    "park-vocabulary-game-for-toddlers"
+   ],
+   "skipped": [],
+   "planned": [
+    "sensory-beach-play-ideas-for-toddlers-at-home",
+    "doctor-role-play-for-toddlers",
+    "park-vocabulary-game-for-toddlers",
+    "pet-vocabulary-activity-for-toddlers",
+    "rainy-day-vocabulary-game-for-toddlers",
+    "please-and-thank-you-game-for-toddlers",
+    "teddy-bear-hospital-activity-for-preschoolers"
+   ]
+  },
+  {
+   "date": "2026-12-06",
+   "robot": "geo",
+   "topics": 3
   }
  ]
 }

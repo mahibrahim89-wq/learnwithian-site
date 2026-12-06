@@ -169,6 +169,16 @@
    "activity": "Jouer au médecin. Par deux, un enfant est le médecin ou l'infirmier et l'autre est le patient. Le médecin écoute le cœur avec un appareil imaginaire et colle un pansement en papier sur la main ; puis les enfants échangent les rôles.",
    "tips": "Pratiquez ensemble : toussez et éternuez dans le coude. | Jouez au médecin avec une peluche : écoutez son cœur et mettez-lui un pansement en papier. | Avant d'aller chez le médecin, expliquez à votre enfant ce qui va se passer et félicitez-le d'être courageux.",
    "words": "doctor = médecin | nurse = infirmier | medicine = médicament"
+  },
+  "xUOOslhgzFU": {
+   "title": "Les dents brillantes de Ian",
+   "goal": "Les enfants nomment des mots du brossage des dents (brosse à dents, dentifrice, lavabo, dents, bouche, sourire) et disent la routine : se brosser les dents le matin et le soir.",
+   "before": "Montrez une brosse à dents. Demandez : « À quoi ça sert ? Quand est-ce que tu te brosses les dents ? »",
+   "pause": "Que met Ian sur sa brosse à dents ? | Où est-ce qu'on se rince la bouche et où est-ce qu'on crache ? | Quand est-ce qu'on se brosse les dents : le matin, le soir ou les deux ?",
+   "after": "Demandez à chaque enfant de faire un grand sourire éclatant et de dire une chose que nous utilisons pour nous brosser les dents.",
+   "activity": "Le brossage pour de faux. Les enfants tiennent une brosse à dents imaginaire (un doigt ou un crayon de couleur) et se brossent les dents pendant que tout le monde compte lentement jusqu'à dix pour les dents du haut, puis jusqu'à dix pour celles du bas. Ensuite, ils font un grand sourire.",
+   "tips": "Brossez-vous les dents avec votre enfant le matin et le soir, et nommez chaque chose : brosse à dents, dentifrice, lavabo. | Comptez ensemble lentement jusqu'à dix pour les dents du haut, puis encore une fois pour celles du bas. | Après le brossage, regardez-vous dans le miroir et faites-vous un grand sourire éclatant.",
+   "words": "toothbrush = brosse à dents | teeth = dents | smile = sourire"
   }
  },
  "de": {
@@ -341,6 +351,16 @@
    "activity": "Arzt spielen. Zu zweit ist ein Kind der Arzt oder der Pfleger und das andere Kind ist der Patient. Der Arzt hört mit einem eingebildeten Gerät das Herz ab und legt einen Papierverband auf die Hand. Dann wechseln die Kinder.",
    "tips": "Übe mit deinem Kind, in die Armbeuge zu husten und zu niesen. | Spiel mit einem Kuscheltier Arzt: Hör sein Herz ab und leg ihm einen Papierverband an. | Erzähl deinem Kind vor dem Arztbesuch, was passieren wird, und lobe es dafür, dass es mutig ist.",
    "words": "doctor = Arzt | nurse = Krankenpfleger | medicine = Medizin"
+  },
+  "xUOOslhgzFU": {
+   "title": "Ians strahlende Zähne",
+   "goal": "Die Kinder nennen Wörter rund ums Zähneputzen (Zahnbürste, Zahnpasta, Waschbecken, Zähne, Mund, Lächeln) und sagen die Routine: morgens und abends Zähne putzen.",
+   "before": "Zeig eine Zahnbürste. Frag: Wofür ist das? Wann putzt du dir die Zähne?",
+   "pause": "Was gibt Ian auf seine Zahnbürste? | Wo spülen wir den Mund aus und spucken? | Wann putzen wir uns die Zähne: morgens, abends oder beides?",
+   "after": "Bitte jedes Kind, ein großes, strahlendes Lächeln zu zeigen und eine Sache zu nennen, die wir zum Zähneputzen benutzen.",
+   "activity": "Zähneputzen als Spiel. Die Kinder halten eine eingebildete Zahnbürste (einen Finger oder einen Buntstift) und putzen, während alle langsam bis zehn zählen, bis zehn für die oberen Zähne und bis zehn für die unteren. Danach zeigen sie ein großes Lächeln.",
+   "tips": "Putz dir morgens und abends zusammen mit deinem Kind die Zähne und benennt jede Sache: Zahnbürste, Zahnpasta, Waschbecken. | Zählt gemeinsam langsam bis zehn, wenn ihr die oberen Zähne putzt, und noch einmal für die unteren. | Schaut euch nach dem Zähneputzen im Spiegel an und zeigt euch ein großes, strahlendes Lächeln.",
+   "words": "toothbrush = Zahnbürste | teeth = Zähne | smile = Lächeln"
   }
  },
  "it": {
@@ -513,6 +533,16 @@
    "activity": "Giocare al dottore. A coppie, un bambino è il medico o l'infermiere e l'altro è il paziente. Il medico ascolta il cuore con uno strumento immaginario e mette una benda di carta sulla mano; poi si scambiano i ruoli.",
    "tips": "Esercitatevi insieme a tossire e starnutire nel gomito. | Giocate al dottore con un peluche: ascoltate il suo cuore e mettetegli una benda di carta. | Prima di andare dal medico, racconta al tuo bambino cosa succederà e fagli i complimenti perché è coraggioso.",
    "words": "doctor = medico | nurse = infermiere | medicine = medicina"
+  },
+  "xUOOslhgzFU": {
+   "title": "I denti brillanti di Ian",
+   "goal": "I bambini nominano le parole legate al lavaggio dei denti (spazzolino da denti, dentifricio, lavandino, denti, bocca, sorriso) e dicono la routine: lavarsi i denti la mattina e la sera.",
+   "before": "Mostra uno spazzolino da denti. Chiedi: a cosa serve? Quando ti lavi i denti?",
+   "pause": "Cosa mette Ian sul suo spazzolino da denti? | Dove ci sciacquiamo la bocca e sputiamo? | Quando ci laviamo i denti: la mattina, la sera o tutte e due le volte?",
+   "after": "Chiedi a ogni bambino di fare un grande sorriso brillante e di dire una cosa che usiamo per lavarci i denti.",
+   "activity": "Finto lavaggio dei denti. I bambini tengono in mano uno spazzolino immaginario (un dito o un pastello) e si lavano i denti mentre tutti contano piano fino a dieci per i denti di sopra e fino a dieci per quelli di sotto. Poi fanno un grande sorriso.",
+   "tips": "Lavati i denti insieme a tuo figlio la mattina e la sera e nominate ogni cosa: spazzolino, dentifricio, lavandino. | Contate insieme piano fino a dieci mentre lavate i denti di sopra, e poi di nuovo per quelli di sotto. | Dopo esservi lavati i denti, guardatevi allo specchio e fate un grande sorriso brillante.",
+   "words": "toothbrush = spazzolino da denti | teeth = denti | smile = sorriso"
   }
  }
 }

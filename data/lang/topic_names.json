@@ -29,7 +29,13 @@
   "Baño": "Bain",
   "Vestirse": "S'habiller",
   "Vehículos": "Les véhicules",
-  "El clima": "La météo"
+  "El clima": "La météo",
+  "Playa": "Plage",
+  "Parque": "Parc",
+  "El doctor": "Le docteur",
+  "Doctor": "Docteur",
+  "Juguetes": "Jouets",
+  "Animales marinos": "Animaux marins"
  },
  "de": {
   "Colores": "Farben",
@@ -61,7 +67,13 @@
   "Baño": "Badezimmer",
   "Vestirse": "Anziehen",
   "Vehículos": "Fahrzeuge",
-  "El clima": "Das Wetter"
+  "El clima": "Das Wetter",
+  "Playa": "Strand",
+  "Parque": "Park",
+  "El doctor": "Der Arzt",
+  "Doctor": "Arzt",
+  "Animales marinos": "Meerestiere",
+  "Juguetes": "Spielzeug"
  },
  "it": {
   "Colores": "Colori",
@@ -93,6 +105,12 @@
   "Baño": "Bagno",
   "Vestirse": "Vestirsi",
   "Vehículos": "Veicoli",
-  "El clima": "Il meteo"
+  "El clima": "Il meteo",
+  "Playa": "Spiaggia",
+  "Parque": "Parco",
+  "El doctor": "Il dottore",
+  "Doctor": "Dottore",
+  "Animales marinos": "Animali marini",
+  "Juguetes": "Giocattoli"
  }
 }
