@@ -36,8 +36,10 @@ SEEDS = ROOT / "data" / "scout_seeds.json"
 REPORT = ROOT / "data" / "scout_report.json"
 PAUSE = ROOT / "data" / "PAUSE_SCOUT"
 LANGS = ("en", "es", "pt")
-MAX_NEW_PER_RUN = 3
-QUEUE_CAP = 8            # topics waiting for the writer; above this the scout adds nothing
+MAX_NEW_PER_RUN = 8
+QUEUE_CAP = 40           # topics waiting for the writer; above this the scout adds nothing.
+                         # Raised from 8 on 6 Dec 2026: the writer has no weekly limit any more and it
+                         # emptied the whole queue in one afternoon, so the scout became the bottleneck.
 MAX_EPISODES_PER_RUN = 12
 MAX_TERMS = 2
 PER_EPISODE_TO_CLAUDE = 24
