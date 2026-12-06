@@ -66,6 +66,39 @@
     "cloth",
     "dustpan"
    ]
+  },
+  {
+   "topic": "the kitchen",
+   "words": [
+    "spoon",
+    "fork",
+    "cup",
+    "plate",
+    "bowl",
+    "pot"
+   ]
+  },
+  {
+   "topic": "the market",
+   "words": [
+    "carrot",
+    "cheese",
+    "fish",
+    "flower",
+    "basket",
+    "pear"
+   ]
+  },
+  {
+   "topic": "a train",
+   "words": [
+    "train",
+    "track",
+    "tunnel",
+    "ticket",
+    "whistle",
+    "engine"
+   ]
   }
  ],
  "used": [
