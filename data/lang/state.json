@@ -127,7 +127,16 @@
   "guides:bilingual-home-one-parent-english": "68979de9542761db",
   "words:ian-s-toast-and-jam:partes-de-la-casa-en-ingles": "cde615f26a9c7766",
   "guides:english-picture-books-toddlers": "ec53e777bcd6946e",
-  "guides:teach-weather-words-english": "8e29e4952546f7ac"
+  "guides:teach-weather-words-english": "8e29e4952546f7ac",
+  "words:toddler-learning-with-ian-bath-clothes-f:salud-en-ingles": "b2f0670417067b18",
+  "words:ian-s-supermarket-trip:verduras-en-ingles": "83786d31c9407ad2",
+  "pages:brushing-teeth-game-kids": "d7424db60191078d",
+  "pages:kite-activities-for-toddlers": "56c1f2b7630808eb",
+  "pages:beach-games-for-toddlers": "e02c9e3e21bde850",
+  "words:ian-s-kite-day:opuestos-en-ingles": "51f20c4397866a46",
+  "guides:radar-free-printable-activities-to-teach-a": "a745ba4087f06a46",
+  "guides:radar-free-cartoon-to-teach-toddlers-english": "917092de3b1f0626",
+  "guides:radar-christmas-activities-for-preschoolers-free-printable": "cb31bdc980d04724"
  },
  "de": {
   "ui:extras_nav": "48e3c518b20b396f",
@@ -257,7 +266,16 @@
   "words:ian-s-color-day:utiles-escolares-en-ingles": "269867e8e2ac4b16",
   "guides:bilingual-home-one-parent-english": "68979de9542761db",
   "guides:english-picture-books-toddlers": "ec53e777bcd6946e",
-  "guides:teach-weather-words-english": "8e29e4952546f7ac"
+  "guides:teach-weather-words-english": "8e29e4952546f7ac",
+  "words:ian-s-supermarket-trip:verduras-en-ingles": "83786d31c9407ad2",
+  "words:toddler-learning-with-ian-bath-clothes-f:salud-en-ingles": "b2f0670417067b18",
+  "pages:beach-games-for-toddlers": "e02c9e3e21bde850",
+  "pages:brushing-teeth-game-kids": "d7424db60191078d",
+  "pages:kite-activities-for-toddlers": "56c1f2b7630808eb",
+  "guides:radar-free-printable-activities-to-teach-a": "a745ba4087f06a46",
+  "words:ian-s-kite-day:opuestos-en-ingles": "51f20c4397866a46",
+  "guides:radar-free-cartoon-to-teach-toddlers-english": "917092de3b1f0626",
+  "guides:radar-christmas-activities-for-preschoolers-free-printable": "cb31bdc980d04724"
  },
  "it": {
   "_fails": {},
@@ -387,6 +405,15 @@
   "words:ian-s-toast-and-jam:partes-de-la-casa-en-ingles": "cde615f26a9c7766",
   "guides:english-picture-books-toddlers": "ec53e777bcd6946e",
   "guides:teach-weather-words-english": "8e29e4952546f7ac",
-  "words:ian-s-sparkly-teeth:dientes-en-ingles": "a1dc652ad7b8f5f3"
+  "words:ian-s-sparkly-teeth:dientes-en-ingles": "a1dc652ad7b8f5f3",
+  "words:toddler-learning-with-ian-bath-clothes-f:salud-en-ingles": "b2f0670417067b18",
+  "words:ian-s-supermarket-trip:verduras-en-ingles": "83786d31c9407ad2",
+  "pages:beach-games-for-toddlers": "e02c9e3e21bde850",
+  "pages:brushing-teeth-game-kids": "d7424db60191078d",
+  "pages:kite-activities-for-toddlers": "56c1f2b7630808eb",
+  "words:ian-s-kite-day:opuestos-en-ingles": "51f20c4397866a46",
+  "guides:radar-free-printable-activities-to-teach-a": "a745ba4087f06a46",
+  "guides:radar-free-cartoon-to-teach-toddlers-english": "917092de3b1f0626",
+  "guides:radar-christmas-activities-for-preschoolers-free-printable": "cb31bdc980d04724"
  }
 }

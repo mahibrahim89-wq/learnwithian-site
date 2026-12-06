@@ -44,7 +44,12 @@
   "Dientes": "Les dents",
   "Burbujas": "Bulles",
   "Útiles escolares": "Fournitures scolaires",
-  "Partes de la casa": "Les parties de la maison"
+  "Partes de la casa": "Les parties de la maison",
+  "Salud": "Santé",
+  "Verduras": "Légumes",
+  "Cepillarse los dientes": "Se brosser les dents",
+  "Cometa": "Cerf-volant",
+  "Opuestos": "Contraires"
  },
  "de": {
   "Colores": "Farben",
@@ -91,7 +96,12 @@
   "Dientes": "Zähne",
   "Burbujas": "Seifenblasen",
   "Partes de la casa": "Teile des Hauses",
-  "Útiles escolares": "Schulsachen"
+  "Útiles escolares": "Schulsachen",
+  "Verduras": "Gemüse",
+  "Salud": "Gesundheit",
+  "Cepillarse los dientes": "Zähneputzen",
+  "Cometa": "Drachen",
+  "Opuestos": "Gegensätze"
  },
  "it": {
   "Colores": "Colori",
@@ -138,6 +148,11 @@
   "Burbujas": "Bolle",
   "Útiles escolares": "Materiale scolastico",
   "Partes de la casa": "Parti della casa",
-  "Dientes": "Denti"
+  "Dientes": "Denti",
+  "Salud": "Salute",
+  "Verduras": "Verdure",
+  "Cepillarse los dientes": "Lavarsi i denti",
+  "Cometa": "Aquilone",
+  "Opuestos": "Contrari"
  }
 }

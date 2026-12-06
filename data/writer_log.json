@@ -7,10 +7,10 @@
    "out": 76960
   },
   "2026-12": {
-   "usd": 28.9048,
-   "calls": 649,
-   "in": 1556726,
-   "out": 1615638
+   "usd": 31.473,
+   "calls": 688,
+   "in": 1681948,
+   "out": 1761790
   }
  },
  "runs": [
@@ -208,6 +208,21 @@
    "date": "2026-12-06",
    "robot": "geo",
    "topics": 7
+  },
+  {
+   "date": "2026-12-07",
+   "written": [
+    "brushing-teeth-game-kids",
+    "kite-activities-for-toddlers",
+    "beach-games-for-toddlers"
+   ],
+   "skipped": [],
+   "planned": []
+  },
+  {
+   "date": "2026-12-07",
+   "robot": "geo",
+   "topics": 3
   }
  ]
 }
