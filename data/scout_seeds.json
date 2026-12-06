@@ -145,5 +145,89 @@
    "roupas",
    "vestir-se"
   ]
+ },
+ "ian-s-beach-day": {
+  "en": [
+   "beach",
+   "sand"
+  ],
+  "es": [
+   "playa",
+   "arena"
+  ],
+  "pt": [
+   "praia",
+   "areia"
+  ]
+ },
+ "ian-s-doctor-visit": {
+  "en": [
+   "doctor",
+   "going to the doctor"
+  ],
+  "es": [
+   "doctor",
+   "ir al médico"
+  ],
+  "pt": [
+   "médico",
+   "ir ao médico"
+  ]
+ },
+ "ian-s-kite-day": {
+  "en": [
+   "park",
+   "kite"
+  ],
+  "es": [
+   "parque",
+   "cometa"
+  ],
+  "pt": [
+   "parque",
+   "pipa"
+  ]
+ },
+ "ian-s-pet-friends": {
+  "en": [
+   "pets",
+   "animals"
+  ],
+  "es": [
+   "mascotas",
+   "animales"
+  ],
+  "pt": [
+   "animais de estimação",
+   "animais"
+  ]
+ },
+ "ian-s-puddle-day": {
+  "en": [
+   "rainy day",
+   "rain"
+  ],
+  "es": [
+   "día de lluvia",
+   "lluvia"
+  ],
+  "pt": [
+   "dia de chuva",
+   "chuva"
+  ]
+ },
+ "ian-s-sparkly-teeth": {
+  "en": [
+   "brushing teeth",
+   "teeth"
+  ],
+  "es": [
+   "cepillarse los dientes",
+   "dientes"
+  ],
+  "pt": [
+   "escovar os dentes",
+   "dentes"
+  ]
  }
 }

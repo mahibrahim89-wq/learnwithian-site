@@ -422,6 +422,72 @@
    },
    "added_by": "robot",
    "added": "2026-12-06"
+  },
+  {
+   "id": "brushing-teeth-game-kids",
+   "episode": "ian-s-sparkly-teeth",
+   "idea": "Children brush a teddy's teeth with a dry toothbrush and say toothbrush, toothpaste, teeth, mouth and smile. Then they put teddy to bed with a pretend morning sun and a night moon (a yellow cloth and a dark cloth) to show we brush in the morning and at night.",
+   "slugs": {
+    "en": "brushing-teeth-game-kids",
+    "es": "juego-cepillarse-los-dientes-en-ingles",
+    "pt": "escovar-os-dentes-em-ingles"
+   },
+   "phrases": {
+    "en": "brushing teeth game for kids",
+    "es": "juego de cepillarse los dientes en inglés para niños",
+    "pt": "escovar os dentes em inglês para crianças"
+   },
+   "added_by": "scout",
+   "added": "2026-12-06",
+   "from_suggestions": {
+    "en": "brushing teeth game for kids",
+    "es": "juego de cepillarse los dientes en inglés para niños",
+    "pt": "escovar os dentes em inglês para crianças"
+   }
+  },
+  {
+   "id": "kite-activities-for-toddlers",
+   "episode": "ian-s-kite-day",
+   "idea": "Each child holds a scarf or a ribbon as a pretend kite and walks or runs gently while the adult says 'up, up, down'. Then the children take turns being the kite and the helper, saying 'my turn' and 'your turn' with the words kite, grass, ball and slide.",
+   "slugs": {
+    "en": "kite-activities-for-toddlers",
+    "es": "juego-de-cometa-en-ingles",
+    "pt": "jogo-de-pipa-em-ingles"
+   },
+   "phrases": {
+    "en": "kite activities for toddlers",
+    "es": "juego de cometa en inglés gratis",
+    "pt": "jogo de pipa em inglês grátis"
+   },
+   "added_by": "scout",
+   "added": "2026-12-06",
+   "from_suggestions": {
+    "en": "kite activities for toddlers",
+    "es": "juego de cometa en inglés gratis",
+    "pt": "jogo de pipa em inglês gratis"
+   }
+  },
+  {
+   "id": "beach-games-for-toddlers",
+   "episode": "ian-s-beach-day",
+   "idea": "Children turn the floor into a beach with a blanket. They make waves by shaking a sheet, walk like a crab sideways, toss pebbles or rolled socks into a bucket and say sand, wave, shell, bucket and spade. The adult asks what we do with each one.",
+   "slugs": {
+    "en": "beach-games-for-toddlers",
+    "es": "actividades-de-playa-en-ingles",
+    "pt": "atividades-de-praia-em-ingles"
+   },
+   "phrases": {
+    "en": "beach games for toddlers",
+    "es": "actividades de playa en inglés",
+    "pt": "atividades de praia em inglês"
+   },
+   "added_by": "scout",
+   "added": "2026-12-06",
+   "from_suggestions": {
+    "en": "beach games for toddlers",
+    "es": "actividades de playa en ingles",
+    "pt": "atividades de praia em ingles"
+   }
   }
  ]
 }
