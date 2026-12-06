@@ -7,10 +7,10 @@
    "out": 76960
   },
   "2026-12": {
-   "usd": 23.9014,
-   "calls": 563,
-   "in": 1279874,
-   "out": 1337432
+   "usd": 28.592,
+   "calls": 631,
+   "in": 1508887,
+   "out": 1604348
   }
  },
  "runs": [
@@ -187,6 +187,27 @@
    "date": "2026-12-06",
    "robot": "geo",
    "topics": 3
+  },
+  {
+   "date": "2026-12-06",
+   "written": [
+    "pet-vocabulary-activity-for-toddlers",
+    "rainy-day-vocabulary-game-for-toddlers",
+    "please-and-thank-you-game-for-toddlers",
+    "teddy-bear-hospital-activity-for-preschoolers",
+    "dental-health-activities-for-preschoolers",
+    "supermarket-activities-for-preschoolers",
+    "bubbles-activities-toddlers"
+   ],
+   "skipped": [],
+   "planned": [
+    "dental-health-activities-for-preschoolers"
+   ]
+  },
+  {
+   "date": "2026-12-06",
+   "robot": "geo",
+   "topics": 7
   }
  ]
 }

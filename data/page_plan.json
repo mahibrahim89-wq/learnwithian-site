@@ -405,6 +405,23 @@
    },
    "added_by": "robot",
    "added": "2026-12-06"
+  },
+  {
+   "id": "dental-health-activities-for-preschoolers",
+   "episode": "ian-s-sparkly-teeth",
+   "idea": "Children draw a big smile with teeth on a paper plate, then \"brush\" it gently with a dry cloth or a finger while they say toothbrush, toothpaste, teeth, mouth and smile. Then they place the plate on a sun picture or a moon picture and say, \"Brush in the morning. Brush at night.\"",
+   "slugs": {
+    "en": "dental-health-activities-for-preschoolers",
+    "es": "actividades-salud-dental-preescolares-en-ingles",
+    "pt": "atividades-saude-bucal-pre-escola-em-ingles"
+   },
+   "phrases": {
+    "en": "dental health activities for preschoolers",
+    "es": "actividades de salud dental para preescolares en inglés",
+    "pt": "atividades de saúde bucal para pré-escola em inglês"
+   },
+   "added_by": "robot",
+   "added": "2026-12-06"
   }
  ]
 }

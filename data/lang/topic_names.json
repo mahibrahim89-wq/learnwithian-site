@@ -35,7 +35,16 @@
   "El doctor": "Le docteur",
   "Doctor": "Docteur",
   "Juguetes": "Jouets",
-  "Animales marinos": "Animaux marins"
+  "Animales marinos": "Animaux marins",
+  "Salud dental": "Santé dentaire",
+  "Modales": "Politesse",
+  "Mascotas": "Animaux de compagnie",
+  "Lluvia": "La pluie",
+  "Juego del doctor": "Jeu du docteur",
+  "Dientes": "Les dents",
+  "Burbujas": "Bulles",
+  "Útiles escolares": "Fournitures scolaires",
+  "Partes de la casa": "Les parties de la maison"
  },
  "de": {
   "Colores": "Farben",
@@ -73,7 +82,16 @@
   "El doctor": "Der Arzt",
   "Doctor": "Arzt",
   "Animales marinos": "Meerestiere",
-  "Juguetes": "Spielzeug"
+  "Juguetes": "Spielzeug",
+  "Mascotas": "Haustiere",
+  "Modales": "Höflichkeit",
+  "Lluvia": "Regen",
+  "Salud dental": "Zahngesundheit",
+  "Juego del doctor": "Arztspiel",
+  "Dientes": "Zähne",
+  "Burbujas": "Seifenblasen",
+  "Partes de la casa": "Teile des Hauses",
+  "Útiles escolares": "Schulsachen"
  },
  "it": {
   "Colores": "Colori",
@@ -111,6 +129,14 @@
   "El doctor": "Il dottore",
   "Doctor": "Dottore",
   "Animales marinos": "Animali marini",
-  "Juguetes": "Giocattoli"
+  "Juguetes": "Giocattoli",
+  "Mascotas": "Animali domestici",
+  "Modales": "Buone maniere",
+  "Juego del doctor": "Gioco del dottore",
+  "Lluvia": "Pioggia",
+  "Salud dental": "Salute dentale",
+  "Burbujas": "Bolle",
+  "Útiles escolares": "Materiale scolastico",
+  "Partes de la casa": "Parti della casa"
  }
 }

@@ -112,7 +112,22 @@
   "words:ian-s-beach-day:animales-marinos-en-ingles": "a6bad49056f25132",
   "guides:teach-family-words-english": "d4a05785a7c01762",
   "guides:english-play-games--year-old": "674d12fe17c8ef75",
-  "guides:child-understands-english-wont-speak": "dc93d4314acc6554"
+  "guides:child-understands-english-wont-speak": "dc93d4314acc6554",
+  "pages:dental-health-activities-for-preschoolers": "8ec4b93910d4fac8",
+  "pages:please-and-thank-you-game-for-toddlers": "1f2f009103deed08",
+  "pages:pet-vocabulary-activity-for-toddlers": "ee86786cf6a4ac23",
+  "pages:rainy-day-vocabulary-game-for-toddlers": "7fd642f40cde9a48",
+  "pages:teddy-bear-hospital-activity-for-preschoolers": "e86e56bbc2f34104",
+  "words:ian-s-puddle-day:lluvia-en-ingles": "ea383a3d5ff4654c",
+  "words:ian-s-pet-friends:mascotas-en-ingles": "23fc8b8a64833c66",
+  "pages:supermarket-activities-for-preschoolers": "aa040d43b1f426c6",
+  "words:ian-s-sparkly-teeth:dientes-en-ingles": "a1dc652ad7b8f5f3",
+  "pages:bubbles-activities-toddlers": "c2613d31b2d616a5",
+  "words:ian-s-color-day:utiles-escolares-en-ingles": "269867e8e2ac4b16",
+  "guides:bilingual-home-one-parent-english": "68979de9542761db",
+  "words:ian-s-toast-and-jam:partes-de-la-casa-en-ingles": "cde615f26a9c7766",
+  "guides:english-picture-books-toddlers": "ec53e777bcd6946e",
+  "guides:teach-weather-words-english": "8e29e4952546f7ac"
  },
  "de": {
   "ui:extras_nav": "48e3c518b20b396f",
@@ -227,10 +242,31 @@
   "words:ian-s-kite-day:juguetes-en-ingles": "f147263a500186d2",
   "guides:teach-family-words-english": "d4a05785a7c01762",
   "guides:english-play-games--year-old": "674d12fe17c8ef75",
-  "guides:child-understands-english-wont-speak": "dc93d4314acc6554"
+  "guides:child-understands-english-wont-speak": "dc93d4314acc6554",
+  "pages:pet-vocabulary-activity-for-toddlers": "ee86786cf6a4ac23",
+  "pages:please-and-thank-you-game-for-toddlers": "1f2f009103deed08",
+  "pages:rainy-day-vocabulary-game-for-toddlers": "7fd642f40cde9a48",
+  "pages:dental-health-activities-for-preschoolers": "8ec4b93910d4fac8",
+  "pages:teddy-bear-hospital-activity-for-preschoolers": "e86e56bbc2f34104",
+  "words:ian-s-pet-friends:mascotas-en-ingles": "23fc8b8a64833c66",
+  "words:ian-s-puddle-day:lluvia-en-ingles": "ea383a3d5ff4654c",
+  "words:ian-s-sparkly-teeth:dientes-en-ingles": "a1dc652ad7b8f5f3",
+  "pages:bubbles-activities-toddlers": "c2613d31b2d616a5",
+  "pages:supermarket-activities-for-preschoolers": "aa040d43b1f426c6",
+  "words:ian-s-toast-and-jam:partes-de-la-casa-en-ingles": "cde615f26a9c7766",
+  "words:ian-s-color-day:utiles-escolares-en-ingles": "269867e8e2ac4b16",
+  "guides:bilingual-home-one-parent-english": "68979de9542761db",
+  "guides:english-picture-books-toddlers": "ec53e777bcd6946e",
+  "guides:teach-weather-words-english": "8e29e4952546f7ac"
  },
  "it": {
-  "_fails": {},
+  "_fails": {
+   "words:ian-s-sparkly-teeth:dientes-en-ingles": {
+    "day": "2026-12-06",
+    "n": 1,
+    "why": "ValueError('bad slug')"
+   }
+  },
   "ui:extras_nav": "48e3c518b20b396f",
   "ui:extras_signup": "661b0a6ff35f0b99",
   "ui:pages": "c28cf60fae30ba54",
@@ -342,6 +378,20 @@
   "words:ian-s-kite-day:juguetes-en-ingles": "f147263a500186d2",
   "guides:teach-family-words-english": "d4a05785a7c01762",
   "guides:child-understands-english-wont-speak": "dc93d4314acc6554",
-  "guides:english-play-games--year-old": "674d12fe17c8ef75"
+  "guides:english-play-games--year-old": "674d12fe17c8ef75",
+  "pages:pet-vocabulary-activity-for-toddlers": "ee86786cf6a4ac23",
+  "pages:please-and-thank-you-game-for-toddlers": "1f2f009103deed08",
+  "pages:teddy-bear-hospital-activity-for-preschoolers": "e86e56bbc2f34104",
+  "pages:rainy-day-vocabulary-game-for-toddlers": "7fd642f40cde9a48",
+  "pages:dental-health-activities-for-preschoolers": "8ec4b93910d4fac8",
+  "words:ian-s-pet-friends:mascotas-en-ingles": "23fc8b8a64833c66",
+  "words:ian-s-puddle-day:lluvia-en-ingles": "ea383a3d5ff4654c",
+  "pages:bubbles-activities-toddlers": "c2613d31b2d616a5",
+  "pages:supermarket-activities-for-preschoolers": "aa040d43b1f426c6",
+  "words:ian-s-color-day:utiles-escolares-en-ingles": "269867e8e2ac4b16",
+  "guides:bilingual-home-one-parent-english": "68979de9542761db",
+  "words:ian-s-toast-and-jam:partes-de-la-casa-en-ingles": "cde615f26a9c7766",
+  "guides:english-picture-books-toddlers": "ec53e777bcd6946e",
+  "guides:teach-weather-words-english": "8e29e4952546f7ac"
  }
 }
