@@ -109,6 +109,66 @@
    "activity": "L'ordre pour s'habiller. Posez au centre une chemise, un pantalon, une paire de chaussettes et des chaussures, pris dans le coffre à déguisements ou dans les objets trouvés. À tour de rôle, chaque enfant choisit un vêtement, dit son nom et le pose par terre dans l'ordre pour s'habiller : chemise, pantalon, chaussettes, chaussures.",
    "tips": "Laissez votre enfant nommer chaque vêtement pendant qu'il l'enfile : chemise, pantalon, chaussettes, chaussures. | Posez les vêtements du lendemain sur le lit, dans l'ordre, et demandez à votre enfant de montrer lequel vient en premier. | Jouez avec les boutons : comptez ensemble les boutons d'un manteau ou d'une chemise.",
    "words": "shirt = chemise | socks = chaussettes | shoes = chaussures"
+  },
+  "Gu9kLGbrAzA": {
+   "title": "Les animaux de compagnie d'Ian",
+   "goal": "Les enfants nomment des animaux de compagnie et des objets qui leur sont liés (chien, chat, os, poisson, lapin, oiseau) et montrent des mains douces et tendres avec les animaux.",
+   "before": "Demandez : qui a un animal à la maison ? Comment s'appelle-t-il ? Qu'est-ce qu'il aime manger ?",
+   "pause": "Quel animal est couché par terre ? | Qui vit dans l'aquarium ? | Comment touche-t-on un animal : doucement ou fort ?",
+   "after": "Pratiquez les mains douces ensemble : caressez doucement votre propre bras, comme si vous caressiez un chien ou un chat.",
+   "activity": "Mouvements d'animaux. Dites un mot de l'épisode ; les enfants bougent comme cet animal (sauter comme un lapin, battre des ailes comme un oiseau, nager comme un poisson, remuer la queue comme un chien), puis ils montrent des mains douces pour caresser.",
+   "tips": "Montrez à votre enfant comment caresser une peluche avec la main ouverte, tout doucement. | Jouez aux sons : vous dites un animal et votre enfant fait son cri. | Pendant une promenade, observez les animaux et parlez de la façon de bien les traiter, avec tendresse.",
+   "words": "dog = chien | cat = chat | fish = poisson"
+  },
+  "HKLPnlWnh2M": {
+   "title": "Le jour des flaques d'Ian",
+   "goal": "Les enfants nomment des mots d'un jour de pluie (pluie, parapluie, nuage, flaque, goutte, boue) et se lavent les mains après avoir joué dans la boue.",
+   "before": "Montrez un parapluie ou désignez la fenêtre du doigt. Demandez : « De quoi avons-nous besoin quand il pleut ? »",
+   "pause": "Qu'est-ce qui tombe du nuage ? | Qu'est-ce qui garde Ian au sec sous la pluie ? | Que faisons-nous après avoir joué dans la boue ?",
+   "after": "Jouez ensemble une journée de pluie : ouvrez un parapluie, sautez dans une flaque, puis lavez-vous les mains.",
+   "activity": "Goutte à goutte. Mettez un peu d'eau dans un verre. À tour de rôle, les enfants laissent tomber des gouttes avec un doigt sur une feuille de papier et les comptent. Ensuite, tout le monde se lave et s'essuie les mains.",
+   "tips": "Les jours de pluie, regardez par la fenêtre et nommez ce que vous voyez : la pluie, le nuage, la flaque. | Mettez vos bottes, sautez ensemble dans une flaque et lavez-vous les mains en rentrant. | Écoutez les gouttes de pluie et suivez le même rythme avec les doigts sur la table.",
+   "words": "rain = pluie | umbrella = parapluie | cloud = nuage"
+  },
+  "1PeJfRYY7AU": {
+   "title": "La journée d'Ian à la plage",
+   "goal": "Les enfants nomment des choses de la plage (sable, vague, coquillage, seau, pelle, crabe) et disent ce que l'on fait avec elles.",
+   "before": "Montrez un verre et une cuillère. Demandez : qui est déjà allé à la plage ? Avec quoi peut-on jouer dans le sable ?",
+   "pause": "Qu'est-ce qu'ils ont trouvé dans le sable ? | Quel petit animal marche sur le sable ? | Avec quoi Ian creuse-t-il ?",
+   "after": "Demandez à chaque enfant de dire une chose de la plage et de la montrer avec les mains : une vague, un crabe ou creuser.",
+   "activity": "Mouvements de plage. Dites un mot de la plage et tous font le mouvement : des vagues avec les bras, marcher de côté comme un crabe, creuser avec une pelle imaginaire, remplir un seau imaginaire.",
+   "tips": "Jouez avec du sable, du riz ou des pâtes sèches dans un bac, en utilisant un verre et une cuillère comme seau et pelle. | Faites des vagues dans la baignoire avec les mains et dites : vague ! | Marchez de côté comme un crabe dans le salon et comptez les pas.",
+   "words": "sand = sable | shell = coquillage | crab = crabe"
+  },
+  "Vm6jFMi0Dik": {
+   "title": "Le jour du cerf-volant d'Ian",
+   "goal": "Les enfants nomment des choses du parc (toboggan, banc, herbe, cerf-volant, balle) et s'exercent à attendre leur tour quand ils jouent ensemble.",
+   "before": "Montrez une balle. Demandez : où joue-t-on avec une balle ? Que peut-on faire d'autre au parc ?",
+   "pause": "Quel jouet monte dans le ciel ? | Par où Ian peut-il descendre ? | Comment partage-t-on le toboggan avec les amis ?",
+   "after": "Demandez à chaque enfant de dire une chose du parc avec laquelle il aimerait jouer, et avec qui il la partagerait.",
+   "activity": "Chacun son tour. Asseyez-vous en cercle et faites rouler une balle vers un camarade. Chaque enfant dit le prénom de son camarade et un mot du parc (slide, bench, grass, kite, ball, run) avant de passer la balle.",
+   "tips": "Au parc, nommez ensemble chaque chose que vous voyez : toboggan, banc, herbe, balle. | Faites rouler une balle de l'un à l'autre à la maison et dites : c'est mon tour, c'est ton tour. | Fabriquez un cerf-volant avec une feuille de papier et une ficelle, puis courez avec lui dehors.",
+   "words": "ball = balle | kite = cerf-volant | grass = herbe"
+  },
+  "VOuUg2IRKrk": {
+   "title": "Le pain grillé à la confiture d'Ian",
+   "goal": "Les enfants nomment des choses du petit-déjeuner (pain grillé, céréales, cuillère, bol, tasse, confiture) et disent merci pour leur repas.",
+   "before": "Montrez une cuillère et un bol. Demandez : « Qu'est-ce qu'on mange avec ça ? Qu'as-tu mangé ce matin au petit-déjeuner ? »",
+   "pause": "Que mange Ian au petit-déjeuner ? | Où met-on les céréales ? | Que dit-on quand quelqu'un nous donne à manger ?",
+   "after": "Demandez à chaque enfant de dire une chose du petit-déjeuner de l'épisode et de remercier un camarade pour cela.",
+   "activity": "La table du petit-déjeuner. Mettez une tasse, un bol, une cuillère et une assiette (vraies ou en jouet). À tour de rôle, chaque enfant demande un objet à un camarade en le nommant, puis dit merci quand il le reçoit.",
+   "tips": "Au petit-déjeuner, laissez votre enfant nommer chaque chose sur la table : tasse, bol, cuillère, pain grillé. | Laissez votre enfant verser des céréales dans un bol, et comptez ensemble les cuillerées. | Dites merci après chaque repas, et remerciez aussi votre enfant.",
+   "words": "toast = pain grillé | spoon = cuillère | bowl = bol"
+  },
+  "ad_hWZdcL0M": {
+   "title": "La visite d'Ian chez le médecin",
+   "goal": "Les enfants nomment des mots liés au médecin (toux, éternuement, médecin, infirmier, pansement, médicament), se couvrent quand ils toussent ou éternuent, et se sentent courageux chez le médecin.",
+   "before": "Montrez un pansement ou un mouchoir. Demandez : « Qui nous aide quand nous sommes malades ? »",
+   "pause": "Qui porte la blouse blanche ? | Que faisons-nous quand nous toussons ou éternuons ? | Comment pouvons-nous être courageux chez le médecin ?",
+   "after": "Pratiquez ensemble : faites semblant d'éternuer dans le coude, puis tapez-vous dans la main pour fêter votre courage.",
+   "activity": "Jouer au médecin. Par deux, un enfant est le médecin ou l'infirmier et l'autre est le patient. Le médecin écoute le cœur avec un appareil imaginaire et colle un pansement en papier sur la main ; puis les enfants échangent les rôles.",
+   "tips": "Pratiquez ensemble : toussez et éternuez dans le coude. | Jouez au médecin avec une peluche : écoutez son cœur et mettez-lui un pansement en papier. | Avant d'aller chez le médecin, expliquez à votre enfant ce qui va se passer et félicitez-le d'être courageux.",
+   "words": "doctor = médecin | nurse = infirmier | medicine = médicament"
   }
  },
  "de": {
@@ -221,6 +281,66 @@
    "activity": "Die Reihenfolge beim Anziehen. Leg ein Hemd, eine Hose, ein Paar Socken und ein Paar Schuhe aus der Verkleidungskiste oder der Fundkiste in die Mitte. Jedes Kind wählt der Reihe nach ein Kleidungsstück, sagt den Namen und legt es in der richtigen Reihenfolge zum Anziehen auf den Boden: shirt, pants, socks, shoes.",
    "tips": "Lass dein Kind jedes Kleidungsstück benennen, während es sich anzieht: shirt, pants, socks, shoes. | Legt die Kleidung für morgen der Reihe nach aufs Bett. Dein Kind zeigt, was zuerst drankommt. | Spielt mit den Knöpfen: Zählt gemeinsam die Knöpfe an einer Jacke oder einem Hemd.",
    "words": "shirt = Hemd | socks = Socken | shoes = Schuhe"
+  },
+  "HKLPnlWnh2M": {
+   "title": "Ians Pfützentag",
+   "goal": "Die Kinder nennen Wörter für einen Regentag (Regen, Regenschirm, Wolke, Pfütze, Tropfen, Schlamm) und waschen sich die Hände, nachdem sie im Schlamm gespielt haben.",
+   "before": "Zeig einen Regenschirm oder zeig auf das Fenster. Frag: Was brauchen wir, wenn es regnet?",
+   "pause": "Was fällt aus der Wolke? | Was hält Ian im Regen trocken? | Was machen wir nach dem Spielen im Schlamm?",
+   "after": "Spielt gemeinsam einen Regentag nach: Öffnet einen Regenschirm, springt in eine Pfütze und wascht euch danach die Hände.",
+   "activity": "Tropfen für Tropfen. Gib etwas Wasser in ein Glas. Die Kinder lassen nacheinander mit dem Finger Tropfen auf ein Blatt Papier fallen und zählen sie. Danach waschen sich alle die Hände und trocknen sie ab.",
+   "tips": "An einem Regentag schaut ihr aus dem Fenster und nennt, was ihr seht: Regen, Wolke, Pfütze. | Zieht Gummistiefel an, springt gemeinsam in eine Pfütze und wascht euch beim Hereinkommen die Hände. | Hört den Regentropfen zu und klopft im gleichen Rhythmus mit den Fingern auf den Tisch.",
+   "words": "rain = Regen | umbrella = Regenschirm | cloud = Wolke"
+  },
+  "Gu9kLGbrAzA": {
+   "title": "Ians Haustier-Freunde",
+   "goal": "Die Kinder benennen Haustiere und Dinge rund ums Haustier (Hund, Katze, Knochen, Fisch, Häschen, Vogel) und zeigen sanfte, liebevolle Hände im Umgang mit Tieren.",
+   "before": "Frag die Kinder: Wer hat zu Hause ein Haustier? Wie heißt es? Was frisst es gern?",
+   "pause": "Welches Haustier liegt auf dem Boden? | Wer wohnt im Aquarium? | Wie streicheln wir ein Haustier: sanft oder fest?",
+   "after": "Übt gemeinsam sanfte Hände: Streichelt vorsichtig euren eigenen Arm, als würdet ihr einen Hund oder eine Katze streicheln.",
+   "activity": "Haustier-Bewegungen. Sag ein Wort aus der Folge. Die Kinder bewegen sich wie dieses Haustier (hüpfen wie ein Häschen, mit den Flügeln schlagen wie ein Vogel, schwimmen wie ein Fisch, mit dem Schwanz wedeln wie ein Hund) und zeigen danach sanfte Hände zum Streicheln.",
+   "tips": "Zeig deinem Kind, wie es ein Kuscheltier mit der offenen Hand sanft streichelt. | Spielt das Geräuschespiel: Du nennst ein Haustier und dein Kind macht sein Geräusch. | Schaut bei einem Spaziergang Haustiere an und sprecht darüber, wie man liebevoll mit ihnen umgeht.",
+   "words": "dog = Hund | cat = Katze | fish = Fisch"
+  },
+  "VOuUg2IRKrk": {
+   "title": "Ians Toast mit Marmelade",
+   "goal": "Die Kinder benennen Dinge vom Frühstück (Toast, Frühstücksflocken, Löffel, Schüssel, Tasse, Marmelade) und bedanken sich für ihr Essen.",
+   "before": "Zeig einen Löffel und eine Schüssel. Frag: Was essen wir damit? Was hast du heute zum Frühstück gegessen?",
+   "pause": "Was isst Ian zum Frühstück? | Wohin tun wir die Frühstücksflocken? | Was sagen wir, wenn uns jemand Essen gibt?",
+   "after": "Bitte jedes Kind, eine Sache aus dem Frühstück der Folge zu nennen und sich dafür bei einem anderen Kind zu bedanken.",
+   "activity": "Frühstückstisch. Stell eine Tasse, eine Schüssel, einen Löffel und einen Teller hin (echt oder aus dem Spielzeug). Der Reihe nach bittet jedes Kind ein anderes Kind um eine Sache und nennt sie beim Namen. Wenn es sie bekommt, sagt es Danke.",
+   "tips": "Lass dein Kind beim Frühstück jede Sache auf dem Tisch benennen: Tasse, Schüssel, Löffel, Toast. | Lass dein Kind Frühstücksflocken in eine Schüssel geben und zählt gemeinsam die Löffel. | Sagt nach jeder Mahlzeit Danke, und sag auch deinem Kind Danke.",
+   "words": "toast = Toast | spoon = Löffel | bowl = Schüssel"
+  },
+  "Vm6jFMi0Dik": {
+   "title": "Ians Drachentag",
+   "goal": "Die Kinder nennen Dinge im Park (Rutsche, Bank, Gras, Drachen, Ball) und üben, beim gemeinsamen Spielen zu warten, bis sie an der Reihe sind.",
+   "before": "Zeige einen Ball. Frage: Wo spielen wir mit einem Ball? Was können wir noch im Park machen?",
+   "pause": "Welches Spielzeug fliegt hoch in den Himmel? | Wo kann Ian hinunterkommen? | Wie teilen wir die Rutsche mit unseren Freunden?",
+   "after": "Bitte jedes Kind, eine Sache aus dem Park zu nennen, mit der es gern spielen würde, und zu sagen, mit wem es sie teilen würde.",
+   "activity": "Der Reihe nach. Setzt euch im Kreis zusammen und rollt einen Ball zu einem anderen Kind. Jedes Kind sagt den Namen des anderen Kindes und ein Wort aus dem Park (slide, bench, grass, kite, ball, run), bevor es den Ball weiterrollt.",
+   "tips": "Nenne im Park gemeinsam mit deinem Kind alles, was ihr seht: Rutsche, Bank, Gras, Ball. | Rolle zu Hause mit deinem Kind einen Ball hin und her und sagt dabei: „Ich bin dran, du bist dran.“ | Bastle mit deinem Kind einen Drachen aus einem Blatt Papier und einer Schnur und lauft damit draußen herum.",
+   "words": "ball = Ball | kite = Drachen | grass = Gras"
+  },
+  "1PeJfRYY7AU": {
+   "title": "Ians Tag am Strand",
+   "goal": "Die Kinder nennen Dinge vom Strand (Sand, Welle, Muschel, Eimer, Schaufel, Krabbe) und sagen, was wir damit machen.",
+   "before": "Zeig einen Becher und einen Löffel. Frag: Wer war schon einmal am Strand? Womit können wir im Sand spielen?",
+   "pause": "Was haben sie im Sand gefunden? | Welches kleine Tier läuft über den Sand? | Womit gräbt Ian?",
+   "after": "Bitte jedes Kind, etwas vom Strand zu nennen und es mit den Händen zu zeigen: eine Welle, eine Krabbe oder Graben.",
+   "activity": "Strandbewegungen. Sag ein Wort vom Strand, und alle machen die passende Bewegung: Wellen mit den Armen, seitwärts laufen wie eine Krabbe, mit einer Schaufel graben, die es nur in der Fantasie gibt, und einen Eimer füllen, den es nur in der Fantasie gibt.",
+   "tips": "Lass dein Kind mit Sand, Reis oder trockenen Nudeln auf einem Tablett spielen. Ein Becher und ein Löffel sind Eimer und Schaufel. | Macht mit deinem Kind Wellen in der Badewanne und sag dazu: „Welle!“ | Lauf mit deinem Kind seitwärts wie eine Krabbe durchs Zimmer und zählt die Schritte.",
+   "words": "sand = Sand | shell = Muschel | crab = Krabbe"
+  },
+  "ad_hWZdcL0M": {
+   "title": "Ians Arztbesuch",
+   "goal": "Die Kinder nennen Wörter rund um den Arzt (Husten, Niesen, Arzt, Pfleger, Verband, Medizin), halten sich beim Husten und Niesen die Armbeuge vor und fühlen sich beim Arzt mutig.",
+   "before": "Zeig einen Verband oder ein Taschentuch. Frag: Wer hilft uns, wenn wir uns krank fühlen?",
+   "pause": "Wer trägt den weißen Kittel? | Was tun wir, wenn wir husten oder niesen? | Wie können wir beim Arzt mutig sein?",
+   "after": "Übe gemeinsam mit den Kindern: Tut so, als würdet ihr in die Armbeuge niesen, und gebt euch dann ein High Five, weil ihr so mutig wart.",
+   "activity": "Arzt spielen. Zu zweit ist ein Kind der Arzt oder der Pfleger und das andere Kind ist der Patient. Der Arzt hört mit einem eingebildeten Gerät das Herz ab und legt einen Papierverband auf die Hand. Dann wechseln die Kinder.",
+   "tips": "Übe mit deinem Kind, in die Armbeuge zu husten und zu niesen. | Spiel mit einem Kuscheltier Arzt: Hör sein Herz ab und leg ihm einen Papierverband an. | Erzähl deinem Kind vor dem Arztbesuch, was passieren wird, und lobe es dafür, dass es mutig ist.",
+   "words": "doctor = Arzt | nurse = Krankenpfleger | medicine = Medizin"
   }
  },
  "it": {
@@ -333,6 +453,66 @@
    "activity": "L'ordine per vestirsi. Metti al centro una camicia, un paio di pantaloni, un paio di calzini e un paio di scarpe, presi dal baule dei travestimenti o dagli oggetti smarriti. A turno, ogni bambino sceglie un capo, dice il suo nome e lo appoggia per terra nell'ordine in cui ci si veste: camicia, pantaloni, calzini, scarpe.",
    "tips": "Lascia che tuo figlio dica il nome di ogni capo mentre lo indossa: camicia, pantaloni, calzini, scarpe. | Metti i vestiti del giorno dopo sul letto, in ordine, e chiedi a tuo figlio di indicare quale va per primo. | Gioca con i bottoni: conta insieme a lui i bottoni di un cappotto o di una camicia.",
    "words": "shirt = camicia | socks = calzini | shoes = scarpe"
+  },
+  "Gu9kLGbrAzA": {
+   "title": "Gli animali domestici amici di Ian",
+   "goal": "I bambini dicono i nomi degli animali domestici e delle loro cose (cane, gatto, osso, pesce, coniglietto, uccellino) e mostrano mani delicate e affettuose con gli animali.",
+   "before": "Chiedi: chi ha un animale in casa? Come si chiama? Cosa gli piace mangiare?",
+   "pause": "Quale animale è sdraiato per terra? | Chi vive nell'acquario? | Come accarezziamo un animale: piano o forte?",
+   "after": "Provate insieme le mani delicate: accarezzatevi il braccio con cura, come se accarezzaste un cane o un gatto.",
+   "activity": "Movimenti degli animali. Di' una parola dell'episodio; i bambini si muovono come quell'animale (saltare come un coniglietto, battere le ali come un uccellino, nuotare come un pesce, scodinzolare come un cane) e poi mostrano mani delicate per fare le carezze.",
+   "tips": "Insegna a tuo figlio ad accarezzare un peluche con la mano aperta e con delicatezza. | Giocate con i versi: tu dici un animale e tuo figlio fa il suo verso. | Durante una passeggiata, guardate gli animali e parlate di come trattarli con affetto.",
+   "words": "dog = cane | cat = gatto | fish = pesce"
+  },
+  "VOuUg2IRKrk": {
+   "title": "Il pane tostato con la marmellata di Ian",
+   "goal": "I bambini nominano le cose della colazione (pane tostato, cereali, cucchiaio, ciotola, tazza, marmellata) e ringraziano per il cibo.",
+   "before": "Mostra un cucchiaio e una ciotola. Chiedi: cosa mangiamo con questi? Cosa hai mangiato oggi a colazione?",
+   "pause": "Cosa mangia Ian a colazione? | Dove mettiamo i cereali? | Cosa diciamo quando qualcuno ci dà del cibo?",
+   "after": "Chiedi a ogni bambino di dire una cosa della colazione dell'episodio e di ringraziare un compagno per quella cosa.",
+   "activity": "La tavola della colazione. Metti sul tavolo una tazza, una ciotola, un cucchiaio e un piatto (veri o giocattolo). A turno, ogni bambino chiede una cosa a un compagno dicendone il nome e dice grazie quando la riceve.",
+   "tips": "A colazione, lascia che tuo figlio dica il nome di ogni cosa sulla tavola: tazza, ciotola, cucchiaio, pane tostato. | Lascia che tuo figlio versi i cereali in una ciotola e contate insieme i cucchiai. | Ringraziate dopo ogni pasto, e di' grazie anche a tuo figlio.",
+   "words": "toast = pane tostato | spoon = cucchiaio | bowl = ciotola"
+  },
+  "Vm6jFMi0Dik": {
+   "title": "La giornata dell'aquilone di Ian",
+   "goal": "I bambini nominano le cose del parco (scivolo, panchina, erba, aquilone, palla) e imparano ad aspettare il proprio turno quando giocano insieme.",
+   "before": "Mostra una palla. Chiedi: dove giochiamo con una palla? Che cos'altro possiamo fare al parco?",
+   "pause": "Quale giocattolo sale in cielo? | Da dove può scendere Ian? | Come condividiamo lo scivolo con gli amici?",
+   "after": "Chiedi a ogni bambino di dire una cosa del parco con cui gli piacerebbe giocare e con chi la condividerebbe.",
+   "activity": "A turno. Fai sedere i bambini in cerchio: a turno fanno rotolare una palla verso un compagno. Ogni bambino dice il nome del compagno e una parola del parco (slide, bench, grass, kite, ball, run) prima di passare la palla.",
+   "tips": "Al parco, nomina insieme al tuo bambino ogni cosa che vedete: scivolo, panchina, erba, palla. | A casa fate rotolare una palla avanti e indietro e dite: tocca a me, tocca a te. | Costruisci un aquilone con un foglio di carta e un filo e correte fuori insieme.",
+   "words": "ball = palla | kite = aquilone | grass = erba"
+  },
+  "1PeJfRYY7AU": {
+   "title": "La giornata in spiaggia di Ian",
+   "goal": "I bambini nominano le cose della spiaggia (sabbia, onda, conchiglia, secchiello, paletta, granchio) e dicono cosa facciamo con loro.",
+   "before": "Mostra un bicchiere e un cucchiaio. Chiedi: chi è andato in spiaggia? Con cosa possiamo giocare sulla sabbia?",
+   "pause": "Cosa hanno trovato nella sabbia? | Quale animaletto cammina sulla sabbia? | Con cosa scava Ian?",
+   "after": "Chiedi a ogni bambino di dire una cosa della spiaggia e di mostrarla con le mani: un'onda, un granchio o scavare.",
+   "activity": "Movimenti da spiaggia. Di' una parola della spiaggia e tutti fanno il movimento: onde con le braccia, camminare di lato come un granchio, scavare con una paletta immaginaria, riempire un secchiello immaginario.",
+   "tips": "Gioca con sabbia, riso o pasta secca in un vassoio, usando un bicchiere e un cucchiaio come secchiello e paletta. | Fai le onde nella vasca da bagno con le mani e di': onda! | Cammina di lato come un granchio per il salotto e conta i passi.",
+   "words": "sand = sabbia | shell = conchiglia | crab = granchio"
+  },
+  "HKLPnlWnh2M": {
+   "title": "Il giorno delle pozzanghere di Ian",
+   "goal": "I bambini nominano le parole di un giorno di pioggia (pioggia, ombrello, nuvola, pozzanghera, goccia, fango) e si lavano le mani dopo aver giocato nel fango.",
+   "before": "Mostra un ombrello o indica la finestra. Chiedi: «Che cosa ci serve quando piove?»",
+   "pause": "Che cosa cade dalla nuvola? | Che cosa tiene Ian all'asciutto sotto la pioggia? | Che cosa facciamo dopo aver giocato nel fango?",
+   "after": "Mima insieme ai bambini un giorno di pioggia: apri un ombrello, salta in una pozzanghera e poi lavati le mani insieme a loro.",
+   "activity": "Goccia a goccia. Metti un po' d'acqua in un bicchiere. A turno, i bambini lasciano cadere gocce con un dito su un foglio di carta e le contano; poi tutti si lavano e si asciugano le mani.",
+   "tips": "In un giorno di pioggia, guarda dalla finestra insieme al tuo bambino e nominate quello che vedete: pioggia, nuvola, pozzanghera. | Indossa gli stivali con il tuo bambino, salta con lui in una pozzanghera e lavatevi le mani quando rientrate. | Ascolta le gocce di pioggia con il tuo bambino e seguite lo stesso ritmo con le dita sul tavolo.",
+   "words": "rain = pioggia | umbrella = ombrello | cloud = nuvola"
+  },
+  "ad_hWZdcL0M": {
+   "title": "La visita di Ian dal medico",
+   "goal": "I bambini imparano le parole del medico (tosse, starnuto, medico, infermiere, benda, medicina), si coprono quando tossiscono e starnutiscono e si sentono coraggiosi dal medico.",
+   "before": "Mostra una benda o un fazzoletto. Chiedi: chi ci aiuta quando ci sentiamo male?",
+   "pause": "Chi indossa il camice bianco? | Cosa facciamo quando tossiamo o starnutiamo? | Come possiamo essere coraggiosi dal medico?",
+   "after": "Esercitatevi insieme: fate finta di starnutire nel gomito e poi datevi il cinque per festeggiare il vostro coraggio.",
+   "activity": "Giocare al dottore. A coppie, un bambino è il medico o l'infermiere e l'altro è il paziente. Il medico ascolta il cuore con uno strumento immaginario e mette una benda di carta sulla mano; poi si scambiano i ruoli.",
+   "tips": "Esercitatevi insieme a tossire e starnutire nel gomito. | Giocate al dottore con un peluche: ascoltate il suo cuore e mettetegli una benda di carta. | Prima di andare dal medico, racconta al tuo bambino cosa succederà e fagli i complimenti perché è coraggioso.",
+   "words": "doctor = medico | nurse = infermiere | medicine = medicina"
   }
  }
 }

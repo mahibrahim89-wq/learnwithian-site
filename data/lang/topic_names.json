@@ -25,7 +25,11 @@
   "Movimiento animal": "Mouvements d'animaux",
   "Saludos y cortesía": "Salutations et politesse",
   "Sentimientos": "Émotions",
-  "Figuras": "Formes"
+  "Figuras": "Formes",
+  "Baño": "Bain",
+  "Vestirse": "S'habiller",
+  "Vehículos": "Les véhicules",
+  "El clima": "La météo"
  },
  "de": {
   "Colores": "Farben",
@@ -53,7 +57,11 @@
   "Movimiento animal": "Tierbewegungen",
   "Sentimientos": "Gefühle",
   "Saludos y cortesía": "Begrüßungen und Höflichkeit",
-  "Figuras": "Formen"
+  "Figuras": "Formen",
+  "Baño": "Badezimmer",
+  "Vestirse": "Anziehen",
+  "Vehículos": "Fahrzeuge",
+  "El clima": "Das Wetter"
  },
  "it": {
   "Colores": "Colori",
@@ -81,6 +89,10 @@
   "Movimiento animal": "Movimenti degli animali",
   "Saludos y cortesía": "Saluti e buone maniere",
   "Sentimientos": "Emozioni",
-  "Figuras": "Figure"
+  "Figuras": "Figure",
+  "Baño": "Bagno",
+  "Vestirse": "Vestirsi",
+  "Vehículos": "Veicoli",
+  "El clima": "Il meteo"
  }
 }

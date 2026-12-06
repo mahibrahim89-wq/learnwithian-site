@@ -230,6 +230,40 @@
     "es": "actividades de supermercado en ingles para niños",
     "pt": "atividades de supermercado em inglês"
    }
+  },
+  {
+   "id": "bath-time-vocabulary-activity-for-toddlers",
+   "episode": "ian-s-bubble-bath",
+   "idea": "Children set up a pretend bath with a towel, a bar of soap, a cup and a toy duck (or a duck drawn on paper). They wash, splash, rinse and dry a favorite soft toy without any water, saying each bath word in English: tub, bubbles, duck, soap, splash, towel.",
+   "slugs": {
+    "en": "bath-time-vocabulary-activity-for-toddlers",
+    "es": "actividad-vocabulario-del-bano-ninos-pequenos-ingles",
+    "pt": "atividade-vocabulario-hora-do-banho-criancas-ingles"
+   },
+   "phrases": {
+    "en": "bath time vocabulary activity for toddlers",
+    "es": "actividad de vocabulario del baño para niños pequeños en inglés",
+    "pt": "atividade de vocabulário da hora do banho para crianças em inglês"
+   },
+   "added_by": "robot",
+   "added": "2026-12-06"
+  },
+  {
+   "id": "getting-dressed-activity-for-toddlers",
+   "episode": "ian-s-red-shoes",
+   "idea": "Children get ready for a pretend morning with a pile of clothes (for example a shirt, pants, socks and shoes). One child picks an item, says its English name, and puts it on a doll, a teddy or themselves, then the group repeats the getting-dressed order: shirt, pants, socks, shoes.",
+   "slugs": {
+    "en": "getting-dressed-activity-for-toddlers",
+    "es": "actividad-de-vestirse-para-ninos-pequenos-en-ingles",
+    "pt": "atividade-de-se-vestir-para-criancas-em-ingles"
+   },
+   "phrases": {
+    "en": "getting dressed activity for toddlers",
+    "es": "actividad de vestirse para niños pequeños en inglés",
+    "pt": "atividade de se vestir para crianças em inglês"
+   },
+   "added_by": "robot",
+   "added": "2026-12-06"
   }
  ]
 }

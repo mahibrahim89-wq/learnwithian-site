@@ -7,10 +7,10 @@
    "out": 76960
   },
   "2026-12": {
-   "usd": 17.1225,
-   "calls": 429,
-   "in": 918215,
-   "out": 957840
+   "usd": 20.0954,
+   "calls": 487,
+   "in": 1060611,
+   "out": 1127562
   }
  },
  "runs": [
@@ -147,6 +147,23 @@
    "date": "2026-12-05",
    "robot": "geo",
    "topics": 1
+  },
+  {
+   "date": "2026-12-06",
+   "written": [
+    "bath-time-vocabulary-activity-for-toddlers",
+    "getting-dressed-activity-for-toddlers"
+   ],
+   "skipped": [],
+   "planned": [
+    "bath-time-vocabulary-activity-for-toddlers",
+    "getting-dressed-activity-for-toddlers"
+   ]
+  },
+  {
+   "date": "2026-12-06",
+   "robot": "geo",
+   "topics": 2
   }
  ]
 }

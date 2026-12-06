@@ -9355,5 +9355,1657 @@
     }
    ]
   }
+ },
+ {
+  "episode": "ian-s-bubble-bath",
+  "live_from": "2026-12-06",
+  "written_by": "robot",
+  "es": {
+   "slug": "bano-en-ingles",
+   "topic": "Baño",
+   "title": "El baño en inglés para niños: 8 palabras con pronunciación | Learn with Ian",
+   "h1": "El baño en inglés para niños",
+   "desc": "Las palabras del baño en inglés para niños de 2 a 6 años: 8 palabras con su significado y pronunciación, frases fáciles y un dibujo animado gratis para escucharlas.",
+   "lead": "Ocho palabras del baño en inglés, con lo que significan y cómo se dicen. Lee la lista con tu hijo, mira el episodio y repitan juntos.",
+   "words": [
+    {
+     "en": "duck",
+     "tr": "pato",
+     "say": "dak"
+    },
+    {
+     "en": "soap",
+     "tr": "jabón",
+     "say": "soup"
+    },
+    {
+     "en": "tub",
+     "tr": "tina, bañera",
+     "say": "tab"
+    },
+    {
+     "en": "wash",
+     "tr": "lavar",
+     "say": "uash"
+    },
+    {
+     "en": "dry",
+     "tr": "secar",
+     "say": "drai"
+    },
+    {
+     "en": "splash",
+     "tr": "salpicar, chapotear",
+     "say": "esplash"
+    },
+    {
+     "en": "bubbles",
+     "tr": "burbujas",
+     "say": "BÁ-bols"
+    },
+    {
+     "en": "towel",
+     "tr": "toalla",
+     "say": "TÁU-el"
+    }
+   ],
+   "phrases": [
+    [
+     "The duck is in the tub.",
+     "El patito está en la tina."
+    ],
+    [
+     "Wash with soap.",
+     "Lávate con jabón."
+    ],
+    [
+     "Dry with a towel.",
+     "Sécate con una toalla."
+    ]
+   ],
+   "tips": [
+    "Hagan los gestos sin agua: finge lavarte y di <b>wash</b>, luego sécate y di <b>dry</b>. Tu hijo te imita.",
+    "A la hora del baño real, nombra una cosa cada día: hoy es <b>soap</b>, mañana <b>towel</b>.",
+    "No corrijas la pronunciación. Repite tú la palabra con calma y sigue jugando."
+   ],
+   "answer": "Las palabras del baño en inglés se dicen así: <b>tub</b> es tina, <b>soap</b> es jabón, <b>duck</b> es pato y <b>towel</b> es toalla. Ian las enseña con dibujos y frases cortas, para que tu hijo las repita con calma.",
+   "faq": [
+    {
+     "q": "¿A qué edad pueden aprender las palabras del baño en inglés?",
+     "a": "Esta página está pensada para niños de 2 a 6 años. Los más pequeños empiezan señalando y repitiendo una o dos palabras, y los mayores ya pueden decir frases como Wash with soap."
+    },
+    {
+     "q": "¿Cuántas palabras conviene enseñar al principio?",
+     "a": "Empieza con tres o cuatro, por ejemplo <b>duck</b>, <b>soap</b>, <b>tub</b> y <b>towel</b>. Cuando las reconozca sin dudar, agrega una nueva cada pocos días, sin apuro."
+    },
+    {
+     "q": "¿Cómo practico estas palabras en inglés en casa?",
+     "a": "Aprovecha el baño de todos los días. Di <b>bubbles</b> cuando veas la espuma y <b>dry</b> al secarse, y deja que tu hijo repita una sola palabra. Celebra cada intento aunque la pronunciación no sea perfecta."
+    }
+   ]
+  },
+  "pt": {
+   "slug": "banho-em-ingles",
+   "topic": "Banho",
+   "title": "O banho em inglês para crianças: 8 palavras com pronúncia | Learn with Ian",
+   "h1": "O banho em inglês para crianças",
+   "desc": "As palavras do banho em inglês para crianças de 2 a 6 anos: 8 palavras com o significado e a pronúncia, frases fáceis e um desenho animado grátis para ouvir.",
+   "lead": "Oito palavras do banho em inglês, com o que significam e como se falam. Leia a lista com seu filho, assistam ao episódio e repitam juntos.",
+   "words": [
+    {
+     "en": "duck",
+     "tr": "pato",
+     "say": "dâk"
+    },
+    {
+     "en": "soap",
+     "tr": "sabonete",
+     "say": "sôup"
+    },
+    {
+     "en": "tub",
+     "tr": "banheira",
+     "say": "tâb"
+    },
+    {
+     "en": "wash",
+     "tr": "lavar",
+     "say": "uósh"
+    },
+    {
+     "en": "dry",
+     "tr": "secar",
+     "say": "drái"
+    },
+    {
+     "en": "splash",
+     "tr": "respingar",
+     "say": "esplésh"
+    },
+    {
+     "en": "bubbles",
+     "tr": "bolhas",
+     "say": "BÂ-bous"
+    },
+    {
+     "en": "towel",
+     "tr": "toalha",
+     "say": "TÁU-el"
+    }
+   ],
+   "phrases": [
+    [
+     "The duck is in the tub.",
+     "O patinho está na banheira."
+    ],
+    [
+     "Wash with soap.",
+     "Lave com sabonete."
+    ],
+    [
+     "Dry with a towel.",
+     "Seque com uma toalha."
+    ]
+   ],
+   "tips": [
+    "Façam os gestos sem água: finja que se lava e diga <b>wash</b>, depois se seque e diga <b>dry</b>. Seu filho imita.",
+    "No banho de verdade, nomeie uma coisa por dia: hoje é <b>soap</b>, amanhã <b>towel</b>.",
+    "Não corrija a pronúncia. Repita a palavra com calma e continue brincando."
+   ],
+   "answer": "As palavras do banho em inglês se dizem assim: <b>tub</b> é banheira, <b>soap</b> é sabonete, <b>duck</b> é pato e <b>towel</b> é toalha. O Ian ensina com desenhos e frases curtas, para a criança repetir com calma.",
+   "faq": [
+    {
+     "q": "Com que idade a criança pode aprender as palavras do banho em inglês?",
+     "a": "Esta página foi feita para crianças de 2 a 6 anos. Os menores começam apontando e repetindo uma ou duas palavras, e os maiores já conseguem dizer frases como Wash with soap."
+    },
+    {
+     "q": "Quantas palavras devo ensinar no começo?",
+     "a": "Comece com três ou quatro, por exemplo <b>duck</b>, <b>soap</b>, <b>tub</b> e <b>towel</b>. Quando a criança reconhecer sem hesitar, acrescente uma nova a cada poucos dias, sem pressa."
+    },
+    {
+     "q": "Como praticar essas palavras em inglês em casa?",
+     "a": "Aproveite o banho de todo dia. Diga <b>bubbles</b> quando vir a espuma e <b>dry</b> na hora de secar, e deixe a criança repetir uma palavra só. Comemore cada tentativa, mesmo que a pronúncia não saia perfeita."
+    }
+   ]
+  },
+  "fr": {
+   "slug": "vocabulaire-du-bain-en-anglais-enfant",
+   "topic": "Bain",
+   "title": "Le bain en anglais : 8 mots avec prononciation | Learn with Ian",
+   "h1": "Le bain en anglais pour les enfants",
+   "desc": "Les mots du bain en anglais pour les enfants de 2 à 6 ans : 8 mots avec leur sens et leur prononciation, des phrases simples et un dessin animé gratuit.",
+   "lead": "Huit mots du bain en anglais, avec leur sens et leur prononciation. Lisez la liste avec votre enfant, regardez l'épisode et répétez ensemble.",
+   "words": [
+    {
+     "en": "duck",
+     "tr": "canard",
+     "say": "deuk"
+    },
+    {
+     "en": "soap",
+     "tr": "savon",
+     "say": "sôp"
+    },
+    {
+     "en": "tub",
+     "tr": "baignoire",
+     "say": "teub"
+    },
+    {
+     "en": "wash",
+     "tr": "laver",
+     "say": "woch"
+    },
+    {
+     "en": "dry",
+     "tr": "sécher",
+     "say": "draï"
+    },
+    {
+     "en": "splash",
+     "tr": "éclabousser, barboter",
+     "say": "splach"
+    },
+    {
+     "en": "bubbles",
+     "tr": "bulles",
+     "say": "BEUB-eulz"
+    },
+    {
+     "en": "towel",
+     "tr": "serviette de bain",
+     "say": "TAOU-eul"
+    }
+   ],
+   "phrases": [
+    [
+     "The duck is in the tub.",
+     "Le petit canard est dans la baignoire."
+    ],
+    [
+     "Wash with soap.",
+     "Lave-toi avec du savon."
+    ],
+    [
+     "Dry with a towel.",
+     "Sèche-toi avec une serviette."
+    ]
+   ],
+   "tips": [
+    "Faites les gestes sans eau : faites semblant de vous laver et dites <b>wash</b>, puis de vous sécher et dites <b>dry</b>. Votre enfant vous imite.",
+    "Au moment du vrai bain, nommez une chose par jour : aujourd'hui <b>soap</b>, demain <b>towel</b>.",
+    "Ne corrigez pas la prononciation. Répétez le mot calmement et continuez à jouer."
+   ],
+   "answer": "Les mots du bain en anglais se disent ainsi : <b>tub</b> veut dire baignoire, <b>soap</b> savon, <b>duck</b> canard et <b>towel</b> serviette. Ian les enseigne avec des images et des phrases courtes, pour que votre enfant les répète tranquillement.",
+   "faq": [
+    {
+     "q": "À quel âge peut-on apprendre les mots du bain en anglais ?",
+     "a": "Cette page est pensée pour les enfants de 2 à 6 ans. Les plus petits commencent par montrer et répéter un ou deux mots, et les plus grands peuvent déjà dire des phrases comme Wash with soap."
+    },
+    {
+     "q": "Combien de mots faut-il enseigner au début ?",
+     "a": "Commencez par trois ou quatre, par exemple <b>duck</b>, <b>soap</b>, <b>tub</b> et <b>towel</b>. Quand votre enfant les reconnaît sans hésiter, ajoutez un mot nouveau tous les quelques jours, sans vous presser."
+    },
+    {
+     "q": "Comment pratiquer ces mots en anglais à la maison ?",
+     "a": "Profitez du bain de tous les jours. Dites <b>bubbles</b> quand vous voyez la mousse et <b>dry</b> au moment de se sécher, et laissez votre enfant répéter un seul mot. Félicitez chaque essai, même si la prononciation n'est pas parfaite."
+    }
+   ]
+  },
+  "de": {
+   "slug": "badezimmer-auf-englisch-fuer-kinder",
+   "topic": "Badezimmer",
+   "title": "Badezimmer auf Englisch: 8 Wörter mit Aussprache | Learn with Ian",
+   "h1": "Badezimmer auf Englisch für Kinder",
+   "desc": "Wörter rund ums Badezimmer auf Englisch für Kinder von 2 bis 6 Jahren: 8 Wörter mit Bedeutung und Aussprache, einfache Sätze und ein kostenloser Cartoon.",
+   "lead": "Acht Wörter rund ums Badezimmer auf Englisch, mit Bedeutung und Aussprache. Lies die Liste gemeinsam mit deinem Kind, schaut euch die Folge an und sprecht die Wörter zusammen nach.",
+   "words": [
+    {
+     "en": "duck",
+     "tr": "Ente",
+     "say": "dak"
+    },
+    {
+     "en": "soap",
+     "tr": "Seife",
+     "say": "sohp"
+    },
+    {
+     "en": "tub",
+     "tr": "Badewanne",
+     "say": "tab"
+    },
+    {
+     "en": "wash",
+     "tr": "waschen",
+     "say": "wosch"
+    },
+    {
+     "en": "dry",
+     "tr": "abtrocknen",
+     "say": "drai"
+    },
+    {
+     "en": "splash",
+     "tr": "planschen, spritzen",
+     "say": "splesch"
+    },
+    {
+     "en": "bubbles",
+     "tr": "Blasen, Seifenblasen",
+     "say": "BAB-els"
+    },
+    {
+     "en": "towel",
+     "tr": "Handtuch",
+     "say": "TAU-el"
+    }
+   ],
+   "phrases": [
+    [
+     "The duck is in the tub.",
+     "Die Ente ist in der Badewanne."
+    ],
+    [
+     "Wash with soap.",
+     "Wasch dich mit Seife."
+    ],
+    [
+     "Dry with a towel.",
+     "Trockne dich mit einem Handtuch ab."
+    ]
+   ],
+   "tips": [
+    "Macht die Bewegungen ohne Wasser: Tu so, als würdest du dich waschen, und sag <b>wash</b>. Dann trockne dich ab und sag <b>dry</b>. Dein Kind macht es dir nach.",
+    "Nenne beim echten Baden jeden Tag ein Wort: Heute ist es <b>soap</b>, morgen <b>towel</b>.",
+    "Verbessere die Aussprache nicht. Sprich das Wort einfach noch einmal ruhig vor und spielt weiter."
+   ],
+   "answer": "Die Wörter fürs Badezimmer auf Englisch sagt man so: <b>tub</b> heißt Badewanne, <b>soap</b> heißt Seife, <b>duck</b> heißt Ente und <b>towel</b> heißt Handtuch. Ian zeigt sie mit Bildern und kurzen Sätzen, damit dein Kind sie in Ruhe nachsprechen kann.",
+   "faq": [
+    {
+     "q": "Ab welchem Alter können Kinder die Wörter fürs Badezimmer auf Englisch lernen?",
+     "a": "Diese Seite ist für Kinder von 2 bis 6 Jahren gedacht. Die Kleinsten zeigen auf Dinge und sprechen ein oder zwei Wörter nach. Die Größeren können schon Sätze sagen wie Wash with soap."
+    },
+    {
+     "q": "Wie viele Wörter sollte ich am Anfang beibringen?",
+     "a": "Beginne mit drei oder vier Wörtern, zum Beispiel <b>duck</b>, <b>soap</b>, <b>tub</b> und <b>towel</b>. Wenn dein Kind sie sicher erkennt, nimm alle paar Tage ein neues dazu, ganz ohne Eile."
+    },
+    {
+     "q": "Wie übe ich diese Wörter zu Hause auf Englisch?",
+     "a": "Nutze das tägliche Baden. Sag <b>bubbles</b>, wenn du den Schaum siehst, und <b>dry</b> beim Abtrocknen. Lass dein Kind nur ein einzelnes Wort nachsprechen. Freu dich über jeden Versuch, auch wenn die Aussprache nicht perfekt ist."
+    }
+   ]
+  },
+  "it": {
+   "slug": "bagno-in-inglese-per-bambini",
+   "topic": "Bagno",
+   "title": "Bagno in inglese per bambini: 8 parole e pronuncia | Learn with Ian",
+   "h1": "Il bagno in inglese per bambini",
+   "desc": "Le parole del bagno in inglese per bambini da 2 a 6 anni: 8 parole con significato e pronuncia, frasi facili e un cartone animato gratis.",
+   "lead": "Otto parole del bagno in inglese, con il loro significato e come si dicono. Leggi la lista con il tuo bambino, guarda l'episodio e ripetete insieme.",
+   "words": [
+    {
+     "en": "duck",
+     "tr": "anatra, paperella",
+     "say": "dak"
+    },
+    {
+     "en": "soap",
+     "tr": "sapone",
+     "say": "soup"
+    },
+    {
+     "en": "tub",
+     "tr": "vasca",
+     "say": "tab"
+    },
+    {
+     "en": "wash",
+     "tr": "lavare",
+     "say": "uosh"
+    },
+    {
+     "en": "dry",
+     "tr": "asciugare",
+     "say": "drai"
+    },
+    {
+     "en": "splash",
+     "tr": "schizzare, sguazzare",
+     "say": "splesh"
+    },
+    {
+     "en": "bubbles",
+     "tr": "bolle",
+     "say": "BAB-bols"
+    },
+    {
+     "en": "towel",
+     "tr": "asciugamano",
+     "say": "TAU-el"
+    }
+   ],
+   "phrases": [
+    [
+     "The duck is in the tub.",
+     "La paperella è nella vasca."
+    ],
+    [
+     "Wash with soap.",
+     "Lavati con il sapone."
+    ],
+    [
+     "Dry with a towel.",
+     "Asciugati con un asciugamano."
+    ]
+   ],
+   "tips": [
+    "Fate i gesti senza acqua: fai finta di lavarti e di' <b>wash</b>, poi asciugati e di' <b>dry</b>. Il tuo bambino ti imita.",
+    "Durante il bagnetto vero, nomina una cosa al giorno: oggi è <b>soap</b>, domani <b>towel</b>.",
+    "Non correggere la pronuncia. Ripeti tu la parola con calma e continua a giocare."
+   ],
+   "answer": "Le parole del bagno in inglese si dicono così: <b>tub</b> è vasca, <b>soap</b> è sapone, <b>duck</b> è anatra o paperella e <b>towel</b> è asciugamano. Ian le insegna con disegni e frasi brevi, perché il tuo bambino le ripeta con calma.",
+   "faq": [
+    {
+     "q": "A che età si possono imparare le parole del bagno in inglese?",
+     "a": "Questa pagina è pensata per bambini da 2 a 6 anni. I più piccoli iniziano indicando e ripetendo una o due parole, mentre i più grandi possono già dire frasi come Wash with soap."
+    },
+    {
+     "q": "Quante parole conviene insegnare all'inizio?",
+     "a": "Comincia con tre o quattro, per esempio <b>duck</b>, <b>soap</b>, <b>tub</b> e <b>towel</b>. Quando le riconosce senza esitare, aggiungine una nuova ogni pochi giorni, senza fretta."
+    },
+    {
+     "q": "Come posso far esercitare queste parole in inglese a casa?",
+     "a": "Approfitta del bagnetto di ogni giorno. Di' <b>bubbles</b> quando vedi la schiuma e <b>dry</b> quando vi asciugate, e lascia che il tuo bambino ripeta una sola parola. Festeggia ogni tentativo, anche se la pronuncia non è perfetta."
+    }
+   ]
+  }
+ },
+ {
+  "episode": "ian-s-red-shoes",
+  "live_from": "2026-12-06",
+  "written_by": "robot",
+  "es": {
+   "slug": "vestirse-en-ingles",
+   "topic": "Vestirse",
+   "title": "Vestirse en inglés para niños: 6 palabras con pronunciación | Learn with Ian",
+   "h1": "Vestirse en inglés para niños",
+   "desc": "La ropa para vestirse en inglés, para niños de 2 a 6 años: 6 palabras con su significado y pronunciación, frases fáciles y un dibujo animado gratis.",
+   "lead": "Seis palabras en inglés para la hora de vestirse, con lo que significan y cómo se dicen. Lee la lista con tu hijo, mira el episodio y repitan juntos.",
+   "words": [
+    {
+     "en": "shoes",
+     "tr": "zapatos",
+     "say": "shus"
+    },
+    {
+     "en": "socks",
+     "tr": "calcetines",
+     "say": "soks"
+    },
+    {
+     "en": "shirt",
+     "tr": "camisa",
+     "say": "shert"
+    },
+    {
+     "en": "pants",
+     "tr": "pantalones",
+     "say": "pants"
+    },
+    {
+     "en": "dress",
+     "tr": "vestido",
+     "say": "dres"
+    },
+    {
+     "en": "button",
+     "tr": "botón",
+     "say": "BÓ-ton"
+    }
+   ],
+   "phrases": [
+    [
+     "I put on my shirt.",
+     "Me pongo la camisa."
+    ],
+    [
+     "Socks, then shoes.",
+     "Primero los calcetines, luego los zapatos."
+    ],
+    [
+     "The shoes are red.",
+     "Los zapatos son rojos."
+    ]
+   ],
+   "tips": [
+    "Mientras se viste, tu hijo dice cada prenda en inglés: <b>shirt</b>, <b>pants</b>, <b>socks</b>, <b>shoes</b>.",
+    "Pregunta: ¿qué va primero? Él responde <b>socks</b> y después <b>shoes</b>.",
+    "No corrijas la pronunciación. Repite tú la palabra con calma y sigue jugando."
+   ],
+   "answer": "La ropa en inglés se dice así: <b>shirt</b> es camisa, <b>pants</b> es pantalones, <b>socks</b> es calcetines y <b>shoes</b> es zapatos. Ian las enseña en el orden de vestirse por la mañana, con dibujos y frases cortas.",
+   "faq": [
+    {
+     "q": "¿A qué edad pueden aprender la ropa en inglés?",
+     "a": "Esta página está pensada para niños de 2 a 6 años. Los más pequeños empiezan señalando y repitiendo una o dos palabras, y los mayores ya pueden decir frases como Socks, then shoes."
+    },
+    {
+     "q": "¿Cuántas palabras conviene enseñar al principio?",
+     "a": "Empieza con tres o cuatro, por ejemplo <b>shirt</b>, <b>pants</b>, <b>socks</b> y <b>shoes</b>. Cuando las reconozca sin dudar, agrega <b>dress</b> y <b>button</b>, sin apuro."
+    },
+    {
+     "q": "¿Cómo practico la ropa en inglés en casa?",
+     "a": "Aprovecha la hora de vestirse por la mañana. Di el nombre de cada prenda en inglés mientras se la pone, deja que tu hijo la repita y celebra cada intento aunque la pronunciación no sea perfecta."
+    }
+   ]
+  },
+  "pt": {
+   "slug": "vestir-se-em-ingles",
+   "topic": "Vestir-se",
+   "title": "Vestir-se em inglês para crianças: 6 palavras com pronúncia | Learn with Ian",
+   "h1": "Vestir-se em inglês para crianças",
+   "desc": "As roupas para se vestir em inglês, para crianças de 2 a 6 anos: 6 palavras com significado e pronúncia, frases fáceis e um desenho animado grátis.",
+   "lead": "Seis palavras em inglês para a hora de se vestir, com o que significam e como se falam. Leia a lista com seu filho, assistam ao episódio e repitam juntos.",
+   "words": [
+    {
+     "en": "shoes",
+     "tr": "sapatos",
+     "say": "xuz"
+    },
+    {
+     "en": "socks",
+     "tr": "meias",
+     "say": "sóks"
+    },
+    {
+     "en": "shirt",
+     "tr": "camisa",
+     "say": "xârt"
+    },
+    {
+     "en": "pants",
+     "tr": "calça",
+     "say": "pénts"
+    },
+    {
+     "en": "dress",
+     "tr": "vestido",
+     "say": "drés"
+    },
+    {
+     "en": "button",
+     "tr": "botão",
+     "say": "BÂ-ton"
+    }
+   ],
+   "phrases": [
+    [
+     "I put on my shirt.",
+     "Eu visto a camisa."
+    ],
+    [
+     "Socks, then shoes.",
+     "Primeiro as meias, depois os sapatos."
+    ],
+    [
+     "The shoes are red.",
+     "Os sapatos são vermelhos."
+    ]
+   ],
+   "tips": [
+    "Enquanto se veste, seu filho diz cada peça em inglês: <b>shirt</b>, <b>pants</b>, <b>socks</b>, <b>shoes</b>.",
+    "Pergunte: o que vem primeiro? Ele responde <b>socks</b> e depois <b>shoes</b>.",
+    "Não corrija a pronúncia. Repita a palavra com calma e continue brincando."
+   ],
+   "answer": "As roupas em inglês se dizem assim: <b>shirt</b> é camisa, <b>pants</b> é calça, <b>socks</b> é meias e <b>shoes</b> é sapatos. O Ian ensina na ordem de se vestir de manhã, com desenhos e frases curtas.",
+   "faq": [
+    {
+     "q": "Com que idade a criança pode aprender as roupas em inglês?",
+     "a": "Esta página foi feita para crianças de 2 a 6 anos. Os menores começam apontando e repetindo uma ou duas palavras, e os maiores já conseguem dizer frases como Socks, then shoes."
+    },
+    {
+     "q": "Quantas palavras devo ensinar no começo?",
+     "a": "Comece com três ou quatro, por exemplo <b>shirt</b>, <b>pants</b>, <b>socks</b> e <b>shoes</b>. Quando a criança reconhecer sem hesitar, acrescente <b>dress</b> e <b>button</b>, sem pressa."
+    },
+    {
+     "q": "Como praticar as roupas em inglês em casa?",
+     "a": "Aproveite a hora de se vestir de manhã. Diga o nome de cada peça em inglês enquanto a criança a veste, deixe que ela repita e comemore cada tentativa, mesmo que a pronúncia não saia perfeita."
+    }
+   ]
+  },
+  "fr": {
+   "slug": "vetements-en-anglais-pour-enfants-2",
+   "topic": "S'habiller",
+   "title": "Vêtements en anglais : 6 mots avec prononciation | Learn with Ian",
+   "h1": "Les vêtements en anglais pour les enfants",
+   "desc": "Les vêtements en anglais pour les enfants de 2 à 6 ans : 6 mots avec leur sens et leur prononciation, des phrases faciles et un dessin animé gratuit.",
+   "lead": "Six mots en anglais pour l'heure de l'habillage, avec leur sens et leur prononciation. Lisez la liste avec votre enfant, regardez l'épisode et répétez ensemble.",
+   "words": [
+    {
+     "en": "shoes",
+     "tr": "chaussures",
+     "say": "chouz"
+    },
+    {
+     "en": "socks",
+     "tr": "chaussettes",
+     "say": "soks"
+    },
+    {
+     "en": "shirt",
+     "tr": "chemise",
+     "say": "cheurt"
+    },
+    {
+     "en": "pants",
+     "tr": "pantalon",
+     "say": "pannts"
+    },
+    {
+     "en": "dress",
+     "tr": "robe",
+     "say": "drèss"
+    },
+    {
+     "en": "button",
+     "tr": "bouton",
+     "say": "BEU-teun"
+    }
+   ],
+   "phrases": [
+    [
+     "I put on my shirt.",
+     "Je mets ma chemise."
+    ],
+    [
+     "Socks, then shoes.",
+     "D'abord les chaussettes, puis les chaussures."
+    ],
+    [
+     "The shoes are red.",
+     "Les chaussures sont rouges."
+    ]
+   ],
+   "tips": [
+    "Pendant qu'il s'habille, votre enfant dit chaque vêtement en anglais : <b>shirt</b>, <b>pants</b>, <b>socks</b>, <b>shoes</b>.",
+    "Demandez-lui : « Qu'est-ce qui va en premier ? » Il répond <b>socks</b>, puis <b>shoes</b>.",
+    "Ne corrigez pas la prononciation. Répétez simplement le mot, calmement, et continuez à jouer."
+   ],
+   "answer": "Voici les vêtements en anglais : <b>shirt</b> veut dire chemise, <b>pants</b> veut dire pantalon, <b>socks</b> veut dire chaussettes et <b>shoes</b> veut dire chaussures. Ian les présente dans l'ordre de l'habillage du matin, avec des dessins et des phrases courtes.",
+   "faq": [
+    {
+     "q": "À partir de quel âge peut-on apprendre les vêtements en anglais ?",
+     "a": "Cette page est pensée pour les enfants de 2 à 6 ans. Les plus petits commencent par montrer du doigt et répéter un ou deux mots. Les plus grands peuvent déjà dire des phrases comme Socks, then shoes."
+    },
+    {
+     "q": "Combien de mots faut-il enseigner au début ?",
+     "a": "Commencez par trois ou quatre mots, par exemple <b>shirt</b>, <b>pants</b>, <b>socks</b> et <b>shoes</b>. Quand votre enfant les reconnaît sans hésiter, ajoutez <b>dress</b> et <b>button</b>, sans vous presser."
+    },
+    {
+     "q": "Comment pratiquer les vêtements en anglais à la maison ?",
+     "a": "Profitez de l'heure de l'habillage le matin. Dites le nom de chaque vêtement en anglais pendant que votre enfant le met, laissez-le répéter et félicitez chaque essai, même si la prononciation n'est pas parfaite."
+    }
+   ]
+  },
+  "de": {
+   "slug": "anziehen-auf-englisch-fuer-kinder",
+   "topic": "Anziehen",
+   "title": "Anziehen auf Englisch: 6 Wörter mit Aussprache | Learn with Ian",
+   "h1": "Anziehen auf Englisch für Kinder",
+   "desc": "Kleidung zum Anziehen auf Englisch, für Kinder von 2 bis 6 Jahren: 6 Wörter mit Bedeutung und Aussprache, einfache Sätze und ein kostenloser Cartoon.",
+   "lead": "Sechs englische Wörter für das Anziehen, mit Bedeutung und Aussprache. Lies die Liste mit deinem Kind, schaut die Folge an und sprecht gemeinsam nach.",
+   "words": [
+    {
+     "en": "shoes",
+     "tr": "Schuhe",
+     "say": "schuhs"
+    },
+    {
+     "en": "socks",
+     "tr": "Socken",
+     "say": "soks"
+    },
+    {
+     "en": "shirt",
+     "tr": "Hemd",
+     "say": "schört"
+    },
+    {
+     "en": "pants",
+     "tr": "Hose",
+     "say": "pänts"
+    },
+    {
+     "en": "dress",
+     "tr": "Kleid",
+     "say": "dress"
+    },
+    {
+     "en": "button",
+     "tr": "Knopf",
+     "say": "BAT-n"
+    }
+   ],
+   "phrases": [
+    [
+     "I put on my shirt.",
+     "Ich ziehe mein Hemd an."
+    ],
+    [
+     "Socks, then shoes.",
+     "Erst die Socken, dann die Schuhe."
+    ],
+    [
+     "The shoes are red.",
+     "Die Schuhe sind rot."
+    ]
+   ],
+   "tips": [
+    "Während dein Kind sich anzieht, sagt es jedes Kleidungsstück auf Englisch: <b>shirt</b>, <b>pants</b>, <b>socks</b>, <b>shoes</b>.",
+    "Frag: Was kommt zuerst? Dein Kind antwortet <b>socks</b> und danach <b>shoes</b>.",
+    "Verbessere die Aussprache nicht. Wiederhole du das Wort in Ruhe und spielt einfach weiter."
+   ],
+   "answer": "Kleidung heißt auf Englisch so: <b>shirt</b> ist Hemd, <b>pants</b> ist Hose, <b>socks</b> sind Socken und <b>shoes</b> sind Schuhe. Ian zeigt sie in der Reihenfolge des Anziehens am Morgen, mit Bildern und kurzen Sätzen.",
+   "faq": [
+    {
+     "q": "Ab welchem Alter können Kinder Kleidung auf Englisch lernen?",
+     "a": "Diese Seite ist für Kinder von 2 bis 6 Jahren gedacht. Die Kleinsten zeigen auf die Kleidung und sprechen ein oder zwei Wörter nach. Die Größeren können schon Sätze sagen wie Socks, then shoes."
+    },
+    {
+     "q": "Wie viele Wörter sollte ich am Anfang beibringen?",
+     "a": "Fang mit drei oder vier Wörtern an, zum Beispiel <b>shirt</b>, <b>pants</b>, <b>socks</b> und <b>shoes</b>. Wenn dein Kind sie sicher erkennt, nimm <b>dress</b> und <b>button</b> dazu, ganz ohne Eile."
+    },
+    {
+     "q": "Wie übe ich Kleidung auf Englisch zu Hause?",
+     "a": "Nutze die Zeit des Anziehens am Morgen. Sag den Namen jedes Kleidungsstücks auf Englisch, während dein Kind es anzieht. Lass es das Wort nachsprechen und freu dich über jeden Versuch, auch wenn die Aussprache nicht perfekt ist."
+    }
+   ]
+  },
+  "it": {
+   "slug": "vestirsi-in-inglese-per-bambini",
+   "topic": "Vestirsi",
+   "title": "Vestirsi in inglese per bambini: 6 parole | Learn with Ian",
+   "h1": "Vestirsi in inglese per bambini",
+   "desc": "I vestiti in inglese per bambini da 2 a 6 anni: 6 parole con significato e pronuncia, frasi facili e un cartone animato gratis.",
+   "lead": "Sei parole in inglese per il momento di vestirsi, con il loro significato e come si pronunciano. Leggi la lista con il tuo bambino, guarda l'episodio e ripetete insieme.",
+   "words": [
+    {
+     "en": "shoes",
+     "tr": "scarpe",
+     "say": "sciùz"
+    },
+    {
+     "en": "socks",
+     "tr": "calzini",
+     "say": "sòks"
+    },
+    {
+     "en": "shirt",
+     "tr": "camicia",
+     "say": "scert"
+    },
+    {
+     "en": "pants",
+     "tr": "pantaloni",
+     "say": "pènts"
+    },
+    {
+     "en": "dress",
+     "tr": "vestito",
+     "say": "drès"
+    },
+    {
+     "en": "button",
+     "tr": "bottone",
+     "say": "BÀ-ten"
+    }
+   ],
+   "phrases": [
+    [
+     "I put on my shirt.",
+     "Mi metto la camicia."
+    ],
+    [
+     "Socks, then shoes.",
+     "Prima i calzini, poi le scarpe."
+    ],
+    [
+     "The shoes are red.",
+     "Le scarpe sono rosse."
+    ]
+   ],
+   "tips": [
+    "Mentre si veste, il tuo bambino dice ogni capo in inglese: <b>shirt</b>, <b>pants</b>, <b>socks</b>, <b>shoes</b>.",
+    "Chiedi: cosa va per primo? Lui risponde <b>socks</b> e poi <b>shoes</b>.",
+    "Non correggere la pronuncia. Ripeti tu la parola con calma e continua a giocare."
+   ],
+   "answer": "I vestiti in inglese si dicono così: <b>shirt</b> è camicia, <b>pants</b> è pantaloni, <b>socks</b> è calzini e <b>shoes</b> è scarpe. Ian le insegna nell'ordine in cui ci si veste la mattina, con disegni e frasi brevi.",
+   "faq": [
+    {
+     "q": "A che età si possono imparare i vestiti in inglese?",
+     "a": "Questa pagina è pensata per bambini da 2 a 6 anni. I più piccoli iniziano indicando e ripetendo una o due parole, mentre i più grandi possono già dire frasi come Socks, then shoes."
+    },
+    {
+     "q": "Quante parole conviene insegnare all'inizio?",
+     "a": "Comincia con tre o quattro, per esempio <b>shirt</b>, <b>pants</b>, <b>socks</b> e <b>shoes</b>. Quando le riconosce senza esitare, aggiungi <b>dress</b> e <b>button</b>, senza fretta."
+    },
+    {
+     "q": "Come posso praticare i vestiti in inglese a casa?",
+     "a": "Approfitta del momento in cui ci si veste la mattina. Di' il nome di ogni capo in inglese mentre il tuo bambino lo indossa, lascia che lo ripeta e festeggia ogni tentativo, anche se la pronuncia non è perfetta."
+    }
+   ]
+  }
+ },
+ {
+  "episode": "number-walk",
+  "group": "vehicles",
+  "live_from": "2026-12-06",
+  "written_by": "robot",
+  "es": {
+   "slug": "vehiculos-en-ingles",
+   "topic": "Vehículos",
+   "title": "Los vehículos en inglés para niños: 8 palabras con pronunciación | Learn with Ian",
+   "h1": "Los vehículos en inglés para niños",
+   "desc": "Los vehículos en inglés para niños de 2 a 6 años: 8 palabras con su significado y cómo se pronuncian, frases fáciles y un dibujo animado gratis para escucharlas.",
+   "lead": "Ocho vehículos en inglés, con lo que significan y cómo se dicen. Lee la lista con tu hijo, mira el episodio y repitan juntos.",
+   "words": [
+    {
+     "en": "car",
+     "tr": "carro",
+     "say": "kar"
+    },
+    {
+     "en": "bus",
+     "tr": "autobús",
+     "say": "bas"
+    },
+    {
+     "en": "train",
+     "tr": "tren",
+     "say": "trein"
+    },
+    {
+     "en": "plane",
+     "tr": "avión",
+     "say": "plein"
+    },
+    {
+     "en": "boat",
+     "tr": "barco",
+     "say": "bout"
+    },
+    {
+     "en": "bike",
+     "tr": "bicicleta",
+     "say": "baik"
+    },
+    {
+     "en": "truck",
+     "tr": "camión",
+     "say": "trak"
+    },
+    {
+     "en": "taxi",
+     "tr": "taxi",
+     "say": "TAK-si"
+    }
+   ],
+   "phrases": [
+    [
+     "I see a bus.",
+     "Veo un autobús."
+    ],
+    [
+     "The boat is blue.",
+     "El barco es azul."
+    ],
+    [
+     "Go, train, go!",
+     "¡Anda, tren, anda!"
+    ]
+   ],
+   "tips": [
+    "Cuando veas un carro en la calle, di <b>car</b> y señálalo. Tu hijo lo repite.",
+    "Juega a ser un vehículo: mueve los brazos como un <b>plane</b> y haz el ruido del <b>train</b>.",
+    "No corrijas la pronunciación. Repite tú la palabra con calma y sigue jugando."
+   ],
+   "answer": "Los vehículos en inglés se dicen así: <b>car</b> es carro, <b>bus</b> es autobús, <b>train</b> es tren y <b>plane</b> es avión. Ian los enseña con dibujos y frases cortas, para que tu hijo los repita con calma.",
+   "faq": [
+    {
+     "q": "¿A qué edad pueden aprender los vehículos en inglés?",
+     "a": "Esta página está pensada para niños de 2 a 6 años. Los más pequeños empiezan señalando y repitiendo una o dos palabras, y los mayores ya pueden decir frases como I see a bus."
+    },
+    {
+     "q": "¿Cuántas palabras conviene enseñar al principio?",
+     "a": "Empieza con tres o cuatro, por ejemplo <b>car</b>, <b>bus</b>, <b>train</b> y <b>plane</b>. Cuando las reconozca sin dudar, agrega una nueva cada pocos días, sin apuro."
+    },
+    {
+     "q": "¿Cómo practico los vehículos en inglés en casa?",
+     "a": "Aprovecha los paseos y los juguetes. Cuando pase un carro o un avión, di la palabra en inglés, como <b>car</b>, y deja que tu hijo la repita. Celebra cada intento aunque la pronunciación no sea perfecta."
+    }
+   ]
+  },
+  "pt": {
+   "slug": "veiculos-em-ingles",
+   "topic": "Veículos",
+   "title": "Os veículos em inglês para crianças: 8 palavras com pronúncia | Learn with Ian",
+   "h1": "Os veículos em inglês para crianças",
+   "desc": "Os veículos em inglês para crianças de 2 a 6 anos: 8 palavras com o significado e como se pronunciam, frases fáceis e um desenho animado grátis para ouvir.",
+   "lead": "Oito veículos em inglês, com o que significam e como se falam. Leia a lista com seu filho, assistam ao episódio e repitam juntos.",
+   "words": [
+    {
+     "en": "car",
+     "tr": "carro",
+     "say": "cár"
+    },
+    {
+     "en": "bus",
+     "tr": "ônibus",
+     "say": "bâs"
+    },
+    {
+     "en": "train",
+     "tr": "trem",
+     "say": "tréin"
+    },
+    {
+     "en": "plane",
+     "tr": "avião",
+     "say": "pléin"
+    },
+    {
+     "en": "boat",
+     "tr": "barco",
+     "say": "bôut"
+    },
+    {
+     "en": "bike",
+     "tr": "bicicleta",
+     "say": "báik"
+    },
+    {
+     "en": "truck",
+     "tr": "caminhão",
+     "say": "trâk"
+    },
+    {
+     "en": "taxi",
+     "tr": "táxi",
+     "say": "TÉK-si"
+    }
+   ],
+   "phrases": [
+    [
+     "I see a bus.",
+     "Eu vejo um ônibus."
+    ],
+    [
+     "The boat is blue.",
+     "O barco é azul."
+    ],
+    [
+     "Go, train, go!",
+     "Vai, trem, vai!"
+    ]
+   ],
+   "tips": [
+    "Quando você vir um carro na rua, fale <b>car</b> e aponte. Seu filho repete.",
+    "Brinque de ser um veículo: abra os braços como um <b>plane</b> e faça o barulho do <b>train</b>.",
+    "Não corrija a pronúncia. Repita a palavra com calma e continue brincando."
+   ],
+   "answer": "Os veículos em inglês se dizem assim: <b>car</b> é carro, <b>bus</b> é ônibus, <b>train</b> é trem e <b>plane</b> é avião. O Ian ensina com desenhos e frases curtas, para a criança repetir com calma.",
+   "faq": [
+    {
+     "q": "Com que idade a criança pode aprender os veículos em inglês?",
+     "a": "Esta página foi feita para crianças de 2 a 6 anos. Os menores começam apontando e repetindo uma ou duas palavras, e os maiores já conseguem dizer frases como I see a bus."
+    },
+    {
+     "q": "Quantas palavras devo ensinar no começo?",
+     "a": "Comece com três ou quatro, por exemplo <b>car</b>, <b>bus</b>, <b>train</b> e <b>plane</b>. Quando a criança reconhecer sem hesitar, acrescente uma nova a cada poucos dias, sem pressa."
+    },
+    {
+     "q": "Como praticar os veículos em inglês em casa?",
+     "a": "Aproveite os passeios e os brinquedos. Quando passar um carro ou um avião, fale a palavra em inglês, como <b>car</b>, e deixe a criança repetir. Comemore cada tentativa, mesmo que a pronúncia não saia perfeita."
+    }
+   ]
+  },
+  "fr": {
+   "slug": "vehicules-en-anglais-pour-enfants",
+   "topic": "Les véhicules",
+   "title": "Les véhicules en anglais : 8 mots et prononciation | Learn with Ian",
+   "h1": "Les véhicules en anglais pour enfants",
+   "desc": "Les véhicules en anglais pour enfants de 2 à 6 ans : 8 mots avec leur sens et leur prononciation, des phrases faciles et un dessin animé gratuit.",
+   "lead": "Huit véhicules en anglais, avec leur sens et leur prononciation. Lisez la liste avec votre enfant, regardez l'épisode et répétez ensemble.",
+   "words": [
+    {
+     "en": "car",
+     "tr": "voiture",
+     "say": "kar"
+    },
+    {
+     "en": "bus",
+     "tr": "autobus",
+     "say": "beuss"
+    },
+    {
+     "en": "train",
+     "tr": "train",
+     "say": "tréïn"
+    },
+    {
+     "en": "plane",
+     "tr": "avion",
+     "say": "pléïn"
+    },
+    {
+     "en": "boat",
+     "tr": "bateau",
+     "say": "bôt"
+    },
+    {
+     "en": "bike",
+     "tr": "vélo",
+     "say": "baïk"
+    },
+    {
+     "en": "truck",
+     "tr": "camion",
+     "say": "treuk"
+    },
+    {
+     "en": "taxi",
+     "tr": "taxi",
+     "say": "TAK-si"
+    }
+   ],
+   "phrases": [
+    [
+     "I see a bus.",
+     "Je vois un autobus."
+    ],
+    [
+     "The boat is blue.",
+     "Le bateau est bleu."
+    ],
+    [
+     "Go, train, go!",
+     "Vas-y, train, vas-y !"
+    ]
+   ],
+   "tips": [
+    "Quand vous voyez une voiture dans la rue, dites <b>car</b> et montrez-la du doigt. Votre enfant répète.",
+    "Jouez à imiter un véhicule : bougez les bras comme un <b>plane</b> et faites le bruit du <b>train</b>.",
+    "Ne corrigez pas la prononciation. Répétez calmement le mot, puis continuez à jouer."
+   ],
+   "answer": "Voici les véhicules en anglais : <b>car</b> veut dire voiture, <b>bus</b> autobus, <b>train</b> train et <b>plane</b> avion. Ian les présente avec des images et des phrases courtes, pour que votre enfant les répète sans se presser.",
+   "faq": [
+    {
+     "q": "À partir de quel âge peut-on apprendre les véhicules en anglais ?",
+     "a": "Cette page est pensée pour les enfants de 2 à 6 ans. Les plus petits commencent en montrant du doigt et en répétant un ou deux mots. Les plus grands peuvent déjà dire des phrases comme I see a bus."
+    },
+    {
+     "q": "Combien de mots faut-il enseigner au début ?",
+     "a": "Commencez par trois ou quatre mots, par exemple <b>car</b>, <b>bus</b>, <b>train</b> et <b>plane</b>. Quand votre enfant les reconnaît sans hésiter, ajoutez un nouveau mot tous les quelques jours, sans vous presser."
+    },
+    {
+     "q": "Comment pratiquer les véhicules en anglais à la maison ?",
+     "a": "Profitez des promenades et des jouets. Quand une voiture ou un avion passe, dites le mot en anglais, comme <b>car</b>, et laissez votre enfant le répéter. Félicitez chaque essai, même si la prononciation n'est pas parfaite."
+    }
+   ]
+  },
+  "de": {
+   "slug": "fahrzeuge-auf-englisch-lernen-kinder",
+   "topic": "Fahrzeuge",
+   "title": "Fahrzeuge auf Englisch: 8 Wörter mit Aussprache | Learn with Ian",
+   "h1": "Fahrzeuge auf Englisch für Kinder",
+   "desc": "Fahrzeuge auf Englisch für Kinder von 2 bis 6 Jahren: 8 Wörter mit Bedeutung und Aussprache, einfache Sätze und ein kostenloser Cartoon zum Zuhören.",
+   "lead": "Acht Fahrzeuge auf Englisch, mit Bedeutung und Aussprache. Lies die Liste mit deinem Kind, schaut euch die Episode an und sprecht gemeinsam nach.",
+   "words": [
+    {
+     "en": "car",
+     "tr": "das Auto",
+     "say": "kaar"
+    },
+    {
+     "en": "bus",
+     "tr": "der Bus",
+     "say": "bass"
+    },
+    {
+     "en": "train",
+     "tr": "der Zug",
+     "say": "trejn"
+    },
+    {
+     "en": "plane",
+     "tr": "das Flugzeug",
+     "say": "plejn"
+    },
+    {
+     "en": "boat",
+     "tr": "das Boot",
+     "say": "boht"
+    },
+    {
+     "en": "bike",
+     "tr": "das Fahrrad",
+     "say": "baik"
+    },
+    {
+     "en": "truck",
+     "tr": "der Lastwagen",
+     "say": "trak"
+    },
+    {
+     "en": "taxi",
+     "tr": "das Taxi",
+     "say": "TAK-si"
+    }
+   ],
+   "phrases": [
+    [
+     "I see a bus.",
+     "Ich sehe einen Bus."
+    ],
+    [
+     "The boat is blue.",
+     "Das Boot ist blau."
+    ],
+    [
+     "Go, train, go!",
+     "Los, Zug, los!"
+    ]
+   ],
+   "tips": [
+    "Wenn du ein Auto auf der Straße siehst, sag <b>car</b> und zeig darauf. Dein Kind wiederholt es.",
+    "Spielt Fahrzeuge: Bewege die Arme wie ein <b>plane</b> und mach das Geräusch vom <b>train</b> nach.",
+    "Verbessere die Aussprache nicht. Sag das Wort noch einmal in Ruhe und spielt weiter."
+   ],
+   "answer": "Fahrzeuge auf Englisch sagt man so: <b>car</b> heißt Auto, <b>bus</b> heißt Bus, <b>train</b> heißt Zug und <b>plane</b> heißt Flugzeug. Ian zeigt sie mit Bildern und kurzen Sätzen, damit dein Kind sie in Ruhe nachsprechen kann.",
+   "faq": [
+    {
+     "q": "Ab welchem Alter können Kinder Fahrzeuge auf Englisch lernen?",
+     "a": "Diese Seite ist für Kinder von 2 bis 6 Jahren gedacht. Die Kleinsten zeigen und sprechen ein oder zwei Wörter nach, die Größeren können schon Sätze sagen wie I see a bus."
+    },
+    {
+     "q": "Wie viele Wörter sollte ich am Anfang beibringen?",
+     "a": "Fang mit drei oder vier an, zum Beispiel <b>car</b>, <b>bus</b>, <b>train</b> und <b>plane</b>. Wenn dein Kind sie sicher erkennt, nimm alle paar Tage ein neues Wort dazu, ganz ohne Eile."
+    },
+    {
+     "q": "Wie übe ich Fahrzeuge auf Englisch zu Hause?",
+     "a": "Nutze Spaziergänge und Spielsachen. Wenn ein Auto oder ein Flugzeug vorbeikommt, sag das Wort auf Englisch, zum Beispiel <b>car</b>, und lass dein Kind es nachsprechen. Freu dich über jeden Versuch, auch wenn die Aussprache nicht perfekt ist."
+    }
+   ]
+  },
+  "it": {
+   "slug": "veicoli-in-inglese-per-bambini",
+   "topic": "Veicoli",
+   "title": "Veicoli in inglese per bambini: 8 parole e pronuncia | Learn with Ian",
+   "h1": "I veicoli in inglese per bambini",
+   "desc": "I veicoli in inglese per bambini da 2 a 6 anni: 8 parole con significato e pronuncia, frasi facili e un cartone animato gratis da ascoltare.",
+   "lead": "Otto veicoli in inglese, con il loro significato e come si dicono. Leggi la lista con il tuo bambino, guarda l'episodio e ripetete insieme.",
+   "words": [
+    {
+     "en": "car",
+     "tr": "auto",
+     "say": "kar"
+    },
+    {
+     "en": "bus",
+     "tr": "autobus",
+     "say": "bas"
+    },
+    {
+     "en": "train",
+     "tr": "treno",
+     "say": "trein"
+    },
+    {
+     "en": "plane",
+     "tr": "aereo",
+     "say": "plein"
+    },
+    {
+     "en": "boat",
+     "tr": "barca",
+     "say": "bòut"
+    },
+    {
+     "en": "bike",
+     "tr": "bicicletta",
+     "say": "baik"
+    },
+    {
+     "en": "truck",
+     "tr": "camion",
+     "say": "trak"
+    },
+    {
+     "en": "taxi",
+     "tr": "taxi",
+     "say": "TÈK-si"
+    }
+   ],
+   "phrases": [
+    [
+     "I see a bus.",
+     "Vedo un autobus."
+    ],
+    [
+     "The boat is blue.",
+     "La barca è blu."
+    ],
+    [
+     "Go, train, go!",
+     "Vai, treno, vai!"
+    ]
+   ],
+   "tips": [
+    "Quando vedi un'auto per strada, di' <b>car</b> e indicala. Il tuo bambino la ripete.",
+    "Gioca a fare il veicolo: muovi le braccia come un <b>plane</b> e fai il rumore del <b>train</b>.",
+    "Non correggere la pronuncia. Ripeti tu la parola con calma e continua a giocare."
+   ],
+   "answer": "I veicoli in inglese si dicono così: <b>car</b> è auto, <b>bus</b> è autobus, <b>train</b> è treno e <b>plane</b> è aereo. Ian li insegna con disegni e frasi corte, perché il tuo bambino li ripeta con calma.",
+   "faq": [
+    {
+     "q": "A che età si possono imparare i veicoli in inglese?",
+     "a": "Questa pagina è pensata per bambini da 2 a 6 anni. I più piccoli iniziano indicando e ripetendo una o due parole, i più grandi possono già dire frasi come I see a bus."
+    },
+    {
+     "q": "Quante parole conviene insegnare all'inizio?",
+     "a": "Inizia con tre o quattro, per esempio <b>car</b>, <b>bus</b>, <b>train</b> e <b>plane</b>. Quando le riconosce senza esitare, aggiungine una nuova ogni pochi giorni, senza fretta."
+    },
+    {
+     "q": "Come posso esercitare i veicoli in inglese a casa?",
+     "a": "Approfitta delle passeggiate e dei giocattoli. Quando passa un'auto o un aereo, di' la parola in inglese, come <b>car</b>, e lascia che il tuo bambino la ripeta. Festeggia ogni tentativo, anche se la pronuncia non è perfetta."
+    }
+   ]
+  }
+ },
+ {
+  "episode": "ian-s-snowy-day",
+  "group": "weather",
+  "live_from": "2026-12-06",
+  "written_by": "robot",
+  "es": {
+   "slug": "clima-en-ingles",
+   "topic": "El clima",
+   "title": "El clima en inglés para niños: 8 palabras con pronunciación | Learn with Ian",
+   "h1": "El clima en inglés para niños",
+   "desc": "El clima en inglés para niños de 2 a 6 años: 8 palabras con su significado y cómo se pronuncian, frases fáciles y un dibujo animado gratis para escucharlas.",
+   "lead": "Ocho palabras del clima en inglés, con lo que significan y cómo se dicen. Lee la lista con tu hijo, mira el episodio y repitan juntos.",
+   "words": [
+    {
+     "en": "sun",
+     "tr": "sol",
+     "say": "san"
+    },
+    {
+     "en": "rain",
+     "tr": "lluvia",
+     "say": "rein"
+    },
+    {
+     "en": "cloud",
+     "tr": "nube",
+     "say": "klaud"
+    },
+    {
+     "en": "wind",
+     "tr": "viento",
+     "say": "uind"
+    },
+    {
+     "en": "hot",
+     "tr": "calor, caliente",
+     "say": "jot"
+    },
+    {
+     "en": "cold",
+     "tr": "frío",
+     "say": "kold"
+    },
+    {
+     "en": "snow",
+     "tr": "nieve",
+     "say": "esnou"
+    },
+    {
+     "en": "rainbow",
+     "tr": "arcoíris",
+     "say": "REIN-bou"
+    }
+   ],
+   "phrases": [
+    [
+     "The sun is hot.",
+     "El sol está caliente."
+    ],
+    [
+     "It is cold.",
+     "Hace frío."
+    ],
+    [
+     "I see a rainbow.",
+     "Veo un arcoíris."
+    ]
+   ],
+   "tips": [
+    "Mira por la ventana y di la palabra en inglés: <b>sun</b>, <b>cloud</b> o <b>rain</b>. Tu hijo la repite.",
+    "Usa el cuerpo: abrázate y tiembla para <b>cold</b>, abanícate para <b>hot</b>. Jugar con gestos ayuda a recordar.",
+    "No corrijas la pronunciación. Repite tú la palabra con calma y sigue jugando."
+   ],
+   "answer": "El clima en inglés se dice así: <b>sun</b> es sol, <b>rain</b> es lluvia, <b>snow</b> es nieve y <b>wind</b> es viento. Ian las enseña con dibujos y frases cortas, para que tu hijo las repita con calma.",
+   "faq": [
+    {
+     "q": "¿A qué edad pueden aprender las palabras del clima en inglés?",
+     "a": "Esta página está pensada para niños de 2 a 6 años. Los más pequeños empiezan señalando y repitiendo una o dos palabras, y los mayores ya pueden decir frases como It is cold."
+    },
+    {
+     "q": "¿Qué palabras del clima conviene enseñar primero?",
+     "a": "Empieza con <b>sun</b>, <b>rain</b> y <b>cloud</b>, que se ven todos los días. Cuando las reconozca sin dudar, agrega <b>hot</b> y <b>cold</b>, y después <b>snow</b> y <b>rainbow</b>."
+    },
+    {
+     "q": "¿Cómo practico el clima en inglés en casa?",
+     "a": "Cada mañana mira por la ventana con tu hijo y di una palabra, como <b>sun</b> o <b>wind</b>. Deja que la repita y celebra cada intento, aunque la pronunciación no sea perfecta."
+    }
+   ]
+  },
+  "pt": {
+   "slug": "clima-em-ingles",
+   "topic": "O clima",
+   "title": "O clima em inglês para crianças: 8 palavras com pronúncia | Learn with Ian",
+   "h1": "O clima em inglês para crianças",
+   "desc": "O clima em inglês para crianças de 2 a 6 anos: 8 palavras com o significado e como se pronunciam, frases fáceis e um desenho animado grátis para ouvir.",
+   "lead": "Oito palavras do clima em inglês, com o que significam e como se falam. Leia a lista com seu filho, assistam ao episódio e repitam juntos.",
+   "words": [
+    {
+     "en": "sun",
+     "tr": "sol",
+     "say": "sân"
+    },
+    {
+     "en": "rain",
+     "tr": "chuva",
+     "say": "rêin"
+    },
+    {
+     "en": "cloud",
+     "tr": "nuvem",
+     "say": "kláud"
+    },
+    {
+     "en": "wind",
+     "tr": "vento",
+     "say": "uínd"
+    },
+    {
+     "en": "hot",
+     "tr": "calor, quente",
+     "say": "rrót"
+    },
+    {
+     "en": "cold",
+     "tr": "frio",
+     "say": "kôuld"
+    },
+    {
+     "en": "snow",
+     "tr": "neve",
+     "say": "isnôu"
+    },
+    {
+     "en": "rainbow",
+     "tr": "arco-íris",
+     "say": "RÊIN-bou"
+    }
+   ],
+   "phrases": [
+    [
+     "The sun is hot.",
+     "O sol está quente."
+    ],
+    [
+     "It is cold.",
+     "Está frio."
+    ],
+    [
+     "I see a rainbow.",
+     "Eu vejo um arco-íris."
+    ]
+   ],
+   "tips": [
+    "Olhe pela janela e fale a palavra em inglês: <b>sun</b>, <b>cloud</b> ou <b>rain</b>. Seu filho repete.",
+    "Use o corpo: abrace-se e trema para <b>cold</b>, abane-se para <b>hot</b>. Brincar com gestos ajuda a lembrar.",
+    "Não corrija a pronúncia. Repita a palavra com calma e continue brincando."
+   ],
+   "answer": "O clima em inglês se diz assim: <b>sun</b> é sol, <b>rain</b> é chuva, <b>snow</b> é neve e <b>wind</b> é vento. O Ian ensina com desenhos e frases curtas, para a criança repetir com calma.",
+   "faq": [
+    {
+     "q": "Com que idade a criança pode aprender as palavras do clima em inglês?",
+     "a": "Esta página foi feita para crianças de 2 a 6 anos. Os menores começam apontando e repetindo uma ou duas palavras, e os maiores já conseguem dizer frases como It is cold."
+    },
+    {
+     "q": "Quais palavras do clima devo ensinar primeiro?",
+     "a": "Comece com <b>sun</b>, <b>rain</b> e <b>cloud</b>, que aparecem todos os dias. Quando a criança reconhecer sem hesitar, acrescente <b>hot</b> e <b>cold</b>, e depois <b>snow</b> e <b>rainbow</b>."
+    },
+    {
+     "q": "Como praticar o clima em inglês em casa?",
+     "a": "Toda manhã, olhe pela janela com seu filho e fale uma palavra, como <b>sun</b> ou <b>wind</b>. Deixe a criança repetir e comemore cada tentativa, mesmo que a pronúncia não saia perfeita."
+    }
+   ]
+  },
+  "fr": {
+   "slug": "la-meteo-en-anglais-pour-enfants",
+   "topic": "La météo",
+   "title": "La météo en anglais pour enfants : 8 mots | Learn with Ian",
+   "h1": "La météo en anglais pour enfants",
+   "desc": "La météo en anglais pour enfants de 2 à 6 ans : 8 mots avec leur sens et leur prononciation, des phrases faciles et un dessin animé gratuit.",
+   "lead": "Huit mots de la météo en anglais, avec leur sens et leur prononciation. Lisez la liste avec votre enfant, regardez l'épisode et répétez ensemble.",
+   "words": [
+    {
+     "en": "sun",
+     "tr": "soleil",
+     "say": "seune"
+    },
+    {
+     "en": "rain",
+     "tr": "pluie",
+     "say": "reine"
+    },
+    {
+     "en": "cloud",
+     "tr": "nuage",
+     "say": "claoud"
+    },
+    {
+     "en": "wind",
+     "tr": "vent",
+     "say": "ouinde"
+    },
+    {
+     "en": "hot",
+     "tr": "chaud",
+     "say": "hott"
+    },
+    {
+     "en": "cold",
+     "tr": "froid",
+     "say": "kôld"
+    },
+    {
+     "en": "snow",
+     "tr": "neige",
+     "say": "snôou"
+    },
+    {
+     "en": "rainbow",
+     "tr": "arc-en-ciel",
+     "say": "REINE-bôou"
+    }
+   ],
+   "phrases": [
+    [
+     "The sun is hot.",
+     "Le soleil est chaud."
+    ],
+    [
+     "It is cold.",
+     "Il fait froid."
+    ],
+    [
+     "I see a rainbow.",
+     "Je vois un arc-en-ciel."
+    ]
+   ],
+   "tips": [
+    "Regardez par la fenêtre et dites le mot en anglais : <b>sun</b>, <b>cloud</b> ou <b>rain</b>. Votre enfant le répète.",
+    "Utilisez le corps : serrez-vous dans vos bras et tremblez pour <b>cold</b>, éventez-vous pour <b>hot</b>. Jouer avec des gestes aide à retenir.",
+    "Ne corrigez pas la prononciation. Répétez le mot calmement et continuez à jouer."
+   ],
+   "answer": "La météo en anglais se dit ainsi : <b>sun</b> veut dire soleil, <b>rain</b> pluie, <b>snow</b> neige et <b>wind</b> vent. Ian les enseigne avec des dessins et des phrases courtes, pour que votre enfant les répète tranquillement.",
+   "faq": [
+    {
+     "q": "À quel âge un enfant peut-il apprendre les mots de la météo en anglais ?",
+     "a": "Cette page est pensée pour les enfants de 2 à 6 ans. Les plus petits commencent par montrer du doigt et répéter un ou deux mots, et les plus grands peuvent déjà dire des phrases comme It is cold."
+    },
+    {
+     "q": "Quels mots de la météo faut-il enseigner en premier ?",
+     "a": "Commencez par <b>sun</b>, <b>rain</b> et <b>cloud</b>, que l'on voit tous les jours. Quand votre enfant les reconnaît sans hésiter, ajoutez <b>hot</b> et <b>cold</b>, puis <b>snow</b> et <b>rainbow</b>."
+    },
+    {
+     "q": "Comment pratiquer la météo en anglais à la maison ?",
+     "a": "Chaque matin, regardez par la fenêtre avec votre enfant et dites un mot, comme <b>sun</b> ou <b>wind</b>. Laissez-le le répéter et félicitez chaque essai, même si la prononciation n'est pas parfaite."
+    }
+   ]
+  },
+  "de": {
+   "slug": "wetter-auf-englisch-kinder",
+   "topic": "Das Wetter",
+   "title": "Wetter auf Englisch für Kinder: 8 Wörter | Learn with Ian",
+   "h1": "Das Wetter auf Englisch für Kinder",
+   "desc": "Das Wetter auf Englisch für Kinder von 2 bis 6 Jahren: 8 Wörter mit Bedeutung und Aussprache, einfache Sätze und ein kostenloser Cartoon zum Zuhören.",
+   "lead": "Acht Wetterwörter auf Englisch, mit Bedeutung und Aussprache. Lies die Liste mit deinem Kind, schaut euch die Folge an und sprecht gemeinsam nach.",
+   "words": [
+    {
+     "en": "sun",
+     "tr": "Sonne",
+     "say": "ssann"
+    },
+    {
+     "en": "rain",
+     "tr": "Regen",
+     "say": "rehn"
+    },
+    {
+     "en": "cloud",
+     "tr": "Wolke",
+     "say": "klaud"
+    },
+    {
+     "en": "wind",
+     "tr": "Wind",
+     "say": "uind"
+    },
+    {
+     "en": "hot",
+     "tr": "heiß",
+     "say": "hott"
+    },
+    {
+     "en": "cold",
+     "tr": "kalt",
+     "say": "kohld"
+    },
+    {
+     "en": "snow",
+     "tr": "Schnee",
+     "say": "ssnou"
+    },
+    {
+     "en": "rainbow",
+     "tr": "Regenbogen",
+     "say": "REHN-bou"
+    }
+   ],
+   "phrases": [
+    [
+     "The sun is hot.",
+     "Die Sonne ist heiß."
+    ],
+    [
+     "It is cold.",
+     "Es ist kalt."
+    ],
+    [
+     "I see a rainbow.",
+     "Ich sehe einen Regenbogen."
+    ]
+   ],
+   "tips": [
+    "Schau aus dem Fenster und sag das Wort auf Englisch: <b>sun</b>, <b>cloud</b> oder <b>rain</b>. Dein Kind spricht es nach.",
+    "Nimm den Körper zu Hilfe: Umarme dich selbst und zittere bei <b>cold</b>, fächle dir Luft zu bei <b>hot</b>. Spielen mit Gesten hilft beim Merken.",
+    "Verbessere die Aussprache nicht. Sag das Wort noch einmal ruhig vor und spielt einfach weiter."
+   ],
+   "answer": "So sagst du das Wetter auf Englisch: <b>sun</b> heißt Sonne, <b>rain</b> heißt Regen, <b>snow</b> heißt Schnee und <b>wind</b> heißt Wind. Ian zeigt die Wörter mit Bildern und kurzen Sätzen, damit dein Kind sie in Ruhe nachsprechen kann.",
+   "faq": [
+    {
+     "q": "Ab welchem Alter können Kinder die Wetterwörter auf Englisch lernen?",
+     "a": "Diese Seite ist für Kinder von 2 bis 6 Jahren gedacht. Die Kleinsten zeigen zuerst auf Bilder und sprechen ein oder zwei Wörter nach. Die Größeren können schon Sätze sagen wie It is cold."
+    },
+    {
+     "q": "Welche Wetterwörter bringe ich zuerst bei?",
+     "a": "Fang mit <b>sun</b>, <b>rain</b> und <b>cloud</b> an, die man jeden Tag sieht. Wenn dein Kind sie sicher erkennt, nimm <b>hot</b> und <b>cold</b> dazu, danach <b>snow</b> und <b>rainbow</b>."
+    },
+    {
+     "q": "Wie übe ich das Wetter auf Englisch zu Hause?",
+     "a": "Schau jeden Morgen mit deinem Kind aus dem Fenster und sag ein Wort, zum Beispiel <b>sun</b> oder <b>wind</b>. Lass es nachsprechen und freu dich über jeden Versuch, auch wenn die Aussprache nicht perfekt ist."
+    }
+   ]
+  },
+  "it": {
+   "slug": "meteo-in-inglese-per-bambini",
+   "topic": "Il meteo",
+   "title": "Il meteo in inglese per bambini: 8 parole e pronuncia | Learn with Ian",
+   "h1": "Il meteo in inglese per bambini",
+   "desc": "Il meteo in inglese per bambini da 2 a 6 anni: 8 parole con significato e pronuncia, frasi facili e un cartone animato gratis per ascoltarle.",
+   "lead": "Otto parole del meteo in inglese, con il loro significato e come si pronunciano. Leggi la lista con il tuo bambino, guarda l'episodio e ripetete insieme.",
+   "words": [
+    {
+     "en": "sun",
+     "tr": "sole",
+     "say": "san"
+    },
+    {
+     "en": "rain",
+     "tr": "pioggia",
+     "say": "rèin"
+    },
+    {
+     "en": "cloud",
+     "tr": "nuvola",
+     "say": "clàud"
+    },
+    {
+     "en": "wind",
+     "tr": "vento",
+     "say": "uind"
+    },
+    {
+     "en": "hot",
+     "tr": "caldo",
+     "say": "òt"
+    },
+    {
+     "en": "cold",
+     "tr": "freddo",
+     "say": "còuld"
+    },
+    {
+     "en": "snow",
+     "tr": "neve",
+     "say": "snòu"
+    },
+    {
+     "en": "rainbow",
+     "tr": "arcobaleno",
+     "say": "RÈIN-bòu"
+    }
+   ],
+   "phrases": [
+    [
+     "The sun is hot.",
+     "Il sole è caldo."
+    ],
+    [
+     "It is cold.",
+     "Fa freddo."
+    ],
+    [
+     "I see a rainbow.",
+     "Vedo un arcobaleno."
+    ]
+   ],
+   "tips": [
+    "Guarda fuori dalla finestra e di' la parola in inglese: <b>sun</b>, <b>cloud</b> o <b>rain</b>. Il tuo bambino la ripete.",
+    "Usa il corpo: abbracciati e tremare per <b>cold</b>, sventolati con la mano per <b>hot</b>. Giocare con i gesti aiuta a ricordare.",
+    "Non correggere la pronuncia. Ripeti tu la parola con calma e continua a giocare."
+   ],
+   "answer": "Il meteo in inglese si dice così: <b>sun</b> è sole, <b>rain</b> è pioggia, <b>snow</b> è neve e <b>wind</b> è vento. Ian le insegna con disegni e frasi brevi, perché il tuo bambino le ripeta con calma.",
+   "faq": [
+    {
+     "q": "A che età si possono imparare le parole del meteo in inglese?",
+     "a": "Questa pagina è pensata per bambini da 2 a 6 anni. I più piccoli iniziano indicando e ripetendo una o due parole, mentre i più grandi sanno già dire frasi come It is cold."
+    },
+    {
+     "q": "Quali parole del meteo conviene insegnare per prime?",
+     "a": "Comincia con <b>sun</b>, <b>rain</b> e <b>cloud</b>, che si vedono ogni giorno. Quando le riconosce senza esitare, aggiungi <b>hot</b> e <b>cold</b>, e poi <b>snow</b> e <b>rainbow</b>."
+    },
+    {
+     "q": "Come faccio a praticare il meteo in inglese a casa?",
+     "a": "Ogni mattina guarda fuori dalla finestra con il tuo bambino e di' una parola, come <b>sun</b> o <b>wind</b>. Lascia che la ripeta e festeggia ogni tentativo, anche se la pronuncia non è perfetta."
+    }
+   ]
+  }
  }
 ]
