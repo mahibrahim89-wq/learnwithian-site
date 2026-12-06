@@ -35,17 +35,6 @@
    ]
   },
   {
-   "topic": "the kitchen",
-   "words": [
-    "spoon",
-    "fork",
-    "cup",
-    "plate",
-    "bowl",
-    "pot"
-   ]
-  },
-  {
    "topic": "my toys",
    "words": [
     "doll",
@@ -76,17 +65,6 @@
     "bin",
     "cloth",
     "dustpan"
-   ]
-  },
-  {
-   "topic": "a picnic",
-   "words": [
-    "blanket",
-    "basket",
-    "sandwich",
-    "grapes",
-    "cookie",
-    "ant"
    ]
   }
  ],
