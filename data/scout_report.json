@@ -1,44 +1,108 @@
 {
- "date": "2026-11-30",
+ "date": "2026-12-06",
  "dry_run": false,
  "added": [
   {
-   "id": "supermarket-activities-for-preschoolers",
-   "episode": "ian-s-supermarket-trip",
+   "id": "bubbles-activities-toddlers",
+   "episode": "ian-s-bubble-bath",
    "phrases": {
-    "en": "supermarket activities for preschoolers",
-    "es": "actividades de supermercado en inglés para niños",
-    "pt": "atividades de supermercado em inglês para crianças"
+    "en": "Bubbles Activities for Toddlers",
+    "es": "juego de burbujas en inglés gratis",
+    "pt": "jogo de bolhas em inglês grátis"
    },
    "evidence": {
-    "en": "supermarket activities for preschoolers",
-    "es": "actividades de supermercado en ingles para niños",
-    "pt": "atividades de supermercado em inglês"
+    "en": "bubbles activities for toddlers",
+    "es": "juego de burbujas en inglés gratis",
+    "pt": "jogo de bolhas em inglês gratis"
    },
-   "idea": "Set up a pretend supermarket with real foods or toy foods from the kitchen, a basket as the cart and a bag. Children find each food, say its name in English (apple, banana, bread, milk), and say 'in the cart' or 'in the bag' as they put it away."
+   "idea": "The adult blows a few soap bubbles outside or over the sink, and the children watch, point, pop them gently and say 'bubbles', 'pop' and 'splash'. Then they wash a plastic duck or cup in a bowl of soapy water, saying 'wash, rinse, dry' as they go."
   }
  ],
- "note": "1 topic(s) added; 5 were waiting",
+ "note": "1 topic(s) added; 1 were waiting",
  "sources": {
   "google": {
-   "ok": 188,
+   "ok": 236,
    "failed": 0
   },
   "youtube": {
-   "ok": 188,
+   "ok": 236,
    "failed": 0
   },
   "bing": {
-   "ok": 0,
-   "failed": 8
+   "ok": 236,
+   "failed": 0
   },
   "duckduckgo": {
-   "ok": 188,
+   "ok": 236,
    "failed": 0
   }
  },
- "suggestions": 1382,
+ "suggestions": 1948,
  "top": {
+  "ian-s-bubble-bath": {
+   "en": [
+    "bubbles activities for preschoolers",
+    "bubbles activities for toddlers",
+    "bubbles for toddlers",
+    "bath time activities for toddlers",
+    "bath time books for toddlers",
+    "bath time games for kids",
+    "bath time toys for toddlers",
+    "bubble game for pc"
+   ],
+   "es": [
+    "actividades de hora del baño en ingles para niños",
+    "actividades de hora del baño en ingles",
+    "hora del baño en inglés para niños",
+    "juegos de horas en inglés para niños",
+    "juegos para aprender la hora en inglés",
+    "enseñar burbujas en inglés para niños",
+    "juego de burbujas en inglés gratis",
+    "juegos de las horas en inglés"
+   ],
+   "pt": [
+    "jogo da velha jogar em inglês",
+    "atividades de bolhas em ingles",
+    "atividades de bolhas em inglês",
+    "bolhas em inglês para crianças",
+    "jogos de horas em inglês",
+    "ensinar hora do banho em inglês para crianças",
+    "atividades de hora do banho em ingles",
+    "atividades de hora do banho em inglês"
+   ]
+  },
+  "ian-s-christmas-eve": {
+   "en": [
+    "christmas activities for kids",
+    "christmas activities for toddlers",
+    "christmas game for kids",
+    "christmas for toddlers",
+    "christmas game for family",
+    "a christmas carol teaching resources",
+    "christmas activities for kids nyc",
+    "christmas game for a group"
+   ],
+   "es": [
+    "actividades de navidad en inglés para niños",
+    "vocabulario de navidad en inglés para niños",
+    "feliz navidad en ingles para niños",
+    "juego de navidad en inglés gratis",
+    "juegos de navidad en inglés",
+    "navidad en ingles para niños",
+    "vocabulario de navidad en inglés",
+    "cuento de navidad en ingles para niños"
+   ],
+   "pt": [
+    "atividades de inglês sobre o natal",
+    "atividades sobre o natal em inglês",
+    "atividade de inglês de natal",
+    "atividades de natal em ingles",
+    "atividades de natal em inglês",
+    "palavras de natal em inglês",
+    "atividades de natal em inglês para educação infantil",
+    "jogo de natal em inglês para crianças"
+   ]
+  },
   "ian-s-new-year-countdown": {
    "en": [
     "countdown game for kids",
@@ -51,24 +115,56 @@
     "teaching counting to toddlers"
    ],
    "es": [
-    "actividades de cuenta regresiva en ingles",
     "contar numeros en ingles para niños",
     "cuenta regresiva en inglés para niños",
     "contar en ingles para niños",
     "contar del 1 al 20 en ingles para niños",
     "contar del 1 al 30 en ingles para niños",
     "contar hasta 100 numeros en ingles para niños",
-    "juego de cuenta regresiva en inglés para niños"
+    "juego de cuenta regresiva en inglés para niños",
+    "contar hasta 10 en ingles para niños"
    ],
    "pt": [
     "atividades de contagem regressiva em ingles",
     "atividades de contagem regressiva em inglês",
     "atividades de contar em ingles",
-    "atividades de contar em inglês",
+    "jogo de palavras em inglês",
+    "jogo em ingles para jogar",
+    "palavras em inglês jogo",
     "jogo de contagem regressiva em inglês para português",
-    "ensinar contagem regressiva em inglês para português",
-    "ensinando os números em inglês infantil",
-    "ensinar contar em inglês para iniciantes"
+    "ensinar contagem regressiva em inglês para português"
+   ]
+  },
+  "ian-s-red-shoes": {
+   "en": [
+    "clothes activities for kids",
+    "clothes activities for kindergarten",
+    "clothes game for kids",
+    "clothes for toddlers",
+    "clothes activities for preschoolers",
+    "clothes activities for toddlers",
+    "clothes for toddlers with horses on them",
+    "icd 10 activity code for getting dressed"
+   ],
+   "es": [
+    "actividades de ropa en ingles",
+    "actividades de ropa en ingles para niños",
+    "actividades de ropa en inglés para niños",
+    "juegos de ropa en inglés para niños",
+    "juego de vestirse en inglés gratis",
+    "actividades de ropa en inglés",
+    "actividades de vestirse en ingles",
+    "juego de ropa en inglés"
+   ],
+   "pt": [
+    "atividades de roupas em ingles",
+    "atividades sobre peças de roupas em inglês",
+    "atividade de inglês sobre roupas",
+    "atividade de roupas em inglês",
+    "atividade em inglês sobre roupas",
+    "atividades sobre roupas em inglês",
+    "site de jogos em inglês",
+    "vestir-se em inglês para crianças"
    ]
   },
   "ian-s-snowy-day": {
@@ -78,93 +174,29 @@
     "winter activities for kids",
     "winter activities for preschoolers",
     "winter activities for toddlers",
-    "snow activities for babies",
-    "snow activities for kindergarten",
-    "snow activities for preschoolers"
+    "winter crafts for toddlers",
+    "winter for toddlers",
+    "snow activities for babies"
    ],
    "es": [
     "actividades de ropa de invierno en ingles",
     "ropa de invierno en inglés para niños",
     "invierno en ingles para niños",
+    "invierno en inglés para niños",
+    "juegos de ropa en inglés",
+    "actividades de ropa de invierno en ingles para niños",
     "juego de ropa de invierno en inglés para niños",
-    "juego de ropa de invierno en inglés y español",
-    "juego de ropa de invierno en inglés gratis",
-    "juego de invierno en inglés película completa",
-    "ropa de invierno en ingles para niños"
+    "juego de ropa de invierno en inglés y español"
    ],
    "pt": [
     "atividades de roupas de inverno em ingles",
     "atividades de roupas de inverno em inglês",
     "roupas de inverno em inglês para crianças",
+    "atividade de roupas em inglês",
+    "atividades de inverno em ingles",
     "inverno em inglês para crianças",
     "jogo de roupas de inverno em inglês para crianças",
-    "ensinar roupas de inverno em inglês para crianças",
-    "ensinar inverno em inglês para crianças",
-    "ensinar inverno em inglês para iniciantes"
-   ]
-  },
-  "ian-s-supermarket-trip": {
-   "en": [
-    "food activities for kids",
-    "food activities for preschoolers",
-    "food game for kids",
-    "supermarket activities for preschoolers",
-    "supermarket game for pc",
-    "food for toddlers",
-    "food for toddlers with diarrhea",
-    "teaching food safety to children"
-   ],
-   "es": [
-    "actividades de comida en inglés para niños",
-    "actividades de supermercado en ingles para niños",
-    "juego de supermercado en inglés gratis",
-    "actividades de comida en ingles",
-    "actividades de supermercado en ingles",
-    "comida en ingles para niños",
-    "juego de comida en inglés",
-    "supermercado en inglés para aprender"
-   ],
-   "pt": [
-    "atividades de comida em inglês",
-    "atividades de supermercado em ingles",
-    "atividades de supermercado em inglês",
-    "supermercado em inglês para crianças",
-    "ensinar comida em inglês para crianças",
-    "ensinar supermercado em inglês como usar",
-    "que comecem os jogos em inglês",
-    "atividade de comida em inglês"
-   ]
-  },
-  "ian-s-christmas-eve": {
-   "en": [
-    "christmas activities for kids",
-    "christmas activities for toddlers",
-    "christmas game for kids",
-    "christmas for toddlers",
-    "christmas activities for preschoolers",
-    "christmas for toddlers movies",
-    "christmas for toddlers shows",
-    "christmas game for family"
-   ],
-   "es": [
-    "feliz navidad en ingles para niños",
-    "juego de navidad en inglés gratis",
-    "navidad en ingles para niños",
-    "actividades de navidad en inglés para niños",
-    "ejercicios de navidad en inglés para niños",
-    "villancicos de navidad en ingles para niños",
-    "vocabulario de navidad en inglés para niños",
-    "actividades navidad en inglés para niños"
-   ],
-   "pt": [
-    "atividades de natal em ingles",
-    "atividades de natal em inglês",
-    "atividades de natal em inglês para educação infantil",
-    "atividades de natal em ingles 6 ano",
-    "jogo de natal em inglês para crianças",
-    "atividades de inglês sobre o natal",
-    "atividades sobre o natal em inglês",
-    "atividade de inglês de natal"
+    "ensinar roupas de inverno em inglês para crianças"
    ]
   },
   "ian-s-color-day": {
@@ -180,23 +212,55 @@
    ],
    "es": [
     "juego de colores en inglés",
-    "colores en inglés para niños de 4 años",
-    "colores en inglés para niños de 5 años",
-    "colores en inglés para niños de 6 años",
-    "actividades de colores en ingles para niños",
     "colores en inglés para niños de preescolar",
     "juego de colores en inglés para niños",
-    "enseñar colores en ingles a niños"
+    "actividades de colores en ingles",
+    "colores en inglés para niños",
+    "colores en inglés para preescolar",
+    "colores en inglés para niños de 5 años",
+    "colores en inglés para niños de 6 años"
    ],
    "pt": [
     "atividades de cores em inglês",
-    "cores em inglês para criança de 4 anos",
     "atividades de cores em ingles 1 ano",
-    "cores em ingles para educação infantil",
-    "cores em inglês para criança aprender",
     "cores em inglês para crianças",
     "jogo de cores em inglês",
-    "atividades de cores em inglês para educação infantil"
+    "cores em inglês para criança de 4 anos",
+    "jogo de cores em inglês para crianças",
+    "cores em ingles para educação infantil",
+    "cores em inglês para criança aprender"
+   ]
+  },
+  "ian-s-supermarket-trip": {
+   "en": [
+    "food activities for kids",
+    "food activities for preschoolers",
+    "food game for kids",
+    "supermarket activities for preschoolers",
+    "supermarket game for pc",
+    "food for toddlers",
+    "food for toddlers with diarrhea",
+    "teaching food safety to children"
+   ],
+   "es": [
+    "actividades de comida en ingles",
+    "comida en ingles para niños",
+    "juego de comida en inglés",
+    "actividades de comida en inglés para niños",
+    "actividades de supermercado en ingles para niños",
+    "ejercicios de comidas en inglés para niños",
+    "juego de supermercado en inglés gratis",
+    "actividades de supermercado en ingles"
+   ],
+   "pt": [
+    "que comecem os jogos em inglês",
+    "atividade de inglês sobre comida",
+    "atividades com comidas em inglês",
+    "atividades de comida em inglês",
+    "atividades de inglês sobre comidas",
+    "atividades de supermercado em ingles",
+    "atividades de supermercado em inglês",
+    "atividades sobre comidas em inglês"
    ]
   },
   "little-garden": {
@@ -205,30 +269,30 @@
     "garden activities for toddlers",
     "plants activities for kindergarten",
     "plants activities for preschoolers",
-    "plants activities for toddlers",
     "garden for toddlers",
     "plants for toddlers",
-    "best plants for toddlers to grow"
+    "best plants for toddlers to grow",
+    "teaching garden at woodward park"
    ],
    "es": [
-    "partes de las plantas en ingles para niños",
+    "juego de plantas en inglés gratis",
     "actividades de plantas en ingles",
+    "jardín de niños en inglés",
+    "juegos para jugar en inglés",
+    "planetas en inglés para niños",
     "plantas en ingles para niños",
     "ciclo de vida de las plantas en ingles para niños",
-    "ciclo de las plantas en ingles para niños",
-    "fotosintesis de las plantas en ingles para niños",
-    "partes de las plantas en inglés para niños",
-    "reproduccion de las plantas en ingles para niños"
+    "ciclo de las plantas en ingles para niños"
    ],
    "pt": [
+    "que comecem os jogos em inglês",
+    "atividade de inglês jardim 1",
+    "atividade de inglês jardim 2",
     "atividades de jardim em ingles",
     "atividades de jardim em inglês",
     "atividades de plantas em ingles",
-    "atividades de plantas em inglês",
     "jardim em inglês para crianças",
-    "jogo de plantas em inglês para crianças",
-    "jogo de plantas em inglês para iniciantes",
-    "ensinar jardim em inglês para crianças"
+    "jogo em ingles para jogar"
    ]
   },
   "number-walk": {
@@ -243,24 +307,24 @@
     "counting for toddlers"
    ],
    "es": [
-    "juego de números en inglés",
-    "contar numeros en ingles para niños",
     "actividades de números en inglés",
-    "contar en ingles para niños",
-    "números en inglés para aprender",
+    "juego de números en inglés",
     "números en inglés para niños",
     "números en inglés para preescolar",
-    "actividades de numeros en ingles del 1 al 10"
+    "actividades de números en inglés del 1 al 100",
+    "juegos de números en inglés del 1 al 100",
+    "juegos de números en inglés del 1 al 1000",
+    "números en inglés para niños del 1 al 100"
    ],
    "pt": [
     "atividades de números em inglês",
+    "atividade de números em inglês 2 ano",
+    "atividades sobre os números em inglês",
     "atividades de contar em ingles",
-    "atividades de contar em inglês",
-    "números em inglês para criança",
-    "atividades com números em inglês para o 5o ano",
-    "atividades com números em inglês para o 6o ano",
-    "atividades com números em inglês para o 7o ano",
-    "como ensinar os números em inglês de forma lúdica"
+    "atividades em inglês sobre números",
+    "jogo de palavras em inglês",
+    "jogo em ingles para jogar",
+    "números em inglês para criança"
    ]
   },
   "shape-hunt": {
@@ -275,24 +339,24 @@
     "shapes game for preschool"
    ],
    "es": [
-    "enseñar figuras geométricas en inglés para niños",
+    "juego de figuras geométricas en inglés y español",
+    "cómo traducir juegos de inglés a español",
     "formas de saludar en ingles para niños",
     "figuras geometricas en ingles para niños",
+    "figuras geométricas en inglés para niños",
+    "las mejores formas de aprender inglés",
     "actividades de formas en ingles",
-    "formas en ingles para niños",
-    "figuras geométricas en inglés para niños de 4 años",
-    "figuras geométricas en inglés para niños de 5 años",
-    "figuras geométricas en inglés para niños de primer grado"
+    "cómo enseñar inglés a niños"
    ],
    "pt": [
+    "atividade sobre formas geométricas em inglês",
     "atividades de formas geométricas em ingles",
     "atividades de formas geométricas em inglês",
+    "como aprender a escrever em inglês",
+    "como ensinar inglês na educação infantil",
+    "como se escreve jogo em inglês",
     "formas geométricas em inglês para crianças",
-    "atividades de formas em ingles",
-    "atividades de formas em inglês",
-    "formas geométricas em inglês para educação infantil",
-    "atividade sobre formas geométricas em inglês",
-    "como aprender a escrever em inglês"
+    "maneira mais fácil de aprender inglês"
    ]
   },
   "zoo-day": {
@@ -300,31 +364,31 @@
     "zoo animals activities for preschoolers",
     "zoo animals activities for toddlers",
     "animals activities for kids",
-    "animals activities for kindergarten",
     "animals activities for toddlers",
     "animals game for kids",
     "zoo animals for toddlers",
-    "animals for toddlers"
+    "animals for toddlers",
+    "animals for toddlers to learn"
    ],
    "es": [
     "juego de animales en inglés",
+    "actividades de animales en ingles",
+    "animales en ingles para niños",
+    "actividades de animales del zoológico en ingles para niños",
     "enseñar animales del zoológico en inglés para niños",
     "actividades de animales del zoológico en ingles",
     "actividades de animales en ingles para niños",
-    "enseñar animales en ingles a niños",
-    "actividades de animales en ingles",
-    "animales en ingles para niños",
-    "actividades de animales del zoológico en ingles para niños"
+    "actividades de animales en inglés para niños"
    ],
    "pt": [
     "atividades de animais em inglês",
+    "animais em inglês para crianças",
     "como ensinar animais em inglês para educação infantil",
     "animais do zoológico em inglês para crianças",
     "atividades de animais do zoológico em ingles",
     "atividades de animais do zoológico em inglês",
     "jogo da memória de animais em inglês",
-    "animais em inglês para crianças",
-    "atividades com animais em inglês para 6o ano"
+    "animais em inglês educação infantil"
    ]
   }
  }

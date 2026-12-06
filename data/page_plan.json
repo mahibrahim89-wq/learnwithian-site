@@ -264,6 +264,28 @@
    },
    "added_by": "robot",
    "added": "2026-12-06"
+  },
+  {
+   "id": "bubbles-activities-toddlers",
+   "episode": "ian-s-bubble-bath",
+   "idea": "The adult blows a few soap bubbles outside or over the sink, and the children watch, point, pop them gently and say 'bubbles', 'pop' and 'splash'. Then they wash a plastic duck or cup in a bowl of soapy water, saying 'wash, rinse, dry' as they go.",
+   "slugs": {
+    "en": "bubbles-activities-toddlers",
+    "es": "juego-de-burbujas-en-ingles",
+    "pt": "jogo-de-bolhas-em-ingles"
+   },
+   "phrases": {
+    "en": "Bubbles Activities for Toddlers",
+    "es": "juego de burbujas en inglés gratis",
+    "pt": "jogo de bolhas em inglês grátis"
+   },
+   "added_by": "scout",
+   "added": "2026-12-06",
+   "from_suggestions": {
+    "en": "bubbles activities for toddlers",
+    "es": "juego de burbujas en inglés gratis",
+    "pt": "jogo de bolhas em inglês gratis"
+   }
   }
  ]
 }

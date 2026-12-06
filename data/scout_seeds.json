@@ -117,5 +117,33 @@
    "supermercado",
    "comida"
   ]
+ },
+ "ian-s-bubble-bath": {
+  "en": [
+   "bath time",
+   "bubbles"
+  ],
+  "es": [
+   "hora del baño",
+   "burbujas"
+  ],
+  "pt": [
+   "hora do banho",
+   "bolhas"
+  ]
+ },
+ "ian-s-red-shoes": {
+  "en": [
+   "clothes",
+   "getting dressed"
+  ],
+  "es": [
+   "ropa",
+   "vestirse"
+  ],
+  "pt": [
+   "roupas",
+   "vestir-se"
+  ]
  }
 }
