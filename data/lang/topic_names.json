@@ -53,7 +53,9 @@
   "Desayuno": "Petit déjeuner",
   "Insectos": "Insectes",
   "Cumpleaños": "Anniversaire",
-  "Hora de dormir": "L'heure du coucher"
+  "Hora de dormir": "L'heure du coucher",
+  "Primavera": "Printemps",
+  "Verano": "Été"
  },
  "de": {
   "Colores": "Farben",
@@ -109,7 +111,9 @@
   "Insectos": "Insekten",
   "Desayuno": "Frühstück",
   "Hora de dormir": "Schlafenszeit",
-  "Cumpleaños": "Geburtstag"
+  "Cumpleaños": "Geburtstag",
+  "Primavera": "Frühling",
+  "Verano": "Sommer"
  },
  "it": {
   "Colores": "Colori",
@@ -165,6 +169,8 @@
   "Insectos": "Insetti",
   "Desayuno": "Colazione",
   "Cumpleaños": "Compleanno",
-  "Hora de dormir": "Ora di dormire"
+  "Hora de dormir": "Ora di dormire",
+  "Verano": "Estate",
+  "Primavera": "Primavera"
  }
 }

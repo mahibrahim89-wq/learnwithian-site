@@ -17892,5 +17892,857 @@
     }
    ]
   }
+ },
+ {
+  "episode": "ian-s-beach-day",
+  "group": "summer",
+  "live_from": "2026-12-07",
+  "written_by": "robot",
+  "es": {
+   "slug": "verano-en-ingles",
+   "topic": "Verano",
+   "title": "El verano en inglés para niños: 8 palabras con pronunciación | Learn with Ian",
+   "h1": "El verano en inglés para niños",
+   "desc": "El verano en inglés para niños de 2 a 6 años: 8 palabras con su significado y cómo se pronuncian, frases fáciles y un dibujo animado gratis para escucharlas.",
+   "lead": "Ocho palabras del verano en inglés, con lo que significan y cómo se dicen. Lee la lista con tu hijo, mira el episodio y repitan juntos.",
+   "words": [
+    {
+     "en": "sun",
+     "tr": "sol",
+     "say": "san"
+    },
+    {
+     "en": "hot",
+     "tr": "caliente",
+     "say": "jot"
+    },
+    {
+     "en": "hat",
+     "tr": "sombrero",
+     "say": "jat"
+    },
+    {
+     "en": "water",
+     "tr": "agua",
+     "say": "UÓ-ter"
+    },
+    {
+     "en": "ice cream",
+     "tr": "helado",
+     "say": "AIS-krim"
+    },
+    {
+     "en": "swimsuit",
+     "tr": "traje de baño",
+     "say": "SUIM-sut"
+    },
+    {
+     "en": "sunglasses",
+     "tr": "lentes de sol",
+     "say": "SAN-gla-ses"
+    },
+    {
+     "en": "vacation",
+     "tr": "vacaciones",
+     "say": "vei-KEI-shon"
+    }
+   ],
+   "phrases": [
+    [
+     "I see the sun.",
+     "Veo el sol."
+    ],
+    [
+     "It is hot.",
+     "Hace calor."
+    ],
+    [
+     "I like ice cream.",
+     "Me gusta el helado."
+    ]
+   ],
+   "tips": [
+    "Un día caluroso, señala el sol y di <b>sun</b>. Tu hijo la repite.",
+    "Cuando tome agua, di <b>water</b> y bebe con él. Así la palabra queda ligada a algo real.",
+    "No corrijas la pronunciación. Repite tú la palabra con calma y sigue jugando."
+   ],
+   "answer": "Las palabras del verano en inglés se dicen así: <b>sun</b> es sol, <b>hot</b> es caliente, <b>ice cream</b> es helado y <b>vacation</b> es vacaciones. Ian las enseña con dibujos y frases cortas, para que tu hijo las repita con calma.",
+   "faq": [
+    {
+     "q": "¿A qué edad pueden aprender las palabras del verano en inglés?",
+     "a": "Esta página está pensada para niños de 2 a 6 años. Los más pequeños empiezan señalando y repitiendo una o dos palabras, y los mayores ya pueden decir frases como It is hot."
+    },
+    {
+     "q": "¿Cuántas palabras conviene enseñar al principio?",
+     "a": "Empieza con tres o cuatro, por ejemplo <b>sun</b>, <b>hot</b>, <b>hat</b> y <b>water</b>. Cuando las reconozca sin dudar, agrega una nueva cada pocos días, sin apuro."
+    },
+    {
+     "q": "¿Cómo practico el vocabulario del verano en casa?",
+     "a": "Aprovecha los momentos del día: al ponerse el sombrero di <b>hat</b>, al tomar un helado di <b>ice cream</b>. Deja que tu hijo responda con una sola palabra y celebra cada intento, aunque la pronunciación no sea perfecta."
+    }
+   ]
+  },
+  "pt": {
+   "slug": "verao-em-ingles",
+   "topic": "Verão",
+   "title": "O verão em inglês para crianças: 8 palavras com pronúncia | Learn with Ian",
+   "h1": "O verão em inglês para crianças",
+   "desc": "O verão em inglês para crianças de 2 a 6 anos: 8 palavras com o significado e como se pronunciam, frases fáceis e um desenho animado grátis para ouvir.",
+   "lead": "Oito palavras do verão em inglês, com o que significam e como se falam. Leia a lista com seu filho, assistam ao episódio e repitam juntos.",
+   "words": [
+    {
+     "en": "sun",
+     "tr": "sol",
+     "say": "sân"
+    },
+    {
+     "en": "hot",
+     "tr": "quente",
+     "say": "rót"
+    },
+    {
+     "en": "hat",
+     "tr": "chapéu",
+     "say": "rét"
+    },
+    {
+     "en": "water",
+     "tr": "água",
+     "say": "UÓ-ter"
+    },
+    {
+     "en": "ice cream",
+     "tr": "sorvete",
+     "say": "AIS-krim"
+    },
+    {
+     "en": "swimsuit",
+     "tr": "roupa de banho",
+     "say": "SUÍM-sut"
+    },
+    {
+     "en": "sunglasses",
+     "tr": "óculos de sol",
+     "say": "SÂN-glé-siz"
+    },
+    {
+     "en": "vacation",
+     "tr": "férias",
+     "say": "vei-KEI-chân"
+    }
+   ],
+   "phrases": [
+    [
+     "I see the sun.",
+     "Eu vejo o sol."
+    ],
+    [
+     "It is hot.",
+     "Está quente."
+    ],
+    [
+     "I like ice cream.",
+     "Eu gosto de sorvete."
+    ]
+   ],
+   "tips": [
+    "Em um dia de calor, aponte para o sol e diga <b>sun</b>. Seu filho repete.",
+    "Quando ele beber água, diga <b>water</b> e beba junto. Assim a palavra fica ligada a algo real.",
+    "Não corrija a pronúncia. Repita a palavra com calma e continue brincando."
+   ],
+   "answer": "As palavras do verão em inglês se dizem assim: <b>sun</b> é sol, <b>hot</b> é quente, <b>ice cream</b> é sorvete e <b>vacation</b> é férias. O Ian ensina com desenhos e frases curtas, para a criança repetir com calma.",
+   "faq": [
+    {
+     "q": "Com que idade a criança pode aprender as palavras do verão em inglês?",
+     "a": "Esta página foi feita para crianças de 2 a 6 anos. Os menores começam apontando e repetindo uma ou duas palavras, e os maiores já conseguem dizer frases como It is hot."
+    },
+    {
+     "q": "Quantas palavras devo ensinar no começo?",
+     "a": "Comece com três ou quatro, por exemplo <b>sun</b>, <b>hot</b>, <b>hat</b> e <b>water</b>. Quando a criança reconhecer sem hesitar, acrescente uma nova a cada poucos dias, sem pressa."
+    },
+    {
+     "q": "Como praticar o vocabulário do verão em casa?",
+     "a": "Aproveite os momentos do dia: ao colocar o chapéu diga <b>hat</b>, ao tomar um sorvete diga <b>ice cream</b>. Deixe a criança responder com uma palavra só e comemore cada tentativa, mesmo que a pronúncia não saia perfeita."
+    }
+   ]
+  },
+  "fr": {
+   "slug": "ete-en-anglais-pour-enfants",
+   "topic": "Été",
+   "title": "L'été en anglais : 8 mots avec prononciation | Learn with Ian",
+   "h1": "L'été en anglais pour les enfants",
+   "desc": "L'été en anglais pour les enfants de 2 à 6 ans : 8 mots avec leur sens et leur prononciation, des phrases simples et un dessin animé gratuit.",
+   "lead": "Huit mots de l'été en anglais, avec leur sens et leur prononciation. Lisez la liste avec votre enfant, regardez l'épisode et répétez ensemble.",
+   "words": [
+    {
+     "en": "sun",
+     "tr": "soleil",
+     "say": "seun"
+    },
+    {
+     "en": "hot",
+     "tr": "chaud",
+     "say": "hot"
+    },
+    {
+     "en": "hat",
+     "tr": "chapeau",
+     "say": "hat"
+    },
+    {
+     "en": "water",
+     "tr": "eau",
+     "say": "OUO-teur"
+    },
+    {
+     "en": "ice cream",
+     "tr": "glace",
+     "say": "AÏS-krim"
+    },
+    {
+     "en": "swimsuit",
+     "tr": "maillot de bain",
+     "say": "SOUIM-sout"
+    },
+    {
+     "en": "sunglasses",
+     "tr": "lunettes de soleil",
+     "say": "SEUN-glas-siz"
+    },
+    {
+     "en": "vacation",
+     "tr": "vacances",
+     "say": "vé-KÉ-cheune"
+    }
+   ],
+   "phrases": [
+    [
+     "I see the sun.",
+     "Je vois le soleil."
+    ],
+    [
+     "It is hot.",
+     "Il fait chaud."
+    ],
+    [
+     "I like ice cream.",
+     "J'aime la glace."
+    ]
+   ],
+   "tips": [
+    "Un jour de chaleur, montrez le soleil du doigt et dites <b>sun</b>. Votre enfant le répète.",
+    "Quand votre enfant boit de l'eau, dites <b>water</b> et buvez avec lui. Ainsi, le mot est lié à quelque chose de réel.",
+    "Ne corrigez pas la prononciation. Répétez le mot calmement et continuez à jouer."
+   ],
+   "answer": "Voici les mots de l'été en anglais : <b>sun</b> veut dire soleil, <b>hot</b> chaud, <b>ice cream</b> glace et <b>vacation</b> vacances. Ian les enseigne avec des dessins et des phrases courtes, pour que votre enfant les répète tranquillement.",
+   "faq": [
+    {
+     "q": "À quel âge peut-on apprendre les mots de l'été en anglais ?",
+     "a": "Cette page est pensée pour les enfants de 2 à 6 ans. Les plus petits commencent par montrer du doigt et répéter un ou deux mots. Les plus grands peuvent déjà dire des phrases comme It is hot."
+    },
+    {
+     "q": "Combien de mots faut-il enseigner au début ?",
+     "a": "Commencez par trois ou quatre mots, par exemple <b>sun</b>, <b>hot</b>, <b>hat</b> et <b>water</b>. Quand votre enfant les reconnaît sans hésiter, ajoutez un nouveau mot tous les quelques jours, sans vous presser."
+    },
+    {
+     "q": "Comment pratiquer le vocabulaire de l'été à la maison ?",
+     "a": "Profitez des moments de la journée : quand votre enfant met son chapeau, dites <b>hat</b> ; quand il mange une glace, dites <b>ice cream</b>. Laissez-le répondre avec un seul mot et félicitez chaque essai, même si la prononciation n'est pas parfaite."
+    }
+   ]
+  },
+  "de": {
+   "slug": "sommer-auf-englisch-fuer-kinder",
+   "topic": "Sommer",
+   "title": "Sommer auf Englisch: 8 Wörter mit Aussprache | Learn with Ian",
+   "h1": "Sommer auf Englisch für Kinder",
+   "desc": "Sommer auf Englisch für Kinder von 2 bis 6 Jahren: 8 Wörter mit Bedeutung und Aussprache, einfache Sätze und ein kostenloser Cartoon zum Anhören.",
+   "lead": "Acht Wörter zum Sommer auf Englisch, mit Bedeutung und Aussprache. Lies die Liste mit deinem Kind, schaut euch die Folge an und sprecht gemeinsam nach.",
+   "words": [
+    {
+     "en": "sun",
+     "tr": "Sonne",
+     "say": "ssan"
+    },
+    {
+     "en": "hot",
+     "tr": "heiß",
+     "say": "hot"
+    },
+    {
+     "en": "hat",
+     "tr": "Hut",
+     "say": "hät"
+    },
+    {
+     "en": "water",
+     "tr": "Wasser",
+     "say": "WOH-ter"
+    },
+    {
+     "en": "ice cream",
+     "tr": "Eis",
+     "say": "AIS-kriem"
+    },
+    {
+     "en": "swimsuit",
+     "tr": "Badeanzug",
+     "say": "SWIM-ssuut"
+    },
+    {
+     "en": "sunglasses",
+     "tr": "Sonnenbrille",
+     "say": "SSAN-glä-ssis"
+    },
+    {
+     "en": "vacation",
+     "tr": "Ferien",
+     "say": "we-KEI-schn"
+    }
+   ],
+   "phrases": [
+    [
+     "I see the sun.",
+     "Ich sehe die Sonne."
+    ],
+    [
+     "It is hot.",
+     "Es ist heiß."
+    ],
+    [
+     "I like ice cream.",
+     "Ich mag Eis."
+    ]
+   ],
+   "tips": [
+    "An einem heißen Tag zeigst du auf die Sonne und sagst <b>sun</b>. Dein Kind spricht es nach.",
+    "Wenn dein Kind trinkt, sag <b>water</b> und trink mit. So verbindet sich das Wort mit etwas Echtem.",
+    "Verbessere die Aussprache nicht. Sag das Wort selbst noch einmal in Ruhe und spielt weiter."
+   ],
+   "answer": "Die Wörter zum Sommer heißen auf Englisch so: <b>sun</b> heißt Sonne, <b>hot</b> heißt heiß, <b>ice cream</b> heißt Eis und <b>vacation</b> heißt Ferien. Ian zeigt sie mit Bildern und kurzen Sätzen, damit dein Kind sie in Ruhe nachsprechen kann.",
+   "faq": [
+    {
+     "q": "Ab welchem Alter können Kinder die Sommerwörter auf Englisch lernen?",
+     "a": "Diese Seite ist für Kinder von 2 bis 6 Jahren gedacht. Die Kleinsten zeigen zuerst und sprechen ein oder zwei Wörter nach, die Größeren können schon Sätze sagen wie It is hot."
+    },
+    {
+     "q": "Wie viele Wörter sollte ich am Anfang beibringen?",
+     "a": "Fang mit drei oder vier an, zum Beispiel <b>sun</b>, <b>hot</b>, <b>hat</b> und <b>water</b>. Wenn dein Kind sie sicher erkennt, nimm alle paar Tage ein neues dazu, ganz ohne Eile."
+    },
+    {
+     "q": "Wie übe ich den Sommerwortschatz zu Hause?",
+     "a": "Nutze die Momente im Alltag: Beim Aufsetzen des Huts sagst du <b>hat</b>, beim Eisessen <b>ice cream</b>. Lass dein Kind mit einem einzigen Wort antworten und freu dich über jeden Versuch, auch wenn die Aussprache nicht perfekt ist."
+    }
+   ]
+  },
+  "it": {
+   "slug": "estate-in-inglese-per-bambini",
+   "topic": "Estate",
+   "title": "Estate in inglese per bambini: 8 parole e pronuncia | Learn with Ian",
+   "h1": "L'estate in inglese per bambini",
+   "desc": "L'estate in inglese per bambini da 2 a 6 anni: 8 parole con significato e pronuncia, frasi facili e un cartone animato gratis per ascoltarle.",
+   "lead": "Otto parole dell'estate in inglese, con il significato e la pronuncia. Leggi la lista con il tuo bambino, guarda l'episodio e ripetete insieme.",
+   "words": [
+    {
+     "en": "sun",
+     "tr": "sole",
+     "say": "san"
+    },
+    {
+     "en": "hot",
+     "tr": "caldo",
+     "say": "hot"
+    },
+    {
+     "en": "hat",
+     "tr": "cappello",
+     "say": "het"
+    },
+    {
+     "en": "water",
+     "tr": "acqua",
+     "say": "UÒ-ter"
+    },
+    {
+     "en": "ice cream",
+     "tr": "gelato",
+     "say": "AIS-crim"
+    },
+    {
+     "en": "swimsuit",
+     "tr": "costume da bagno",
+     "say": "SUIM-sut"
+    },
+    {
+     "en": "sunglasses",
+     "tr": "occhiali da sole",
+     "say": "SAN-glas-iz"
+    },
+    {
+     "en": "vacation",
+     "tr": "vacanze",
+     "say": "vei-CHEI-scen"
+    }
+   ],
+   "phrases": [
+    [
+     "I see the sun.",
+     "Vedo il sole."
+    ],
+    [
+     "It is hot.",
+     "Fa caldo."
+    ],
+    [
+     "I like ice cream.",
+     "Mi piace il gelato."
+    ]
+   ],
+   "tips": [
+    "Un giorno caldo, indica il sole e di' <b>sun</b>. Il tuo bambino lo ripete.",
+    "Quando beve, di' <b>water</b> e bevi con lui. Così la parola resta legata a qualcosa di reale.",
+    "Non correggere la pronuncia. Ripeti tu la parola con calma e continua a giocare."
+   ],
+   "answer": "Le parole dell'estate in inglese si dicono così: <b>sun</b> è sole, <b>hot</b> è caldo, <b>ice cream</b> è gelato e <b>vacation</b> è vacanze. Ian le insegna con disegni e frasi brevi, perché il tuo bambino le ripeta con calma.",
+   "faq": [
+    {
+     "q": "A che età si possono imparare le parole dell'estate in inglese?",
+     "a": "Questa pagina è pensata per bambini da 2 a 6 anni. I più piccoli iniziano indicando e ripetendo una o due parole, mentre i più grandi riescono già a dire frasi come It is hot."
+    },
+    {
+     "q": "Quante parole conviene insegnare all'inizio?",
+     "a": "Comincia con tre o quattro, per esempio <b>sun</b>, <b>hot</b>, <b>hat</b> e <b>water</b>. Quando le riconosce senza esitare, aggiungine una nuova ogni pochi giorni, senza fretta."
+    },
+    {
+     "q": "Come posso far praticare il vocabolario dell'estate a casa?",
+     "a": "Approfitta dei momenti della giornata: quando si mette il cappello di' <b>hat</b>, quando mangia un gelato di' <b>ice cream</b>. Lascia che il tuo bambino risponda con una sola parola e festeggia ogni tentativo, anche se la pronuncia non è perfetta."
+    }
+   ]
+  }
+ },
+ {
+  "episode": "little-garden",
+  "group": "spring",
+  "live_from": "2026-12-07",
+  "written_by": "robot",
+  "es": {
+   "slug": "primavera-en-ingles",
+   "topic": "Primavera",
+   "title": "La primavera en inglés para niños: 8 palabras con pronunciación | Learn with Ian",
+   "h1": "La primavera en inglés para niños",
+   "desc": "La primavera en inglés para niños de 2 a 6 años: 8 palabras con su significado y cómo se pronuncian, frases fáciles y un dibujo animado gratis para escucharlas.",
+   "lead": "Ocho palabras de la primavera en inglés, con lo que significan y cómo se dicen. Lee la lista con tu hijo, mira el episodio y repitan juntos.",
+   "words": [
+    {
+     "en": "bee",
+     "tr": "abeja",
+     "say": "bii"
+    },
+    {
+     "en": "bird",
+     "tr": "pájaro",
+     "say": "berd"
+    },
+    {
+     "en": "flower",
+     "tr": "flor",
+     "say": "FLÁ-uer"
+    },
+    {
+     "en": "grass",
+     "tr": "pasto",
+     "say": "gras"
+    },
+    {
+     "en": "seed",
+     "tr": "semilla",
+     "say": "siid"
+    },
+    {
+     "en": "nest",
+     "tr": "nido",
+     "say": "nest"
+    },
+    {
+     "en": "rainbow",
+     "tr": "arcoíris",
+     "say": "REIN-bou"
+    },
+    {
+     "en": "butterfly",
+     "tr": "mariposa",
+     "say": "BÁ-ter-flai"
+    }
+   ],
+   "phrases": [
+    [
+     "I see a flower.",
+     "Veo una flor."
+    ],
+    [
+     "The bird is in the nest.",
+     "El pájaro está en el nido."
+    ],
+    [
+     "Look at the rainbow!",
+     "¡Mira el arcoíris!"
+    ]
+   ],
+   "tips": [
+    "Salgan al patio o a la ventana. Señala una flor y di <b>flower</b>. Tu hijo la repite.",
+    "Juega a buscar: ¿quién encuentra primero una <b>bee</b> o una <b>butterfly</b>?",
+    "No corrijas la pronunciación. Repite tú la palabra con calma y sigue jugando."
+   ],
+   "answer": "La primavera en inglés se dice así: <b>flower</b> es flor, <b>butterfly</b> es mariposa, <b>bee</b> es abeja y <b>rainbow</b> es arcoíris. Ian las enseña con dibujos y frases cortas, para que tu hijo las repita con calma.",
+   "faq": [
+    {
+     "q": "¿A qué edad pueden aprender las palabras de la primavera en inglés?",
+     "a": "Esta página está pensada para niños de 2 a 6 años. Los más pequeños empiezan señalando y repitiendo una o dos palabras, y los mayores ya pueden decir frases como I see a flower."
+    },
+    {
+     "q": "¿Cuántas palabras conviene enseñar al principio?",
+     "a": "Empieza con tres o cuatro, por ejemplo <b>bee</b>, <b>bird</b>, <b>flower</b> y <b>grass</b>. Cuando las reconozca sin dudar, agrega una nueva cada pocos días, sin apuro."
+    },
+    {
+     "q": "¿Cómo practico estas palabras en casa?",
+     "a": "Aprovecha un paseo o mira por la ventana. Cuando veas un pájaro o una flor, di <b>bird</b> o <b>flower</b> y deja que tu hijo la repita. Celebra cada intento aunque la pronunciación no sea perfecta."
+    }
+   ]
+  },
+  "pt": {
+   "slug": "primavera-em-ingles",
+   "topic": "Primavera",
+   "title": "A primavera em inglês para crianças: 8 palavras com pronúncia | Learn with Ian",
+   "h1": "A primavera em inglês para crianças",
+   "desc": "A primavera em inglês para crianças de 2 a 6 anos: 8 palavras com o significado e como se pronunciam, frases fáceis e um desenho animado grátis para ouvir.",
+   "lead": "Oito palavras da primavera em inglês, com o que significam e como se falam. Leia a lista com seu filho, assistam ao episódio e repitam juntos.",
+   "words": [
+    {
+     "en": "bee",
+     "tr": "abelha",
+     "say": "bi"
+    },
+    {
+     "en": "bird",
+     "tr": "pássaro",
+     "say": "bârd"
+    },
+    {
+     "en": "flower",
+     "tr": "flor",
+     "say": "FLÁ-uer"
+    },
+    {
+     "en": "grass",
+     "tr": "grama",
+     "say": "grés"
+    },
+    {
+     "en": "seed",
+     "tr": "semente",
+     "say": "sid"
+    },
+    {
+     "en": "nest",
+     "tr": "ninho",
+     "say": "nést"
+    },
+    {
+     "en": "rainbow",
+     "tr": "arco-íris",
+     "say": "REIN-bou"
+    },
+    {
+     "en": "butterfly",
+     "tr": "borboleta",
+     "say": "BÂ-ter-flai"
+    }
+   ],
+   "phrases": [
+    [
+     "I see a flower.",
+     "Eu vejo uma flor."
+    ],
+    [
+     "The bird is in the nest.",
+     "O pássaro está no ninho."
+    ],
+    [
+     "Look at the rainbow!",
+     "Olha o arco-íris!"
+    ]
+   ],
+   "tips": [
+    "Vão ao quintal ou à janela. Aponte uma flor e fale <b>flower</b>. Seu filho repete.",
+    "Brinque de procurar: quem acha primeiro uma <b>bee</b> ou uma <b>butterfly</b>?",
+    "Não corrija a pronúncia. Repita a palavra com calma e continue brincando."
+   ],
+   "answer": "A primavera em inglês se diz assim: <b>flower</b> é flor, <b>butterfly</b> é borboleta, <b>bee</b> é abelha e <b>rainbow</b> é arco-íris. O Ian ensina com desenhos e frases curtas, para a criança repetir com calma.",
+   "faq": [
+    {
+     "q": "Com que idade a criança pode aprender as palavras da primavera em inglês?",
+     "a": "Esta página foi feita para crianças de 2 a 6 anos. Os menores começam apontando e repetindo uma ou duas palavras, e os maiores já conseguem dizer frases como I see a flower."
+    },
+    {
+     "q": "Quantas palavras devo ensinar no começo?",
+     "a": "Comece com três ou quatro, por exemplo <b>bee</b>, <b>bird</b>, <b>flower</b> e <b>grass</b>. Quando a criança reconhecer sem hesitar, acrescente uma palavra nova a cada poucos dias, sem pressa."
+    },
+    {
+     "q": "Como praticar essas palavras em casa?",
+     "a": "Aproveite um passeio ou olhe pela janela. Quando vir um pássaro ou uma flor, fale <b>bird</b> ou <b>flower</b> e deixe a criança repetir. Comemore cada tentativa, mesmo que a pronúncia não saia perfeita."
+    }
+   ]
+  },
+  "fr": {
+   "slug": "le-printemps-en-anglais-pour-enfants",
+   "topic": "Printemps",
+   "title": "Le printemps en anglais : 8 mots et prononciation | Learn with Ian",
+   "h1": "Le printemps en anglais pour les enfants",
+   "desc": "Le printemps en anglais pour enfants de 2 à 6 ans : 8 mots avec leur sens et leur prononciation, des phrases faciles et un dessin animé gratuit.",
+   "lead": "Huit mots du printemps en anglais, avec leur sens et leur prononciation. Lisez la liste avec votre enfant, regardez l'épisode et répétez ensemble.",
+   "words": [
+    {
+     "en": "bee",
+     "tr": "abeille",
+     "say": "bi"
+    },
+    {
+     "en": "bird",
+     "tr": "oiseau",
+     "say": "beurd"
+    },
+    {
+     "en": "flower",
+     "tr": "fleur",
+     "say": "FLAOU-eur"
+    },
+    {
+     "en": "grass",
+     "tr": "herbe",
+     "say": "grass"
+    },
+    {
+     "en": "seed",
+     "tr": "graine",
+     "say": "sid"
+    },
+    {
+     "en": "nest",
+     "tr": "nid",
+     "say": "nesst"
+    },
+    {
+     "en": "rainbow",
+     "tr": "arc-en-ciel",
+     "say": "RÈYN-bo"
+    },
+    {
+     "en": "butterfly",
+     "tr": "papillon",
+     "say": "BEU-teur-flaï"
+    }
+   ],
+   "phrases": [
+    [
+     "I see a flower.",
+     "Je vois une fleur."
+    ],
+    [
+     "The bird is in the nest.",
+     "L'oiseau est dans le nid."
+    ],
+    [
+     "Look at the rainbow!",
+     "Regarde l'arc-en-ciel !"
+    ]
+   ],
+   "tips": [
+    "Sortez dans le jardin ou approchez-vous de la fenêtre. Montrez une fleur et dites <b>flower</b>. Votre enfant la répète.",
+    "Jouez à chercher : qui trouve le premier une <b>bee</b> ou une <b>butterfly</b> ?",
+    "Ne corrigez pas la prononciation. Répétez simplement le mot, calmement, et continuez à jouer."
+   ],
+   "answer": "Voici comment dire le printemps en anglais : <b>flower</b> veut dire fleur, <b>butterfly</b> papillon, <b>bee</b> abeille et <b>rainbow</b> arc-en-ciel. Ian les enseigne avec des images et des phrases courtes, pour que votre enfant les répète tranquillement.",
+   "faq": [
+    {
+     "q": "À quel âge peut-on apprendre les mots du printemps en anglais ?",
+     "a": "Cette page est pensée pour les enfants de 2 à 6 ans. Les plus petits commencent par montrer du doigt et répéter un ou deux mots, et les plus grands peuvent déjà dire des phrases comme I see a flower."
+    },
+    {
+     "q": "Combien de mots faut-il enseigner au début ?",
+     "a": "Commencez par trois ou quatre mots, par exemple <b>bee</b>, <b>bird</b>, <b>flower</b> et <b>grass</b>. Quand votre enfant les reconnaît sans hésiter, ajoutez un nouveau mot tous les quelques jours, sans vous presser."
+    },
+    {
+     "q": "Comment pratiquer ces mots à la maison ?",
+     "a": "Profitez d'une promenade ou regardez par la fenêtre. Quand vous voyez un oiseau ou une fleur, dites <b>bird</b> ou <b>flower</b> et laissez votre enfant le répéter. Félicitez chaque essai, même si la prononciation n'est pas parfaite."
+    }
+   ]
+  },
+  "de": {
+   "slug": "fruehling-auf-englisch-fuer-kinder",
+   "topic": "Frühling",
+   "title": "Frühling auf Englisch für Kinder: 8 Wörter | Learn with Ian",
+   "h1": "Frühling auf Englisch für Kinder",
+   "desc": "Frühling auf Englisch für Kinder von 2 bis 6 Jahren: 8 Wörter mit Bedeutung und Aussprache, einfache Sätze und ein kostenloser Zeichentrickfilm.",
+   "lead": "Acht Wörter zum Frühling auf Englisch, mit Bedeutung und Aussprache. Lies die Liste mit deinem Kind, schaut euch die Folge an und sprecht gemeinsam nach.",
+   "words": [
+    {
+     "en": "bee",
+     "tr": "Biene",
+     "say": "bie"
+    },
+    {
+     "en": "bird",
+     "tr": "Vogel",
+     "say": "börd"
+    },
+    {
+     "en": "flower",
+     "tr": "Blume",
+     "say": "FLAU-er"
+    },
+    {
+     "en": "grass",
+     "tr": "Gras",
+     "say": "gräs"
+    },
+    {
+     "en": "seed",
+     "tr": "Samen",
+     "say": "sied"
+    },
+    {
+     "en": "nest",
+     "tr": "Nest",
+     "say": "nest"
+    },
+    {
+     "en": "rainbow",
+     "tr": "Regenbogen",
+     "say": "REHN-bou"
+    },
+    {
+     "en": "butterfly",
+     "tr": "Schmetterling",
+     "say": "BAT-er-flai"
+    }
+   ],
+   "phrases": [
+    [
+     "I see a flower.",
+     "Ich sehe eine Blume."
+    ],
+    [
+     "The bird is in the nest.",
+     "Der Vogel ist im Nest."
+    ],
+    [
+     "Look at the rainbow!",
+     "Schau dir den Regenbogen an!"
+    ]
+   ],
+   "tips": [
+    "Geht in den Garten oder ans Fenster. Zeige auf eine Blume und sage <b>flower</b>. Dein Kind spricht das Wort nach.",
+    "Spielt Suchen: Wer findet zuerst eine <b>bee</b> oder einen <b>butterfly</b>?",
+    "Verbessere die Aussprache nicht. Sage das Wort selbst noch einmal in Ruhe und spielt einfach weiter."
+   ],
+   "answer": "Frühlingswörter auf Englisch: <b>flower</b> heißt Blume, <b>butterfly</b> heißt Schmetterling, <b>bee</b> heißt Biene und <b>rainbow</b> heißt Regenbogen. Ian zeigt die Wörter mit Bildern und kurzen Sätzen, damit dein Kind sie in Ruhe nachsprechen kann.",
+   "faq": [
+    {
+     "q": "Ab welchem Alter können Kinder die Frühlingswörter auf Englisch lernen?",
+     "a": "Diese Seite ist für Kinder von 2 bis 6 Jahren gedacht. Die Kleinsten zeigen und sprechen ein oder zwei Wörter nach, die Größeren können schon Sätze sagen wie I see a flower."
+    },
+    {
+     "q": "Wie viele Wörter sollte ich am Anfang beibringen?",
+     "a": "Fang mit drei oder vier an, zum Beispiel <b>bee</b>, <b>bird</b>, <b>flower</b> und <b>grass</b>. Wenn dein Kind sie sicher erkennt, nimm alle paar Tage ein neues dazu, ganz ohne Eile."
+    },
+    {
+     "q": "Wie übe ich diese Wörter zu Hause?",
+     "a": "Nutze einen Spaziergang oder schau aus dem Fenster. Wenn du einen Vogel oder eine Blume siehst, sage <b>bird</b> oder <b>flower</b> und lass dein Kind das Wort nachsprechen. Freu dich über jeden Versuch, auch wenn die Aussprache nicht perfekt ist."
+    }
+   ]
+  },
+  "it": {
+   "slug": "primavera-in-inglese-per-bambini",
+   "topic": "Primavera",
+   "title": "La primavera in inglese: 8 parole con pronuncia | Learn with Ian",
+   "h1": "La primavera in inglese per bambini",
+   "desc": "La primavera in inglese per bambini da 2 a 6 anni: 8 parole con significato e pronuncia, frasi facili e un cartone animato gratis per ascoltarle.",
+   "lead": "Otto parole della primavera in inglese, con il loro significato e come si dicono. Leggi la lista con tuo figlio, guarda l'episodio e ripetile insieme a lui.",
+   "words": [
+    {
+     "en": "bee",
+     "tr": "ape",
+     "say": "bii"
+    },
+    {
+     "en": "bird",
+     "tr": "uccellino",
+     "say": "bèrd"
+    },
+    {
+     "en": "flower",
+     "tr": "fiore",
+     "say": "FLÀU-er"
+    },
+    {
+     "en": "grass",
+     "tr": "erba",
+     "say": "gras"
+    },
+    {
+     "en": "seed",
+     "tr": "seme",
+     "say": "siid"
+    },
+    {
+     "en": "nest",
+     "tr": "nido",
+     "say": "nèst"
+    },
+    {
+     "en": "rainbow",
+     "tr": "arcobaleno",
+     "say": "RÈIN-bou"
+    },
+    {
+     "en": "butterfly",
+     "tr": "farfalla",
+     "say": "BÀ-ter-flai"
+    }
+   ],
+   "phrases": [
+    [
+     "I see a flower.",
+     "Vedo un fiore."
+    ],
+    [
+     "The bird is in the nest.",
+     "L'uccellino è nel nido."
+    ],
+    [
+     "Look at the rainbow!",
+     "Guarda l'arcobaleno!"
+    ]
+   ],
+   "tips": [
+    "Vai in giardino o alla finestra insieme a tuo figlio. Indica un fiore e di' <b>flower</b>. Tuo figlio lo ripete.",
+    "Gioca a cercare: chi trova per primo una <b>bee</b> o una <b>butterfly</b>?",
+    "Non correggere la pronuncia. Ripeti tu la parola con calma e continua a giocare."
+   ],
+   "answer": "La primavera in inglese si dice così: <b>flower</b> è fiore, <b>butterfly</b> è farfalla, <b>bee</b> è ape e <b>rainbow</b> è arcobaleno. Ian le insegna con disegni e frasi brevi, perché tuo figlio le ripeta con calma.",
+   "faq": [
+    {
+     "q": "A che età si possono imparare le parole della primavera in inglese?",
+     "a": "Questa pagina è pensata per bambini da 2 a 6 anni. I più piccoli iniziano indicando e ripetendo una o due parole, i più grandi possono già dire frasi come I see a flower."
+    },
+    {
+     "q": "Quante parole conviene insegnare all'inizio?",
+     "a": "Comincia con tre o quattro, per esempio <b>bee</b>, <b>bird</b>, <b>flower</b> e <b>grass</b>. Quando le riconosce senza esitare, aggiungine una nuova ogni pochi giorni, senza fretta."
+    },
+    {
+     "q": "Come posso fare pratica con queste parole a casa?",
+     "a": "Approfitta di una passeggiata o guarda fuori dalla finestra. Quando vedi un uccellino o un fiore, di' <b>bird</b> o <b>flower</b> e lascia che tuo figlio la ripeta. Festeggia ogni tentativo, anche se la pronuncia non è perfetta."
+    }
+   ]
+  }
  }
 ]

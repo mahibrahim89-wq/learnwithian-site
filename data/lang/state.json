@@ -146,7 +146,12 @@
   "guides:radar-juego-de-colores-en-inglés-para": "41666ff6b0c054aa",
   "guides:radar-atividades-em-inglês-para-educação-infantil": "3bdc7a601aba6bae",
   "words:ian-s-christmas-eve:hora-de-dormir-en-ingles": "4525620b94e83129",
-  "guides:radar-desenho-para-criança-aprender-inglês-grátis": "8a745f829525c351"
+  "guides:radar-desenho-para-criança-aprender-inglês-grátis": "8a745f829525c351",
+  "words:little-garden:primavera-en-ingles": "5864be52fa7af4be",
+  "guides:teach-action-words-english-kids": "eea56762d0510c68",
+  "words:ian-s-beach-day:verano-en-ingles": "43c3acde08a036c0",
+  "guides:teach-feelings-words-english-preschooler": "f789e16a03fd2da6",
+  "guides:teach-clothing-words-english-toddler": "84fd8c0ff0a2b1a7"
  },
  "de": {
   "ui:extras_nav": "48e3c518b20b396f",
@@ -295,7 +300,12 @@
   "words:ian-s-christmas-eve:hora-de-dormir-en-ingles": "4525620b94e83129",
   "guides:radar-juego-de-colores-en-inglés-para": "41666ff6b0c054aa",
   "words:ian-s-new-year-countdown:cumpleanos-en-ingles": "4c997021709e816b",
-  "guides:radar-desenho-para-criança-aprender-inglês-grátis": "8a745f829525c351"
+  "guides:radar-desenho-para-criança-aprender-inglês-grátis": "8a745f829525c351",
+  "guides:teach-feelings-words-english-preschooler": "f789e16a03fd2da6",
+  "guides:teach-action-words-english-kids": "eea56762d0510c68",
+  "words:little-garden:primavera-en-ingles": "5864be52fa7af4be",
+  "words:ian-s-beach-day:verano-en-ingles": "43c3acde08a036c0",
+  "guides:teach-clothing-words-english-toddler": "84fd8c0ff0a2b1a7"
  },
  "it": {
   "_fails": {},
@@ -444,6 +454,11 @@
   "words:ian-s-new-year-countdown:cumpleanos-en-ingles": "4c997021709e816b",
   "guides:radar-atividades-em-inglês-para-educação-infantil": "3bdc7a601aba6bae",
   "words:ian-s-christmas-eve:hora-de-dormir-en-ingles": "4525620b94e83129",
-  "guides:radar-desenho-para-criança-aprender-inglês-grátis": "8a745f829525c351"
+  "guides:radar-desenho-para-criança-aprender-inglês-grátis": "8a745f829525c351",
+  "words:ian-s-beach-day:verano-en-ingles": "43c3acde08a036c0",
+  "guides:teach-action-words-english-kids": "eea56762d0510c68",
+  "guides:teach-feelings-words-english-preschooler": "f789e16a03fd2da6",
+  "guides:teach-clothing-words-english-toddler": "84fd8c0ff0a2b1a7",
+  "words:little-garden:primavera-en-ingles": "5864be52fa7af4be"
  }
 }
