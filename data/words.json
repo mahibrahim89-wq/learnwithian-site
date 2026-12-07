@@ -18744,5 +18744,857 @@
     }
    ]
   }
+ },
+ {
+  "episode": "ian-s-kite-day",
+  "group": "autumn",
+  "live_from": "2026-12-07",
+  "written_by": "robot",
+  "es": {
+   "slug": "otono-en-ingles",
+   "topic": "Otoño",
+   "title": "El otoño en inglés para niños: 8 palabras con pronunciación | Learn with Ian",
+   "h1": "El otoño en inglés para niños",
+   "desc": "El otoño en inglés para niños de 2 a 6 años: 8 palabras con su significado y cómo se pronuncian, frases fáciles y un dibujo animado gratis para escucharlas.",
+   "lead": "Ocho palabras del otoño en inglés, con lo que significan y cómo se dicen. Lee la lista con tu hijo, mira el episodio y repitan juntos.",
+   "words": [
+    {
+     "en": "tree",
+     "tr": "árbol",
+     "say": "trii"
+    },
+    {
+     "en": "leaf",
+     "tr": "hoja",
+     "say": "liif"
+    },
+    {
+     "en": "wind",
+     "tr": "viento",
+     "say": "uind"
+    },
+    {
+     "en": "cool",
+     "tr": "fresco",
+     "say": "kul"
+    },
+    {
+     "en": "scarf",
+     "tr": "bufanda",
+     "say": "eskarf"
+    },
+    {
+     "en": "pumpkin",
+     "tr": "calabaza",
+     "say": "PAMP-kin"
+    },
+    {
+     "en": "squirrel",
+     "tr": "ardilla",
+     "say": "ESKUÉ-rol"
+    },
+    {
+     "en": "acorn",
+     "tr": "bellota",
+     "say": "EI-korn"
+    }
+   ],
+   "phrases": [
+    [
+     "I see a leaf.",
+     "Veo una hoja."
+    ],
+    [
+     "The wind is cool.",
+     "El viento está fresco."
+    ],
+    [
+     "The squirrel has an acorn.",
+     "La ardilla tiene una bellota."
+    ]
+   ],
+   "tips": [
+    "Salgan a mirar un árbol o miren por la ventana. Di <b>tree</b> y <b>leaf</b> y señálalos. Tu hijo los repite.",
+    "Cuando sientan el aire en la cara, di <b>wind</b> con voz suave. Tu hijo puede soplar y repetir.",
+    "No corrijas la pronunciación. Repite tú la palabra con calma y sigue jugando."
+   ],
+   "answer": "Las palabras del otoño en inglés se dicen así: <b>leaf</b> es hoja, <b>tree</b> es árbol, <b>wind</b> es viento y <b>pumpkin</b> es calabaza. Ian las enseña con dibujos y frases cortas, para que tu hijo las repita con calma.",
+   "faq": [
+    {
+     "q": "¿A qué edad pueden aprender las palabras del otoño en inglés?",
+     "a": "Esta página está pensada para niños de 2 a 6 años. Los más pequeños empiezan señalando y repitiendo una o dos palabras, y los mayores ya pueden decir frases como I see a leaf."
+    },
+    {
+     "q": "¿Cuántas palabras conviene enseñar al principio?",
+     "a": "Empieza con tres o cuatro, por ejemplo <b>tree</b>, <b>leaf</b>, <b>wind</b> y <b>cool</b>. Cuando tu hijo las reconozca sin dudar, agrega una nueva cada pocos días, sin apuro."
+    },
+    {
+     "q": "¿Cómo practico el vocabulario del otoño en casa?",
+     "a": "Aprovechen un paseo o la ventana. Señala una hoja o un árbol y pregunta What is it? Deja que tu hijo responda con una sola palabra, como <b>leaf</b>, y celebra cada intento aunque la pronunciación no sea perfecta."
+    }
+   ]
+  },
+  "pt": {
+   "slug": "outono-em-ingles",
+   "topic": "Outono",
+   "title": "O outono em inglês para crianças: 8 palavras com pronúncia | Learn with Ian",
+   "h1": "O outono em inglês para crianças",
+   "desc": "O outono em inglês para crianças de 2 a 6 anos: 8 palavras com o significado e como se pronunciam, frases fáceis e um desenho animado grátis para ouvir.",
+   "lead": "Oito palavras do outono em inglês, com o que significam e como se falam. Leia a lista com seu filho, assistam ao episódio e repitam juntos.",
+   "words": [
+    {
+     "en": "tree",
+     "tr": "árvore",
+     "say": "tri"
+    },
+    {
+     "en": "leaf",
+     "tr": "folha",
+     "say": "lif"
+    },
+    {
+     "en": "wind",
+     "tr": "vento",
+     "say": "uínd"
+    },
+    {
+     "en": "cool",
+     "tr": "fresco",
+     "say": "kul"
+    },
+    {
+     "en": "scarf",
+     "tr": "cachecol",
+     "say": "eskárf"
+    },
+    {
+     "en": "pumpkin",
+     "tr": "abóbora",
+     "say": "PÂMP-kin"
+    },
+    {
+     "en": "squirrel",
+     "tr": "esquilo",
+     "say": "ESKUÉ-rou"
+    },
+    {
+     "en": "acorn",
+     "tr": "bolota",
+     "say": "EI-kórn"
+    }
+   ],
+   "phrases": [
+    [
+     "I see a leaf.",
+     "Eu vejo uma folha."
+    ],
+    [
+     "The wind is cool.",
+     "O vento está fresco."
+    ],
+    [
+     "The squirrel has an acorn.",
+     "O esquilo tem uma bolota."
+    ]
+   ],
+   "tips": [
+    "Saiam para olhar uma árvore ou olhem pela janela. Fale <b>tree</b> e <b>leaf</b> e aponte. Seu filho repete.",
+    "Quando sentirem o ar no rosto, fale <b>wind</b> com voz suave. Seu filho pode soprar e repetir.",
+    "Não corrija a pronúncia. Repita a palavra com calma e continue brincando."
+   ],
+   "answer": "As palavras do outono em inglês se dizem assim: <b>leaf</b> é folha, <b>tree</b> é árvore, <b>wind</b> é vento e <b>pumpkin</b> é abóbora. O Ian ensina com desenhos e frases curtas, para a criança repetir com calma.",
+   "faq": [
+    {
+     "q": "Com que idade a criança pode aprender as palavras do outono em inglês?",
+     "a": "Esta página foi feita para crianças de 2 a 6 anos. Os menores começam apontando e repetindo uma ou duas palavras, e os maiores já conseguem dizer frases como I see a leaf."
+    },
+    {
+     "q": "Quantas palavras devo ensinar no começo?",
+     "a": "Comece com três ou quatro, por exemplo <b>tree</b>, <b>leaf</b>, <b>wind</b> e <b>cool</b>. Quando a criança reconhecer sem hesitar, acrescente uma nova a cada poucos dias, sem pressa."
+    },
+    {
+     "q": "Como praticar o vocabulário do outono em casa?",
+     "a": "Aproveitem um passeio ou a janela. Aponte uma folha ou uma árvore e pergunte What is it? Deixe a criança responder com uma palavra só, como <b>leaf</b>, e comemore cada tentativa, mesmo que a pronúncia não saia perfeita."
+    }
+   ]
+  },
+  "fr": {
+   "slug": "automne-en-anglais-pour-enfants",
+   "topic": "Automne",
+   "title": "L'automne en anglais : 8 mots avec prononciation | Learn with Ian",
+   "h1": "L'automne en anglais pour enfants",
+   "desc": "L'automne en anglais pour les enfants de 2 à 6 ans : 8 mots avec leur sens et leur prononciation, des phrases faciles et un dessin animé gratuit.",
+   "lead": "Huit mots de l'automne en anglais, avec leur sens et leur prononciation. Lisez la liste avec votre enfant, regardez l'épisode et répétez ensemble.",
+   "words": [
+    {
+     "en": "tree",
+     "tr": "arbre",
+     "say": "tri"
+    },
+    {
+     "en": "leaf",
+     "tr": "feuille",
+     "say": "lif"
+    },
+    {
+     "en": "wind",
+     "tr": "vent",
+     "say": "ouind"
+    },
+    {
+     "en": "cool",
+     "tr": "frais",
+     "say": "koul"
+    },
+    {
+     "en": "scarf",
+     "tr": "écharpe",
+     "say": "skarf"
+    },
+    {
+     "en": "pumpkin",
+     "tr": "citrouille",
+     "say": "PEUMP-kine"
+    },
+    {
+     "en": "squirrel",
+     "tr": "écureuil",
+     "say": "SKOUEU-reul"
+    },
+    {
+     "en": "acorn",
+     "tr": "gland",
+     "say": "EÏ-korn"
+    }
+   ],
+   "phrases": [
+    [
+     "I see a leaf.",
+     "Je vois une feuille."
+    ],
+    [
+     "The wind is cool.",
+     "Le vent est frais."
+    ],
+    [
+     "The squirrel has an acorn.",
+     "L'écureuil a un gland."
+    ]
+   ],
+   "tips": [
+    "Sortez regarder un arbre ou regardez par la fenêtre. Dites <b>tree</b> et <b>leaf</b> et montrez-les du doigt. Votre enfant les répète.",
+    "Quand vous sentez l'air sur votre visage, dites <b>wind</b> d'une voix douce. Votre enfant peut souffler et répéter.",
+    "Ne corrigez pas la prononciation. Répétez le mot calmement et continuez à jouer."
+   ],
+   "answer": "Voici comment dire les mots de l'automne en anglais : <b>leaf</b> veut dire feuille, <b>tree</b> veut dire arbre, <b>wind</b> veut dire vent et <b>pumpkin</b> veut dire citrouille. Ian les enseigne avec des images et des phrases courtes, pour que votre enfant les répète calmement.",
+   "faq": [
+    {
+     "q": "À partir de quel âge peut-on apprendre les mots de l'automne en anglais ?",
+     "a": "Cette page est pensée pour les enfants de 2 à 6 ans. Les plus petits commencent en montrant du doigt et en répétant un ou deux mots. Les plus grands peuvent déjà dire des phrases comme I see a leaf."
+    },
+    {
+     "q": "Combien de mots faut-il enseigner au début ?",
+     "a": "Commencez par trois ou quatre mots, par exemple <b>tree</b>, <b>leaf</b>, <b>wind</b> et <b>cool</b>. Quand votre enfant les reconnaît sans hésiter, ajoutez un nouveau mot tous les quelques jours, sans vous presser."
+    },
+    {
+     "q": "Comment pratiquer le vocabulaire de l'automne à la maison ?",
+     "a": "Profitez d'une promenade ou de la fenêtre. Montrez une feuille ou un arbre et demandez What is it? Laissez votre enfant répondre avec un seul mot, comme <b>leaf</b>, et félicitez chaque essai, même si la prononciation n'est pas parfaite."
+    }
+   ]
+  },
+  "de": {
+   "slug": "herbst-auf-englisch-fuer-kinder",
+   "topic": "Herbst",
+   "title": "Herbst auf Englisch für Kinder: 8 Wörter mit Aussprache | Learn with Ian",
+   "h1": "Herbst auf Englisch für Kinder",
+   "desc": "Herbst auf Englisch für Kinder von 2 bis 6 Jahren: 8 Wörter mit Bedeutung und Aussprache, einfache Sätze und ein kostenloser Cartoon zum Zuhören.",
+   "lead": "Acht Wörter zum Herbst auf Englisch, mit Bedeutung und Aussprache. Lies die Liste mit deinem Kind, seht euch die Folge an und sprecht gemeinsam nach.",
+   "words": [
+    {
+     "en": "tree",
+     "tr": "Baum",
+     "say": "tri"
+    },
+    {
+     "en": "leaf",
+     "tr": "Blatt",
+     "say": "liif"
+    },
+    {
+     "en": "wind",
+     "tr": "Wind",
+     "say": "uind"
+    },
+    {
+     "en": "cool",
+     "tr": "kühl",
+     "say": "kuul"
+    },
+    {
+     "en": "scarf",
+     "tr": "Schal",
+     "say": "skarf"
+    },
+    {
+     "en": "pumpkin",
+     "tr": "Kürbis",
+     "say": "PAMP-kin"
+    },
+    {
+     "en": "squirrel",
+     "tr": "Eichhörnchen",
+     "say": "SKWÖ-rel"
+    },
+    {
+     "en": "acorn",
+     "tr": "Eichel",
+     "say": "EI-korn"
+    }
+   ],
+   "phrases": [
+    [
+     "I see a leaf.",
+     "Ich sehe ein Blatt."
+    ],
+    [
+     "The wind is cool.",
+     "Der Wind ist kühl."
+    ],
+    [
+     "The squirrel has an acorn.",
+     "Das Eichhörnchen hat eine Eichel."
+    ]
+   ],
+   "tips": [
+    "Geht nach draußen und schaut euch einen Baum an, oder schaut aus dem Fenster. Sag <b>tree</b> und <b>leaf</b> und zeig darauf. Dein Kind spricht nach.",
+    "Wenn ihr den Wind im Gesicht spürt, sag <b>wind</b> mit sanfter Stimme. Dein Kind kann pusten und nachsprechen.",
+    "Verbessere die Aussprache nicht. Sag das Wort selbst noch einmal in Ruhe und spielt einfach weiter."
+   ],
+   "answer": "Die Wörter zum Herbst auf Englisch sagt man so: <b>leaf</b> heißt Blatt, <b>tree</b> heißt Baum, <b>wind</b> heißt Wind und <b>pumpkin</b> heißt Kürbis. Ian zeigt sie mit Bildern und kurzen Sätzen, damit dein Kind sie in Ruhe nachsprechen kann.",
+   "faq": [
+    {
+     "q": "Ab welchem Alter können Kinder die Wörter zum Herbst auf Englisch lernen?",
+     "a": "Diese Seite ist für Kinder von 2 bis 6 Jahren gedacht. Die Kleinsten zeigen auf etwas und sprechen ein oder zwei Wörter nach. Die Größeren können schon Sätze sagen wie I see a leaf."
+    },
+    {
+     "q": "Wie viele Wörter sollte ich am Anfang beibringen?",
+     "a": "Fang mit drei oder vier Wörtern an, zum Beispiel <b>tree</b>, <b>leaf</b>, <b>wind</b> und <b>cool</b>. Wenn dein Kind sie ohne Zögern erkennt, nimm alle paar Tage ein neues dazu, ganz ohne Eile."
+    },
+    {
+     "q": "Wie übe ich den Herbstwortschatz zu Hause?",
+     "a": "Nutzt einen Spaziergang oder das Fenster. Zeig auf ein Blatt oder einen Baum und frag What is it? Lass dein Kind mit einem einzigen Wort antworten, zum Beispiel <b>leaf</b>, und freu dich über jeden Versuch, auch wenn die Aussprache nicht perfekt ist."
+    }
+   ]
+  },
+  "it": {
+   "slug": "autunno-in-inglese-per-bambini",
+   "topic": "Autunno",
+   "title": "Autunno in inglese per bambini: 8 parole e pronuncia | Learn with Ian",
+   "h1": "L'autunno in inglese per bambini",
+   "desc": "L'autunno in inglese per bambini da 2 a 6 anni: 8 parole con significato e pronuncia, frasi facili e un cartone animato gratis per ascoltarle.",
+   "lead": "Otto parole dell'autunno in inglese, con il loro significato e come si dicono. Leggi la lista con il tuo bambino, guardate l'episodio e ripetete insieme.",
+   "words": [
+    {
+     "en": "tree",
+     "tr": "albero",
+     "say": "trii"
+    },
+    {
+     "en": "leaf",
+     "tr": "foglia",
+     "say": "liif"
+    },
+    {
+     "en": "wind",
+     "tr": "vento",
+     "say": "uind"
+    },
+    {
+     "en": "cool",
+     "tr": "fresco",
+     "say": "cuul"
+    },
+    {
+     "en": "scarf",
+     "tr": "sciarpa",
+     "say": "scarf"
+    },
+    {
+     "en": "pumpkin",
+     "tr": "zucca",
+     "say": "PAMP-kin"
+    },
+    {
+     "en": "squirrel",
+     "tr": "scoiattolo",
+     "say": "SCUÈ-rol"
+    },
+    {
+     "en": "acorn",
+     "tr": "ghianda",
+     "say": "EI-corn"
+    }
+   ],
+   "phrases": [
+    [
+     "I see a leaf.",
+     "Vedo una foglia."
+    ],
+    [
+     "The wind is cool.",
+     "Il vento è fresco."
+    ],
+    [
+     "The squirrel has an acorn.",
+     "Lo scoiattolo ha una ghianda."
+    ]
+   ],
+   "tips": [
+    "Uscite a guardare un albero o guardate dalla finestra. Di' <b>tree</b> e <b>leaf</b> e indicali. Il tuo bambino li ripete.",
+    "Quando sentite l'aria sul viso, di' <b>wind</b> con voce dolce. Il tuo bambino può soffiare e ripetere.",
+    "Non correggere la pronuncia. Ripeti tu la parola con calma e continua a giocare."
+   ],
+   "answer": "Le parole dell'autunno in inglese si dicono così: <b>leaf</b> è foglia, <b>tree</b> è albero, <b>wind</b> è vento e <b>pumpkin</b> è zucca. Ian le insegna con disegni e frasi brevi, perché il tuo bambino le ripeta con calma.",
+   "faq": [
+    {
+     "q": "A che età si possono imparare le parole dell'autunno in inglese?",
+     "a": "Questa pagina è pensata per bambini da 2 a 6 anni. I più piccoli iniziano indicando e ripetendo una o due parole, i più grandi possono già dire frasi come I see a leaf."
+    },
+    {
+     "q": "Quante parole conviene insegnare all'inizio?",
+     "a": "Comincia con tre o quattro, per esempio <b>tree</b>, <b>leaf</b>, <b>wind</b> e <b>cool</b>. Quando il tuo bambino le riconosce senza esitare, aggiungine una nuova ogni pochi giorni, senza fretta."
+    },
+    {
+     "q": "Come posso praticare il vocabolario dell'autunno a casa?",
+     "a": "Approfittate di una passeggiata o della finestra. Indica una foglia o un albero e chiedi What is it? Lascia che il tuo bambino risponda con una sola parola, come <b>leaf</b>, e festeggia ogni tentativo, anche se la pronuncia non è perfetta."
+    }
+   ]
+  }
+ },
+ {
+  "episode": "ian-s-kite-day",
+  "group": "space",
+  "live_from": "2026-12-07",
+  "written_by": "robot",
+  "es": {
+   "slug": "espacio-en-ingles",
+   "topic": "Espacio",
+   "title": "El espacio en inglés para niños: 8 palabras con pronunciación | Learn with Ian",
+   "h1": "El espacio en inglés para niños",
+   "desc": "El espacio en inglés para niños de 2 a 6 años: 8 palabras con su significado y cómo se pronuncian, frases fáciles y un dibujo animado gratis para escucharlas.",
+   "lead": "Ocho palabras del espacio en inglés, con lo que significan y cómo se dicen. Lee la lista con tu hijo, mira el episodio y repitan juntos.",
+   "words": [
+    {
+     "en": "sun",
+     "tr": "sol",
+     "say": "san"
+    },
+    {
+     "en": "moon",
+     "tr": "luna",
+     "say": "mun"
+    },
+    {
+     "en": "star",
+     "tr": "estrella",
+     "say": "star"
+    },
+    {
+     "en": "sky",
+     "tr": "cielo",
+     "say": "skai"
+    },
+    {
+     "en": "earth",
+     "tr": "Tierra",
+     "say": "erz"
+    },
+    {
+     "en": "planet",
+     "tr": "planeta",
+     "say": "PLA-net"
+    },
+    {
+     "en": "rocket",
+     "tr": "cohete",
+     "say": "RÓ-ket"
+    },
+    {
+     "en": "astronaut",
+     "tr": "astronauta",
+     "say": "Á-stro-not"
+    }
+   ],
+   "phrases": [
+    [
+     "I see the moon.",
+     "Veo la luna."
+    ],
+    [
+     "The sun is hot.",
+     "El sol está caliente."
+    ],
+    [
+     "Look at the rocket!",
+     "¡Mira el cohete!"
+    ]
+   ],
+   "tips": [
+    "Salgan a la ventana o al patio y señalen el cielo. Di <b>sky</b> y tu hijo lo repite.",
+    "De noche, busca la luna y una estrella. Di <b>moon</b> y <b>star</b> en voz baja y con calma.",
+    "Juega al cohete: cuenten hacia atrás y salten diciendo <b>rocket</b>. No hace falta ningún material."
+   ],
+   "answer": "Las palabras del espacio en inglés se dicen así: <b>sun</b> es sol, <b>moon</b> es luna, <b>star</b> es estrella y <b>rocket</b> es cohete. Ian las enseña con dibujos y frases cortas, para que tu hijo las repita con calma.",
+   "faq": [
+    {
+     "q": "¿A qué edad pueden aprender las palabras del espacio en inglés?",
+     "a": "Esta página está pensada para niños de 2 a 6 años. Los más pequeños empiezan señalando y repitiendo una o dos palabras, y los mayores ya pueden decir frases como I see the moon."
+    },
+    {
+     "q": "¿Qué palabras conviene enseñar primero?",
+     "a": "Empieza con las que tu hijo ve todos los días: <b>sun</b>, <b>moon</b>, <b>star</b> y <b>sky</b>. Después agrega <b>rocket</b> y <b>astronaut</b>, que suelen gustarles mucho."
+    },
+    {
+     "q": "¿Cómo practico el espacio en inglés en casa?",
+     "a": "Miren el cielo juntos y di una palabra, como <b>moon</b> o <b>star</b>. Deja que tu hijo la repita y celebra cada intento, aunque la pronunciación no sea perfecta."
+    }
+   ]
+  },
+  "pt": {
+   "slug": "espaco-em-ingles",
+   "topic": "Espaço",
+   "title": "O espaço em inglês para crianças: 8 palavras com pronúncia | Learn with Ian",
+   "h1": "O espaço em inglês para crianças",
+   "desc": "O espaço em inglês para crianças de 2 a 6 anos: 8 palavras com o significado e como se pronunciam, frases fáceis e um desenho animado grátis para ouvir.",
+   "lead": "Oito palavras do espaço em inglês, com o que significam e como se falam. Leia a lista com seu filho, assistam ao episódio e repitam juntos.",
+   "words": [
+    {
+     "en": "sun",
+     "tr": "sol",
+     "say": "sân"
+    },
+    {
+     "en": "moon",
+     "tr": "lua",
+     "say": "mun"
+    },
+    {
+     "en": "star",
+     "tr": "estrela",
+     "say": "stár"
+    },
+    {
+     "en": "sky",
+     "tr": "céu",
+     "say": "skái"
+    },
+    {
+     "en": "earth",
+     "tr": "terra",
+     "say": "érs"
+    },
+    {
+     "en": "planet",
+     "tr": "planeta",
+     "say": "PLÉ-net"
+    },
+    {
+     "en": "rocket",
+     "tr": "foguete",
+     "say": "RÓ-ket"
+    },
+    {
+     "en": "astronaut",
+     "tr": "astronauta",
+     "say": "Á-stro-nót"
+    }
+   ],
+   "phrases": [
+    [
+     "I see the moon.",
+     "Eu vejo a lua."
+    ],
+    [
+     "The sun is hot.",
+     "O sol está quente."
+    ],
+    [
+     "Look at the rocket!",
+     "Olha o foguete!"
+    ]
+   ],
+   "tips": [
+    "Vão até a janela ou ao quintal e apontem para o céu. Fale <b>sky</b> e seu filho repete.",
+    "À noite, procurem a lua e uma estrela. Diga <b>moon</b> e <b>star</b> em voz baixa e com calma.",
+    "Brinque de foguete: contem de trás para frente e pulem dizendo <b>rocket</b>. Não precisa de nenhum material."
+   ],
+   "answer": "As palavras do espaço em inglês se dizem assim: <b>sun</b> é sol, <b>moon</b> é lua, <b>star</b> é estrela e <b>rocket</b> é foguete. O Ian ensina com desenhos e frases curtas, para a criança repetir com calma.",
+   "faq": [
+    {
+     "q": "Com que idade a criança pode aprender as palavras do espaço em inglês?",
+     "a": "Esta página foi feita para crianças de 2 a 6 anos. Os menores começam apontando e repetindo uma ou duas palavras, e os maiores já conseguem dizer frases como I see the moon."
+    },
+    {
+     "q": "Quais palavras devo ensinar primeiro?",
+     "a": "Comece pelas que seu filho vê todos os dias: <b>sun</b>, <b>moon</b>, <b>star</b> e <b>sky</b>. Depois acrescente <b>rocket</b> e <b>astronaut</b>, que as crianças costumam adorar."
+    },
+    {
+     "q": "Como praticar o espaço em inglês em casa?",
+     "a": "Olhem o céu juntos e diga uma palavra, como <b>moon</b> ou <b>star</b>. Deixe a criança repetir e comemore cada tentativa, mesmo que a pronúncia não saia perfeita."
+    }
+   ]
+  },
+  "fr": {
+   "slug": "espace-en-anglais-pour-enfants",
+   "topic": "Espace",
+   "title": "L'espace en anglais : 8 mots avec prononciation | Learn with Ian",
+   "h1": "L'espace en anglais pour enfants",
+   "desc": "L'espace en anglais pour enfants de 2 à 6 ans : 8 mots avec leur sens et leur prononciation, des phrases faciles et un dessin animé gratuit.",
+   "lead": "Huit mots de l'espace en anglais, avec leur sens et leur prononciation. Lisez la liste avec votre enfant, regardez l'épisode et répétez ensemble.",
+   "words": [
+    {
+     "en": "sun",
+     "tr": "soleil",
+     "say": "sann"
+    },
+    {
+     "en": "moon",
+     "tr": "lune",
+     "say": "moune"
+    },
+    {
+     "en": "star",
+     "tr": "étoile",
+     "say": "stâr"
+    },
+    {
+     "en": "sky",
+     "tr": "ciel",
+     "say": "skaï"
+    },
+    {
+     "en": "earth",
+     "tr": "Terre",
+     "say": "eurth"
+    },
+    {
+     "en": "planet",
+     "tr": "planète",
+     "say": "PLA-nète"
+    },
+    {
+     "en": "rocket",
+     "tr": "fusée",
+     "say": "ROK-ète"
+    },
+    {
+     "en": "astronaut",
+     "tr": "astronaute",
+     "say": "AS-tro-note"
+    }
+   ],
+   "phrases": [
+    [
+     "I see the moon.",
+     "Je vois la lune."
+    ],
+    [
+     "The sun is hot.",
+     "Le soleil est chaud."
+    ],
+    [
+     "Look at the rocket!",
+     "Regarde la fusée !"
+    ]
+   ],
+   "tips": [
+    "Allez à la fenêtre ou dans le jardin et montrez le ciel. Dites <b>sky</b> et votre enfant le répète.",
+    "Le soir, cherchez la lune et une étoile. Dites <b>moon</b> et <b>star</b> à voix basse, avec calme.",
+    "Jouez à la fusée : comptez à rebours et sautez en disant <b>rocket</b>. Aucun matériel n'est nécessaire."
+   ],
+   "answer": "Les mots de l'espace en anglais se disent ainsi : <b>sun</b> veut dire soleil, <b>moon</b> lune, <b>star</b> étoile et <b>rocket</b> fusée. Ian les enseigne avec des images et des phrases courtes, pour que votre enfant les répète calmement.",
+   "faq": [
+    {
+     "q": "À quel âge peut-on apprendre les mots de l'espace en anglais ?",
+     "a": "Cette page est pensée pour les enfants de 2 à 6 ans. Les plus petits commencent par montrer et répéter un ou deux mots. Les plus grands peuvent déjà dire des phrases comme I see the moon."
+    },
+    {
+     "q": "Quels mots faut-il enseigner en premier ?",
+     "a": "Commencez par ceux que votre enfant voit tous les jours : <b>sun</b>, <b>moon</b>, <b>star</b> et <b>sky</b>. Ajoutez ensuite <b>rocket</b> et <b>astronaut</b>, qui plaisent souvent beaucoup."
+    },
+    {
+     "q": "Comment pratiquer l'espace en anglais à la maison ?",
+     "a": "Regardez le ciel ensemble et dites un mot, comme <b>moon</b> ou <b>star</b>. Laissez votre enfant le répéter et encouragez chaque essai, même si la prononciation n'est pas parfaite."
+    }
+   ]
+  },
+  "de": {
+   "slug": "weltraum-auf-englisch-fuer-kinder",
+   "topic": "Weltraum",
+   "title": "Weltraum auf Englisch: 8 Wörter mit Aussprache | Learn with Ian",
+   "h1": "Weltraum auf Englisch für Kinder",
+   "desc": "Weltraum auf Englisch für Kinder von 2 bis 6 Jahren: 8 Wörter mit Bedeutung und Aussprache, einfache Sätze und ein kostenloser Cartoon.",
+   "lead": "Acht Weltraum-Wörter auf Englisch, mit Bedeutung und Aussprache. Lies die Liste mit deinem Kind, schaut euch die Folge an und sprecht gemeinsam nach.",
+   "words": [
+    {
+     "en": "sun",
+     "tr": "Sonne",
+     "say": "sann"
+    },
+    {
+     "en": "moon",
+     "tr": "Mond",
+     "say": "muhn"
+    },
+    {
+     "en": "star",
+     "tr": "Stern",
+     "say": "stahr"
+    },
+    {
+     "en": "sky",
+     "tr": "Himmel",
+     "say": "skai"
+    },
+    {
+     "en": "earth",
+     "tr": "Erde",
+     "say": "örs"
+    },
+    {
+     "en": "planet",
+     "tr": "Planet",
+     "say": "PLÄ-nit"
+    },
+    {
+     "en": "rocket",
+     "tr": "Rakete",
+     "say": "ROK-it"
+    },
+    {
+     "en": "astronaut",
+     "tr": "Astronaut",
+     "say": "ÄS-tro-noht"
+    }
+   ],
+   "phrases": [
+    [
+     "I see the moon.",
+     "Ich sehe den Mond."
+    ],
+    [
+     "The sun is hot.",
+     "Die Sonne ist heiß."
+    ],
+    [
+     "Look at the rocket!",
+     "Schau dir die Rakete an!"
+    ]
+   ],
+   "tips": [
+    "Geht ans Fenster oder in den Garten und zeigt auf den Himmel. Sag <b>sky</b>, und dein Kind spricht es nach.",
+    "Such abends den Mond und einen Stern. Sag <b>moon</b> und <b>star</b> leise und in Ruhe.",
+    "Spielt Rakete: Zählt rückwärts und springt hoch, während ihr <b>rocket</b> sagt. Du brauchst dafür kein Material."
+   ],
+   "answer": "Die Weltraum-Wörter auf Englisch heißen so: <b>sun</b> ist Sonne, <b>moon</b> ist Mond, <b>star</b> ist Stern und <b>rocket</b> ist Rakete. Ian zeigt sie mit Bildern und kurzen Sätzen, damit dein Kind sie in Ruhe nachsprechen kann.",
+   "faq": [
+    {
+     "q": "Ab welchem Alter können Kinder die Weltraum-Wörter auf Englisch lernen?",
+     "a": "Diese Seite ist für Kinder von 2 bis 6 Jahren gedacht. Die Jüngsten zeigen zuerst auf etwas und sprechen ein oder zwei Wörter nach. Die Älteren können schon Sätze sagen, zum Beispiel I see the moon."
+    },
+    {
+     "q": "Welche Wörter sollte ich zuerst lernen?",
+     "a": "Fang mit den Wörtern an, die dein Kind jeden Tag sieht: <b>sun</b>, <b>moon</b>, <b>star</b> und <b>sky</b>. Danach kommen <b>rocket</b> und <b>astronaut</b> dazu, die Kindern meist besonders gut gefallen."
+    },
+    {
+     "q": "Wie übe ich den Weltraum auf Englisch zu Hause?",
+     "a": "Schaut gemeinsam in den Himmel und sag ein Wort, zum Beispiel <b>moon</b> oder <b>star</b>. Lass dein Kind es nachsprechen und freu dich über jeden Versuch, auch wenn die Aussprache nicht perfekt ist."
+    }
+   ]
+  },
+  "it": {
+   "slug": "spazio-in-inglese-per-bambini",
+   "topic": "Spazio",
+   "title": "Lo spazio in inglese: 8 parole con pronuncia | Learn with Ian",
+   "h1": "Lo spazio in inglese per bambini",
+   "desc": "Lo spazio in inglese per bambini da 2 a 6 anni: 8 parole con significato e pronuncia, frasi facili e un cartone animato gratis per ascoltarle.",
+   "lead": "Otto parole dello spazio in inglese, con il loro significato e come si dicono. Leggi l'elenco con tuo figlio, guarda l'episodio e ripetete insieme.",
+   "words": [
+    {
+     "en": "sun",
+     "tr": "sole",
+     "say": "san"
+    },
+    {
+     "en": "moon",
+     "tr": "luna",
+     "say": "mun"
+    },
+    {
+     "en": "star",
+     "tr": "stella",
+     "say": "star"
+    },
+    {
+     "en": "sky",
+     "tr": "cielo",
+     "say": "skai"
+    },
+    {
+     "en": "earth",
+     "tr": "Terra",
+     "say": "erth"
+    },
+    {
+     "en": "planet",
+     "tr": "pianeta",
+     "say": "PLA-net"
+    },
+    {
+     "en": "rocket",
+     "tr": "razzo",
+     "say": "ROK-et"
+    },
+    {
+     "en": "astronaut",
+     "tr": "astronauta",
+     "say": "AS-tro-not"
+    }
+   ],
+   "phrases": [
+    [
+     "I see the moon.",
+     "Vedo la luna."
+    ],
+    [
+     "The sun is hot.",
+     "Il sole è caldo."
+    ],
+    [
+     "Look at the rocket!",
+     "Guarda il razzo!"
+    ]
+   ],
+   "tips": [
+    "Affacciatevi alla finestra o uscite in giardino e indicate il cielo. Di' <b>sky</b> e tuo figlio lo ripete.",
+    "Di sera, cerca la luna e una stella. Di' <b>moon</b> e <b>star</b> a bassa voce e con calma.",
+    "Gioca al razzo: contate alla rovescia e saltate dicendo <b>rocket</b>. Non serve nessun materiale."
+   ],
+   "answer": "Le parole dello spazio in inglese si dicono così: <b>sun</b> è sole, <b>moon</b> è luna, <b>star</b> è stella e <b>rocket</b> è razzo. Ian le insegna con disegni e frasi corte, così tuo figlio le ripete con calma.",
+   "faq": [
+    {
+     "q": "A che età si possono imparare le parole dello spazio in inglese?",
+     "a": "Questa pagina è pensata per bambini da 2 a 6 anni. I più piccoli iniziano indicando e ripetendo una o due parole, mentre i più grandi riescono già a dire frasi come I see the moon."
+    },
+    {
+     "q": "Quali parole conviene insegnare per prime?",
+     "a": "Comincia da quelle che tuo figlio vede ogni giorno: <b>sun</b>, <b>moon</b>, <b>star</b> e <b>sky</b>. Poi aggiungi <b>rocket</b> e <b>astronaut</b>, che di solito piacciono molto ai bambini."
+    },
+    {
+     "q": "Come posso esercitarmi con lo spazio in inglese a casa?",
+     "a": "Guardate il cielo insieme e di' una parola, come <b>moon</b> o <b>star</b>. Lascia che tuo figlio la ripeta e festeggia ogni tentativo, anche se la pronuncia non è perfetta."
+    }
+   ]
+  }
  }
 ]

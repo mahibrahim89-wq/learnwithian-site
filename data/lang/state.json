@@ -151,7 +151,12 @@
   "guides:teach-action-words-english-kids": "eea56762d0510c68",
   "words:ian-s-beach-day:verano-en-ingles": "43c3acde08a036c0",
   "guides:teach-feelings-words-english-preschooler": "f789e16a03fd2da6",
-  "guides:teach-clothing-words-english-toddler": "84fd8c0ff0a2b1a7"
+  "guides:teach-clothing-words-english-toddler": "84fd8c0ff0a2b1a7",
+  "words:ian-s-kite-day:espacio-en-ingles": "151727cd1ee67257",
+  "guides:english-bath-time-mealtime-toddlers": "fc68cd526b31af04",
+  "words:ian-s-kite-day:otono-en-ingles": "0a28dc2c48477897",
+  "guides:teach-opposites-english-preschool": "02c079c6bd57f2b0",
+  "guides:english-minutes-per-day--year-old": "34b3416e75f226d9"
  },
  "de": {
   "ui:extras_nav": "48e3c518b20b396f",
@@ -305,7 +310,12 @@
   "guides:teach-action-words-english-kids": "eea56762d0510c68",
   "words:little-garden:primavera-en-ingles": "5864be52fa7af4be",
   "words:ian-s-beach-day:verano-en-ingles": "43c3acde08a036c0",
-  "guides:teach-clothing-words-english-toddler": "84fd8c0ff0a2b1a7"
+  "guides:teach-clothing-words-english-toddler": "84fd8c0ff0a2b1a7",
+  "words:ian-s-kite-day:espacio-en-ingles": "151727cd1ee67257",
+  "guides:english-bath-time-mealtime-toddlers": "fc68cd526b31af04",
+  "words:ian-s-kite-day:otono-en-ingles": "0a28dc2c48477897",
+  "guides:teach-opposites-english-preschool": "02c079c6bd57f2b0",
+  "guides:english-minutes-per-day--year-old": "34b3416e75f226d9"
  },
  "it": {
   "_fails": {},
@@ -459,6 +469,11 @@
   "guides:teach-action-words-english-kids": "eea56762d0510c68",
   "guides:teach-feelings-words-english-preschooler": "f789e16a03fd2da6",
   "guides:teach-clothing-words-english-toddler": "84fd8c0ff0a2b1a7",
-  "words:little-garden:primavera-en-ingles": "5864be52fa7af4be"
+  "words:little-garden:primavera-en-ingles": "5864be52fa7af4be",
+  "words:ian-s-kite-day:otono-en-ingles": "0a28dc2c48477897",
+  "guides:teach-opposites-english-preschool": "02c079c6bd57f2b0",
+  "words:ian-s-kite-day:espacio-en-ingles": "151727cd1ee67257",
+  "guides:english-bath-time-mealtime-toddlers": "fc68cd526b31af04",
+  "guides:english-minutes-per-day--year-old": "34b3416e75f226d9"
  }
 }

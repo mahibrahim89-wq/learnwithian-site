@@ -55,7 +55,9 @@
   "Cumpleaños": "Anniversaire",
   "Hora de dormir": "L'heure du coucher",
   "Primavera": "Printemps",
-  "Verano": "Été"
+  "Verano": "Été",
+  "Espacio": "Espace",
+  "Otoño": "Automne"
  },
  "de": {
   "Colores": "Farben",
@@ -113,7 +115,9 @@
   "Hora de dormir": "Schlafenszeit",
   "Cumpleaños": "Geburtstag",
   "Primavera": "Frühling",
-  "Verano": "Sommer"
+  "Verano": "Sommer",
+  "Espacio": "Weltraum",
+  "Otoño": "Herbst"
  },
  "it": {
   "Colores": "Colori",
@@ -171,6 +175,8 @@
   "Cumpleaños": "Compleanno",
   "Hora de dormir": "Ora di dormire",
   "Verano": "Estate",
-  "Primavera": "Primavera"
+  "Primavera": "Primavera",
+  "Otoño": "Autunno",
+  "Espacio": "Spazio"
  }
 }
