@@ -488,6 +488,50 @@
     "es": "actividades de playa en ingles",
     "pt": "atividades de praia em ingles"
    }
+  },
+  {
+   "id": "snow-activities-for-toddlers",
+   "episode": "ian-s-snowy-day",
+   "idea": "Children play indoor snow with rolled-up socks or paper balls. They toss the snowballs into a basket and say snow, cold, hat, scarf, gloves, boots and coat in English as they play.",
+   "slugs": {
+    "en": "snow-activities-for-toddlers",
+    "es": "actividades-de-invierno-en-ingles",
+    "pt": "atividades-de-inverno-em-ingles"
+   },
+   "phrases": {
+    "en": "Snow activities for toddlers",
+    "es": "Actividades de invierno en inglés para niños",
+    "pt": "Atividades de inverno em inglês para crianças"
+   },
+   "added_by": "scout",
+   "added": "2026-12-07",
+   "from_suggestions": {
+    "en": "snow activities for toddlers",
+    "es": "actividades de invierno en ingles",
+    "pt": "atividades de inverno em ingles"
+   }
+  },
+  {
+   "id": "daily-routines-activities-for-kids",
+   "episode": "toddler-learning-with-ian-bath-clothes-f",
+   "idea": "Children line up toys or cups to tell a day in order: wake up, wash, get dressed, eat, play at the park, go to bed. They say each step in English and move a soft toy through the day.",
+   "slugs": {
+    "en": "daily-routines-activities-for-kids",
+    "es": "rutinas-diarias-en-ingles",
+    "pt": "rotina-diaria-em-ingles"
+   },
+   "phrases": {
+    "en": "Daily routines activities for kids",
+    "es": "Rutinas diarias en inglés para niños",
+    "pt": "Atividade sobre rotina diária em inglês"
+   },
+   "added_by": "scout",
+   "added": "2026-12-07",
+   "from_suggestions": {
+    "en": "daily routines activities for kids",
+    "es": "rutinas diarias en inglés para niños",
+    "pt": "atividade sobre rotina diária em inglês"
+   }
   }
  ]
 }
