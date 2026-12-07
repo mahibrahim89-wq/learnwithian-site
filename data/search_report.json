@@ -1092,29 +1092,7 @@
    "position": 62
   }
  ],
- "fixed": [
-  {
-   "url": "https://learnwithian.com/guides/teach-food-words-english-young-children.html",
-   "kind": "guide",
-   "position": 5,
-   "old": "How do I teach food words in English to young children? | Learn with Ian",
-   "new": "Teach food words in English to kids: free 15-minute activity | Learn with Ian"
-  },
-  {
-   "url": "https://learnwithian.com/guides/teach-shapes-3-year-old-english.html",
-   "kind": "guide",
-   "position": 8,
-   "old": "How do I teach shapes to a 3 year old in English? | Learn with Ian",
-   "new": "How to Teach Shapes to a 3 Year Old in English: Free 15-Minute Game | Learn with Ian"
-  },
-  {
-   "url": "https://learnwithian.com/pt/guias/desenhos-animados-ajudam-aprender-ingles.html",
-   "kind": "guide",
-   "position": 20,
-   "old": "Desenhos animados ajudam a criança pequena a aprender inglês? | Learn with Ian",
-   "new": "Desenho animado ajuda a criança pequena a aprender inglês? | Learn with Ian"
-  }
- ],
+ "fixed": [],
  "new_topics": [],
  "notes": [],
  "near_first_page": [
@@ -1204,5 +1182,5 @@
    "position": 20
   }
  ],
- "spent_this_month_usd": 36.5873
+ "spent_this_month_usd": 36.7287
 }
