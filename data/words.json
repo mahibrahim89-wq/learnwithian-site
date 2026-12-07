@@ -17040,5 +17040,857 @@
     }
    ]
   }
+ },
+ {
+  "episode": "ian-s-new-year-countdown",
+  "group": "birthday",
+  "live_from": "2026-12-07",
+  "written_by": "robot",
+  "es": {
+   "slug": "cumpleanos-en-ingles",
+   "topic": "Cumpleaños",
+   "title": "Cumpleaños en inglés para niños: 8 palabras con pronunciación | Learn with Ian",
+   "h1": "Cumpleaños en inglés para niños",
+   "desc": "El cumpleaños en inglés para niños de 2 a 6 años: 8 palabras con su significado y cómo se pronuncian, frases fáciles y un dibujo animado gratis para escucharlas.",
+   "lead": "Ocho palabras en inglés para una fiesta de cumpleaños, con lo que significan y cómo se dicen. Lee la lista con tu hijo, mira el episodio y repitan juntos.",
+   "words": [
+    {
+     "en": "cake",
+     "tr": "pastel / torta",
+     "say": "keik"
+    },
+    {
+     "en": "gift",
+     "tr": "regalo",
+     "say": "guift"
+    },
+    {
+     "en": "party",
+     "tr": "fiesta",
+     "say": "PÁR-ti"
+    },
+    {
+     "en": "balloon",
+     "tr": "globo",
+     "say": "ba-LUN"
+    },
+    {
+     "en": "candle",
+     "tr": "vela",
+     "say": "KÁN-del"
+    },
+    {
+     "en": "friends",
+     "tr": "amigos",
+     "say": "frends"
+    },
+    {
+     "en": "song",
+     "tr": "canción",
+     "say": "song"
+    },
+    {
+     "en": "happy birthday",
+     "tr": "feliz cumpleaños",
+     "say": "JÁ-pi BÉRZ-dei"
+    }
+   ],
+   "phrases": [
+    [
+     "Happy birthday!",
+     "¡Feliz cumpleaños!"
+    ],
+    [
+     "I have a gift.",
+     "Tengo un regalo."
+    ],
+    [
+     "We sing a song.",
+     "Cantamos una canción."
+    ]
+   ],
+   "tips": [
+    "Cuando le cantes a alguien, di <b>happy birthday</b> y aplaudan juntos.",
+    "Señala un globo, una vela o un pastel de verdad o de dibujo y di la palabra. Tu hijo la repite.",
+    "No corrijas la pronunciación. Repite tú la palabra con calma y sigue jugando."
+   ],
+   "answer": "Las palabras del cumpleaños en inglés se dicen así: <b>cake</b> es pastel, <b>gift</b> es regalo, <b>balloon</b> es globo y <b>happy birthday</b> es feliz cumpleaños. Ian las enseña con dibujos y frases cortas, para que tu hijo las repita con calma.",
+   "faq": [
+    {
+     "q": "¿A qué edad pueden aprender estas palabras en inglés?",
+     "a": "Esta página está pensada para niños de 2 a 6 años. Los más pequeños empiezan repitiendo una o dos palabras, como <b>cake</b> o <b>balloon</b>, y los mayores ya pueden decir frases como I have a gift."
+    },
+    {
+     "q": "¿Con qué palabras conviene empezar?",
+     "a": "Empieza con <b>cake</b>, <b>gift</b>, <b>party</b> y <b>balloon</b>, que son cortas y fáciles de señalar. Después agrega <b>happy birthday</b> y la canción."
+    },
+    {
+     "q": "¿Cómo practico en casa sin materiales?",
+     "a": "Usa el próximo cumpleaños de la familia. Canten <b>happy birthday</b>, cuenten las velas y nombren a los <b>friends</b> que vienen. Celebra cada intento aunque la pronunciación no sea perfecta."
+    }
+   ]
+  },
+  "pt": {
+   "slug": "aniversario-em-ingles",
+   "topic": "Aniversário",
+   "title": "Aniversário em inglês para crianças: 8 palavras com pronúncia | Learn with Ian",
+   "h1": "Aniversário em inglês para crianças",
+   "desc": "O aniversário em inglês para crianças de 2 a 6 anos: 8 palavras com o significado e como se pronunciam, frases fáceis e um desenho animado grátis para ouvir.",
+   "lead": "Oito palavras em inglês para uma festa de aniversário, com o que significam e como se falam. Leia a lista com seu filho, assistam ao episódio e repitam juntos.",
+   "words": [
+    {
+     "en": "cake",
+     "tr": "bolo",
+     "say": "kêik"
+    },
+    {
+     "en": "gift",
+     "tr": "presente",
+     "say": "guift"
+    },
+    {
+     "en": "party",
+     "tr": "festa",
+     "say": "PÁR-ti"
+    },
+    {
+     "en": "balloon",
+     "tr": "balão",
+     "say": "ba-LUN"
+    },
+    {
+     "en": "candle",
+     "tr": "vela",
+     "say": "KÉN-dou"
+    },
+    {
+     "en": "friends",
+     "tr": "amigos",
+     "say": "frénds"
+    },
+    {
+     "en": "song",
+     "tr": "música / canção",
+     "say": "sóng"
+    },
+    {
+     "en": "happy birthday",
+     "tr": "feliz aniversário",
+     "say": "RÉ-pi BÂR-dei"
+    }
+   ],
+   "phrases": [
+    [
+     "Happy birthday!",
+     "Feliz aniversário!"
+    ],
+    [
+     "I have a gift.",
+     "Eu tenho um presente."
+    ],
+    [
+     "We sing a song.",
+     "Nós cantamos uma música."
+    ]
+   ],
+   "tips": [
+    "Na hora de cantar parabéns, diga <b>happy birthday</b> e batam palmas juntos.",
+    "Aponte para um balão, uma vela ou um bolo de verdade ou de desenho e diga a palavra. Seu filho repete.",
+    "Não corrija a pronúncia. Repita a palavra com calma e continue brincando."
+   ],
+   "answer": "As palavras do aniversário em inglês se dizem assim: <b>cake</b> é bolo, <b>gift</b> é presente, <b>balloon</b> é balão e <b>happy birthday</b> é feliz aniversário. O Ian ensina com desenhos e frases curtas, para a criança repetir com calma.",
+   "faq": [
+    {
+     "q": "Com que idade a criança pode aprender essas palavras em inglês?",
+     "a": "Esta página foi feita para crianças de 2 a 6 anos. Os menores começam repetindo uma ou duas palavras, como <b>cake</b> ou <b>balloon</b>, e os maiores já conseguem dizer frases como I have a gift."
+    },
+    {
+     "q": "Com quais palavras devo começar?",
+     "a": "Comece com <b>cake</b>, <b>gift</b>, <b>party</b> e <b>balloon</b>, que são curtas e fáceis de apontar. Depois acrescente <b>happy birthday</b> e a música."
+    },
+    {
+     "q": "Como praticar em casa sem materiais?",
+     "a": "Aproveite o próximo aniversário da família. Cantem <b>happy birthday</b>, contem as velas e falem o nome dos <b>friends</b> que vêm à festa. Comemore cada tentativa, mesmo que a pronúncia não saia perfeita."
+    }
+   ]
+  },
+  "fr": {
+   "slug": "anniversaire-en-anglais-pour-enfants",
+   "topic": "Anniversaire",
+   "title": "Anniversaire en anglais : 8 mots et prononciation | Learn with Ian",
+   "h1": "L'anniversaire en anglais pour enfants",
+   "desc": "L'anniversaire en anglais pour les enfants de 2 à 6 ans : 8 mots avec leur sens et leur prononciation, des phrases faciles et un dessin animé gratuit.",
+   "lead": "Huit mots en anglais pour une fête d'anniversaire, avec leur sens et leur prononciation. Lisez la liste avec votre enfant, regardez l'épisode et répétez ensemble.",
+   "words": [
+    {
+     "en": "cake",
+     "tr": "gâteau",
+     "say": "kéïk"
+    },
+    {
+     "en": "gift",
+     "tr": "cadeau",
+     "say": "guift"
+    },
+    {
+     "en": "party",
+     "tr": "fête",
+     "say": "PAR-ti"
+    },
+    {
+     "en": "balloon",
+     "tr": "ballon",
+     "say": "ba-LOUN"
+    },
+    {
+     "en": "candle",
+     "tr": "bougie",
+     "say": "KAN-deul"
+    },
+    {
+     "en": "friends",
+     "tr": "amis",
+     "say": "frèndz"
+    },
+    {
+     "en": "song",
+     "tr": "chanson",
+     "say": "sonng"
+    },
+    {
+     "en": "happy birthday",
+     "tr": "joyeux anniversaire",
+     "say": "HA-pi BEURZ-déï"
+    }
+   ],
+   "phrases": [
+    [
+     "Happy birthday!",
+     "Joyeux anniversaire !"
+    ],
+    [
+     "I have a gift.",
+     "J'ai un cadeau."
+    ],
+    [
+     "We sing a song.",
+     "Nous chantons une chanson."
+    ]
+   ],
+   "tips": [
+    "Quand vous chantez pour quelqu'un, dites <b>happy birthday</b> et applaudissez ensemble.",
+    "Montrez un ballon, une bougie ou un gâteau, vrai ou dessiné, et dites le mot. Votre enfant le répète.",
+    "Ne corrigez pas la prononciation. Répétez le mot calmement et continuez à jouer."
+   ],
+   "answer": "Voici les mots de l'anniversaire en anglais : <b>cake</b> veut dire gâteau, <b>gift</b> cadeau, <b>balloon</b> ballon et <b>happy birthday</b> joyeux anniversaire. Ian les enseigne avec des images et des phrases courtes, pour que votre enfant les répète calmement.",
+   "faq": [
+    {
+     "q": "À quel âge les enfants peuvent-ils apprendre ces mots en anglais ?",
+     "a": "Cette page est pensée pour les enfants de 2 à 6 ans. Les plus petits commencent par répéter un ou deux mots, comme <b>cake</b> ou <b>balloon</b>, et les plus grands peuvent déjà dire des phrases comme I have a gift."
+    },
+    {
+     "q": "Par quels mots faut-il commencer ?",
+     "a": "Commencez par <b>cake</b>, <b>gift</b>, <b>party</b> et <b>balloon</b>, qui sont courts et faciles à montrer. Ajoutez ensuite <b>happy birthday</b> et la chanson."
+    },
+    {
+     "q": "Comment pratiquer à la maison sans matériel ?",
+     "a": "Profitez du prochain anniversaire dans la famille. Chantez <b>happy birthday</b>, comptez les bougies et nommez les <b>friends</b> qui viennent. Félicitez chaque essai, même si la prononciation n'est pas parfaite."
+    }
+   ]
+  },
+  "de": {
+   "slug": "geburtstag-auf-englisch-fuer-kinder",
+   "topic": "Geburtstag",
+   "title": "Geburtstag auf Englisch: 8 Wörter mit Aussprache | Learn with Ian",
+   "h1": "Geburtstag auf Englisch für Kinder",
+   "desc": "Geburtstag auf Englisch für Kinder von 2 bis 6 Jahren: 8 Wörter mit Bedeutung und Aussprache, einfache Sätze und ein kostenloser Cartoon zum Anhören.",
+   "lead": "Acht englische Wörter für eine Geburtstagsfeier, mit Bedeutung und Aussprache. Lies die Liste mit deinem Kind, schaut euch die Folge an und sprecht gemeinsam nach.",
+   "words": [
+    {
+     "en": "cake",
+     "tr": "Kuchen / Torte",
+     "say": "kejk"
+    },
+    {
+     "en": "gift",
+     "tr": "Geschenk",
+     "say": "gift"
+    },
+    {
+     "en": "party",
+     "tr": "Party / Feier",
+     "say": "PAR-ti"
+    },
+    {
+     "en": "balloon",
+     "tr": "Luftballon",
+     "say": "be-LUHN"
+    },
+    {
+     "en": "candle",
+     "tr": "Kerze",
+     "say": "KÄN-del"
+    },
+    {
+     "en": "friends",
+     "tr": "Freunde",
+     "say": "frends"
+    },
+    {
+     "en": "song",
+     "tr": "Lied",
+     "say": "song"
+    },
+    {
+     "en": "happy birthday",
+     "tr": "Alles Gute zum Geburtstag",
+     "say": "HÄ-pi BÖRTH-dej"
+    }
+   ],
+   "phrases": [
+    [
+     "Happy birthday!",
+     "Alles Gute zum Geburtstag!"
+    ],
+    [
+     "I have a gift.",
+     "Ich habe ein Geschenk."
+    ],
+    [
+     "We sing a song.",
+     "Wir singen ein Lied."
+    ]
+   ],
+   "tips": [
+    "Wenn du jemandem ein Lied singst, sag <b>happy birthday</b> und klatscht gemeinsam.",
+    "Zeig auf einen echten oder gemalten Luftballon, eine Kerze oder einen Kuchen und sag das Wort. Dein Kind spricht es nach.",
+    "Verbessere die Aussprache nicht. Sag das Wort noch einmal in Ruhe und spielt weiter."
+   ],
+   "answer": "Die Wörter zum Geburtstag auf Englisch sagt man so: <b>cake</b> heißt Kuchen, <b>gift</b> heißt Geschenk, <b>balloon</b> heißt Luftballon und <b>happy birthday</b> heißt Alles Gute zum Geburtstag. Ian zeigt sie mit Bildern und kurzen Sätzen, damit dein Kind sie in Ruhe nachsprechen kann.",
+   "faq": [
+    {
+     "q": "Ab welchem Alter können Kinder diese englischen Wörter lernen?",
+     "a": "Diese Seite ist für Kinder von 2 bis 6 Jahren gedacht. Die Kleinsten beginnen mit einem oder zwei Wörtern, zum Beispiel <b>cake</b> oder <b>balloon</b>. Die Größeren können schon Sätze sagen wie I have a gift."
+    },
+    {
+     "q": "Mit welchen Wörtern fangen wir am besten an?",
+     "a": "Fang mit <b>cake</b>, <b>gift</b>, <b>party</b> und <b>balloon</b> an. Sie sind kurz und leicht zu zeigen. Danach nimmst du <b>happy birthday</b> und das Lied dazu."
+    },
+    {
+     "q": "Wie übe ich zu Hause ohne Material?",
+     "a": "Nutze den nächsten Geburtstag in der Familie. Singt <b>happy birthday</b>, zählt die Kerzen und nennt die <b>friends</b>, die kommen. Freu dich über jeden Versuch, auch wenn die Aussprache nicht perfekt ist."
+    }
+   ]
+  },
+  "it": {
+   "slug": "compleanno-in-inglese-per-bambini",
+   "topic": "Compleanno",
+   "title": "Compleanno in inglese: 8 parole con pronuncia | Learn with Ian",
+   "h1": "Compleanno in inglese per bambini",
+   "desc": "Il compleanno in inglese per bambini da 2 a 6 anni: 8 parole con significato e pronuncia, frasi facili e un cartone animato gratis per ascoltarle.",
+   "lead": "Otto parole in inglese per una festa di compleanno, con il loro significato e come si dicono. Leggi la lista con il tuo bambino, guarda l'episodio e ripetete insieme.",
+   "words": [
+    {
+     "en": "cake",
+     "tr": "torta",
+     "say": "chéik"
+    },
+    {
+     "en": "gift",
+     "tr": "regalo",
+     "say": "ghift"
+    },
+    {
+     "en": "party",
+     "tr": "festa",
+     "say": "PAR-ti"
+    },
+    {
+     "en": "balloon",
+     "tr": "palloncino",
+     "say": "be-LUN"
+    },
+    {
+     "en": "candle",
+     "tr": "candelina",
+     "say": "KÈN-del"
+    },
+    {
+     "en": "friends",
+     "tr": "amici",
+     "say": "frends"
+    },
+    {
+     "en": "song",
+     "tr": "canzone",
+     "say": "song"
+    },
+    {
+     "en": "happy birthday",
+     "tr": "buon compleanno",
+     "say": "HÈ-pi BÈRZ-dei"
+    }
+   ],
+   "phrases": [
+    [
+     "Happy birthday!",
+     "Buon compleanno!"
+    ],
+    [
+     "I have a gift.",
+     "Ho un regalo."
+    ],
+    [
+     "We sing a song.",
+     "Cantiamo una canzone."
+    ]
+   ],
+   "tips": [
+    "Quando canti per qualcuno, di' <b>happy birthday</b> e battete le mani insieme.",
+    "Indica un palloncino, una candelina o una torta vera o disegnata e di' la parola. Il tuo bambino la ripete.",
+    "Non correggere la pronuncia. Ripeti tu la parola con calma e continua a giocare."
+   ],
+   "answer": "Le parole del compleanno in inglese si dicono così: <b>cake</b> è torta, <b>gift</b> è regalo, <b>balloon</b> è palloncino e <b>happy birthday</b> è buon compleanno. Ian le insegna con disegni e frasi brevi, perché il tuo bambino le ripeta con calma.",
+   "faq": [
+    {
+     "q": "A che età si possono imparare queste parole in inglese?",
+     "a": "Questa pagina è pensata per bambini da 2 a 6 anni. I più piccoli iniziano ripetendo una o due parole, come <b>cake</b> o <b>balloon</b>, e i più grandi sanno già dire frasi come I have a gift."
+    },
+    {
+     "q": "Con quali parole conviene iniziare?",
+     "a": "Inizia con <b>cake</b>, <b>gift</b>, <b>party</b> e <b>balloon</b>, che sono corte e facili da indicare. Poi aggiungi <b>happy birthday</b> e la canzone."
+    },
+    {
+     "q": "Come posso fare pratica a casa senza materiali?",
+     "a": "Usa il prossimo compleanno in famiglia. Cantate <b>happy birthday</b>, contate le candeline e nominate i <b>friends</b> che arrivano. Festeggia ogni tentativo, anche se la pronuncia non è perfetta."
+    }
+   ]
+  }
+ },
+ {
+  "episode": "ian-s-christmas-eve",
+  "group": "bedtime",
+  "live_from": "2026-12-07",
+  "written_by": "robot",
+  "es": {
+   "slug": "hora-de-dormir-en-ingles",
+   "topic": "Hora de dormir",
+   "title": "La hora de dormir en inglés para niños: 8 palabras con pronunciación | Learn with Ian",
+   "h1": "La hora de dormir en inglés para niños",
+   "desc": "Las palabras de la hora de dormir en inglés para niños de 2 a 6 años: 8 palabras con su significado y pronunciación, frases fáciles y un dibujo animado gratis.",
+   "lead": "Ocho palabras en inglés para la noche, con lo que significan y cómo se dicen. Léanlas juntos antes de dormir, miren el episodio y repitan con voz suave.",
+   "words": [
+    {
+     "en": "bed",
+     "tr": "cama",
+     "say": "bed"
+    },
+    {
+     "en": "moon",
+     "tr": "luna",
+     "say": "mun"
+    },
+    {
+     "en": "star",
+     "tr": "estrella",
+     "say": "star"
+    },
+    {
+     "en": "sleep",
+     "tr": "dormir",
+     "say": "slip"
+    },
+    {
+     "en": "dream",
+     "tr": "sueño",
+     "say": "drim"
+    },
+    {
+     "en": "pillow",
+     "tr": "almohada",
+     "say": "PI-lou"
+    },
+    {
+     "en": "blanket",
+     "tr": "manta",
+     "say": "BLAN-ket"
+    },
+    {
+     "en": "pajamas",
+     "tr": "pijama",
+     "say": "pa-YA-mas"
+    }
+   ],
+   "phrases": [
+    [
+     "It is time for bed.",
+     "Es hora de ir a la cama."
+    ],
+    [
+     "I see the moon and a star.",
+     "Veo la luna y una estrella."
+    ],
+    [
+     "Sweet dreams.",
+     "Dulces sueños."
+    ]
+   ],
+   "tips": [
+    "Antes de apagar la luz, di una palabra en inglés y señala el objeto. Tu hijo la repite en voz baja.",
+    "Cuando se pongan el pijama, di <b>pajamas</b>. Al acostarse, di <b>bed</b> y <b>sleep</b>.",
+    "Cierra el día con una frase fija: Sweet dreams. Así tu hijo la reconoce cada noche."
+   ],
+   "answer": "Las palabras de la hora de dormir en inglés son: <b>bed</b> es cama, <b>moon</b> es luna, <b>star</b> es estrella y <b>sleep</b> es dormir. Ian las enseña con dibujos tranquilos y frases cortas, para que tu hijo las repita con calma.",
+   "faq": [
+    {
+     "q": "¿A qué edad pueden aprender las palabras de la noche en inglés?",
+     "a": "Esta página está pensada para niños de 2 a 6 años. Los más pequeños repiten una o dos palabras, como <b>moon</b>, y los mayores ya pueden decir frases como Sweet dreams."
+    },
+    {
+     "q": "¿Cuántas palabras conviene practicar cada noche?",
+     "a": "Con una o dos es suficiente. Por ejemplo, <b>bed</b> y <b>star</b> hoy, y mañana <b>pillow</b> y <b>blanket</b>. La noche es un momento de calma, así que sin apuro."
+    },
+    {
+     "q": "¿Cómo practico estas palabras en casa?",
+     "a": "Aprovecha la rutina de siempre: al ver la luna por la ventana di <b>moon</b>, al arropar a tu hijo di <b>blanket</b>. Celebra cada intento, aunque la pronunciación no sea perfecta."
+    }
+   ]
+  },
+  "pt": {
+   "slug": "hora-de-dormir-em-ingles",
+   "topic": "Hora de dormir",
+   "title": "A hora de dormir em inglês para crianças: 8 palavras com pronúncia | Learn with Ian",
+   "h1": "A hora de dormir em inglês para crianças",
+   "desc": "As palavras da hora de dormir em inglês para crianças de 2 a 6 anos: 8 palavras com o significado e a pronúncia, frases fáceis e um desenho animado grátis.",
+   "lead": "Oito palavras em inglês para a noite, com o que significam e como se falam. Leiam juntos antes de dormir, assistam ao episódio e repitam com voz suave.",
+   "words": [
+    {
+     "en": "bed",
+     "tr": "cama",
+     "say": "béd"
+    },
+    {
+     "en": "moon",
+     "tr": "lua",
+     "say": "mun"
+    },
+    {
+     "en": "star",
+     "tr": "estrela",
+     "say": "stár"
+    },
+    {
+     "en": "sleep",
+     "tr": "dormir",
+     "say": "slip"
+    },
+    {
+     "en": "dream",
+     "tr": "sonho",
+     "say": "drim"
+    },
+    {
+     "en": "pillow",
+     "tr": "travesseiro",
+     "say": "PÍ-lou"
+    },
+    {
+     "en": "blanket",
+     "tr": "cobertor",
+     "say": "BLÉN-kit"
+    },
+    {
+     "en": "pajamas",
+     "tr": "pijama",
+     "say": "pa-DJÁ-mas"
+    }
+   ],
+   "phrases": [
+    [
+     "It is time for bed.",
+     "É hora de ir para a cama."
+    ],
+    [
+     "I see the moon and a star.",
+     "Eu vejo a lua e uma estrela."
+    ],
+    [
+     "Sweet dreams.",
+     "Bons sonhos."
+    ]
+   ],
+   "tips": [
+    "Antes de apagar a luz, fale uma palavra em inglês e aponte para o objeto. Seu filho repete bem baixinho.",
+    "Na hora de vestir o pijama, diga <b>pajamas</b>. Ao deitar, diga <b>bed</b> e <b>sleep</b>.",
+    "Termine o dia com uma frase sempre igual: Sweet dreams. Assim seu filho passa a reconhecê-la toda noite."
+   ],
+   "answer": "As palavras da hora de dormir em inglês são: <b>bed</b> é cama, <b>moon</b> é lua, <b>star</b> é estrela e <b>sleep</b> é dormir. O Ian ensina com desenhos tranquilos e frases curtas, para a criança repetir com calma.",
+   "faq": [
+    {
+     "q": "Com que idade a criança pode aprender as palavras da noite em inglês?",
+     "a": "Esta página foi feita para crianças de 2 a 6 anos. Os menores repetem uma ou duas palavras, como <b>moon</b>, e os maiores já conseguem dizer frases como Sweet dreams."
+    },
+    {
+     "q": "Quantas palavras devo praticar a cada noite?",
+     "a": "Uma ou duas já bastam. Por exemplo, <b>bed</b> e <b>star</b> hoje, e amanhã <b>pillow</b> e <b>blanket</b>. A noite é um momento de calma, então sem pressa."
+    },
+    {
+     "q": "Como praticar essas palavras em casa?",
+     "a": "Aproveite a rotina de sempre: ao ver a lua pela janela, diga <b>moon</b>; ao cobrir seu filho, diga <b>blanket</b>. Comemore cada tentativa, mesmo que a pronúncia não saia perfeita."
+    }
+   ]
+  },
+  "fr": {
+   "slug": "heure-du-coucher-en-anglais",
+   "topic": "L'heure du coucher",
+   "title": "Le coucher en anglais : 8 mots avec prononciation | Learn with Ian",
+   "h1": "L'heure du coucher en anglais pour les enfants",
+   "desc": "Les mots du coucher en anglais pour enfants de 2 à 6 ans : 8 mots avec leur sens et leur prononciation, des phrases faciles et un dessin animé gratuit.",
+   "lead": "Huit mots en anglais pour le soir, avec leur sens et leur prononciation. Lisez-les ensemble avant de dormir, regardez l'épisode et répétez à voix douce.",
+   "words": [
+    {
+     "en": "bed",
+     "tr": "lit",
+     "say": "bèd"
+    },
+    {
+     "en": "moon",
+     "tr": "lune",
+     "say": "moune"
+    },
+    {
+     "en": "star",
+     "tr": "étoile",
+     "say": "star"
+    },
+    {
+     "en": "sleep",
+     "tr": "dormir",
+     "say": "slip"
+    },
+    {
+     "en": "dream",
+     "tr": "rêve",
+     "say": "drim"
+    },
+    {
+     "en": "pillow",
+     "tr": "oreiller",
+     "say": "PI-lô"
+    },
+    {
+     "en": "blanket",
+     "tr": "couverture",
+     "say": "BLANN-kèt"
+    },
+    {
+     "en": "pajamas",
+     "tr": "pyjama",
+     "say": "pe-DJA-mez"
+    }
+   ],
+   "phrases": [
+    [
+     "It is time for bed.",
+     "C'est l'heure d'aller au lit."
+    ],
+    [
+     "I see the moon and a star.",
+     "Je vois la lune et une étoile."
+    ],
+    [
+     "Sweet dreams.",
+     "Fais de beaux rêves."
+    ]
+   ],
+   "tips": [
+    "Avant d'éteindre la lumière, dites un mot en anglais et montrez l'objet. Votre enfant le répète à voix basse.",
+    "Au moment de mettre le pyjama, dites <b>pajamas</b>. Au coucher, dites <b>bed</b> et <b>sleep</b>.",
+    "Terminez la journée par une phrase fixe : Sweet dreams. Ainsi, votre enfant la reconnaît chaque soir."
+   ],
+   "answer": "Les mots du coucher en anglais sont : <b>bed</b>, le lit ; <b>moon</b>, la lune ; <b>star</b>, l'étoile ; et <b>sleep</b>, dormir. Ian les enseigne avec des images calmes et des phrases courtes, pour que votre enfant les répète avec calme.",
+   "faq": [
+    {
+     "q": "À quel âge peut-on apprendre les mots du soir en anglais ?",
+     "a": "Cette page est pensée pour les enfants de 2 à 6 ans. Les plus petits répètent un ou deux mots, comme <b>moon</b>, et les plus grands peuvent déjà dire des phrases comme Sweet dreams."
+    },
+    {
+     "q": "Combien de mots faut-il pratiquer chaque soir ?",
+     "a": "Un ou deux suffisent. Par exemple, <b>bed</b> et <b>star</b> aujourd'hui, puis <b>pillow</b> et <b>blanket</b> demain. Le soir est un moment de calme : pas de précipitation."
+    },
+    {
+     "q": "Comment pratiquer ces mots à la maison ?",
+     "a": "Profitez de la routine habituelle : en voyant la lune par la fenêtre, dites <b>moon</b> ; en bordant votre enfant, dites <b>blanket</b>. Félicitez chaque essai, même si la prononciation n'est pas parfaite."
+    }
+   ]
+  },
+  "de": {
+   "slug": "schlafenszeit-auf-englisch-fuer-kinder",
+   "topic": "Schlafenszeit",
+   "title": "Schlafenszeit auf Englisch: 8 Wörter mit Aussprache | Learn with Ian",
+   "h1": "Schlafenszeit auf Englisch für Kinder",
+   "desc": "Wörter zur Schlafenszeit auf Englisch für Kinder von 2 bis 6 Jahren: 8 Wörter mit Bedeutung und Aussprache, einfache Sätze und ein kostenloser Cartoon.",
+   "lead": "Acht englische Wörter für den Abend, mit Bedeutung und Aussprache. Lies sie gemeinsam mit deinem Kind vor dem Schlafengehen vor, schaut die Folge an und sprecht leise nach.",
+   "words": [
+    {
+     "en": "bed",
+     "tr": "Bett",
+     "say": "bäd"
+    },
+    {
+     "en": "moon",
+     "tr": "Mond",
+     "say": "muhn"
+    },
+    {
+     "en": "star",
+     "tr": "Stern",
+     "say": "staar"
+    },
+    {
+     "en": "sleep",
+     "tr": "schlafen",
+     "say": "sliep"
+    },
+    {
+     "en": "dream",
+     "tr": "Traum",
+     "say": "driem"
+    },
+    {
+     "en": "pillow",
+     "tr": "Kissen",
+     "say": "PI-lou"
+    },
+    {
+     "en": "blanket",
+     "tr": "Decke",
+     "say": "BLÄNG-ket"
+    },
+    {
+     "en": "pajamas",
+     "tr": "Schlafanzug",
+     "say": "pe-DSCHA-mes"
+    }
+   ],
+   "phrases": [
+    [
+     "It is time for bed.",
+     "Es ist Zeit fürs Bett."
+    ],
+    [
+     "I see the moon and a star.",
+     "Ich sehe den Mond und einen Stern."
+    ],
+    [
+     "Sweet dreams.",
+     "Süße Träume."
+    ]
+   ],
+   "tips": [
+    "Bevor du das Licht ausmachst, sag ein englisches Wort und zeig auf den Gegenstand. Dein Kind wiederholt es leise.",
+    "Wenn ihr den Schlafanzug anzieht, sag <b>pajamas</b>. Beim Hinlegen sag <b>bed</b> und <b>sleep</b>.",
+    "Beende den Tag mit einem festen Satz: Sweet dreams. So erkennt dein Kind ihn jeden Abend wieder."
+   ],
+   "answer": "Die Wörter zur Schlafenszeit auf Englisch sind: <b>bed</b> heißt Bett, <b>moon</b> heißt Mond, <b>star</b> heißt Stern und <b>sleep</b> heißt schlafen. Ian zeigt sie mit ruhigen Bildern und kurzen Sätzen, damit dein Kind sie in Ruhe nachspricht.",
+   "faq": [
+    {
+     "q": "Ab welchem Alter können Kinder die Wörter für den Abend auf Englisch lernen?",
+     "a": "Diese Seite ist für Kinder von 2 bis 6 Jahren gedacht. Die Kleinsten wiederholen ein oder zwei Wörter, zum Beispiel <b>moon</b>, und die Größeren können schon Sätze sagen wie Sweet dreams."
+    },
+    {
+     "q": "Wie viele Wörter sollten wir jeden Abend üben?",
+     "a": "Ein oder zwei reichen völlig. Zum Beispiel heute <b>bed</b> und <b>star</b>, morgen <b>pillow</b> und <b>blanket</b>. Der Abend ist eine ruhige Zeit, also ohne Eile."
+    },
+    {
+     "q": "Wie übe ich diese Wörter zu Hause?",
+     "a": "Nutze eure gewohnte Routine: Siehst du den Mond am Fenster, sag <b>moon</b>. Wenn du dein Kind zudeckst, sag <b>blanket</b>. Freu dich über jeden Versuch, auch wenn die Aussprache nicht perfekt ist."
+    }
+   ]
+  },
+  "it": {
+   "slug": "ora-di-dormire-in-inglese-per-bambini",
+   "topic": "Ora di dormire",
+   "title": "Ora di dormire in inglese: 8 parole con pronuncia | Learn with Ian",
+   "h1": "L'ora di dormire in inglese per bambini",
+   "desc": "Le parole per l'ora di dormire in inglese per bambini da 2 a 6 anni: 8 parole con significato e pronuncia, frasi facili e un cartone animato gratis.",
+   "lead": "Otto parole in inglese per la sera, con il loro significato e come si dicono. Leggile insieme al tuo bambino prima di dormire, guarda con lui l'episodio e ripeti a voce bassa.",
+   "words": [
+    {
+     "en": "bed",
+     "tr": "letto",
+     "say": "bed"
+    },
+    {
+     "en": "moon",
+     "tr": "luna",
+     "say": "mun"
+    },
+    {
+     "en": "star",
+     "tr": "stella",
+     "say": "star"
+    },
+    {
+     "en": "sleep",
+     "tr": "dormire",
+     "say": "slip"
+    },
+    {
+     "en": "dream",
+     "tr": "sogno",
+     "say": "drim"
+    },
+    {
+     "en": "pillow",
+     "tr": "cuscino",
+     "say": "PI-lou"
+    },
+    {
+     "en": "blanket",
+     "tr": "coperta",
+     "say": "BLAN-chet"
+    },
+    {
+     "en": "pajamas",
+     "tr": "pigiama",
+     "say": "pe-GIA-mez"
+    }
+   ],
+   "phrases": [
+    [
+     "It is time for bed.",
+     "È ora di andare a letto."
+    ],
+    [
+     "I see the moon and a star.",
+     "Vedo la luna e una stella."
+    ],
+    [
+     "Sweet dreams.",
+     "Sogni d'oro."
+    ]
+   ],
+   "tips": [
+    "Prima di spegnere la luce, di' una parola in inglese e indica l'oggetto. Il tuo bambino la ripete a bassa voce.",
+    "Quando mette il pigiama, di' <b>pajamas</b>. Quando va a letto, di' <b>bed</b> e <b>sleep</b>.",
+    "Chiudi la giornata con una frase fissa: Sweet dreams. Così il tuo bambino la riconosce ogni sera."
+   ],
+   "answer": "Le parole dell'ora di dormire in inglese sono: <b>bed</b> è letto, <b>moon</b> è luna, <b>star</b> è stella e <b>sleep</b> è dormire. Ian le insegna con disegni tranquilli e frasi brevi, perché il tuo bambino le ripeta con calma.",
+   "faq": [
+    {
+     "q": "A che età si possono imparare le parole della sera in inglese?",
+     "a": "Questa pagina è pensata per bambini da 2 a 6 anni. I più piccoli ripetono una o due parole, come <b>moon</b>, e i più grandi sanno già dire frasi come Sweet dreams."
+    },
+    {
+     "q": "Quante parole conviene provare ogni sera?",
+     "a": "Una o due bastano. Per esempio <b>bed</b> e <b>star</b> oggi, e domani <b>pillow</b> e <b>blanket</b>. La sera è un momento di calma, quindi senza fretta."
+    },
+    {
+     "q": "Come posso esercitare queste parole a casa?",
+     "a": "Approfitta della solita routine: quando vedi la luna dalla finestra, di' <b>moon</b>. Quando rimbocchi le coperte al tuo bambino, di' <b>blanket</b>. Festeggia ogni tentativo, anche se la pronuncia non è perfetta."
+    }
+   ]
+  }
  }
 ]

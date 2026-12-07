@@ -51,7 +51,9 @@
   "Cometa": "Cerf-volant",
   "Opuestos": "Contraires",
   "Desayuno": "Petit déjeuner",
-  "Insectos": "Insectes"
+  "Insectos": "Insectes",
+  "Cumpleaños": "Anniversaire",
+  "Hora de dormir": "L'heure du coucher"
  },
  "de": {
   "Colores": "Farben",
@@ -105,7 +107,9 @@
   "Cometa": "Drachen",
   "Opuestos": "Gegensätze",
   "Insectos": "Insekten",
-  "Desayuno": "Frühstück"
+  "Desayuno": "Frühstück",
+  "Hora de dormir": "Schlafenszeit",
+  "Cumpleaños": "Geburtstag"
  },
  "it": {
   "Colores": "Colori",
@@ -159,6 +163,8 @@
   "Cometa": "Aquilone",
   "Opuestos": "Contrari",
   "Insectos": "Insetti",
-  "Desayuno": "Colazione"
+  "Desayuno": "Colazione",
+  "Cumpleaños": "Compleanno",
+  "Hora de dormir": "Ora di dormire"
  }
 }

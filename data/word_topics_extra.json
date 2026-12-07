@@ -269,5 +269,215 @@
    "sleep",
    "pajamas"
   ]
+ },
+ {
+  "id": "summer",
+  "name": {
+   "en": "Summer"
+  },
+  "words": [
+   "sun",
+   "hot",
+   "sunglasses",
+   "ice cream",
+   "swimsuit",
+   "hat",
+   "water",
+   "vacation"
+  ],
+  "by": "auto",
+  "added": "2026-12-07",
+  "evidence": "google",
+  "es": "verano",
+  "pt": "verão"
+ },
+ {
+  "id": "spring",
+  "name": {
+   "en": "Spring"
+  },
+  "words": [
+   "flower",
+   "butterfly",
+   "bee",
+   "rainbow",
+   "grass",
+   "seed",
+   "bird",
+   "nest"
+  ],
+  "by": "auto",
+  "added": "2026-12-07",
+  "evidence": "google",
+  "es": "primavera",
+  "pt": "primavera"
+ },
+ {
+  "id": "autumn",
+  "name": {
+   "en": "Autumn"
+  },
+  "words": [
+   "leaf",
+   "wind",
+   "tree",
+   "acorn",
+   "pumpkin",
+   "scarf",
+   "squirrel",
+   "cool"
+  ],
+  "by": "auto",
+  "added": "2026-12-07",
+  "evidence": "google",
+  "es": "otoño",
+  "pt": "outono"
+ },
+ {
+  "id": "space",
+  "name": {
+   "en": "Space"
+  },
+  "words": [
+   "moon",
+   "star",
+   "sun",
+   "planet",
+   "rocket",
+   "earth",
+   "sky",
+   "astronaut"
+  ],
+  "by": "auto",
+  "added": "2026-12-07",
+  "evidence": "google",
+  "es": "el espacio",
+  "pt": "espaço"
+ },
+ {
+  "id": "dinosaurs",
+  "name": {
+   "en": "Dinosaurs"
+  },
+  "words": [
+   "dinosaur",
+   "egg",
+   "tail",
+   "teeth",
+   "big",
+   "small",
+   "footprint",
+   "roar"
+  ],
+  "by": "auto",
+  "added": "2026-12-07",
+  "evidence": "google",
+  "es": "dinosaurios",
+  "pt": "dinossauros"
+ },
+ {
+  "id": "birds",
+  "name": {
+   "en": "Birds"
+  },
+  "words": [
+   "bird",
+   "duck",
+   "owl",
+   "parrot",
+   "eagle",
+   "penguin",
+   "wing",
+   "feather"
+  ],
+  "by": "auto",
+  "added": "2026-12-07",
+  "evidence": "google",
+  "es": "aves",
+  "pt": "pássaros"
+ },
+ {
+  "id": "drinks",
+  "name": {
+   "en": "Drinks"
+  },
+  "words": [
+   "water",
+   "milk",
+   "juice",
+   "tea",
+   "cup",
+   "straw",
+   "bottle",
+   "smoothie"
+  ],
+  "by": "auto",
+  "added": "2026-12-07",
+  "evidence": "google",
+  "es": "bebidas",
+  "pt": "bebidas"
+ },
+ {
+  "id": "sweets",
+  "name": {
+   "en": "Sweets and Snacks"
+  },
+  "words": [
+   "cake",
+   "cookie",
+   "candy",
+   "chocolate",
+   "ice cream",
+   "cupcake",
+   "popcorn",
+   "cracker"
+  ],
+  "by": "auto",
+  "added": "2026-12-07",
+  "evidence": "google",
+  "es": "dulces y meriendas",
+  "pt": "doces e lanches"
+ },
+ {
+  "id": "parts-of-the-day",
+  "name": {
+   "en": "Parts of the Day"
+  },
+  "words": [
+   "morning",
+   "noon",
+   "afternoon",
+   "evening",
+   "night",
+   "sunrise",
+   "sunset",
+   "today"
+  ],
+  "by": "auto",
+  "added": "2026-12-07",
+  "evidence": "google",
+  "es": "partes del día",
+  "pt": "partes do dia"
+ },
+ {
+  "id": "furniture",
+  "name": {
+   "en": "Furniture"
+  },
+  "words": [
+   "table",
+   "chair",
+   "sofa",
+   "bed",
+   "shelf",
+   "lamp",
+   "desk",
+   "drawer"
+  ],
+  "by": "auto",
+  "added": "2026-12-07",
+  "evidence": "google",
+  "es": "muebles",
+  "pt": "móveis"
  }
 ]
