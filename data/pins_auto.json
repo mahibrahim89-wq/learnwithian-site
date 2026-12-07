@@ -8,7 +8,8 @@
   "ian-s-color-day": "basics",
   "zoo-day": "zoo-garden",
   "ian-s-new-year-countdown": "basics",
-  "ian-s-pet-friends": "zoo-garden"
+  "ian-s-pet-friends": "zoo-garden",
+  "flash-colors": "basics"
  },
  "pins": [
   {
@@ -3610,6 +3611,78 @@
    "description": "I contrari in inglese per bambini da 2 a 6 anni: 8 parole con significato e pronuncia, frasi facili e un cartone animato gratis da ascoltare.",
    "link": "https://learnwithian.com/it/parole/contrari-in-inglese-per-bambini.html?pin=words",
    "img": "/img/pins/words-opuestos-en-ingles-it.jpg"
+  },
+  {
+   "id": "words-insectos-en-ingles-fr",
+   "lang": "fr",
+   "date": "2027-02-09",
+   "topic": "words-insectos-en-ingles",
+   "episode": "little-garden",
+   "board": "fr-anglais",
+   "title": "Les insectes en anglais pour enfants",
+   "description": "Les insectes en anglais pour les enfants de 2 à 6 ans : 8 mots avec leur sens et leur prononciation, des phrases faciles et un dessin animé gratuit.",
+   "link": "https://learnwithian.com/fr/mots/insectes-en-anglais-pour-enfants.html?pin=words",
+   "img": "/img/pins/words-insectos-en-ingles-fr.jpg"
+  },
+  {
+   "id": "words-insectos-en-ingles-de",
+   "lang": "de",
+   "date": "2027-02-10",
+   "topic": "words-insectos-en-ingles",
+   "episode": "little-garden",
+   "board": "de-englisch",
+   "title": "Insekten auf Englisch für Kinder",
+   "description": "Insekten auf Englisch für Kinder von 2 bis 6 Jahren: 8 Wörter mit Bedeutung und Aussprache, einfache Sätze und ein kostenloser Cartoon zum Zuhören.",
+   "link": "https://learnwithian.com/de/woerter/insekten-auf-englisch-fuer-kinder.html?pin=words",
+   "img": "/img/pins/words-insectos-en-ingles-de.jpg"
+  },
+  {
+   "id": "words-insectos-en-ingles-it",
+   "lang": "it",
+   "date": "2027-02-10",
+   "topic": "words-insectos-en-ingles",
+   "episode": "little-garden",
+   "board": "it-inglese",
+   "title": "Insetti in inglese per bambini",
+   "description": "Gli insetti in inglese per bambini da 2 a 6 anni: 8 parole con significato e pronuncia, frasi facili e un cartone animato gratis per ascoltarle.",
+   "link": "https://learnwithian.com/it/parole/insetti-in-inglese-per-bambini.html?pin=words",
+   "img": "/img/pins/words-insectos-en-ingles-it.jpg"
+  },
+  {
+   "id": "words-desayuno-en-ingles-fr",
+   "lang": "fr",
+   "date": "2027-02-10",
+   "topic": "words-desayuno-en-ingles",
+   "episode": "ian-s-toast-and-jam",
+   "board": "fr-anglais",
+   "title": "Petit déjeuner en anglais pour enfants",
+   "description": "Le petit déjeuner en anglais pour enfants de 2 à 6 ans : 8 mots avec leur sens et leur prononciation, des phrases simples et un dessin animé gratuit.",
+   "link": "https://learnwithian.com/fr/mots/petit-dejeuner-en-anglais-pour-enfants.html?pin=words",
+   "img": "/img/pins/words-desayuno-en-ingles-fr.jpg"
+  },
+  {
+   "id": "words-desayuno-en-ingles-de",
+   "lang": "de",
+   "date": "2027-02-11",
+   "topic": "words-desayuno-en-ingles",
+   "episode": "ian-s-toast-and-jam",
+   "board": "de-englisch",
+   "title": "Frühstück auf Englisch für Kinder",
+   "description": "Frühstück auf Englisch für Kinder von 2 bis 6 Jahren: 8 Wörter mit Bedeutung und Aussprache, einfache Sätze und ein kostenloser Cartoon zum Zuhören.",
+   "link": "https://learnwithian.com/de/woerter/fruehstueck-auf-englisch-fuer-kinder.html?pin=words",
+   "img": "/img/pins/words-desayuno-en-ingles-de.jpg"
+  },
+  {
+   "id": "words-desayuno-en-ingles-it",
+   "lang": "it",
+   "date": "2027-02-11",
+   "topic": "words-desayuno-en-ingles",
+   "episode": "ian-s-toast-and-jam",
+   "board": "it-inglese",
+   "title": "Colazione in inglese per bambini",
+   "description": "La colazione in inglese per bambini da 2 a 6 anni: 8 parole con significato e pronuncia, frasi facili e un cartone animato gratis per ascoltarle.",
+   "link": "https://learnwithian.com/it/parole/colazione-in-inglese-per-bambini.html?pin=words",
+   "img": "/img/pins/words-desayuno-en-ingles-it.jpg"
   }
  ]
 }
