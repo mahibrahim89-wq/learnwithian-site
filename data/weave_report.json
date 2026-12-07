@@ -1,22 +1,6 @@
 {
- "pages_checked": 818,
+ "pages_checked": 817,
  "orphans": [],
- "broken": [
-  "de/index.html -> /de/ep/toddler-learning-with-ian-bath-clothes-f.html",
-  "de/woerter/gesundheit-auf-englisch-fuer-kinder.html -> /de/ep/toddler-learning-with-ian-bath-clothes-f.html",
-  "ep/toddler-learning-with-ian-bath-clothes-f.html -> /de/ep/toddler-learning-with-ian-bath-clothes-f.html",
-  "ep/toddler-learning-with-ian-bath-clothes-f.html -> /es/ep/toddler-learning-with-ian-bath-clothes-f.html",
-  "ep/toddler-learning-with-ian-bath-clothes-f.html -> /fr/ep/toddler-learning-with-ian-bath-clothes-f.html",
-  "ep/toddler-learning-with-ian-bath-clothes-f.html -> /it/ep/toddler-learning-with-ian-bath-clothes-f.html",
-  "ep/toddler-learning-with-ian-bath-clothes-f.html -> /pt/ep/toddler-learning-with-ian-bath-clothes-f.html",
-  "es/index.html -> /es/ep/toddler-learning-with-ian-bath-clothes-f.html",
-  "es/palabras/salud-en-ingles.html -> /es/ep/toddler-learning-with-ian-bath-clothes-f.html",
-  "fr/index.html -> /fr/ep/toddler-learning-with-ian-bath-clothes-f.html",
-  "fr/mots/sante-en-anglais-pour-enfants.html -> /fr/ep/toddler-learning-with-ian-bath-clothes-f.html",
-  "it/index.html -> /it/ep/toddler-learning-with-ian-bath-clothes-f.html",
-  "it/parole/salute-in-inglese-per-bambini.html -> /it/ep/toddler-learning-with-ian-bath-clothes-f.html",
-  "pt/index.html -> /pt/ep/toddler-learning-with-ian-bath-clothes-f.html",
-  "pt/palavras/saude-em-ingles.html -> /pt/ep/toddler-learning-with-ian-bath-clothes-f.html"
- ],
+ "broken": [],
  "max_clicks_from_home": 4
 }
