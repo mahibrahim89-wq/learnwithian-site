@@ -1,5 +1,5 @@
 {
- "date": "2026-12-06",
+ "date": "2026-12-07",
  "named": 1,
  "asked": 10,
  "rows": [
@@ -9,11 +9,11 @@
    "in_sources": false,
    "in_answer": false,
    "top_sites": [
-    "teaching2and3yearolds.com",
-    "myboredtoddler.com",
-    "www.kidsacademy.mobi",
-    "edupdfpro.com",
-    "www.youtube.com"
+    "www.123homeschool4me.com",
+    "www.preschoolplayandlearn.com",
+    "lifeovercs.com",
+    "taminglittlemonsters.com",
+    "123kidsfun.com"
    ]
   },
   {
@@ -22,11 +22,11 @@
    "in_sources": false,
    "in_answer": false,
    "top_sites": [
-    "videos.feedspot.com",
-    "learnlink.com",
     "www.care.com",
     "www.novakidschool.com",
-    "liakatskids.com"
+    "learnlink.com",
+    "liakatskids.com",
+    "jelliesapp.com"
    ]
   },
   {
@@ -39,7 +39,7 @@
     "kidsactivitiesblog.com",
     "www.thistinybluehouse.com",
     "www.supplyme.com",
-    "superstarworksheets.com"
+    "kidpillar.com"
    ]
   },
   {
@@ -48,11 +48,11 @@
    "in_sources": false,
    "in_answer": false,
    "top_sites": [
+    "www.funwithmama.com",
     "myboredtoddler.com",
     "www.preschoolplayandlearn.com",
     "www.weekend.com",
-    "earlymathcounts.org",
-    "tenlittle.com"
+    "earlymathcounts.org"
    ]
   },
   {
@@ -75,10 +75,10 @@
    "in_answer": true,
    "top_sites": [
     "www.youtube.com",
+    "beingian.fandom.com",
     "bigeasymagazine.com",
     "www.primevideo.com",
-    "burnabybeacon.com",
-    "www.imdb.com"
+    "burnabybeacon.com"
    ]
   },
   {
@@ -88,10 +88,10 @@
    "in_answer": false,
    "top_sites": [
     "www.fluentu.com",
-    "www.youtube.com",
-    "breakintoenglish.com",
+    "www.novakidschool.com",
     "allright.com",
-    "tauformar.com"
+    "tauformar.com",
+    "learnlink.com"
    ]
   },
   {
@@ -101,10 +101,7 @@
    "in_answer": false,
    "top_sites": [
     "www.youtube.com",
-    "www.blooeefun.com",
-    "www.tinytap.com",
-    "www.educaciontrespuntocero.com",
-    "www.euroresidentes.com"
+    "www.blooeefun.com"
    ]
   },
   {
@@ -113,11 +110,11 @@
    "in_sources": false,
    "in_answer": false,
    "top_sites": [
-    "www.sprachcaffe.com",
-    "www.youtube.com",
+    "www.berlitz.com",
+    "www.fluentu.com",
     "www.minibilingue.com.br",
-    "skylimitidiomas.com.br",
-    "inglesexpress.substack.com"
+    "www.educamaisbrasil.com.br",
+    "upandaway.com.br"
    ]
   },
   {
@@ -142,6 +139,11 @@
   },
   {
    "date": "2026-12-06",
+   "named": 1,
+   "asked": 10
+  },
+  {
+   "date": "2026-12-07",
    "named": 1,
    "asked": 10
   }
