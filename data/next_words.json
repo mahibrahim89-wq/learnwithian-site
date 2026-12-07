@@ -88,7 +88,9 @@
     "scared",
     "hungry"
    ]
-  },
+  }
+ ],
+ "used": [
   {
    "topic": "a picnic",
    "words": [
@@ -98,10 +100,10 @@
     "cake",
     "grapes",
     "cup"
-   ]
-  }
- ],
- "used": [
+   ],
+   "taught": "2026-12-07",
+   "note": "dropped: cup was already taught in Episode 12 Ian's Toast and Jam and blanket in Episode 6 Ian's Snowy Day (Drive info.txt); kept here so the topic is not offered again"
+  },
   {
    "topic": "the kitchen",
    "words": [
