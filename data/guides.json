@@ -7644,5 +7644,683 @@
     "url": "https://www.naeyc.org/resources/topics/play"
    }
   }
+ },
+ {
+  "id": "radar-shape-hunt-activity-for-toddlers",
+  "by": "radar",
+  "written": "2026-12-07",
+  "episode": "shape-hunt",
+  "ytid": "E2k4atUZDsg",
+  "ep_title": "Ian's Shape Hunt",
+  "en": {
+   "slug": "shape-hunt-activity-for-toddlers",
+   "title": "Shape Hunt Activity for Toddlers | Learn with Ian",
+   "h1": "Shape Hunt Activity for Toddlers",
+   "desc": "A free 15-minute shape hunt for ages 2 to 6. Find circles, squares and triangles at home with a basket and a few simple words.",
+   "answer": "Walk around your home or classroom and look for shapes together. Name one shape, then let your child find it: a plate for a <b>circle</b>, a book for a <b>rectangle</b>. Keep it playful and short. This works well for ages 2 to 6 and is completely free.",
+   "steps": [
+    "Draw a <b>circle</b>, a <b>square</b> and a <b>triangle</b> on a sheet of paper and say each name slowly.",
+    "Give your child a basket or a bag to carry, and say &ldquo;Let&rsquo;s find a <b>circle</b>!&rdquo;",
+    "Walk around the room and point out shapes, for example a plate, a window, a book or a clock.",
+    "Let your child put safe, large items in the basket, then sort them into a <b>circle</b> pile and a <b>square</b> pile.",
+    "Finish by watching &ldquo;Ian&rsquo;s Shape Hunt&rdquo; together, and say the shape words again after it."
+   ],
+   "tips": [
+    "For 2-year-olds, hunt for just one shape and use big, safe objects. Say the word and let them touch the shape.",
+    "For 5 and 6-year-olds, ask for two clues, such as &ldquo;Find a <b>square</b> that is red,&rdquo; or ask them to count the sides.",
+    "Avoid quizzing. Name the shapes with a smile instead of asking &ldquo;What is this?&rdquo; again and again, and keep small items away from under-3s."
+   ],
+   "faq": [
+    [
+     "What shapes should toddlers learn first?",
+     "Start with <b>circle</b>, <b>square</b> and <b>triangle</b>. They are easy to see around the home. Add <b>rectangle</b> when your child is happy with the first three."
+    ],
+    [
+     "How long should a shape hunt last?",
+     "About 15 minutes is plenty. If your child loses interest sooner, stop and try again another day. Short, happy sessions work better than long ones."
+    ],
+    [
+     "Do I need to speak English well?",
+     "No. Simple words said clearly are enough. Say &ldquo;circle&rdquo; and point to it, and your child will learn along with you."
+    ]
+   ],
+   "fact": "Play is one of the main ways young children learn about the world, which makes a playful hunt a natural way to explore shapes.",
+   "fact_src": {
+    "name": "NAEYC: Play",
+    "url": "https://www.naeyc.org/resources/topics/play"
+   }
+  },
+  "es": {
+   "slug": "actividad-busqueda-de-formas-ninos-pequenos",
+   "title": "Actividad de búsqueda de formas para niños pequeños | Learn with Ian",
+   "h1": "Actividad de búsqueda de formas para niños pequeños",
+   "desc": "Una búsqueda de formas gratis de 15 minutos para niños de 2 a 6 años. Encuentren circle, square y triangle en casa con palabras sencillas.",
+   "answer": "Recorran juntos la casa o el salón buscando formas. Nombra una forma y deja que tu hijo la encuentre: un plato para el <b>circle</b>, un libro para el <b>rectangle</b>. Que sea corto y divertido. Funciona muy bien de 2 a 6 años y es totalmente gratis.",
+   "steps": [
+    "Dibuja un <b>circle</b>, un <b>square</b> y un <b>triangle</b> en una hoja y di cada nombre despacio.",
+    "Dale a tu hijo una canasta o una bolsa y di: &ldquo;Let&rsquo;s find a <b>circle</b>!&rdquo;",
+    "Caminen por la habitación y señalen formas, por ejemplo un plato, una ventana, un libro o un reloj.",
+    "Deja que tu hijo ponga en la canasta objetos grandes y seguros, y luego sepárenlos en un montón de <b>circle</b> y otro de <b>square</b>.",
+    "Para terminar, vean juntos &ldquo;Ian&rsquo;s Shape Hunt&rdquo; y repitan después las palabras de las formas."
+   ],
+   "tips": [
+    "Con niños de 2 años, busquen una sola forma con objetos grandes y seguros. Di la palabra y deja que la toquen.",
+    "Con niños de 5 y 6 años, pide dos pistas, como &ldquo;Find a <b>square</b> that is red&rdquo;, o pídeles que cuenten los lados.",
+    "Evita hacer un examen. Nombra las formas con una sonrisa en lugar de preguntar &ldquo;¿Qué es esto?&rdquo; una y otra vez, y mantén los objetos pequeños lejos de menores de 3 años."
+   ],
+   "faq": [
+    [
+     "¿Qué formas deben aprender primero los niños pequeños?",
+     "Empieza con <b>circle</b>, <b>square</b> y <b>triangle</b>. Son fáciles de ver en casa. Agrega <b>rectangle</b> cuando tu hijo domine las tres primeras."
+    ],
+    [
+     "¿Cuánto debe durar la búsqueda de formas?",
+     "Unos 15 minutos son suficientes. Si tu hijo pierde el interés antes, paren y vuelvan a intentarlo otro día. Las sesiones cortas y alegres funcionan mejor."
+    ],
+    [
+     "¿Necesito hablar bien inglés?",
+     "No. Con palabras sencillas dichas con claridad basta. Di &ldquo;circle&rdquo; y señálalo; tu hijo aprenderá contigo."
+    ]
+   ],
+   "fact": "El juego es una de las principales formas en que los niños pequeños aprenden sobre el mundo, por eso una búsqueda divertida es una manera natural de explorar las formas.",
+   "fact_src": {
+    "name": "NAEYC: Play",
+    "url": "https://www.naeyc.org/resources/topics/play"
+   }
+  },
+  "pt": {
+   "slug": "atividade-caca-as-formas-criancas-pequenas",
+   "title": "Atividade de caça às formas para crianças pequenas | Learn with Ian",
+   "h1": "Atividade de caça às formas para crianças pequenas",
+   "desc": "Uma caça às formas grátis de 15 minutos para crianças de 2 a 6 anos. Achem circle, square e triangle em casa com palavras simples.",
+   "answer": "Passeiem juntos pela casa ou pela sala procurando formas. Diga o nome de uma forma e deixe a criança encontrar: um prato para o <b>circle</b>, um livro para o <b>rectangle</b>. Mantenha curto e divertido. Funciona bem de 2 a 6 anos e é totalmente grátis.",
+   "steps": [
+    "Desenhe um <b>circle</b>, um <b>square</b> e um <b>triangle</b> numa folha e diga cada nome devagar.",
+    "Dê à criança uma cesta ou uma sacola e diga: &ldquo;Let&rsquo;s find a <b>circle</b>!&rdquo;",
+    "Andem pelo cômodo e apontem formas, por exemplo um prato, uma janela, um livro ou um relógio.",
+    "Deixe a criança colocar na cesta objetos grandes e seguros, e depois separem em um monte de <b>circle</b> e outro de <b>square</b>.",
+    "Para terminar, assistam juntos a &ldquo;Ian&rsquo;s Shape Hunt&rdquo; e repitam depois as palavras das formas."
+   ],
+   "tips": [
+    "Com crianças de 2 anos, procurem só uma forma, com objetos grandes e seguros. Diga a palavra e deixe tocarem na forma.",
+    "Com crianças de 5 e 6 anos, peça duas pistas, como &ldquo;Find a <b>square</b> that is red&rdquo;, ou peça que contem os lados.",
+    "Evite fazer prova. Diga o nome das formas sorrindo, em vez de perguntar &ldquo;O que é isto?&rdquo; várias vezes, e mantenha objetos pequenos longe de menores de 3 anos."
+   ],
+   "faq": [
+    [
+     "Quais formas as crianças pequenas devem aprender primeiro?",
+     "Comece com <b>circle</b>, <b>square</b> e <b>triangle</b>. Elas são fáceis de ver em casa. Acrescente o <b>rectangle</b> quando seu filho dominar as três primeiras."
+    ],
+    [
+     "Quanto tempo deve durar a caça às formas?",
+     "Uns 15 minutos bastam. Se a criança perder o interesse antes, parem e tentem de novo outro dia. Sessões curtas e alegres funcionam melhor."
+    ],
+    [
+     "Preciso falar bem inglês?",
+     "Não. Palavras simples ditas com clareza são suficientes. Diga &ldquo;circle&rdquo; e aponte; seu filho aprende junto com você."
+    ]
+   ],
+   "fact": "Brincar é uma das principais formas de as crianças pequenas aprenderem sobre o mundo, por isso uma caça divertida é um jeito natural de explorar as formas.",
+   "fact_src": {
+    "name": "NAEYC: Play",
+    "url": "https://www.naeyc.org/resources/topics/play"
+   }
+  },
+  "fr": {
+   "slug": "activite-chasse-aux-formes-pour-tout-petits",
+   "title": "Activité de chasse aux formes pour tout-petits | Learn with Ian",
+   "h1": "Comment faire une chasse aux formes avec un tout-petit ?",
+   "desc": "Une chasse aux formes gratuite de 15 minutes pour les enfants de 2 à 6 ans. Trouvez circle, square et triangle à la maison avec des mots simples.",
+   "answer": "Parcourez ensemble la maison ou la classe à la recherche de formes. Nommez une forme et laissez votre enfant la trouver : une assiette pour le <b>circle</b>, un livre pour le <b>rectangle</b>. Gardez un jeu court et amusant. Cette activité convient très bien de 2 à 6 ans et elle est entièrement gratuite.",
+   "steps": [
+    "Dessinez un <b>circle</b>, un <b>square</b> et un <b>triangle</b> sur une feuille et dites chaque mot lentement.",
+    "Donnez à votre enfant un panier ou un sac et dites : &ldquo;Let&rsquo;s find a <b>circle</b>!&rdquo;",
+    "Marchez dans la pièce et montrez des formes, par exemple une assiette, une fenêtre, un livre ou une horloge.",
+    "Laissez votre enfant mettre dans le panier de grands objets sans danger, puis triez-les en un tas de <b>circle</b> et un tas de <b>square</b>.",
+    "Pour finir, regardez ensemble &ldquo;Ian&rsquo;s Shape Hunt&rdquo; puis répétez les mots des formes."
+   ],
+   "tips": [
+    "Avec les enfants de 2 ans, cherchez une seule forme avec de grands objets sans danger. Dites le mot et laissez-les toucher la forme.",
+    "Avec les enfants de 5 et 6 ans, donnez deux indices, comme &ldquo;Find a <b>square</b> that is red&rdquo;, ou demandez-leur de compter les côtés.",
+    "Évitez de faire passer un examen. Nommez les formes en souriant, au lieu de demander sans cesse &ldquo;Qu'est-ce que c'est ?&rdquo;, et gardez les petits objets hors de portée des enfants de moins de 3 ans."
+   ],
+   "faq": [
+    [
+     "Quelles formes les tout-petits doivent-ils apprendre en premier ?",
+     "Commencez par <b>circle</b>, <b>square</b> et <b>triangle</b>. Elles sont faciles à repérer à la maison. Ajoutez <b>rectangle</b> quand votre enfant connaît bien les trois premières."
+    ],
+    [
+     "Combien de temps doit durer la chasse aux formes ?",
+     "Environ 15 minutes suffisent. Si votre enfant se lasse plus tôt, arrêtez et réessayez un autre jour. Les séances courtes et joyeuses marchent mieux."
+    ],
+    [
+     "Faut-il bien parler anglais ?",
+     "Non. Des mots simples, dits clairement, suffisent. Dites &ldquo;circle&rdquo; en le montrant du doigt, et votre enfant apprendra avec vous."
+    ]
+   ],
+   "fact": "Le jeu est l'une des principales façons dont les jeunes enfants découvrent le monde. Une chasse amusante est donc une manière naturelle d'explorer les formes.",
+   "fact_src": {
+    "name": "NAEYC: Play",
+    "url": "https://www.naeyc.org/resources/topics/play"
+   }
+  },
+  "de": {
+   "slug": "formen-suchen-spiel-fuer-kleinkinder",
+   "title": "Formensuche für Kleinkinder: Aktivität | Learn with Ian",
+   "h1": "Wie spiele ich mit Kleinkindern eine Formensuche?",
+   "desc": "Eine kostenlose Formensuche von 15 Minuten für Kinder von 2 bis 6 Jahren. Finde mit deinem Kind circle, square und triangle zu Hause.",
+   "answer": "Geh mit deinem Kind durch die Wohnung oder den Gruppenraum und sucht zusammen nach Formen. Nenne eine Form und lass dein Kind sie finden: einen Teller für den <b>circle</b>, ein Buch für das <b>rectangle</b>. Halte es kurz und spielerisch. Das passt gut für Kinder von 2 bis 6 Jahren und ist ganz kostenlos.",
+   "steps": [
+    "Zeichne die Formen <b>circle</b>, <b>square</b> und <b>triangle</b> auf ein Blatt Papier und sag jeden Namen langsam.",
+    "Gib deinem Kind einen Korb oder eine Tasche und sag: &ldquo;Let&rsquo;s find a <b>circle</b>!&rdquo;",
+    "Geh mit deinem Kind durch den Raum und zeig auf Formen, zum Beispiel auf einen Teller, ein Fenster, ein Buch oder eine Uhr.",
+    "Lass dein Kind große, sichere Gegenstände in den Korb legen. Sortiere sie danach mit ihm in einen Stapel für <b>circle</b> und einen für <b>square</b>.",
+    "Schau zum Schluss zusammen mit deinem Kind &ldquo;Ian&rsquo;s Shape Hunt&rdquo; an. Sag danach die Wörter für die Formen noch einmal."
+   ],
+   "tips": [
+    "Bei 2-Jährigen suchst du nur eine Form und nimmst große, sichere Gegenstände. Sag das Wort und lass dein Kind die Form anfassen.",
+    "Bei Kindern von 5 und 6 Jahren kannst du zwei Hinweise geben, etwa &ldquo;Find a <b>square</b> that is red&rdquo;, oder sie bitten, die Seiten zu zählen.",
+    "Mach keine Prüfung daraus. Nenne die Formen mit einem Lächeln, statt immer wieder zu fragen: &ldquo;Was ist das?&rdquo; Halte kleine Gegenstände von Kindern unter 3 Jahren fern."
+   ],
+   "faq": [
+    [
+     "Welche Formen sollten Kleinkinder zuerst lernen?",
+     "Fang mit <b>circle</b>, <b>square</b> und <b>triangle</b> an. Sie sind zu Hause leicht zu entdecken. Nimm <b>rectangle</b> dazu, wenn dein Kind die ersten drei gut kennt."
+    ],
+    [
+     "Wie lange sollte die Formensuche dauern?",
+     "Etwa 15 Minuten reichen. Wenn dein Kind früher das Interesse verliert, hör auf und versuche es an einem anderen Tag noch einmal. Kurze, fröhliche Runden funktionieren besser."
+    ],
+    [
+     "Muss ich gut Englisch sprechen?",
+     "Nein. Einfache Wörter, klar gesprochen, reichen. Sag &ldquo;circle&rdquo; und zeig darauf. Dein Kind lernt mit dir."
+    ]
+   ],
+   "fact": "Spielen ist eine der wichtigsten Arten, wie kleine Kinder die Welt kennenlernen. Deshalb ist eine spielerische Suche ein natürlicher Weg, Formen zu entdecken.",
+   "fact_src": {
+    "name": "NAEYC: Play",
+    "url": "https://www.naeyc.org/resources/topics/play"
+   }
+  },
+  "it": {
+   "slug": "attivita-caccia-alle-forme-per-bambini",
+   "title": "Caccia alle forme: attività per bambini piccoli | Learn with Ian",
+   "h1": "Come fare una caccia alle forme con bambini piccoli?",
+   "desc": "Una caccia alle forme gratis di 15 minuti per bambini da 2 a 6 anni. Trova circle, square e triangle in casa con parole semplici.",
+   "answer": "Cammina per casa o in classe e cerca le forme insieme al tuo bambino. Di' il nome di una forma e lascia che lui la trovi: un piatto per il <b>circle</b>, un libro per il <b>rectangle</b>. Tieni tutto breve e divertente. Funziona bene da 2 a 6 anni ed è completamente gratis.",
+   "steps": [
+    "Disegna un <b>circle</b>, un <b>square</b> e un <b>triangle</b> su un foglio e di' ogni nome lentamente.",
+    "Dai al tuo bambino un cestino o una borsa e di': &ldquo;Let&rsquo;s find a <b>circle</b>!&rdquo;",
+    "Cammina per la stanza e indica le forme, per esempio un piatto, una finestra, un libro o un orologio.",
+    "Lascia che il tuo bambino metta nel cestino oggetti grandi e sicuri, poi dividili insieme a lui in un mucchio di <b>circle</b> e uno di <b>square</b>.",
+    "Per finire, guarda insieme al tuo bambino &ldquo;Ian&rsquo;s Shape Hunt&rdquo; e ripeti dopo il video le parole delle forme."
+   ],
+   "tips": [
+    "Con i bambini di 2 anni, cerca una sola forma con oggetti grandi e sicuri. Di' la parola e lascia che tocchino la forma.",
+    "Con i bambini di 5 e 6 anni, chiedi due indizi, come &ldquo;Find a <b>square</b> that is red&rdquo;, oppure chiedi loro di contare i lati.",
+    "Evita di fare un'interrogazione. Nomina le forme con un sorriso invece di chiedere &ldquo;Che cos&rsquo;è questo?&rdquo; ancora e ancora, e tieni gli oggetti piccoli lontano dai bambini sotto i 3 anni."
+   ],
+   "faq": [
+    [
+     "Quali forme devono imparare per prime i bambini piccoli?",
+     "Comincia con <b>circle</b>, <b>square</b> e <b>triangle</b>. Sono facili da vedere in casa. Aggiungi <b>rectangle</b> quando il tuo bambino conosce bene le prime tre."
+    ],
+    [
+     "Quanto deve durare la caccia alle forme?",
+     "Bastano circa 15 minuti. Se il tuo bambino perde interesse prima, fermati e riprova un altro giorno. Le sessioni brevi e allegre funzionano meglio."
+    ],
+    [
+     "Devo parlare bene inglese?",
+     "No. Bastano parole semplici dette con chiarezza. Di' &ldquo;circle&rdquo; e indicalo: il tuo bambino imparerà con te."
+    ]
+   ],
+   "fact": "Il gioco è uno dei modi principali con cui i bambini piccoli imparano a conoscere il mondo, per questo una caccia divertente è un modo naturale per esplorare le forme.",
+   "fact_src": {
+    "name": "NAEYC: Play",
+    "url": "https://www.naeyc.org/resources/topics/play"
+   }
+  }
+ },
+ {
+  "id": "radar-story-sequencing-cards-for-preschool-free",
+  "by": "radar",
+  "written": "2026-12-07",
+  "episode": "ian-s-toast-and-jam",
+  "ytid": "VOuUg2IRKrk",
+  "ep_title": "Ian's Toast and Jam",
+  "en": {
+   "slug": "story-sequencing-cards-preschool-free",
+   "title": "Story sequencing cards for preschool free | Learn with Ian",
+   "h1": "Story sequencing cards for preschool free",
+   "desc": "Make free story sequencing cards at home in 15 minutes with paper and crayons. A calm English activity for ages 2 to 6, at home or in preschool.",
+   "answer": "You can make story sequencing cards for free with a sheet of paper and crayons. Draw three or four simple pictures of one short story, mix them up, and let your child put them in order. It works well for ages 2 to 6 and builds English words like <b>first</b>, <b>next</b> and <b>last</b>.",
+   "steps": [
+    "Fold a sheet of paper into three parts and draw a simple breakfast story: bread, toast with jam, and a child eating. Stick figures are fine. An adult should do any cutting.",
+    "Cut or tear the parts into cards, mix them up on the table, and say &ldquo;Let&rsquo;s find the story!&rdquo;",
+    "Help your child put the cards in order and tell the story with you: &ldquo;<b>First</b> toast. <b>Next</b> jam. <b>Last</b> yum!&rdquo;",
+    "Watch &ldquo;Ian&rsquo;s Toast and Jam&rdquo; together. Pause now and then and ask, &ldquo;What happens first?&rdquo;",
+    "Make new cards from your child&rsquo;s own day, such as getting dressed or brushing teeth, and tell that story in English too."
+   ],
+   "tips": [
+    "For 2-year-olds, use only two big cards and say the words for them. Keep cards large, since small pieces need an adult nearby.",
+    "For 5-6-year-olds, use four or five cards, or let them draw the cards and tell the story in their own words.",
+    "Avoid saying &ldquo;wrong&rdquo; right away. Ask your child to tell you their order first, then try the story together."
+   ],
+   "faq": [
+    [
+     "How many cards should I use for preschool?",
+     "Start with two or three cards for ages 2 to 3, and four or five for ages 4 to 6. Add more only when your child is happy and confident with fewer."
+    ],
+    [
+     "Do I need a printer?",
+     "No. Paper, crayons and a little time are enough. Simple drawings or photos of your child&rsquo;s day work just as well as printed pictures."
+    ],
+    [
+     "What if my child orders the cards differently?",
+     "Listen to their story first. Sometimes it makes sense in its own way. Then show your order and tell yours aloud, so they hear <b>first</b>, <b>next</b> and <b>last</b>."
+    ]
+   ]
+  },
+  "es": {
+   "slug": "tarjetas-secuencia-cuentos-preescolar-gratis",
+   "title": "Tarjetas de secuencia de cuentos para preescolar gratis | Learn with Ian",
+   "h1": "Tarjetas de secuencia de cuentos para preescolar gratis",
+   "desc": "Haz tarjetas de secuencia de cuentos gratis en 15 minutos con papel y crayones. Una actividad tranquila en inglés para niños de 2 a 6 años.",
+   "answer": "Puedes hacer tarjetas de secuencia gratis con una hoja de papel y crayones. Dibuja tres o cuatro escenas sencillas de un cuento corto, mézclalas y deja que tu hijo las ponga en orden. Sirve para niños de 2 a 6 años y practica palabras en inglés como <b>first</b>, <b>next</b> y <b>last</b>.",
+   "steps": [
+    "Dobla una hoja en tres partes y dibuja un cuento de desayuno: pan, pan tostado con mermelada y un niño comiendo. Los muñequitos de palitos sirven. Un adulto debe hacer cualquier corte.",
+    "Corta o rasga las partes en tarjetas, mézclalas sobre la mesa y di: &ldquo;¡Vamos a encontrar el cuento!&rdquo;",
+    "Ayuda a tu hijo a ordenar las tarjetas y cuenten juntos: &ldquo;<b>First</b> toast. <b>Next</b> jam. <b>Last</b> yum!&rdquo;",
+    "Vean juntos &ldquo;Ian&rsquo;s Toast and Jam&rdquo;. Pausen de vez en cuando y pregunta: &ldquo;¿Qué pasa primero?&rdquo;",
+    "Haz tarjetas nuevas con el día de tu hijo, como vestirse o lavarse los dientes, y cuenten esa historia también con palabras en inglés."
+   ],
+   "tips": [
+    "Para niños de 2 años, usa solo dos tarjetas grandes y di tú las palabras. Las piezas pequeñas necesitan un adulto cerca.",
+    "Para niños de 5 y 6 años, usa cuatro o cinco tarjetas, o deja que ellos dibujen las tarjetas y cuenten la historia con sus palabras.",
+    "Evita decir &ldquo;mal&rdquo; enseguida. Pídele a tu hijo que cuente primero su orden y luego prueben el cuento juntos."
+   ],
+   "faq": [
+    [
+     "¿Cuántas tarjetas uso en preescolar?",
+     "Empieza con dos o tres tarjetas para niños de 2 a 3 años y con cuatro o cinco para los de 4 a 6. Agrega más solo cuando se sientan seguros con pocas."
+    ],
+    [
+     "¿Necesito impresora?",
+     "No. Papel, crayones y un poco de tiempo bastan. Los dibujos sencillos o las fotos del día de tu hijo funcionan igual de bien que las imágenes impresas."
+    ],
+    [
+     "¿Y si mi hijo ordena las tarjetas de otra forma?",
+     "Escucha primero su historia. A veces tiene sentido a su manera. Luego muestra tu orden y cuéntalo en voz alta con <b>first</b>, <b>next</b> y <b>last</b>."
+    ]
+   ]
+  },
+  "pt": {
+   "slug": "cartoes-sequencia-historias-pre-escola-gratis",
+   "title": "Cartões de sequência de histórias para pré-escola grátis | Learn with Ian",
+   "h1": "Cartões de sequência de histórias para pré-escola grátis",
+   "desc": "Faça cartões de sequência de histórias grátis em 15 minutos com papel e giz de cera. Atividade tranquila em inglês para crianças de 2 a 6 anos.",
+   "answer": "Você pode fazer cartões de sequência grátis com uma folha de papel e giz de cera. Desenhe três ou quatro cenas simples de uma história curta, misture e deixe seu filho colocar em ordem. Serve para crianças de 2 a 6 anos e pratica palavras em inglês como <b>first</b>, <b>next</b> e <b>last</b>.",
+   "steps": [
+    "Dobre uma folha em três partes e desenhe uma história de café da manhã: pão, torrada com geleia e uma criança comendo. Bonequinhos de palito servem. Um adulto deve fazer qualquer corte.",
+    "Corte ou rasgue as partes em cartões, misture na mesa e diga: &ldquo;Vamos encontrar a história!&rdquo;",
+    "Ajude seu filho a colocar os cartões em ordem e contem juntos: &ldquo;<b>First</b> toast. <b>Next</b> jam. <b>Last</b> yum!&rdquo;",
+    "Assistam juntos a &ldquo;Ian&rsquo;s Toast and Jam&rdquo;. Pausem de vez em quando e pergunte: &ldquo;O que acontece primeiro?&rdquo;",
+    "Faça cartões novos com o dia do seu filho, como se vestir ou escovar os dentes, e contem essa história também com palavras em inglês."
+   ],
+   "tips": [
+    "Para crianças de 2 anos, use só dois cartões grandes e diga você as palavras. Peças pequenas precisam de um adulto por perto.",
+    "Para crianças de 5 e 6 anos, use quatro ou cinco cartões, ou deixe que elas desenhem os cartões e contem a história com as próprias palavras.",
+    "Evite dizer &ldquo;errado&rdquo; logo de cara. Peça que seu filho conte primeiro a ordem dele e depois tentem a história juntos."
+   ],
+   "faq": [
+    [
+     "Quantos cartões usar na pré-escola?",
+     "Comece com dois ou três cartões para crianças de 2 a 3 anos e quatro ou cinco para as de 4 a 6. Aumente só quando se sentirem seguras com poucos."
+    ],
+    [
+     "Preciso de impressora?",
+     "Não. Papel, giz de cera e um pouco de tempo bastam. Desenhos simples ou fotos do dia do seu filho funcionam tão bem quanto imagens impressas."
+    ],
+    [
+     "E se meu filho ordenar os cartões de outro jeito?",
+     "Ouça primeiro a história dele. Às vezes faz sentido do jeito dele. Depois mostre a sua ordem e conte em voz alta com <b>first</b>, <b>next</b> e <b>last</b>."
+    ]
+   ]
+  },
+  "fr": {
+   "slug": "cartes-sequence-histoire-maternelle-gratuit",
+   "title": "Cartes de séquence d'histoires maternelle gratuites | Learn with Ian",
+   "h1": "Comment faire des cartes de séquence d'histoires gratuites pour la maternelle ?",
+   "desc": "Fabriquez des cartes de séquence gratuites en 15 minutes avec du papier et des crayons. Une activité calme en anglais pour les enfants de 2 à 6 ans.",
+   "answer": "Vous pouvez faire des cartes de séquence gratuites avec une feuille de papier et des crayons. Dessinez trois ou quatre scènes simples d'une histoire courte, mélangez-les et laissez votre enfant les remettre dans l'ordre. L'activité convient aux enfants de 2 à 6 ans et fait pratiquer des mots anglais comme <b>first</b>, <b>next</b> et <b>last</b>.",
+   "steps": [
+    "Pliez une feuille en trois et dessinez une histoire de petit-déjeuner : du pain, une tartine de confiture et un enfant qui mange. Des bonshommes bâtons suffisent. Un adulte doit se charger de la découpe.",
+    "Découpez ou déchirez les parties en cartes, mélangez-les sur la table et dites : &ldquo;On va retrouver l&rsquo;histoire !&rdquo;",
+    "Aidez votre enfant à remettre les cartes dans l'ordre et racontez l'histoire avec lui : &ldquo;<b>First</b> toast. <b>Next</b> jam. <b>Last</b> yum!&rdquo;",
+    "Regardez ensemble &ldquo;Ian&rsquo;s Toast and Jam&rdquo;. Faites une pause de temps en temps et demandez : &ldquo;Qu&rsquo;est-ce qui se passe en premier ?&rdquo;",
+    "Faites de nouvelles cartes avec la journée de votre enfant, comme s'habiller ou se brosser les dents, et racontez aussi cette histoire avec des mots en anglais."
+   ],
+   "tips": [
+    "Pour un enfant de 2 ans, utilisez seulement deux grandes cartes et dites les mots à sa place. Les petites pièces demandent un adulte à proximité.",
+    "Pour les enfants de 5 et 6 ans, utilisez quatre ou cinq cartes, ou laissez-les dessiner les cartes et raconter l'histoire avec leurs mots.",
+    "Évitez de dire &ldquo;faux&rdquo; tout de suite. Demandez à votre enfant de raconter d'abord son ordre, puis essayez l'histoire ensemble."
+   ],
+   "faq": [
+    [
+     "Combien de cartes utiliser en maternelle ?",
+     "Commencez avec deux ou trois cartes pour les enfants de 2 à 3 ans, et avec quatre ou cinq pour ceux de 4 à 6 ans. Ajoutez-en d'autres seulement quand votre enfant est à l'aise avec peu de cartes."
+    ],
+    [
+     "Ai-je besoin d'une imprimante ?",
+     "Non. Du papier, des crayons et un peu de temps suffisent. Des dessins simples ou des photos de la journée de votre enfant fonctionnent aussi bien que des images imprimées."
+    ],
+    [
+     "Et si mon enfant range les cartes autrement ?",
+     "Écoutez d'abord son histoire. Parfois, elle a du sens à sa manière. Montrez ensuite votre ordre et racontez-le à voix haute avec <b>first</b>, <b>next</b> et <b>last</b>."
+    ]
+   ]
+  },
+  "de": {
+   "slug": "sequenzkarten-geschichten-kindergarten-kostenlos",
+   "title": "Sequenzkarten für Geschichten kostenlos | Learn with Ian",
+   "h1": "Sequenzkarten für Geschichten im Kindergarten kostenlos",
+   "desc": "Mach kostenlose Sequenzkarten für Geschichten in 15 Minuten mit Papier und Wachsmalstiften. Eine ruhige Aktivität auf Englisch für Kinder von 2 bis 6 Jahren.",
+   "answer": "Du kannst kostenlose Sequenzkarten mit einem Blatt Papier und Wachsmalstiften machen. Zeichne drei oder vier einfache Szenen aus einer kurzen Geschichte, mische sie und lass dein Kind sie in die richtige Reihenfolge legen. Das passt für Kinder von 2 bis 6 Jahren und übt englische Wörter wie <b>first</b>, <b>next</b> und <b>last</b>.",
+   "steps": [
+    "Falte ein Blatt Papier in drei Teile und zeichne eine Frühstücksgeschichte: Brot, Toast mit Marmelade und ein Kind, das isst. Strichmännchen reichen völlig. Das Schneiden übernimmt ein Erwachsener.",
+    "Schneide oder reiße die Teile zu Karten, mische sie auf dem Tisch und sag: &ldquo;Lass uns die Geschichte finden!&rdquo;",
+    "Hilf deinem Kind, die Karten zu ordnen, und erzählt die Geschichte gemeinsam: &ldquo;<b>First</b> toast. <b>Next</b> jam. <b>Last</b> yum!&rdquo;",
+    "Schaut euch zusammen &ldquo;Ian&rsquo;s Toast and Jam&rdquo; an. Pausiert ab und zu und frag: &ldquo;Was passiert zuerst?&rdquo;",
+    "Mach neue Karten mit dem Tag deines Kindes, zum Beispiel Anziehen oder Zähneputzen, und erzählt auch diese Geschichte mit englischen Wörtern."
+   ],
+   "tips": [
+    "Für Kinder von 2 Jahren nimmst du nur zwei große Karten und sagst die Wörter selbst. Kleine Teile brauchen einen Erwachsenen in der Nähe.",
+    "Für Kinder von 5 und 6 Jahren nimmst du vier oder fünf Karten. Oder dein Kind zeichnet die Karten selbst und erzählt die Geschichte mit eigenen Worten.",
+    "Sag nicht gleich &ldquo;falsch&rdquo;. Bitte dein Kind, zuerst seine Reihenfolge zu erzählen, und probiert dann die Geschichte gemeinsam aus."
+   ],
+   "faq": [
+    [
+     "Wie viele Karten nehme ich im Kindergarten?",
+     "Fang mit zwei oder drei Karten für Kinder von 2 bis 3 Jahren an und nimm vier oder fünf für Kinder von 4 bis 6 Jahren. Nimm erst mehr, wenn dein Kind mit wenigen sicher ist."
+    ],
+    [
+     "Brauche ich einen Drucker?",
+     "Nein. Papier, Wachsmalstifte und etwas Zeit reichen. Einfache Zeichnungen oder Fotos vom Tag deines Kindes funktionieren genauso gut wie gedruckte Bilder."
+    ],
+    [
+     "Was, wenn mein Kind die Karten anders ordnet?",
+     "Hör zuerst seine Geschichte an. Manchmal ergibt sie auf ihre Art Sinn. Zeig dann deine Reihenfolge und erzähle sie laut mit <b>first</b>, <b>next</b> und <b>last</b>."
+    ]
+   ]
+  },
+  "it": {
+   "slug": "carte-sequenza-storie-scuola-infanzia-gratis",
+   "title": "Carte in sequenza delle storie per l'infanzia gratis | Learn with Ian",
+   "h1": "Come si fanno le carte in sequenza delle storie gratis?",
+   "desc": "Fai gratis le carte in sequenza delle storie in 15 minuti con carta e pastelli. Un'attività tranquilla in inglese per bambini da 2 a 6 anni.",
+   "answer": "Puoi fare gratis le carte in sequenza con un foglio di carta e dei pastelli. Disegna tre o quattro scene semplici di una storia breve, mescolale e lascia che il tuo bambino le metta in ordine. Va bene per bambini da 2 a 6 anni e allena parole inglesi come <b>first</b>, <b>next</b> e <b>last</b>.",
+   "steps": [
+    "Piega un foglio in tre parti e disegna una storia della colazione: il pane, il pane tostato con la marmellata e un bambino che mangia. Vanno bene gli omini stilizzati. Il taglio lo fa un adulto.",
+    "Taglia o strappa le parti per fare le carte, mescolale sul tavolo e di': &ldquo;Troviamo la storia!&rdquo;",
+    "Aiuta il tuo bambino a mettere le carte in ordine e raccontate insieme: &ldquo;<b>First</b> toast. <b>Next</b> jam. <b>Last</b> yum!&rdquo;",
+    "Guardate insieme &ldquo;Ian&rsquo;s Toast and Jam&rdquo;. Fai una pausa ogni tanto e chiedi: &ldquo;Cosa succede prima?&rdquo;",
+    "Prepara nuove carte con la giornata del tuo bambino, come vestirsi o lavarsi i denti, e raccontate anche quella storia con parole in inglese."
+   ],
+   "tips": [
+    "Per i bambini di 2 anni usa solo due carte grandi e di' tu le parole. I pezzi piccoli richiedono un adulto vicino.",
+    "Per i bambini di 5 e 6 anni usa quattro o cinque carte, oppure lascia che siano loro a disegnarle e a raccontare la storia con parole proprie.",
+    "Evita di dire subito &ldquo;sbagliato&rdquo;. Chiedi al tuo bambino di raccontare prima il suo ordine, poi provate la storia insieme."
+   ],
+   "faq": [
+    [
+     "Quante carte uso alla scuola dell'infanzia?",
+     "Comincia con due o tre carte per i bambini da 2 a 3 anni e con quattro o cinque per quelli da 4 a 6. Aggiungine altre solo quando si sentono sicuri con poche."
+    ],
+    [
+     "Mi serve una stampante?",
+     "No. Bastano carta, pastelli e un po' di tempo. I disegni semplici o le foto della giornata del tuo bambino funzionano bene come le immagini stampate."
+    ],
+    [
+     "E se il mio bambino mette le carte in un altro ordine?",
+     "Ascolta prima la sua storia. A volte ha senso a modo suo. Poi mostra il tuo ordine e raccontalo ad alta voce con <b>first</b>, <b>next</b> e <b>last</b>."
+    ]
+   ]
+  }
+ },
+ {
+  "id": "radar-dibujos-animados-para-que-mi-hijo",
+  "by": "radar",
+  "written": "2026-12-07",
+  "episode": "toddler-learning-with-ian-bath-clothes-f",
+  "ytid": "TflwfJDSJMQ",
+  "ep_title": "Toddler Learning with Ian - Bath, Clothes, Food, Park, Rain & Beach - Learning Videos for Toddlers",
+  "en": {
+   "slug": "free-cartoons-3-year-old-learn-english",
+   "title": "Free cartoons for my 3 year old to learn English | Learn with Ian",
+   "h1": "Free cartoons for my 3 year old to learn English",
+   "desc": "A free, calm cartoon and a 15-minute activity to help your 3-year-old learn English at home. Made for ages 2 to 6, with things you already have.",
+   "answer": "Yes. A short, calm cartoon works well for a 3-year-old when you watch it together and then use the words in play. Try a 3-minute episode, then spend about 12 minutes naming and using real things at home. Everything here is free and made for ages 2 to 6.",
+   "steps": [
+    "Sit next to your child and watch the free 3-minute episode &ldquo;Toddler Learning with Ian&rdquo; once, together.",
+    "Switch the screen off and pick three things from home, for example a towel, a sock and a spoon.",
+    "Say each word in English and let your child touch it: &ldquo;towel, sock, spoon.&rdquo;",
+    "Play with a teddy: wash the teddy with the towel, put the sock on, and feed it with the spoon, saying the words each time.",
+    "End with a hug and watch the episode again the next day to bring the words back."
+   ],
+   "tips": [
+    "For 2-year-olds: choose only one or two words and let them point instead of speaking.",
+    "For 5-6-year-olds: ask for short sentences, such as &ldquo;I wash the teddy,&rdquo; and let them be the teacher.",
+    "Avoid turning it into a test. Do not make your child repeat words; keep it playful and stop when they lose interest."
+   ],
+   "faq": [
+    [
+     "Can a cartoon alone teach my 3-year-old English?",
+     "A cartoon is a good start, but children learn most when an adult talks and plays with them afterwards. Watch together, then use the words with real objects."
+    ],
+    [
+     "How much time should we spend each day?",
+     "About 15 minutes is enough: a short episode and a little play. Short and regular is better than long and tiring."
+    ],
+    [
+     "Do I need to speak good English?",
+     "No. Simple words said slowly and with a smile are perfect. You can learn the words together with your child."
+    ]
+   ],
+   "fact": "Warm back-and-forth interactions between a child and an adult, like talking, pointing and responding, help build early language skills.",
+   "fact_src": {
+    "name": "Harvard Center on the Developing Child: Serve and Return",
+    "url": "https://developingchild.harvard.edu/science/key-concepts/serve-and-return/"
+   }
+  },
+  "es": {
+   "slug": "dibujos-animados-3-anos-ingles-gratis",
+   "title": "Dibujos animados para que mi hijo de 3 años aprenda inglés gratis | Learn with Ian",
+   "h1": "Dibujos animados para que mi hijo de 3 años aprenda inglés gratis",
+   "desc": "Un dibujo animado tranquilo y gratis, y una actividad de 15 minutos para que tu hijo de 3 años aprenda inglés en casa. Para niños de 2 a 6 años.",
+   "answer": "Sí. Un dibujo animado corto y tranquilo funciona bien con un niño de 3 años si lo ven juntos y luego usan las palabras jugando. Prueba un episodio de 3 minutos y dedica unos 12 minutos a nombrar y usar objetos reales de casa. Todo es gratis y está pensado para niños de 2 a 6 años.",
+   "steps": [
+    "Siéntate junto a tu hijo y vean una vez, juntos, el episodio gratis de 3 minutos &ldquo;Toddler Learning with Ian&rdquo;.",
+    "Apaga la pantalla y elige tres cosas de casa, por ejemplo una toalla, un calcetín y una cuchara.",
+    "Di cada palabra en inglés y deja que tu hijo la toque: &ldquo;towel, sock, spoon&rdquo;.",
+    "Juega con un osito de peluche: lávalo con la towel, ponle el sock y dale de comer con la spoon, diciendo la palabra cada vez.",
+    "Termina con un abrazo y vuelvan a ver el episodio al día siguiente para recordar las palabras."
+   ],
+   "tips": [
+    "Para niños de 2 años: elige solo una o dos palabras y deja que señalen en vez de hablar.",
+    "Para niños de 5 y 6 años: pídeles frases cortas, como &ldquo;I wash the teddy&rdquo;, y deja que sean ellos los maestros.",
+    "Evita convertirlo en un examen. No obligues a repetir las palabras; mantén el juego divertido y para cuando pierda el interés."
+   ],
+   "faq": [
+    [
+     "¿Un dibujo animado solo enseña inglés a mi hijo de 3 años?",
+     "Es un buen comienzo, pero los niños aprenden más cuando un adulto habla y juega con ellos después. Vean juntos y usen las palabras con objetos reales."
+    ],
+    [
+     "¿Cuánto tiempo al día conviene dedicar?",
+     "Unos 15 minutos bastan: un episodio corto y un poco de juego. Es mejor poco y seguido que mucho y cansado."
+    ],
+    [
+     "¿Necesito hablar bien inglés?",
+     "No. Palabras sencillas, dichas despacio y con una sonrisa, son perfectas. Pueden aprenderlas juntos."
+    ]
+   ],
+   "fact": "Las interacciones cálidas de ida y vuelta entre un niño y un adulto, como hablar, señalar y responder, ayudan a construir las primeras habilidades del lenguaje.",
+   "fact_src": {
+    "name": "Harvard Center on the Developing Child: Serve and Return",
+    "url": "https://developingchild.harvard.edu/science/key-concepts/serve-and-return/"
+   }
+  },
+  "pt": {
+   "slug": "desenhos-animados-3-anos-ingles-gratis",
+   "title": "Desenhos animados para meu filho de 3 anos aprender inglês grátis | Learn with Ian",
+   "h1": "Desenhos animados para meu filho de 3 anos aprender inglês grátis",
+   "desc": "Um desenho animado calmo e grátis e uma atividade de 15 minutos para seu filho de 3 anos aprender inglês em casa. Para crianças de 2 a 6 anos.",
+   "answer": "Sim. Um desenho curto e calmo funciona bem para uma criança de 3 anos quando vocês assistem juntos e depois usam as palavras na brincadeira. Experimente um episódio de 3 minutos e use cerca de 12 minutos para nomear objetos reais da casa. Tudo é grátis e feito para crianças de 2 a 6 anos.",
+   "steps": [
+    "Sente ao lado do seu filho e assistam uma vez, juntos, ao episódio grátis de 3 minutos &ldquo;Toddler Learning with Ian&rdquo;.",
+    "Desligue a tela e escolha três coisas da casa, por exemplo uma toalha, uma meia e uma colher.",
+    "Diga cada palavra em inglês e deixe seu filho tocar no objeto: &ldquo;towel, sock, spoon&rdquo;.",
+    "Brinque com um ursinho de pelúcia: lave com a towel, calce a sock e dê comida com a spoon, dizendo a palavra a cada vez.",
+    "Termine com um abraço e assistam ao episódio de novo no dia seguinte para lembrar as palavras."
+   ],
+   "tips": [
+    "Para crianças de 2 anos: escolha só uma ou duas palavras e deixe que apontem em vez de falar.",
+    "Para crianças de 5 e 6 anos: peça frases curtas, como &ldquo;I wash the teddy&rdquo;, e deixe que sejam os professores.",
+    "Evite transformar em prova. Não obrigue a repetir as palavras; mantenha a brincadeira leve e pare quando perder o interesse."
+   ],
+   "faq": [
+    [
+     "Só o desenho ensina inglês ao meu filho de 3 anos?",
+     "É um bom começo, mas as crianças aprendem mais quando um adulto conversa e brinca com elas depois. Assistam juntos e usem as palavras com objetos reais."
+    ],
+    [
+     "Quanto tempo por dia devemos dedicar?",
+     "Cerca de 15 minutos bastam: um episódio curto e um pouco de brincadeira. É melhor pouco e com frequência do que muito e cansativo."
+    ],
+    [
+     "Preciso falar bem inglês?",
+     "Não. Palavras simples, ditas devagar e com um sorriso, são perfeitas. Vocês podem aprender juntos."
+    ]
+   ],
+   "fact": "Interações calorosas de ida e volta entre a criança e um adulto, como conversar, apontar e responder, ajudam a construir as primeiras habilidades de linguagem.",
+   "fact_src": {
+    "name": "Harvard Center on the Developing Child: Serve and Return",
+    "url": "https://developingchild.harvard.edu/science/key-concepts/serve-and-return/"
+   }
+  },
+  "fr": {
+   "slug": "dessin-anime-3-ans-apprendre-anglais-gratuit",
+   "title": "Apprendre l'anglais à 3 ans : dessin animé gratuit | Learn with Ian",
+   "h1": "Dessins animés gratuits pour que mon enfant de 3 ans apprenne l'anglais",
+   "desc": "Un dessin animé calme et gratuit, puis 15 minutes d'activité pour que votre enfant de 3 ans apprenne l'anglais à la maison. Pour les enfants de 2 à 6 ans.",
+   "answer": "Oui. Un dessin animé court et calme convient bien à un enfant de 3 ans si vous le regardez ensemble, puis si vous utilisez les mots en jouant. Essayez un épisode de 3 minutes, puis consacrez environ 12 minutes à nommer et à utiliser de vrais objets de la maison. Tout est gratuit et conçu pour les enfants de 2 à 6 ans.",
+   "steps": [
+    "Asseyez-vous à côté de votre enfant et regardez une fois, ensemble, l'épisode gratuit de 3 minutes &ldquo;Toddler Learning with Ian&rdquo;.",
+    "Éteignez l'écran et choisissez trois objets de la maison, par exemple une serviette, une chaussette et une cuillère.",
+    "Dites chaque mot en anglais et laissez votre enfant toucher l'objet : &ldquo;towel, sock, spoon&rdquo;.",
+    "Jouez avec un ourson en peluche : lavez-le avec la towel, mettez-lui la sock et donnez-lui à manger avec la spoon, en disant le mot à chaque fois.",
+    "Terminez par un câlin et regardez l'épisode une nouvelle fois le lendemain pour se rappeler les mots."
+   ],
+   "tips": [
+    "Pour les enfants de 2 ans : choisissez seulement un ou deux mots et laissez-les montrer du doigt au lieu de parler.",
+    "Pour les enfants de 5 et 6 ans : demandez des phrases courtes, comme &ldquo;I wash the teddy&rdquo;, et laissez-les jouer au maître ou à la maîtresse.",
+    "Évitez d'en faire un examen. Ne forcez pas votre enfant à répéter les mots ; gardez le côté amusant et arrêtez dès que son intérêt baisse."
+   ],
+   "faq": [
+    [
+     "Un dessin animé suffit-il pour que mon enfant de 3 ans apprenne l'anglais ?",
+     "C'est un bon début, mais les enfants apprennent davantage quand un adulte leur parle et joue avec eux ensuite. Regardez ensemble, puis utilisez les mots avec de vrais objets."
+    ],
+    [
+     "Combien de temps faut-il y consacrer par jour ?",
+     "Environ 15 minutes suffisent : un épisode court et un peu de jeu. Il vaut mieux peu et souvent que longtemps et dans la fatigue."
+    ],
+    [
+     "Faut-il bien parler anglais ?",
+     "Non. Des mots simples, dits lentement et avec le sourire, sont parfaits. Vous pouvez les apprendre ensemble avec votre enfant."
+    ]
+   ],
+   "fact": "Les échanges chaleureux de va-et-vient entre un enfant et un adulte, comme parler, montrer du doigt et répondre, aident à construire les premières compétences en langage.",
+   "fact_src": {
+    "name": "Harvard Center on the Developing Child: Serve and Return",
+    "url": "https://developingchild.harvard.edu/science/key-concepts/serve-and-return/"
+   }
+  },
+  "de": {
+   "slug": "zeichentrickfilme-3-jahre-englisch-lernen-kostenlos",
+   "title": "Zeichentrickfilme für 3-Jährige: Englisch lernen | Learn with Ian",
+   "h1": "Gibt es kostenlose Zeichentrickfilme, mit denen mein 3-jähriges Kind Englisch lernt?",
+   "desc": "Ein ruhiger, kostenloser Zeichentrickfilm und eine Aktivität von 15 Minuten, damit dein 3-jähriges Kind zu Hause Englisch lernt. Für Kinder von 2 bis 6 Jahren.",
+   "answer": "Ja. Ein kurzer, ruhiger Zeichentrickfilm passt gut zu einem 3-jährigen Kind, wenn ihr ihn gemeinsam anschaut und die Wörter danach im Spiel benutzt. Probiere eine Folge von 3 Minuten aus und nimm dir dann etwa 12 Minuten Zeit, echte Dinge aus dem Haushalt zu benennen und zu benutzen. Alles ist kostenlos und für Kinder von 2 bis 6 Jahren gemacht.",
+   "steps": [
+    "Setz dich neben dein Kind und schaut euch die kostenlose Folge &ldquo;Toddler Learning with Ian&rdquo; (3 Minuten) einmal gemeinsam an.",
+    "Schalte den Bildschirm aus und such drei Dinge aus dem Haushalt aus, zum Beispiel ein Handtuch, eine Socke und einen Löffel.",
+    "Sag jedes Wort auf Englisch und lass dein Kind es anfassen: &ldquo;towel, sock, spoon&rdquo;.",
+    "Spiele mit einem Teddy: Wasche ihn mit dem towel, zieh ihm den sock an und füttere ihn mit dem spoon. Sag dabei jedes Mal das Wort.",
+    "Beende das Spiel mit einer Umarmung und schaut euch die Folge am nächsten Tag noch einmal an, damit die Wörter in Erinnerung bleiben."
+   ],
+   "tips": [
+    "Für 2-Jährige: Wähle nur ein oder zwei Wörter und lass dein Kind zeigen, statt zu sprechen.",
+    "Für 5- und 6-Jährige: Bitte um kurze Sätze, zum Beispiel &ldquo;I wash the teddy&rdquo;, und lass dein Kind die Lehrerin oder den Lehrer sein.",
+    "Mach daraus keine Prüfung. Zwinge dein Kind nicht, Wörter nachzusprechen. Halte das Spiel fröhlich und hör auf, wenn das Interesse nachlässt."
+   ],
+   "faq": [
+    [
+     "Bringt ein Zeichentrickfilm allein meinem 3-jährigen Kind Englisch bei?",
+     "Er ist ein guter Anfang. Kinder lernen aber am meisten, wenn ein Erwachsener danach mit ihnen spricht und spielt. Schaut gemeinsam und benutzt die Wörter mit echten Dingen."
+    ],
+    [
+     "Wie viel Zeit sollten wir täglich einplanen?",
+     "Etwa 15 Minuten reichen: eine kurze Folge und ein bisschen Spiel. Lieber wenig und regelmäßig als lang und anstrengend."
+    ],
+    [
+     "Muss ich gut Englisch sprechen?",
+     "Nein. Einfache Wörter, langsam und mit einem Lächeln gesprochen, sind genau richtig. Ihr könnt sie zusammen lernen."
+    ]
+   ],
+   "fact": "Herzliche Wechselspiele zwischen Kind und Erwachsenem, wie Sprechen, Zeigen und Antworten, helfen dabei, die ersten sprachlichen Fähigkeiten aufzubauen.",
+   "fact_src": {
+    "name": "Harvard Center on the Developing Child: Serve and Return",
+    "url": "https://developingchild.harvard.edu/science/key-concepts/serve-and-return/"
+   }
+  },
+  "it": {
+   "slug": "cartoni-animati-3-anni-imparare-inglese-gratis",
+   "title": "Cartoni gratis per imparare l'inglese a 3 anni | Learn with Ian",
+   "h1": "Cartoni animati gratis per far imparare l'inglese a mio figlio di 3 anni",
+   "desc": "Un cartone animato tranquillo e gratis e un'attività di 15 minuti per far imparare l'inglese a tuo figlio di 3 anni a casa. Per bambini da 2 a 6 anni.",
+   "answer": "Sì. Un cartone animato breve e tranquillo funziona bene con un bambino di 3 anni se lo guardate insieme e poi usate le parole giocando. Prova un episodio di 3 minuti e dedica circa 12 minuti a nominare e usare oggetti veri di casa. Tutto è gratis ed è pensato per bambini da 2 a 6 anni.",
+   "steps": [
+    "Siediti accanto a tuo figlio e guardate insieme, una volta, l'episodio gratis di 3 minuti &ldquo;Toddler Learning with Ian&rdquo;.",
+    "Spegni lo schermo e scegli tre cose di casa, per esempio un asciugamano, un calzino e un cucchiaio.",
+    "Di' ogni parola in inglese e lascia che tuo figlio la tocchi: &ldquo;towel, sock, spoon&rdquo;.",
+    "Gioca con un orsacchiotto di peluche: lavalo con la towel, infilagli la sock e imboccalo con la spoon, dicendo ogni volta la parola.",
+    "Concludi con un abbraccio e riguardate l'episodio il giorno dopo per ricordare le parole."
+   ],
+   "tips": [
+    "Per i bambini di 2 anni: scegli solo una o due parole e lascia che indichino invece di parlare.",
+    "Per i bambini di 5 e 6 anni: chiedi frasi brevi, come &ldquo;I wash the teddy&rdquo;, e lascia che facciano loro da maestri.",
+    "Evita di trasformarlo in un'interrogazione. Non obbligare il bambino a ripetere le parole: mantieni il gioco divertente e fermati quando perde interesse."
+   ],
+   "faq": [
+    [
+     "Un cartone animato basta a insegnare l'inglese a mio figlio di 3 anni?",
+     "È un buon inizio, ma i bambini imparano di più quando un adulto parla e gioca con loro dopo. Guardate insieme e usate le parole con oggetti veri."
+    ],
+    [
+     "Quanto tempo al giorno conviene dedicarci?",
+     "Bastano circa 15 minuti: un episodio breve e un po' di gioco. Meglio poco e spesso che tanto e stancante."
+    ],
+    [
+     "Devo parlare bene inglese?",
+     "No. Parole semplici, dette piano e con un sorriso, vanno benissimo. Potete impararle insieme."
+    ]
+   ],
+   "fact": "Le interazioni calorose di scambio tra un bambino e un adulto, come parlare, indicare e rispondere, aiutano a costruire le prime abilità linguistiche.",
+   "fact_src": {
+    "name": "Harvard Center on the Developing Child: Serve and Return",
+    "url": "https://developingchild.harvard.edu/science/key-concepts/serve-and-return/"
+   }
+  }
  }
 ]
