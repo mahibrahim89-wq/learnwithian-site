@@ -396,6 +396,7 @@ def build_pages(eps, plans, xt, style):
     for lang, t in L10N.items():
         (ROOT / lang / "ep").mkdir(parents=True, exist_ok=True)
         listing = ""
+        written = set()
         for e in ordered:
             x = xtra(e).get(lang) or {}
             if not x.get("title"):
@@ -424,8 +425,19 @@ def build_pages(eps, plans, xt, style):
             (ROOT / lang / "ep" / f'{e["slug"]}.html').write_text(
                 shell(f'{x["title"]} – Learn with Ian', desc, f'{SITE}/{lang}/ep/{e["slug"]}.html', body, style, lang, alt))
             pages.append(f'{SITE}/{lang}/ep/{e["slug"]}.html')
+            written.add(e["slug"])
             listing += (f'<a class="card" href="/{lang}/ep/{esc(e["slug"])}.html"><img src="https://i.ytimg.com/vi/{esc(e["id"])}/mqdefault.jpg" alt="" loading="lazy" width="320" height="180">'
                         f'<span>{esc(x["title"])}</span></a>')
+        # Prune a page whose data is gone, or it stays live with whatever it said last time.
+        # Bug found 7 Dec 2026: the compilation TflwfJDSJMQ had five pages all titled
+        # "Ian's doctor visit" long after it had no row of its own in the extras sheet.
+        # Only prune when something was written this run, so an unreachable sheet with no
+        # cached copy can never wipe every language page at once.
+        if written:
+            for old_page in sorted((ROOT / lang / "ep").glob("*.html")):
+                if old_page.stem not in written:
+                    print(f"extras: {lang}/ep/{old_page.name} has no data any more, removing")
+                    old_page.unlink()
         if not listing:  # no episode in this language yet: no home page, so the language is not live
             continue
         body = f'''<h1>{t["page"]}</h1><p class="lead">{t["intro"]}</p>{enbox(lang)}<div class="xlist">{listing}</div>{signup(lang)}{SIGNUP_JS}'''
