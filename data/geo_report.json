@@ -1,5 +1,5 @@
 {
- "date": "2026-12-07",
+ "date": "2026-12-08",
  "named": 1,
  "asked": 10,
  "rows": [
@@ -11,9 +11,9 @@
    "top_sites": [
     "www.123homeschool4me.com",
     "www.preschoolplayandlearn.com",
-    "lifeovercs.com",
-    "taminglittlemonsters.com",
-    "123kidsfun.com"
+    "teaching2and3yearolds.com",
+    "myboredtoddler.com",
+    "thehollydogblog.com"
    ]
   },
   {
@@ -22,11 +22,7 @@
    "in_sources": false,
    "in_answer": false,
    "top_sites": [
-    "www.care.com",
-    "www.novakidschool.com",
-    "learnlink.com",
-    "liakatskids.com",
-    "jelliesapp.com"
+    "www.youtube.com"
    ]
   },
   {
@@ -36,10 +32,10 @@
    "in_answer": false,
    "top_sites": [
     "www.preschoolplayandlearn.com",
-    "kidsactivitiesblog.com",
-    "www.thistinybluehouse.com",
-    "www.supplyme.com",
-    "kidpillar.com"
+    "www.messylittlemonster.com",
+    "www.123homeschool4me.com",
+    "www.homeschoolof1.com",
+    "123kidsfun.com"
    ]
   },
   {
@@ -50,9 +46,9 @@
    "top_sites": [
     "www.funwithmama.com",
     "myboredtoddler.com",
-    "www.preschoolplayandlearn.com",
+    "www.123homeschool4me.com",
     "www.weekend.com",
-    "earlymathcounts.org"
+    "tenlittle.com"
    ]
   },
   {
@@ -65,7 +61,7 @@
     "www.prekinders.com",
     "simplyfullofdelight.com",
     "3boysandadog.com",
-    "www.thekeeperofthememories.com"
+    "raisingalphakidz.com"
    ]
   },
   {
@@ -75,10 +71,10 @@
    "in_answer": true,
    "top_sites": [
     "www.youtube.com",
-    "beingian.fandom.com",
     "bigeasymagazine.com",
     "www.primevideo.com",
-    "burnabybeacon.com"
+    "burnabybeacon.com",
+    "www.disabilitybelongs.org"
    ]
   },
   {
@@ -88,10 +84,10 @@
    "in_answer": false,
    "top_sites": [
     "www.fluentu.com",
+    "breakintoenglish.com",
     "www.novakidschool.com",
     "allright.com",
-    "tauformar.com",
-    "learnlink.com"
+    "tauformar.com"
    ]
   },
   {
@@ -100,8 +96,11 @@
    "in_sources": false,
    "in_answer": false,
    "top_sites": [
+    "games4esl.com",
+    "www.splashlearn.com",
+    "blog.baamboozle.com",
     "www.youtube.com",
-    "www.blooeefun.com"
+    "www.eslactivity.org"
    ]
   },
   {
@@ -112,9 +111,9 @@
    "top_sites": [
     "www.berlitz.com",
     "www.fluentu.com",
+    "porvir.org",
     "www.minibilingue.com.br",
-    "www.educamaisbrasil.com.br",
-    "upandaway.com.br"
+    "www.youtube.com"
    ]
   },
   {
@@ -125,9 +124,9 @@
    "top_sites": [
     "mundoindica.com",
     "mestredosaber.com.br",
+    "escolaeducacao.com.br",
     "www.clickescolar.com",
-    "soloinfantil.com",
-    "chavedoingles.com.br"
+    "soloinfantil.com"
    ]
   }
  ],
@@ -144,6 +143,11 @@
   },
   {
    "date": "2026-12-07",
+   "named": 1,
+   "asked": 10
+  },
+  {
+   "date": "2026-12-08",
    "named": 1,
    "asked": 10
   }
