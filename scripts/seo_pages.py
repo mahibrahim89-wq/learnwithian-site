@@ -193,6 +193,26 @@ document.querySelectorAll('a[href^="http"]').forEach((a) => {{ if (a.host !== lo
 '''
 
 
+def plan_for(e, plan_by_id, plan_by_num, by_id):
+    """The lesson plan that really belongs to this video, or None.
+
+    The episode-number fallback exists for one case only: an episode whose video was
+    replaced on YouTube, so the plan row still carries the old id but the same number.
+    Bug found 7 Dec 2026: compilations and bedtime stories have no plan of their own,
+    so the fallback handed them the plan of whichever episode shares their number -- the
+    compilation TflwfJDSJMQ was showing "doctor words (cough, sneeze, nurse...)" in all
+    six languages, and the translation robot then wrote it five doctor titles. So the
+    fallback is used only when the plan's own video is no longer on the channel.
+    """
+    own = plan_by_id.get(e["id"])
+    if own:
+        return own
+    p = plan_by_num.get(e["num"])
+    if p and p.get("youtube_id") in by_id:
+        return None
+    return p
+
+
 def build(eps, allv, plans, style):
     """Write ep/*.html, sitemap.xml and robots.txt. Returns the number of episode pages."""
     by_id = {v["id"]: v for v in allv}
@@ -206,7 +226,7 @@ def build(eps, allv, plans, style):
             (SITE + "/lessons.html", today, "0.9"), (SITE + "/shop.html", today, "0.7")]
     for e in ordered:
         v = by_id.get(e["id"], {})
-        l = plan_by_id.get(e["id"]) or plan_by_num.get(e["num"])
+        l = plan_for(e, plan_by_id, plan_by_num, by_id)
         others = [o for o in sorted(ordered, key=lambda o: o["num"], reverse=True) if o["id"] != e["id"]][:4]
         (out / f'{e["slug"]}.html').write_text(page(e, v, l, others, style))
         when = (v.get("published") or "")[:10]
