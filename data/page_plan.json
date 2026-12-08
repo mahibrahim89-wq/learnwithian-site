@@ -532,6 +532,28 @@
     "es": "rutinas diarias en inglés para niños",
     "pt": "atividade sobre rotina diária em inglês"
    }
+  },
+  {
+   "id": "activities-about-breakfast-for-kids",
+   "episode": "ian-s-toast-and-jam",
+   "idea": "Children set a breakfast tray with a bowl, cup and spoon and name each item. They cover the tray with a cloth, the adult hides one item, and the children guess what is missing in English.",
+   "slugs": {
+    "en": "activities-about-breakfast-for-kids",
+    "es": "actividades-de-desayuno-en-ingles",
+    "pt": "atividades-de-cafe-da-manha-em-ingles"
+   },
+   "phrases": {
+    "en": "Activities about breakfast for kids",
+    "es": "Actividades de desayuno en inglés",
+    "pt": "Atividades de café da manhã em inglês"
+   },
+   "added_by": "scout",
+   "added": "2026-12-08",
+   "from_suggestions": {
+    "en": "activities about breakfast for kids",
+    "es": "actividades de desayuno en ingles",
+    "pt": "atividades de café da manhã em inglês"
+   }
   }
  ]
 }
