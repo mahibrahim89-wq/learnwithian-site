@@ -1902,10 +1902,10 @@
   "ep_title": "Ian's Little Garden",
   "en": {
    "slug": "explain-how-plants-grow-to-preschooler",
-   "title": "How do I explain how plants grow to a preschooler? | Learn with Ian",
+   "title": "Botany Tips for Preschoolers: A Free Seed Activity | Learn with Ian",
    "h1": "How do I explain how plants grow to a preschooler?",
-   "desc": "A free 15-minute seed activity for ages 2 to 6 that shows how plants grow, with simple English words: seed, water, sun, root, leaf.",
-   "answer": "Let your child watch it happen. Put a seed in a clear cup with a damp paper towel, then check it each day. Say the simple words <b>seed</b>, <b>water</b>, <b>sun</b>, <b>root</b>, <b>leaf</b> and <b>grow</b>. Seeing the change makes the idea clear for ages 2 to 6.",
+   "desc": "Simple botany tips for preschoolers: a free 15-minute seed activity for ages 2 to 6 that shows how plants grow, with English words seed, water, sun, root, leaf.",
+   "answer": "The best botany tip for preschoolers is to let them watch a plant grow. Put a seed in a clear cup with a damp paper towel and check it each day. Say the simple words <b>seed</b>, <b>water</b>, <b>sun</b>, <b>root</b>, <b>leaf</b> and <b>grow</b> as you look together.",
    "steps": [
     "Show a dried bean or any seed from your kitchen and say <b>&ldquo;This is a seed.&rdquo;</b> Let your child look at it and hold it in an open hand.",
     "Wet a paper towel, fold it into a clear cup or jar, and let your child tuck the seed between the towel and the glass. Say <b>&ldquo;water&rdquo;</b> as you wet it.",
@@ -1931,6 +1931,15 @@
      "What if the seed does not grow?",
      "That is fine. Try another seed and ask <b>&ldquo;What does it need?&rdquo;</b> Trying again is part of learning how plants grow."
     ]
+   ],
+   "boosted": "2026-12-08",
+   "title_history": [
+    {
+     "date": "2026-12-08",
+     "old": "How do I explain how plants grow to a preschooler? | Learn with Ian",
+     "impressions": 5,
+     "position": 3.6
+    }
    ]
   },
   "es": {
@@ -2108,10 +2117,10 @@
   "ep_title": "Ian's Color Day",
   "en": {
    "slug": "can-cartoons-help-toddler-learn-english",
-   "title": "Can cartoons help a toddler learn English? | Learn with Ian",
+   "title": "Can cartoons help a toddler learn English? Yes, when you watch together | Learn with Ian",
    "h1": "Can cartoons help a toddler learn English, and how should I use them?",
-   "desc": "Yes, when you watch together. A free 15-minute activity for ages 2 to 6 with a calm cartoon, simple words and play at home.",
-   "answer": "Yes, a little, when a grown-up watches too. For ages 2 to 6, a calm cartoon works best as a shared moment: you pause, repeat a few words, then use them with real things. A cartoon alone is not enough, because children learn most from talking and playing with you.",
+   "desc": "Yes, a little, when you watch together. A free 15-minute activity for ages 2 to 6: a calm cartoon, a few simple words and play with things at home.",
+   "answer": "Yes, a little, when a grown-up watches too. For ages 2 to 6, a calm cartoon works best as a shared moment: pause, repeat a few words, then use them with real things. A cartoon alone is not enough, because children learn most from talking and playing with you.",
    "steps": [
     "Choose one short, calm cartoon with slow speech, for example <b>Ian&rsquo;s Color Day</b>, and pick just three words to focus on, like <b>red</b>, <b>blue</b> and <b>yellow</b>.",
     "Before watching, show the three colors with real things: a red sock, a blue cup, a yellow towel. Say each word clearly.",
@@ -2142,7 +2151,16 @@
    "fact_src": {
     "name": "Harvard Center on the Developing Child: Serve and Return",
     "url": "https://developingchild.harvard.edu/science/key-concepts/serve-and-return/"
-   }
+   },
+   "boosted": "2026-12-08",
+   "title_history": [
+    {
+     "date": "2026-12-08",
+     "old": "Can cartoons help a toddler learn English? | Learn with Ian",
+     "impressions": 3,
+     "position": 11.7
+    }
+   ]
   },
   "es": {
    "slug": "dibujos-animados-ayudan-aprender-ingles",
@@ -2353,10 +2371,10 @@
   "ep_title": "Ian's Color Day",
   "en": {
    "slug": "teach-child-english-at-home-not-fluent",
-   "title": "Teach my child English at home if I don't speak English well | Learn with Ian",
+   "title": "How to teach my child English at home when my English is not good | Learn with Ian",
    "h1": "How can I teach my child English at home if I don&rsquo;t speak English well?",
-   "desc": "A free 15-minute activity for ages 2 to 6: teach English at home with colors, a few simple words and a calm cartoon, even if your English is basic.",
-   "answer": "You don&rsquo;t need perfect English. Pick a few simple words, say them slowly and play with them for 15 minutes. Let the cartoon be the English voice, and you be the warm partner who points, smiles and repeats. For ages 2 to 6, that is plenty.",
+   "desc": "A free 15-minute activity for ages 2 to 6. Teach English at home with a few simple words, colors and a calm cartoon, even if your own English is basic.",
+   "answer": "Yes, you can teach your child English at home, even if your English is basic. Pick a few simple words, say them slowly and play with them for 15 minutes. Let the cartoon be the English voice, and you be the warm partner who points, smiles and repeats.",
    "steps": [
     "Pick five color words to learn: <b>red, blue, yellow, green, orange</b>. Say them out loud a few times before you start.",
     "Watch <b>Ian&rsquo;s Color Day</b> together and listen to the English. Repeat one or two color words with your child.",
@@ -2387,7 +2405,16 @@
    "fact_src": {
     "name": "Harvard Center on the Developing Child: Serve and Return",
     "url": "https://developingchild.harvard.edu/science/key-concepts/serve-and-return/"
-   }
+   },
+   "boosted": "2026-12-08",
+   "title_history": [
+    {
+     "date": "2026-12-08",
+     "old": "Teach my child English at home if I don't speak English well | Learn with Ian",
+     "impressions": 1,
+     "position": 6
+    }
+   ]
   },
   "es": {
    "slug": "ensenar-ingles-a-mi-hijo-en-casa",
