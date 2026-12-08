@@ -9,7 +9,8 @@
   "zoo-day": "zoo-garden",
   "ian-s-new-year-countdown": "basics",
   "ian-s-pet-friends": "zoo-garden",
-  "flash-colors": "basics"
+  "flash-colors": "basics",
+  "flash-shapes": "basics"
  },
  "pins": [
   {
@@ -3899,6 +3900,150 @@
    "description": "Lo spazio in inglese per bambini da 2 a 6 anni: 8 parole con significato e pronuncia, frasi facili e un cartone animato gratis per ascoltarle.",
    "link": "https://learnwithian.com/it/parole/spazio-in-inglese-per-bambini.html?pin=words",
    "img": "/img/pins/words-espacio-en-ingles-it.jpg"
+  },
+  {
+   "id": "play-snow-activities-for-toddlers-en",
+   "lang": "en",
+   "date": "2026-12-29",
+   "topic": "snow-activities-for-toddlers",
+   "episode": "ian-s-snowy-day",
+   "board": "winter",
+   "title": "Snow Activities for Toddlers: a 15-Minute Indoor Snowball Game",
+   "description": "Free snow activities for toddlers and preschoolers, ages 2 to 6. Toss sock snowballs into a basket and say winter words in English. Free printable games included.",
+   "link": "https://learnwithian.com/play/snow-activities-for-toddlers.html?pin=en",
+   "img": "/img/pins/play-snow-activities-for-toddlers-en.jpg"
+  },
+  {
+   "id": "play-snow-activities-for-toddlers-es",
+   "lang": "es",
+   "date": "2026-12-29",
+   "topic": "snow-activities-for-toddlers",
+   "episode": "ian-s-snowy-day",
+   "board": "es-ingles",
+   "title": "Actividades de Invierno en Inglés para Niños: Bolas de Nieve en Casa",
+   "description": "Actividades de invierno en inglés para niños de 2 a 6 años. Tiran bolas de nieve de calcetín a una cesta y dicen palabras de invierno. Gratis, con juegos para imprimir.",
+   "link": "https://learnwithian.com/es/play/actividades-de-invierno-en-ingles.html?pin=es",
+   "img": "/img/pins/play-snow-activities-for-toddlers-es.jpg"
+  },
+  {
+   "id": "play-snow-activities-for-toddlers-pt",
+   "lang": "pt",
+   "date": "2026-12-29",
+   "topic": "snow-activities-for-toddlers",
+   "episode": "ian-s-snowy-day",
+   "board": "pt-ingles",
+   "title": "Atividades de Inverno em Inglês para Crianças: Bolas de Neve em Casa",
+   "description": "Atividades de inverno em inglês para crianças de 2 a 6 anos. Elas jogam bolas de neve de meia numa cesta e dizem palavras de inverno. Grátis, com jogos para imprimir.",
+   "link": "https://learnwithian.com/pt/play/atividades-de-inverno-em-ingles.html?pin=pt",
+   "img": "/img/pins/play-snow-activities-for-toddlers-pt.jpg"
+  },
+  {
+   "id": "play-snow-activities-for-toddlers-fr",
+   "lang": "fr",
+   "date": "2027-02-17",
+   "topic": "snow-activities-for-toddlers",
+   "episode": "ian-s-snowy-day",
+   "board": "fr-anglais",
+   "title": "Activités d'hiver en anglais pour enfants : des boules de neige à la maison",
+   "description": "Activités d'hiver en anglais pour enfants de 2 à 6 ans : lancer des boules de neige en chaussettes dans un panier. Gratuit, avec jeux à imprimer.",
+   "link": "https://learnwithian.com/fr/play/activites-hiver-en-anglais-enfants.html?pin=fr",
+   "img": "/img/pins/play-snow-activities-for-toddlers-fr.jpg"
+  },
+  {
+   "id": "play-snow-activities-for-toddlers-de",
+   "lang": "de",
+   "date": "2027-02-18",
+   "topic": "snow-activities-for-toddlers",
+   "episode": "ian-s-snowy-day",
+   "board": "de-englisch",
+   "title": "Winter-Aktivitäten auf Englisch für Kinder: Schneebälle zu Hause",
+   "description": "Kostenlose Winter-Aktivitäten auf Englisch für Kinder von 2 bis 6 Jahren. Sockenbälle in einen Korb werfen und Winterwörter sagen. Mit Spielen zum Ausdrucken.",
+   "link": "https://learnwithian.com/de/play/winter-aktivitaeten-auf-englisch-fuer-kinder.html?pin=de",
+   "img": "/img/pins/play-snow-activities-for-toddlers-de.jpg"
+  },
+  {
+   "id": "play-snow-activities-for-toddlers-it",
+   "lang": "it",
+   "date": "2027-02-18",
+   "topic": "snow-activities-for-toddlers",
+   "episode": "ian-s-snowy-day",
+   "board": "it-inglese",
+   "title": "Attività invernali in inglese per bambini: palle di neve in casa",
+   "description": "Attività invernali in inglese per bambini da 2 a 6 anni: palle di neve di calzino da lanciare in un cesto. Gratis, con giochi da stampare.",
+   "link": "https://learnwithian.com/it/play/attivita-invernali-in-inglese-per-bambini.html?pin=it",
+   "img": "/img/pins/play-snow-activities-for-toddlers-it.jpg"
+  },
+  {
+   "id": "words-dinosaurios-en-ingles-fr",
+   "lang": "fr",
+   "date": "2027-02-18",
+   "topic": "words-dinosaurios-en-ingles",
+   "episode": "zoo-day",
+   "board": "fr-anglais",
+   "title": "Les dinosaures en anglais pour enfants",
+   "description": "Les dinosaures en anglais pour enfants de 2 à 6 ans : 8 mots avec leur sens et leur prononciation, des phrases faciles et un dessin animé gratuit.",
+   "link": "https://learnwithian.com/fr/mots/dinosaures-en-anglais-pour-enfants.html?pin=words",
+   "img": "/img/pins/words-dinosaurios-en-ingles-fr.jpg"
+  },
+  {
+   "id": "words-dinosaurios-en-ingles-de",
+   "lang": "de",
+   "date": "2027-02-19",
+   "topic": "words-dinosaurios-en-ingles",
+   "episode": "zoo-day",
+   "board": "de-englisch",
+   "title": "Dinosaurier auf Englisch für Kinder",
+   "description": "Dinosaurier auf Englisch für Kinder von 2 bis 6 Jahren: 8 Wörter mit Bedeutung und Aussprache, einfache Sätze und ein kostenloser Cartoon.",
+   "link": "https://learnwithian.com/de/woerter/dinosaurier-auf-englisch-kinder.html?pin=words",
+   "img": "/img/pins/words-dinosaurios-en-ingles-de.jpg"
+  },
+  {
+   "id": "words-dinosaurios-en-ingles-it",
+   "lang": "it",
+   "date": "2027-02-19",
+   "topic": "words-dinosaurios-en-ingles",
+   "episode": "zoo-day",
+   "board": "it-inglese",
+   "title": "I dinosauri in inglese per bambini",
+   "description": "I dinosauri in inglese per bambini da 2 a 6 anni: 8 parole con significato e pronuncia, frasi facili e un cartone animato gratis.",
+   "link": "https://learnwithian.com/it/parole/dinosauri-in-inglese-per-bambini.html?pin=words",
+   "img": "/img/pins/words-dinosaurios-en-ingles-it.jpg"
+  },
+  {
+   "id": "words-pajaros-en-ingles-fr",
+   "lang": "fr",
+   "date": "2027-02-19",
+   "topic": "words-pajaros-en-ingles",
+   "episode": "zoo-day",
+   "board": "fr-anglais",
+   "title": "Les oiseaux en anglais pour enfants",
+   "description": "Les oiseaux en anglais pour les enfants de 2 à 6 ans : 8 mots avec leur sens et leur prononciation, des phrases simples et un dessin animé gratuit.",
+   "link": "https://learnwithian.com/fr/mots/oiseaux-en-anglais-pour-enfants.html?pin=words",
+   "img": "/img/pins/words-pajaros-en-ingles-fr.jpg"
+  },
+  {
+   "id": "words-pajaros-en-ingles-de",
+   "lang": "de",
+   "date": "2027-02-20",
+   "topic": "words-pajaros-en-ingles",
+   "episode": "zoo-day",
+   "board": "de-englisch",
+   "title": "Vögel auf Englisch für Kinder",
+   "description": "Vögel auf Englisch für Kinder von 2 bis 6 Jahren: 8 Wörter mit Bedeutung und Aussprache, einfache Sätze und ein kostenloser Cartoon zum Anhören.",
+   "link": "https://learnwithian.com/de/woerter/voegel-auf-englisch-fuer-kinder.html?pin=words",
+   "img": "/img/pins/words-pajaros-en-ingles-de.jpg"
+  },
+  {
+   "id": "words-pajaros-en-ingles-it",
+   "lang": "it",
+   "date": "2027-02-20",
+   "topic": "words-pajaros-en-ingles",
+   "episode": "zoo-day",
+   "board": "it-inglese",
+   "title": "Gli uccelli in inglese per bambini",
+   "description": "Gli uccelli in inglese per bambini da 2 a 6 anni: 8 parole con significato e pronuncia, frasi facili e un cartone animato gratis da ascoltare.",
+   "link": "https://learnwithian.com/it/parole/uccelli-in-inglese-per-bambini.html?pin=words",
+   "img": "/img/pins/words-pajaros-en-ingles-it.jpg"
   }
  ]
 }
