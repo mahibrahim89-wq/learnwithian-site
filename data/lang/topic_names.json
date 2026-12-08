@@ -61,7 +61,9 @@
   "Pájaros": "Oiseaux",
   "Dinosaurios": "Dinosaures",
   "Rutinas Diarias": "Routines quotidiennes",
-  "Nieve": "Neige"
+  "Nieve": "Neige",
+  "Dulces y snacks": "Bonbons et goûters",
+  "Bebidas": "Boissons"
  },
  "de": {
   "Colores": "Farben",
@@ -125,7 +127,9 @@
   "Pájaros": "Vögel",
   "Dinosaurios": "Dinosaurier",
   "Nieve": "Schnee",
-  "Rutinas Diarias": "Tagesroutine"
+  "Rutinas Diarias": "Tagesroutine",
+  "Bebidas": "Getränke",
+  "Dulces y snacks": "Süßigkeiten und Snacks"
  },
  "it": {
   "Colores": "Colori",
@@ -189,6 +193,8 @@
   "Pájaros": "Uccelli",
   "Dinosaurios": "Dinosauri",
   "Rutinas Diarias": "Routine quotidiane",
-  "Nieve": "Neve"
+  "Nieve": "Neve",
+  "Bebidas": "Bevande",
+  "Dulces y snacks": "Dolci e snack"
  }
 }

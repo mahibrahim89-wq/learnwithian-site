@@ -20448,5 +20448,857 @@
     }
    ]
   }
+ },
+ {
+  "episode": "ian-s-toast-and-jam",
+  "group": "drinks",
+  "live_from": "2026-12-08",
+  "written_by": "robot",
+  "es": {
+   "slug": "bebidas-en-ingles",
+   "topic": "Bebidas",
+   "title": "Las bebidas en inglés para niños: 8 palabras con pronunciación | Learn with Ian",
+   "h1": "Las bebidas en inglés para niños",
+   "desc": "Las bebidas en inglés para niños de 2 a 6 años: 8 palabras con su significado y cómo se pronuncian, frases fáciles y un dibujo animado gratis para escucharlas.",
+   "lead": "Ocho palabras en inglés para hablar de lo que tomamos, con lo que significan y cómo se dicen. Léelas con tu hijo, mira el episodio y repitan juntos.",
+   "words": [
+    {
+     "en": "milk",
+     "tr": "leche",
+     "say": "milk"
+    },
+    {
+     "en": "tea",
+     "tr": "té",
+     "say": "ti"
+    },
+    {
+     "en": "cup",
+     "tr": "taza",
+     "say": "cap"
+    },
+    {
+     "en": "water",
+     "tr": "agua",
+     "say": "UÓ-ter"
+    },
+    {
+     "en": "juice",
+     "tr": "jugo",
+     "say": "yus"
+    },
+    {
+     "en": "straw",
+     "tr": "pajita (popote)",
+     "say": "stro"
+    },
+    {
+     "en": "bottle",
+     "tr": "botella",
+     "say": "BÓ-tol"
+    },
+    {
+     "en": "smoothie",
+     "tr": "batido de frutas (licuado)",
+     "say": "SMÚ-di"
+    }
+   ],
+   "phrases": [
+    [
+     "I like milk.",
+     "Me gusta la leche."
+    ],
+    [
+     "Water, please.",
+     "Agua, por favor."
+    ],
+    [
+     "A cup of tea.",
+     "Una taza de té."
+    ]
+   ],
+   "tips": [
+    "A la hora de la merienda, di la palabra en inglés antes de servir: <b>milk</b>, <b>juice</b>. Tu hijo la repite.",
+    "Una bebida por día: hoy el agua es <b>water</b> cada vez que tome un sorbo.",
+    "No corrijas la pronunciación. Repite tú la palabra con calma y sigue jugando."
+   ],
+   "answer": "Las bebidas en inglés se dicen así: <b>water</b> es agua, <b>milk</b> es leche, <b>juice</b> es jugo y <b>tea</b> es té. Ian las enseña con dibujos y frases cortas, para que tu hijo las repita con calma.",
+   "faq": [
+    {
+     "q": "¿A qué edad pueden aprender las bebidas en inglés?",
+     "a": "Esta página está pensada para niños de 2 a 6 años. Los más pequeños empiezan repitiendo una o dos palabras, y los mayores ya pueden decir frases como I like milk."
+    },
+    {
+     "q": "¿Cuántas palabras conviene enseñar al principio?",
+     "a": "Empieza con tres o cuatro, por ejemplo <b>water</b>, <b>milk</b>, <b>juice</b> y <b>cup</b>. Cuando las reconozca sin dudar, agrega una nueva cada pocos días, sin apuro."
+    },
+    {
+     "q": "¿Cómo practico las bebidas en inglés en casa?",
+     "a": "Aprovecha las comidas. Antes de servir, pregunta Water or milk? y deja que tu hijo responda con una sola palabra, como <b>milk</b>. Celebra cada intento aunque la pronunciación no sea perfecta."
+    }
+   ]
+  },
+  "pt": {
+   "slug": "bebidas-em-ingles",
+   "topic": "Bebidas",
+   "title": "As bebidas em inglês para crianças: 8 palavras com pronúncia | Learn with Ian",
+   "h1": "As bebidas em inglês para crianças",
+   "desc": "As bebidas em inglês para crianças de 2 a 6 anos: 8 palavras com o significado e como se pronunciam, frases fáceis e um desenho animado grátis para ouvir.",
+   "lead": "Oito palavras em inglês para falar do que a gente bebe, com o que significam e como se falam. Leia com seu filho, assistam ao episódio e repitam juntos.",
+   "words": [
+    {
+     "en": "milk",
+     "tr": "leite",
+     "say": "mílk"
+    },
+    {
+     "en": "tea",
+     "tr": "chá",
+     "say": "ti"
+    },
+    {
+     "en": "cup",
+     "tr": "xícara",
+     "say": "kâp"
+    },
+    {
+     "en": "water",
+     "tr": "água",
+     "say": "UÓ-ter"
+    },
+    {
+     "en": "juice",
+     "tr": "suco",
+     "say": "djus"
+    },
+    {
+     "en": "straw",
+     "tr": "canudo",
+     "say": "stró"
+    },
+    {
+     "en": "bottle",
+     "tr": "garrafa",
+     "say": "BÓ-tou"
+    },
+    {
+     "en": "smoothie",
+     "tr": "vitamina de frutas",
+     "say": "SMÚ-di"
+    }
+   ],
+   "phrases": [
+    [
+     "I like milk.",
+     "Eu gosto de leite."
+    ],
+    [
+     "Water, please.",
+     "Água, por favor."
+    ],
+    [
+     "A cup of tea.",
+     "Uma xícara de chá."
+    ]
+   ],
+   "tips": [
+    "Na hora do lanche, fale a palavra em inglês antes de servir: <b>milk</b>, <b>juice</b>. Seu filho repete.",
+    "Uma bebida por dia: hoje a água é <b>water</b> toda vez que ele der um gole.",
+    "Não corrija a pronúncia. Repita a palavra com calma e continue brincando."
+   ],
+   "answer": "As bebidas em inglês se dizem assim: <b>water</b> é água, <b>milk</b> é leite, <b>juice</b> é suco e <b>tea</b> é chá. O Ian ensina com desenhos e frases curtas, para a criança repetir com calma.",
+   "faq": [
+    {
+     "q": "Com que idade a criança pode aprender as bebidas em inglês?",
+     "a": "Esta página foi feita para crianças de 2 a 6 anos. Os menores começam repetindo uma ou duas palavras, e os maiores já conseguem dizer frases como I like milk."
+    },
+    {
+     "q": "Quantas palavras devo ensinar no começo?",
+     "a": "Comece com três ou quatro, por exemplo <b>water</b>, <b>milk</b>, <b>juice</b> e <b>cup</b>. Quando a criança reconhecer sem hesitar, acrescente uma nova a cada poucos dias, sem pressa."
+    },
+    {
+     "q": "Como praticar as bebidas em inglês em casa?",
+     "a": "Aproveite as refeições. Antes de servir, pergunte Water or milk? e deixe a criança responder com uma palavra só, como <b>milk</b>. Comemore cada tentativa, mesmo que a pronúncia não saia perfeita."
+    }
+   ]
+  },
+  "fr": {
+   "slug": "boissons-en-anglais-pour-enfants",
+   "topic": "Boissons",
+   "title": "Les boissons en anglais : 8 mots et prononciation | Learn with Ian",
+   "h1": "Les boissons en anglais pour enfants",
+   "desc": "Les boissons en anglais pour enfants de 2 à 6 ans : 8 mots avec leur sens et leur prononciation, des phrases simples et un dessin animé gratuit.",
+   "lead": "Huit mots en anglais pour parler de ce que l'on boit, avec leur sens et leur prononciation. Lisez-les avec votre enfant, regardez l'épisode et répétez ensemble.",
+   "words": [
+    {
+     "en": "milk",
+     "tr": "lait",
+     "say": "milk"
+    },
+    {
+     "en": "tea",
+     "tr": "thé",
+     "say": "ti"
+    },
+    {
+     "en": "cup",
+     "tr": "tasse",
+     "say": "keup"
+    },
+    {
+     "en": "water",
+     "tr": "eau",
+     "say": "OUO-teur"
+    },
+    {
+     "en": "juice",
+     "tr": "jus",
+     "say": "djouss"
+    },
+    {
+     "en": "straw",
+     "tr": "paille",
+     "say": "stro"
+    },
+    {
+     "en": "bottle",
+     "tr": "bouteille",
+     "say": "BO-teul"
+    },
+    {
+     "en": "smoothie",
+     "tr": "smoothie (boisson de fruits mixés)",
+     "say": "SMOU-di"
+    }
+   ],
+   "phrases": [
+    [
+     "I like milk.",
+     "J'aime le lait."
+    ],
+    [
+     "Water, please.",
+     "De l'eau, s'il te plaît."
+    ],
+    [
+     "A cup of tea.",
+     "Une tasse de thé."
+    ]
+   ],
+   "tips": [
+    "À l'heure du goûter, dites le mot en anglais avant de servir : <b>milk</b>, <b>juice</b>. Votre enfant le répète.",
+    "Une boisson par jour : aujourd'hui, l'eau devient <b>water</b> chaque fois que votre enfant boit une gorgée.",
+    "Ne corrigez pas la prononciation. Répétez simplement le mot, calmement, et continuez à jouer."
+   ],
+   "answer": "Voici les boissons en anglais : <b>water</b>, c'est l'eau, <b>milk</b>, c'est le lait, <b>juice</b>, c'est le jus et <b>tea</b>, c'est le thé. Ian les présente avec des dessins et des phrases courtes, pour que votre enfant les répète sans se presser.",
+   "faq": [
+    {
+     "q": "Dès quel âge peut-on apprendre les boissons en anglais ?",
+     "a": "Cette page est pensée pour les enfants de 2 à 6 ans. Les plus petits commencent par répéter un ou deux mots, et les plus grands peuvent déjà dire des phrases comme I like milk."
+    },
+    {
+     "q": "Combien de mots faut-il enseigner au début ?",
+     "a": "Commencez par trois ou quatre, par exemple <b>water</b>, <b>milk</b>, <b>juice</b> et <b>cup</b>. Quand votre enfant les reconnaît sans hésiter, ajoutez-en un nouveau tous les quelques jours, sans vous presser."
+    },
+    {
+     "q": "Comment pratiquer les boissons en anglais à la maison ?",
+     "a": "Profitez des repas. Avant de servir, demandez Water or milk? et laissez votre enfant répondre en un seul mot, comme <b>milk</b>. Félicitez chaque essai, même si la prononciation n'est pas parfaite."
+    }
+   ]
+  },
+  "de": {
+   "slug": "getraenke-auf-englisch-fuer-kinder",
+   "topic": "Getränke",
+   "title": "Getränke auf Englisch für Kinder: 8 Wörter | Learn with Ian",
+   "h1": "Getränke auf Englisch für Kinder",
+   "desc": "Getränke auf Englisch für Kinder von 2 bis 6 Jahren: 8 Wörter mit Bedeutung und Aussprache, einfache Sätze und ein kostenloser Cartoon zum Anhören.",
+   "lead": "Acht englische Wörter für alles, was wir trinken, mit Bedeutung und Aussprache. Lies sie mit deinem Kind, schaut euch die Folge an und sprecht gemeinsam nach.",
+   "words": [
+    {
+     "en": "milk",
+     "tr": "Milch",
+     "say": "milk"
+    },
+    {
+     "en": "tea",
+     "tr": "Tee",
+     "say": "ti"
+    },
+    {
+     "en": "cup",
+     "tr": "Tasse",
+     "say": "kapp"
+    },
+    {
+     "en": "water",
+     "tr": "Wasser",
+     "say": "WOH-ter"
+    },
+    {
+     "en": "juice",
+     "tr": "Saft",
+     "say": "dschuhs"
+    },
+    {
+     "en": "straw",
+     "tr": "Strohhalm",
+     "say": "stroh"
+    },
+    {
+     "en": "bottle",
+     "tr": "Flasche",
+     "say": "BOT-tl"
+    },
+    {
+     "en": "smoothie",
+     "tr": "Smoothie (Fruchtshake)",
+     "say": "SMUH-di"
+    }
+   ],
+   "phrases": [
+    [
+     "I like milk.",
+     "Ich mag Milch."
+    ],
+    [
+     "Water, please.",
+     "Wasser, bitte."
+    ],
+    [
+     "A cup of tea.",
+     "Eine Tasse Tee."
+    ]
+   ],
+   "tips": [
+    "Sag zur Snackzeit das englische Wort, bevor du einschenkst: <b>milk</b>, <b>juice</b>. Dein Kind spricht es nach.",
+    "Ein Getränk pro Tag: Heute heißt Wasser <b>water</b>, bei jedem Schluck.",
+    "Verbessere die Aussprache nicht. Sag das Wort selbst noch einmal in Ruhe und spielt weiter."
+   ],
+   "answer": "Die Getränke heißen auf Englisch so: <b>water</b> ist Wasser, <b>milk</b> ist Milch, <b>juice</b> ist Saft und <b>tea</b> ist Tee. Ian zeigt sie mit Bildern und kurzen Sätzen, damit dein Kind sie in Ruhe nachsprechen kann.",
+   "faq": [
+    {
+     "q": "Ab welchem Alter können Kinder Getränke auf Englisch lernen?",
+     "a": "Diese Seite ist für Kinder von 2 bis 6 Jahren gedacht. Die Kleinsten beginnen damit, ein oder zwei Wörter nachzusprechen. Die Größeren können schon Sätze sagen wie I like milk."
+    },
+    {
+     "q": "Wie viele Wörter sollte ich am Anfang beibringen?",
+     "a": "Fang mit drei oder vier an, zum Beispiel <b>water</b>, <b>milk</b>, <b>juice</b> und <b>cup</b>. Wenn dein Kind sie sicher erkennt, nimm alle paar Tage ein neues dazu, ganz ohne Eile."
+    },
+    {
+     "q": "Wie übe ich Getränke auf Englisch zu Hause?",
+     "a": "Nutze die Mahlzeiten. Frag vor dem Einschenken Water or milk? und lass dein Kind mit einem einzigen Wort antworten, zum Beispiel <b>milk</b>. Freu dich über jeden Versuch, auch wenn die Aussprache nicht perfekt ist."
+    }
+   ]
+  },
+  "it": {
+   "slug": "bevande-in-inglese-per-bambini",
+   "topic": "Bevande",
+   "title": "Bevande in inglese per bambini: 8 parole e pronuncia | Learn with Ian",
+   "h1": "Le bevande in inglese per bambini",
+   "desc": "Le bevande in inglese per bambini da 2 a 6 anni: 8 parole con significato e pronuncia, frasi semplici e un cartone animato gratis per ascoltarle.",
+   "lead": "Otto parole in inglese per parlare di ciò che beviamo, con il loro significato e come si pronunciano. Leggile con tuo figlio, guarda l'episodio e ripetete insieme.",
+   "words": [
+    {
+     "en": "milk",
+     "tr": "latte",
+     "say": "milk"
+    },
+    {
+     "en": "tea",
+     "tr": "tè",
+     "say": "tì"
+    },
+    {
+     "en": "cup",
+     "tr": "tazza",
+     "say": "cap"
+    },
+    {
+     "en": "water",
+     "tr": "acqua",
+     "say": "UÒ-ter"
+    },
+    {
+     "en": "juice",
+     "tr": "succo di frutta",
+     "say": "giùs"
+    },
+    {
+     "en": "straw",
+     "tr": "cannuccia",
+     "say": "strò"
+    },
+    {
+     "en": "bottle",
+     "tr": "bottiglia",
+     "say": "BÒ-tol"
+    },
+    {
+     "en": "smoothie",
+     "tr": "frullato di frutta",
+     "say": "SMÙ-di"
+    }
+   ],
+   "phrases": [
+    [
+     "I like milk.",
+     "Mi piace il latte."
+    ],
+    [
+     "Water, please.",
+     "Acqua, per favore."
+    ],
+    [
+     "A cup of tea.",
+     "Una tazza di tè."
+    ]
+   ],
+   "tips": [
+    "All'ora della merenda, di' la parola in inglese prima di servire: <b>milk</b>, <b>juice</b>. Tuo figlio la ripete.",
+    "Una bevanda al giorno: oggi l'acqua è <b>water</b> ogni volta che beve un sorso.",
+    "Non correggere la pronuncia. Ripeti tu la parola con calma e continua a giocare."
+   ],
+   "answer": "Le bevande in inglese si dicono così: <b>water</b> è acqua, <b>milk</b> è latte, <b>juice</b> è succo e <b>tea</b> è tè. Ian le insegna con disegni e frasi brevi, perché tuo figlio le ripeta con calma.",
+   "faq": [
+    {
+     "q": "A che età si possono imparare le bevande in inglese?",
+     "a": "Questa pagina è pensata per bambini da 2 a 6 anni. I più piccoli iniziano ripetendo una o due parole, e i più grandi possono già dire frasi come I like milk."
+    },
+    {
+     "q": "Quante parole conviene insegnare all'inizio?",
+     "a": "Comincia con tre o quattro, per esempio <b>water</b>, <b>milk</b>, <b>juice</b> e <b>cup</b>. Quando le riconosce senza esitare, aggiungine una nuova ogni pochi giorni, senza fretta."
+    },
+    {
+     "q": "Come posso praticare le bevande in inglese a casa?",
+     "a": "Approfitta dei pasti. Prima di servire, chiedi Water or milk? e lascia che tuo figlio risponda con una sola parola, come <b>milk</b>. Festeggia ogni tentativo, anche se la pronuncia non è perfetta."
+    }
+   ]
+  }
+ },
+ {
+  "episode": "ian-s-toast-and-jam",
+  "group": "sweets",
+  "live_from": "2026-12-08",
+  "written_by": "robot",
+  "es": {
+   "slug": "dulces-y-snacks-en-ingles",
+   "topic": "Dulces y snacks",
+   "title": "Dulces y snacks en inglés para niños: 8 palabras con pronunciación | Learn with Ian",
+   "h1": "Dulces y snacks en inglés para niños",
+   "desc": "Dulces y snacks en inglés para niños de 2 a 6 años: 8 palabras con su significado y cómo se pronuncian, frases fáciles y un dibujo animado gratis para escucharlas.",
+   "lead": "Ocho palabras en inglés de dulces y snacks, con lo que significan y cómo se dicen. Lee la lista con tu hijo, mira el episodio y repitan juntos.",
+   "words": [
+    {
+     "en": "cake",
+     "tr": "pastel",
+     "say": "keik"
+    },
+    {
+     "en": "cookie",
+     "tr": "galleta",
+     "say": "KU-ki"
+    },
+    {
+     "en": "candy",
+     "tr": "caramelo",
+     "say": "KAN-di"
+    },
+    {
+     "en": "ice cream",
+     "tr": "helado",
+     "say": "AIS-krim"
+    },
+    {
+     "en": "chocolate",
+     "tr": "chocolate",
+     "say": "CHOK-lit"
+    },
+    {
+     "en": "popcorn",
+     "tr": "palomitas",
+     "say": "POP-korn"
+    },
+    {
+     "en": "cupcake",
+     "tr": "pastelito",
+     "say": "KAP-keik"
+    },
+    {
+     "en": "cracker",
+     "tr": "galleta salada",
+     "say": "KRA-ker"
+    }
+   ],
+   "phrases": [
+    [
+     "I like cake.",
+     "Me gusta el pastel."
+    ],
+    [
+     "I want ice cream.",
+     "Quiero un helado."
+    ],
+    [
+     "The cookie is yummy.",
+     "La galleta está rica."
+    ]
+   ],
+   "tips": [
+    "Cuando sea la hora del snack, di la palabra en inglés, por ejemplo <b>cookie</b>, y tu hijo la repite.",
+    "Juega a comer de mentira: finge que tienes un <b>cupcake</b> en la mano y pregunta What do you want?",
+    "No corrijas la pronunciación. Repite tú la palabra con calma y sigue jugando."
+   ],
+   "answer": "Los dulces y snacks en inglés se dicen así: <b>cake</b> es pastel, <b>cookie</b> es galleta, <b>candy</b> es caramelo y <b>ice cream</b> es helado. Ian los enseña con dibujos y frases cortas, para que tu hijo los repita con calma.",
+   "faq": [
+    {
+     "q": "¿A qué edad pueden aprender los dulces y snacks en inglés?",
+     "a": "Esta página está pensada para niños de 2 a 6 años. Los más pequeños empiezan repitiendo una o dos palabras, y los mayores ya pueden decir frases como I like cake."
+    },
+    {
+     "q": "¿Cuántas palabras conviene enseñar al principio?",
+     "a": "Empieza con tres o cuatro, por ejemplo <b>cake</b>, <b>cookie</b>, <b>candy</b> y <b>ice cream</b>. Cuando las reconozca sin dudar, agrega una nueva cada pocos días, sin apuro."
+    },
+    {
+     "q": "¿Cómo practico estas palabras en inglés en casa?",
+     "a": "Usa la hora del snack para jugar. Pregunta What do you want? y deja que tu hijo responda con una sola palabra, como <b>popcorn</b>. Celebra cada intento aunque la pronunciación no sea perfecta."
+    }
+   ]
+  },
+  "pt": {
+   "slug": "doces-e-lanches-em-ingles",
+   "topic": "Doces e lanches",
+   "title": "Doces e lanches em inglês para crianças: 8 palavras com pronúncia | Learn with Ian",
+   "h1": "Doces e lanches em inglês para crianças",
+   "desc": "Doces e lanches em inglês para crianças de 2 a 6 anos: 8 palavras com o significado e como se pronunciam, frases fáceis e um desenho animado grátis para ouvir.",
+   "lead": "Oito palavras em inglês de doces e lanches, com o que significam e como se falam. Leia a lista com seu filho, assistam ao episódio e repitam juntos.",
+   "words": [
+    {
+     "en": "cake",
+     "tr": "bolo",
+     "say": "quêik"
+    },
+    {
+     "en": "cookie",
+     "tr": "biscoito",
+     "say": "CÚ-qui"
+    },
+    {
+     "en": "candy",
+     "tr": "bala",
+     "say": "QUÉN-di"
+    },
+    {
+     "en": "ice cream",
+     "tr": "sorvete",
+     "say": "ÁIS-crim"
+    },
+    {
+     "en": "chocolate",
+     "tr": "chocolate",
+     "say": "TCHÓK-lit"
+    },
+    {
+     "en": "popcorn",
+     "tr": "pipoca",
+     "say": "PÓP-côrn"
+    },
+    {
+     "en": "cupcake",
+     "tr": "bolinho",
+     "say": "CÂP-quêik"
+    },
+    {
+     "en": "cracker",
+     "tr": "biscoito salgado",
+     "say": "CRÉ-quer"
+    }
+   ],
+   "phrases": [
+    [
+     "I like cake.",
+     "Eu gosto de bolo."
+    ],
+    [
+     "I want ice cream.",
+     "Eu quero sorvete."
+    ],
+    [
+     "The cookie is yummy.",
+     "O biscoito está gostoso."
+    ]
+   ],
+   "tips": [
+    "Na hora do lanche, fale a palavra em inglês, por exemplo <b>cookie</b>, e seu filho repete.",
+    "Brinque de comer de mentirinha: finja que tem um <b>cupcake</b> na mão e pergunte What do you want?",
+    "Não corrija a pronúncia. Repita a palavra com calma e continue brincando."
+   ],
+   "answer": "Os doces e lanches em inglês se dizem assim: <b>cake</b> é bolo, <b>cookie</b> é biscoito, <b>candy</b> é bala e <b>ice cream</b> é sorvete. O Ian ensina com desenhos e frases curtas, para a criança repetir com calma.",
+   "faq": [
+    {
+     "q": "Com que idade a criança pode aprender doces e lanches em inglês?",
+     "a": "Esta página foi feita para crianças de 2 a 6 anos. Os menores começam repetindo uma ou duas palavras, e os maiores já conseguem dizer frases como I like cake."
+    },
+    {
+     "q": "Quantas palavras devo ensinar no começo?",
+     "a": "Comece com três ou quatro, por exemplo <b>cake</b>, <b>cookie</b>, <b>candy</b> e <b>ice cream</b>. Quando a criança reconhecer sem hesitar, acrescente uma nova a cada poucos dias, sem pressa."
+    },
+    {
+     "q": "Como praticar essas palavras em inglês em casa?",
+     "a": "Aproveite a hora do lanche para brincar. Pergunte What do you want? e deixe a criança responder com uma palavra só, como <b>popcorn</b>. Comemore cada tentativa, mesmo que a pronúncia não saia perfeita."
+    }
+   ]
+  },
+  "fr": {
+   "slug": "bonbons-et-gouters-en-anglais",
+   "topic": "Bonbons et goûters",
+   "title": "Bonbons et goûters en anglais : 8 mots | Learn with Ian",
+   "h1": "Bonbons et goûters en anglais pour enfants",
+   "desc": "Bonbons et goûters en anglais pour enfants de 2 à 6 ans : 8 mots avec leur sens et leur prononciation, des phrases simples et un dessin animé gratuit.",
+   "lead": "Huit mots anglais pour parler de bonbons et de goûters, avec leur sens et leur prononciation. Lisez la liste avec votre enfant, regardez l'épisode et répétez ensemble.",
+   "words": [
+    {
+     "en": "cake",
+     "tr": "gâteau",
+     "say": "keïk"
+    },
+    {
+     "en": "cookie",
+     "tr": "biscuit",
+     "say": "KOU-ki"
+    },
+    {
+     "en": "candy",
+     "tr": "bonbon",
+     "say": "KAN-di"
+    },
+    {
+     "en": "ice cream",
+     "tr": "glace",
+     "say": "AÏS-krim"
+    },
+    {
+     "en": "chocolate",
+     "tr": "chocolat",
+     "say": "TCHOK-lit"
+    },
+    {
+     "en": "popcorn",
+     "tr": "pop-corn",
+     "say": "POP-korn"
+    },
+    {
+     "en": "cupcake",
+     "tr": "petit gâteau",
+     "say": "KEUP-keïk"
+    },
+    {
+     "en": "cracker",
+     "tr": "biscuit salé",
+     "say": "KRA-keur"
+    }
+   ],
+   "phrases": [
+    [
+     "I like cake.",
+     "J'aime le gâteau."
+    ],
+    [
+     "I want ice cream.",
+     "Je veux une glace."
+    ],
+    [
+     "The cookie is yummy.",
+     "Le biscuit est délicieux."
+    ]
+   ],
+   "tips": [
+    "À l'heure du goûter, dites le mot en anglais, par exemple <b>cookie</b>, et votre enfant le répète.",
+    "Jouez à la dînette : faites semblant de tenir un <b>cupcake</b> dans la main et demandez What do you want?",
+    "Ne corrigez pas la prononciation. Répétez le mot calmement, puis continuez à jouer."
+   ],
+   "answer": "Voici les bonbons et goûters en anglais : <b>cake</b> veut dire gâteau, <b>cookie</b> biscuit, <b>candy</b> bonbon et <b>ice cream</b> glace. Ian les présente avec des dessins et des phrases courtes, pour que votre enfant les répète tranquillement.",
+   "faq": [
+    {
+     "q": "À partir de quel âge peut-on apprendre les bonbons et goûters en anglais ?",
+     "a": "Cette page est pensée pour les enfants de 2 à 6 ans. Les plus petits commencent par répéter un ou deux mots, et les plus grands peuvent déjà dire des phrases comme I like cake."
+    },
+    {
+     "q": "Combien de mots faut-il enseigner au début ?",
+     "a": "Commencez par trois ou quatre mots, par exemple <b>cake</b>, <b>cookie</b>, <b>candy</b> et <b>ice cream</b>. Quand votre enfant les reconnaît sans hésiter, ajoutez-en un nouveau tous les quelques jours, sans vous presser."
+    },
+    {
+     "q": "Comment pratiquer ces mots en anglais à la maison ?",
+     "a": "Profitez de l'heure du goûter pour jouer. Demandez What do you want? et laissez votre enfant répondre avec un seul mot, comme <b>popcorn</b>. Félicitez chaque essai, même si la prononciation n'est pas parfaite."
+    }
+   ]
+  },
+  "de": {
+   "slug": "suessigkeiten-und-snacks-auf-englisch",
+   "topic": "Süßigkeiten und Snacks",
+   "title": "Süßigkeiten und Snacks auf Englisch: 8 Wörter | Learn with Ian",
+   "h1": "Süßigkeiten und Snacks auf Englisch für Kinder",
+   "desc": "Süßigkeiten und Snacks auf Englisch für Kinder von 2 bis 6 Jahren: 8 Wörter mit Bedeutung und Aussprache, einfache Sätze und ein kostenloser Cartoon.",
+   "lead": "Acht englische Wörter für Süßigkeiten und Snacks, mit Bedeutung und Aussprache. Lies die Liste mit deinem Kind, schau die Folge und sprecht gemeinsam nach.",
+   "words": [
+    {
+     "en": "cake",
+     "tr": "Kuchen",
+     "say": "kejk"
+    },
+    {
+     "en": "cookie",
+     "tr": "Keks",
+     "say": "KU-ki"
+    },
+    {
+     "en": "candy",
+     "tr": "Bonbon",
+     "say": "KÄN-di"
+    },
+    {
+     "en": "ice cream",
+     "tr": "Eis",
+     "say": "AIS-kriem"
+    },
+    {
+     "en": "chocolate",
+     "tr": "Schokolade",
+     "say": "TSCHOK-lit"
+    },
+    {
+     "en": "popcorn",
+     "tr": "Popcorn",
+     "say": "POP-korn"
+    },
+    {
+     "en": "cupcake",
+     "tr": "Cupcake, Törtchen",
+     "say": "KAP-kejk"
+    },
+    {
+     "en": "cracker",
+     "tr": "Salzcracker",
+     "say": "KRÄ-ker"
+    }
+   ],
+   "phrases": [
+    [
+     "I like cake.",
+     "Ich mag Kuchen."
+    ],
+    [
+     "I want ice cream.",
+     "Ich möchte ein Eis."
+    ],
+    [
+     "The cookie is yummy.",
+     "Der Keks ist lecker."
+    ]
+   ],
+   "tips": [
+    "Wenn Snackzeit ist, sag das Wort auf Englisch, zum Beispiel <b>cookie</b>, und dein Kind spricht es nach.",
+    "Spielt Essen: Tu so, als hättest du einen <b>cupcake</b> in der Hand, und frag: What do you want?",
+    "Verbessere die Aussprache nicht. Sag das Wort noch einmal in Ruhe und spielt einfach weiter."
+   ],
+   "answer": "Süßigkeiten und Snacks heißen auf Englisch so: <b>cake</b> ist Kuchen, <b>cookie</b> ist Keks, <b>candy</b> ist Bonbon und <b>ice cream</b> ist Eis. Ian zeigt sie mit Bildern und kurzen Sätzen, damit dein Kind sie in Ruhe nachsprechen kann.",
+   "faq": [
+    {
+     "q": "Ab welchem Alter können Kinder Süßigkeiten und Snacks auf Englisch lernen?",
+     "a": "Diese Seite ist für Kinder von 2 bis 6 Jahren gedacht. Die Kleinsten sprechen zuerst ein oder zwei Wörter nach. Die Größeren können schon Sätze sagen wie I like cake."
+    },
+    {
+     "q": "Wie viele Wörter sollte ich am Anfang beibringen?",
+     "a": "Fang mit drei oder vier Wörtern an, zum Beispiel <b>cake</b>, <b>cookie</b>, <b>candy</b> und <b>ice cream</b>. Wenn dein Kind sie sicher erkennt, nimm alle paar Tage ein neues dazu, ganz ohne Eile."
+    },
+    {
+     "q": "Wie übe ich diese englischen Wörter zu Hause?",
+     "a": "Nutze die Snackzeit zum Spielen. Frag What do you want? und lass dein Kind mit einem einzigen Wort antworten, zum Beispiel <b>popcorn</b>. Freu dich über jeden Versuch, auch wenn die Aussprache nicht perfekt ist."
+    }
+   ]
+  },
+  "it": {
+   "slug": "dolci-e-snack-in-inglese-per-bambini",
+   "topic": "Dolci e snack",
+   "title": "Dolci e snack in inglese: 8 parole con pronuncia | Learn with Ian",
+   "h1": "Dolci e snack in inglese per bambini",
+   "desc": "Dolci e snack in inglese per bambini da 2 a 6 anni: 8 parole con significato e pronuncia, frasi facili e un cartone animato gratis.",
+   "lead": "Otto parole inglesi di dolci e snack, con il loro significato e come si pronunciano. Leggi la lista con il tuo bambino, guarda l'episodio e ripetete insieme.",
+   "words": [
+    {
+     "en": "cake",
+     "tr": "torta",
+     "say": "keik"
+    },
+    {
+     "en": "cookie",
+     "tr": "biscotto",
+     "say": "CU-chi"
+    },
+    {
+     "en": "candy",
+     "tr": "caramella",
+     "say": "KEN-di"
+    },
+    {
+     "en": "ice cream",
+     "tr": "gelato",
+     "say": "AIS-crim"
+    },
+    {
+     "en": "chocolate",
+     "tr": "cioccolato",
+     "say": "CIOC-let"
+    },
+    {
+     "en": "popcorn",
+     "tr": "popcorn",
+     "say": "POP-corn"
+    },
+    {
+     "en": "cupcake",
+     "tr": "tortina",
+     "say": "CAP-keik"
+    },
+    {
+     "en": "cracker",
+     "tr": "cracker salato",
+     "say": "CRÈ-ker"
+    }
+   ],
+   "phrases": [
+    [
+     "I like cake.",
+     "Mi piace la torta."
+    ],
+    [
+     "I want ice cream.",
+     "Voglio un gelato."
+    ],
+    [
+     "The cookie is yummy.",
+     "Il biscotto è buonissimo."
+    ]
+   ],
+   "tips": [
+    "Quando è l'ora dello spuntino, di' la parola in inglese, per esempio <b>cookie</b>, e il tuo bambino la ripete.",
+    "Gioca a mangiare per finta: fai finta di avere un <b>cupcake</b> in mano e chiedi What do you want?",
+    "Non correggere la pronuncia. Ripeti tu la parola con calma e continua a giocare."
+   ],
+   "answer": "I dolci e gli snack in inglese si dicono così: <b>cake</b> è torta, <b>cookie</b> è biscotto, <b>candy</b> è caramella e <b>ice cream</b> è gelato. Ian li insegna con disegni e frasi brevi, perché il tuo bambino li ripeta con calma.",
+   "faq": [
+    {
+     "q": "A che età si possono imparare dolci e snack in inglese?",
+     "a": "Questa pagina è pensata per bambini da 2 a 6 anni. I più piccoli iniziano ripetendo una o due parole, i più grandi possono già dire frasi come I like cake."
+    },
+    {
+     "q": "Quante parole conviene insegnare all'inizio?",
+     "a": "Comincia con tre o quattro, per esempio <b>cake</b>, <b>cookie</b>, <b>candy</b> e <b>ice cream</b>. Quando le riconosce senza esitare, aggiungine una nuova ogni pochi giorni, senza fretta."
+    },
+    {
+     "q": "Come faccio esercitare queste parole in inglese a casa?",
+     "a": "Usa l'ora dello spuntino per giocare. Chiedi What do you want? e lascia che il tuo bambino risponda con una sola parola, come <b>popcorn</b>. Festeggia ogni tentativo, anche se la pronuncia non è perfetta."
+    }
+   ]
+  }
  }
 ]
