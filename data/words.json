@@ -19596,5 +19596,857 @@
     }
    ]
   }
+ },
+ {
+  "episode": "zoo-day",
+  "group": "dinosaurs",
+  "live_from": "2026-12-08",
+  "written_by": "robot",
+  "es": {
+   "slug": "dinosaurios-en-ingles",
+   "topic": "Dinosaurios",
+   "title": "Los dinosaurios en inglés para niños: 8 palabras con pronunciación | Learn with Ian",
+   "h1": "Los dinosaurios en inglés para niños",
+   "desc": "Los dinosaurios en inglés para niños de 2 a 6 años: 8 palabras con su significado y cómo se pronuncian, frases fáciles y un dibujo animado gratis.",
+   "lead": "Ocho palabras de dinosaurios en inglés, con lo que significan y cómo se dicen. Lee la lista con tu hijo, mira el episodio y repitan juntos.",
+   "words": [
+    {
+     "en": "egg",
+     "tr": "huevo",
+     "say": "eg"
+    },
+    {
+     "en": "big",
+     "tr": "grande",
+     "say": "big"
+    },
+    {
+     "en": "small",
+     "tr": "pequeño",
+     "say": "smol"
+    },
+    {
+     "en": "tail",
+     "tr": "cola",
+     "say": "teil"
+    },
+    {
+     "en": "teeth",
+     "tr": "dientes",
+     "say": "tiz"
+    },
+    {
+     "en": "roar",
+     "tr": "rugido",
+     "say": "ror"
+    },
+    {
+     "en": "dinosaur",
+     "tr": "dinosaurio",
+     "say": "DAI-no-sor"
+    },
+    {
+     "en": "footprint",
+     "tr": "huella",
+     "say": "FUT-print"
+    }
+   ],
+   "phrases": [
+    [
+     "The egg is small.",
+     "El huevo es pequeño."
+    ],
+    [
+     "The dinosaur has big teeth.",
+     "El dinosaurio tiene dientes grandes."
+    ],
+    [
+     "I see a footprint.",
+     "Veo una huella."
+    ]
+   ],
+   "tips": [
+    "Camina como un dinosaurio y di <b>big</b> con voz grave. Luego di <b>small</b> con voz bajita.",
+    "Haz un gran rugido juntos: <b>roar</b>. A los niños les encanta repetirlo.",
+    "No corrijas la pronunciación. Repite tú la palabra con calma y sigue jugando."
+   ],
+   "answer": "Los dinosaurios en inglés se dicen así: <b>dinosaur</b> es dinosaurio, <b>egg</b> es huevo, <b>tail</b> es cola y <b>roar</b> es rugido. Ian enseña con dibujos y frases cortas, para que tu hijo repita con calma.",
+   "faq": [
+    {
+     "q": "¿A qué edad pueden aprender los dinosaurios en inglés?",
+     "a": "Esta página está pensada para niños de 2 a 6 años. Los más pequeños empiezan repitiendo una o dos palabras, como <b>roar</b>, y los mayores ya pueden decir frases como The dinosaur is big."
+    },
+    {
+     "q": "¿Cuántas palabras conviene enseñar al principio?",
+     "a": "Empieza con tres o cuatro, por ejemplo <b>egg</b>, <b>big</b>, <b>small</b> y <b>tail</b>. Cuando tu hijo las diga sin dudar, agrega una nueva cada pocos días, sin apuro."
+    },
+    {
+     "q": "¿Cómo practico los dinosaurios en inglés en casa?",
+     "a": "Jueguen a ser dinosaurios: caminen con pasos grandes, busquen una <b>footprint</b> imaginaria y rujan juntos. Celebra cada intento aunque la pronunciación no sea perfecta."
+    }
+   ]
+  },
+  "pt": {
+   "slug": "dinossauros-em-ingles",
+   "topic": "Dinossauros",
+   "title": "Os dinossauros em inglês para crianças: 8 palavras com pronúncia | Learn with Ian",
+   "h1": "Os dinossauros em inglês para crianças",
+   "desc": "Os dinossauros em inglês para crianças de 2 a 6 anos: 8 palavras com o significado e como se pronunciam, frases fáceis e um desenho animado grátis.",
+   "lead": "Oito palavras de dinossauros em inglês, com o que significam e como se falam. Leia a lista com seu filho, assistam ao episódio e repitam juntos.",
+   "words": [
+    {
+     "en": "egg",
+     "tr": "ovo",
+     "say": "ég"
+    },
+    {
+     "en": "big",
+     "tr": "grande",
+     "say": "big"
+    },
+    {
+     "en": "small",
+     "tr": "pequeno",
+     "say": "smól"
+    },
+    {
+     "en": "tail",
+     "tr": "cauda",
+     "say": "têil"
+    },
+    {
+     "en": "teeth",
+     "tr": "dentes",
+     "say": "tiz"
+    },
+    {
+     "en": "roar",
+     "tr": "rugido",
+     "say": "rór"
+    },
+    {
+     "en": "dinosaur",
+     "tr": "dinossauro",
+     "say": "DÁI-no-sór"
+    },
+    {
+     "en": "footprint",
+     "tr": "pegada",
+     "say": "FÚT-print"
+    }
+   ],
+   "phrases": [
+    [
+     "The egg is small.",
+     "O ovo é pequeno."
+    ],
+    [
+     "The dinosaur has big teeth.",
+     "O dinossauro tem dentes grandes."
+    ],
+    [
+     "I see a footprint.",
+     "Eu vejo uma pegada."
+    ]
+   ],
+   "tips": [
+    "Ande como um dinossauro e fale <b>big</b> com voz grossa. Depois fale <b>small</b> com voz bem baixinha.",
+    "Deem um grande rugido juntos: <b>roar</b>. As crianças adoram repetir.",
+    "Não corrija a pronúncia. Repita a palavra com calma e continue brincando."
+   ],
+   "answer": "Os dinossauros em inglês se dizem assim: <b>dinosaur</b> é dinossauro, <b>egg</b> é ovo, <b>tail</b> é cauda e <b>roar</b> é rugido. O Ian ensina com desenhos e frases curtas, para a criança repetir com calma.",
+   "faq": [
+    {
+     "q": "Com que idade a criança pode aprender os dinossauros em inglês?",
+     "a": "Esta página foi feita para crianças de 2 a 6 anos. Os menores começam repetindo uma ou duas palavras, como <b>roar</b>, e os maiores já conseguem dizer frases como The dinosaur is big."
+    },
+    {
+     "q": "Quantas palavras devo ensinar no começo?",
+     "a": "Comece com três ou quatro, por exemplo <b>egg</b>, <b>big</b>, <b>small</b> e <b>tail</b>. Quando a criança falar sem hesitar, acrescente uma nova a cada poucos dias, sem pressa."
+    },
+    {
+     "q": "Como praticar os dinossauros em inglês em casa?",
+     "a": "Brinquem de ser dinossauros: andem com passos grandes, procurem uma <b>footprint</b> imaginária e rujam juntos. Comemore cada tentativa, mesmo que a pronúncia não saia perfeita."
+    }
+   ]
+  },
+  "fr": {
+   "slug": "dinosaures-en-anglais-pour-enfants",
+   "topic": "Dinosaures",
+   "title": "Dinosaures en anglais pour enfants : 8 mots | Learn with Ian",
+   "h1": "Les dinosaures en anglais pour enfants",
+   "desc": "Les dinosaures en anglais pour enfants de 2 à 6 ans : 8 mots avec leur sens et leur prononciation, des phrases faciles et un dessin animé gratuit.",
+   "lead": "Huit mots de dinosaures en anglais, avec leur sens et leur prononciation. Lisez la liste avec votre enfant, regardez l'épisode et répétez ensemble.",
+   "words": [
+    {
+     "en": "egg",
+     "tr": "œuf",
+     "say": "èg"
+    },
+    {
+     "en": "big",
+     "tr": "grand",
+     "say": "bigue"
+    },
+    {
+     "en": "small",
+     "tr": "petit",
+     "say": "smôl"
+    },
+    {
+     "en": "tail",
+     "tr": "queue",
+     "say": "téïl"
+    },
+    {
+     "en": "teeth",
+     "tr": "dents",
+     "say": "tiss"
+    },
+    {
+     "en": "roar",
+     "tr": "rugissement",
+     "say": "rôr"
+    },
+    {
+     "en": "dinosaur",
+     "tr": "dinosaure",
+     "say": "DAÏ-no-sor"
+    },
+    {
+     "en": "footprint",
+     "tr": "empreinte de pas",
+     "say": "FOUT-print"
+    }
+   ],
+   "phrases": [
+    [
+     "The egg is small.",
+     "L'œuf est petit."
+    ],
+    [
+     "The dinosaur has big teeth.",
+     "Le dinosaure a de grandes dents."
+    ],
+    [
+     "I see a footprint.",
+     "Je vois une empreinte de pas."
+    ]
+   ],
+   "tips": [
+    "Marchez comme un dinosaure et dites <b>big</b> d'une voix grave. Ensuite, dites <b>small</b> d'une toute petite voix.",
+    "Faites un grand rugissement ensemble : <b>roar</b>. Les enfants adorent le répéter.",
+    "Ne corrigez pas la prononciation. Répétez simplement le mot, calmement, et continuez à jouer."
+   ],
+   "answer": "Voici comment dire les dinosaures en anglais : <b>dinosaur</b> veut dire dinosaure, <b>egg</b> veut dire œuf, <b>tail</b> veut dire queue et <b>roar</b> veut dire rugissement. Ian enseigne avec des dessins et des phrases courtes, pour que votre enfant répète à son rythme.",
+   "faq": [
+    {
+     "q": "À quel âge peut-on apprendre les dinosaures en anglais ?",
+     "a": "Cette page est pensée pour les enfants de 2 à 6 ans. Les plus petits commencent par répéter un ou deux mots, comme <b>roar</b>, et les plus grands peuvent déjà dire des phrases comme The dinosaur is big."
+    },
+    {
+     "q": "Combien de mots faut-il enseigner au début ?",
+     "a": "Commencez par trois ou quatre mots, par exemple <b>egg</b>, <b>big</b>, <b>small</b> et <b>tail</b>. Quand votre enfant les dit sans hésiter, ajoutez-en un nouveau tous les quelques jours, sans vous presser."
+    },
+    {
+     "q": "Comment pratiquer les dinosaures en anglais à la maison ?",
+     "a": "Jouez à être des dinosaures : marchez à grands pas, cherchez une <b>footprint</b> imaginaire et rugissez ensemble. Félicitez chaque essai, même si la prononciation n'est pas parfaite."
+    }
+   ]
+  },
+  "de": {
+   "slug": "dinosaurier-auf-englisch-kinder",
+   "topic": "Dinosaurier",
+   "title": "Dinosaurier auf Englisch: 8 Wörter mit Aussprache | Learn with Ian",
+   "h1": "Dinosaurier auf Englisch für Kinder",
+   "desc": "Dinosaurier auf Englisch für Kinder von 2 bis 6 Jahren: 8 Wörter mit Bedeutung und Aussprache, einfache Sätze und ein kostenloser Cartoon.",
+   "lead": "Acht Dinosaurier-Wörter auf Englisch, mit Bedeutung und Aussprache. Lies die Liste mit deinem Kind, schau die Folge an und sprecht gemeinsam nach.",
+   "words": [
+    {
+     "en": "egg",
+     "tr": "das Ei",
+     "say": "ägg"
+    },
+    {
+     "en": "big",
+     "tr": "groß",
+     "say": "bigg"
+    },
+    {
+     "en": "small",
+     "tr": "klein",
+     "say": "smohl"
+    },
+    {
+     "en": "tail",
+     "tr": "der Schwanz",
+     "say": "teil"
+    },
+    {
+     "en": "teeth",
+     "tr": "die Zähne",
+     "say": "tihs"
+    },
+    {
+     "en": "roar",
+     "tr": "das Brüllen",
+     "say": "rohr"
+    },
+    {
+     "en": "dinosaur",
+     "tr": "der Dinosaurier",
+     "say": "DAI-no-sohr"
+    },
+    {
+     "en": "footprint",
+     "tr": "der Fußabdruck",
+     "say": "FUTT-print"
+    }
+   ],
+   "phrases": [
+    [
+     "The egg is small.",
+     "Das Ei ist klein."
+    ],
+    [
+     "The dinosaur has big teeth.",
+     "Der Dinosaurier hat große Zähne."
+    ],
+    [
+     "I see a footprint.",
+     "Ich sehe einen Fußabdruck."
+    ]
+   ],
+   "tips": [
+    "Geh wie ein Dinosaurier und sag <b>big</b> mit tiefer Stimme. Dann sag <b>small</b> mit ganz leiser Stimme.",
+    "Brüllt gemeinsam ganz laut: <b>roar</b>. Kinder wiederholen das richtig gern.",
+    "Verbessere die Aussprache nicht. Sag das Wort noch einmal in Ruhe und spielt einfach weiter."
+   ],
+   "answer": "So sagst du Dinosaurier-Wörter auf Englisch: <b>dinosaur</b> heißt Dinosaurier, <b>egg</b> heißt Ei, <b>tail</b> heißt Schwanz und <b>roar</b> heißt Brüllen. Ian erklärt mit Bildern und kurzen Sätzen, damit dein Kind in Ruhe nachsprechen kann.",
+   "faq": [
+    {
+     "q": "Ab welchem Alter können Kinder Dinosaurier auf Englisch lernen?",
+     "a": "Diese Seite ist für Kinder von 2 bis 6 Jahren gedacht. Die Kleinsten wiederholen zuerst ein oder zwei Wörter, zum Beispiel <b>roar</b>. Größere Kinder können schon Sätze sagen wie The dinosaur is big."
+    },
+    {
+     "q": "Wie viele Wörter sollte ich am Anfang beibringen?",
+     "a": "Fang mit drei oder vier an, zum Beispiel <b>egg</b>, <b>big</b>, <b>small</b> und <b>tail</b>. Wenn dein Kind sie sicher sagt, nimm alle paar Tage ein neues Wort dazu, ganz ohne Eile."
+    },
+    {
+     "q": "Wie übe ich Dinosaurier auf Englisch zu Hause?",
+     "a": "Spielt Dinosaurier: Geht mit großen Schritten, sucht einen eingebildeten <b>footprint</b> und brüllt gemeinsam. Freu dich über jeden Versuch, auch wenn die Aussprache nicht perfekt ist."
+    }
+   ]
+  },
+  "it": {
+   "slug": "dinosauri-in-inglese-per-bambini",
+   "topic": "Dinosauri",
+   "title": "Dinosauri in inglese per bambini: 8 parole | Learn with Ian",
+   "h1": "I dinosauri in inglese per bambini",
+   "desc": "I dinosauri in inglese per bambini da 2 a 6 anni: 8 parole con significato e pronuncia, frasi facili e un cartone animato gratis.",
+   "lead": "Otto parole sui dinosauri in inglese, con il loro significato e come si pronunciano. Leggi l'elenco con il tuo bambino, guarda l'episodio e ripetete insieme.",
+   "words": [
+    {
+     "en": "egg",
+     "tr": "uovo",
+     "say": "eg"
+    },
+    {
+     "en": "big",
+     "tr": "grande",
+     "say": "big"
+    },
+    {
+     "en": "small",
+     "tr": "piccolo",
+     "say": "smol"
+    },
+    {
+     "en": "tail",
+     "tr": "coda",
+     "say": "teil"
+    },
+    {
+     "en": "teeth",
+     "tr": "denti",
+     "say": "tiz"
+    },
+    {
+     "en": "roar",
+     "tr": "ruggito",
+     "say": "ror"
+    },
+    {
+     "en": "dinosaur",
+     "tr": "dinosauro",
+     "say": "DAI-no-sor"
+    },
+    {
+     "en": "footprint",
+     "tr": "impronta",
+     "say": "FUT-print"
+    }
+   ],
+   "phrases": [
+    [
+     "The egg is small.",
+     "L'uovo è piccolo."
+    ],
+    [
+     "The dinosaur has big teeth.",
+     "Il dinosauro ha denti grandi."
+    ],
+    [
+     "I see a footprint.",
+     "Vedo un'impronta."
+    ]
+   ],
+   "tips": [
+    "Cammina come un dinosauro e di' <b>big</b> con voce profonda. Poi di' <b>small</b> con voce piccolina.",
+    "Fate insieme un grande ruggito: <b>roar</b>. I bambini adorano ripeterlo.",
+    "Non correggere la pronuncia. Ripeti tu la parola con calma e continua a giocare."
+   ],
+   "answer": "I dinosauri in inglese si dicono così: <b>dinosaur</b> è dinosauro, <b>egg</b> è uovo, <b>tail</b> è coda e <b>roar</b> è ruggito. Ian insegna con disegni e frasi brevi, perché il tuo bambino ripeta con calma.",
+   "faq": [
+    {
+     "q": "A che età si possono imparare i dinosauri in inglese?",
+     "a": "Questa pagina è pensata per bambini da 2 a 6 anni. I più piccoli iniziano ripetendo una o due parole, come <b>roar</b>, e i più grandi sanno già dire frasi come The dinosaur is big."
+    },
+    {
+     "q": "Quante parole conviene insegnare all'inizio?",
+     "a": "Comincia con tre o quattro, per esempio <b>egg</b>, <b>big</b>, <b>small</b> e <b>tail</b>. Quando il tuo bambino le dice senza esitare, aggiungine una nuova ogni pochi giorni, senza fretta."
+    },
+    {
+     "q": "Come posso praticare i dinosauri in inglese a casa?",
+     "a": "Giocate a fare i dinosauri: camminate a passi grandi, cercate una <b>footprint</b> immaginaria e ruggite insieme. Festeggia ogni tentativo, anche se la pronuncia non è perfetta."
+    }
+   ]
+  }
+ },
+ {
+  "episode": "zoo-day",
+  "group": "birds",
+  "live_from": "2026-12-08",
+  "written_by": "robot",
+  "es": {
+   "slug": "pajaros-en-ingles",
+   "topic": "Pájaros",
+   "title": "Los pájaros en inglés para niños: 8 palabras con pronunciación | Learn with Ian",
+   "h1": "Los pájaros en inglés para niños",
+   "desc": "Los pájaros en inglés para niños de 2 a 6 años: 8 palabras con su significado y cómo se pronuncian, frases fáciles y un dibujo animado gratis para escucharlas.",
+   "lead": "Ocho palabras de pájaros en inglés, con lo que significan y cómo se dicen. Lee la lista con tu hijo, mira el episodio y repitan juntos.",
+   "words": [
+    {
+     "en": "bird",
+     "tr": "pájaro",
+     "say": "berd"
+    },
+    {
+     "en": "duck",
+     "tr": "pato",
+     "say": "dak"
+    },
+    {
+     "en": "owl",
+     "tr": "búho",
+     "say": "aul"
+    },
+    {
+     "en": "wing",
+     "tr": "ala",
+     "say": "uing"
+    },
+    {
+     "en": "parrot",
+     "tr": "loro",
+     "say": "PA-rot"
+    },
+    {
+     "en": "eagle",
+     "tr": "águila",
+     "say": "Í-gol"
+    },
+    {
+     "en": "feather",
+     "tr": "pluma",
+     "say": "FÉ-der"
+    },
+    {
+     "en": "penguin",
+     "tr": "pingüino",
+     "say": "PEN-güin"
+    }
+   ],
+   "phrases": [
+    [
+     "I see a bird.",
+     "Veo un pájaro."
+    ],
+    [
+     "The duck says quack.",
+     "El pato dice cuac."
+    ],
+    [
+     "The eagle has big wings.",
+     "El águila tiene alas grandes."
+    ]
+   ],
+   "tips": [
+    "Señala un pájaro en un dibujo o en la ventana y di <b>bird</b>. Tu hijo lo repite.",
+    "Jueguen a imitar: aleteen con los brazos y digan <b>wing</b>, o caminen como un <b>penguin</b>.",
+    "No corrijas la pronunciación. Repite tú la palabra con calma y sigue jugando."
+   ],
+   "answer": "Los pájaros en inglés se dicen así: <b>bird</b> es pájaro, <b>duck</b> es pato, <b>owl</b> es búho y <b>parrot</b> es loro. Ian los enseña con dibujos y frases cortas, para que tu hijo los repita con calma.",
+   "faq": [
+    {
+     "q": "¿A qué edad pueden aprender los nombres de los pájaros en inglés?",
+     "a": "Esta página está pensada para niños de 2 a 6 años. Los más pequeños empiezan señalando y repitiendo una o dos palabras, y los mayores ya pueden decir frases como I see a bird."
+    },
+    {
+     "q": "¿Qué palabras conviene enseñar primero?",
+     "a": "Empieza con <b>bird</b>, <b>duck</b> y <b>owl</b>, que son cortas y fáciles de decir. Después agrega <b>parrot</b>, <b>eagle</b> y <b>penguin</b>, una nueva cada pocos días, sin apuro."
+    },
+    {
+     "q": "¿Cómo practico los pájaros en inglés en casa?",
+     "a": "Jueguen a hacer los sonidos y los movimientos de cada ave mientras dicen su nombre, por ejemplo aletear con <b>wing</b>. Celebra cada intento de tu hijo aunque la pronunciación no sea perfecta."
+    }
+   ]
+  },
+  "pt": {
+   "slug": "passaros-em-ingles",
+   "topic": "Pássaros",
+   "title": "Os pássaros em inglês para crianças: 8 palavras com pronúncia | Learn with Ian",
+   "h1": "Os pássaros em inglês para crianças",
+   "desc": "Os pássaros em inglês para crianças de 2 a 6 anos: 8 palavras com o significado e como se pronunciam, frases fáceis e um desenho animado grátis para ouvir.",
+   "lead": "Oito palavras de pássaros em inglês, com o que significam e como se falam. Leia a lista com seu filho, assistam ao episódio e repitam juntos.",
+   "words": [
+    {
+     "en": "bird",
+     "tr": "pássaro",
+     "say": "bérd"
+    },
+    {
+     "en": "duck",
+     "tr": "pato",
+     "say": "dâk"
+    },
+    {
+     "en": "owl",
+     "tr": "coruja",
+     "say": "áu"
+    },
+    {
+     "en": "wing",
+     "tr": "asa",
+     "say": "uíng"
+    },
+    {
+     "en": "parrot",
+     "tr": "papagaio",
+     "say": "PÉ-rot"
+    },
+    {
+     "en": "eagle",
+     "tr": "águia",
+     "say": "Í-gou"
+    },
+    {
+     "en": "feather",
+     "tr": "pena",
+     "say": "FÉ-der"
+    },
+    {
+     "en": "penguin",
+     "tr": "pinguim",
+     "say": "PÉN-guin"
+    }
+   ],
+   "phrases": [
+    [
+     "I see a bird.",
+     "Eu vejo um pássaro."
+    ],
+    [
+     "The duck says quack.",
+     "O pato faz quá."
+    ],
+    [
+     "The eagle has big wings.",
+     "A águia tem asas grandes."
+    ]
+   ],
+   "tips": [
+    "Aponte para um pássaro num desenho ou na janela e fale <b>bird</b>. Seu filho repete.",
+    "Brinquem de imitar: batam os braços como asas e falem <b>wing</b>, ou andem como um <b>penguin</b>.",
+    "Não corrija a pronúncia. Repita a palavra com calma e continue brincando."
+   ],
+   "answer": "Os pássaros em inglês se dizem assim: <b>bird</b> é pássaro, <b>duck</b> é pato, <b>owl</b> é coruja e <b>parrot</b> é papagaio. O Ian ensina com desenhos e frases curtas, para a criança repetir com calma.",
+   "faq": [
+    {
+     "q": "Com que idade a criança pode aprender os nomes dos pássaros em inglês?",
+     "a": "Esta página foi feita para crianças de 2 a 6 anos. Os menores começam apontando e repetindo uma ou duas palavras, e os maiores já conseguem dizer frases como I see a bird."
+    },
+    {
+     "q": "Quais palavras devo ensinar primeiro?",
+     "a": "Comece com <b>bird</b>, <b>duck</b> e <b>owl</b>, que são curtas e fáceis de falar. Depois acrescente <b>parrot</b>, <b>eagle</b> e <b>penguin</b>, uma nova a cada poucos dias, sem pressa."
+    },
+    {
+     "q": "Como praticar os pássaros em inglês em casa?",
+     "a": "Brinquem de fazer os sons e os movimentos de cada ave enquanto falam o nome, por exemplo bater os braços com <b>wing</b>. Comemore cada tentativa da criança, mesmo que a pronúncia não saia perfeita."
+    }
+   ]
+  },
+  "fr": {
+   "slug": "oiseaux-en-anglais-pour-enfants",
+   "topic": "Oiseaux",
+   "title": "Les oiseaux en anglais : 8 mots et prononciation | Learn with Ian",
+   "h1": "Les oiseaux en anglais pour enfants",
+   "desc": "Les oiseaux en anglais pour les enfants de 2 à 6 ans : 8 mots avec leur sens et leur prononciation, des phrases simples et un dessin animé gratuit.",
+   "lead": "Huit mots d'oiseaux en anglais, avec leur sens et leur prononciation. Lisez la liste avec votre enfant, regardez l'épisode et répétez ensemble.",
+   "words": [
+    {
+     "en": "bird",
+     "tr": "oiseau",
+     "say": "beurd"
+    },
+    {
+     "en": "duck",
+     "tr": "canard",
+     "say": "deuk"
+    },
+    {
+     "en": "owl",
+     "tr": "hibou",
+     "say": "aoul"
+    },
+    {
+     "en": "wing",
+     "tr": "aile",
+     "say": "ouing"
+    },
+    {
+     "en": "parrot",
+     "tr": "perroquet",
+     "say": "PA-reut"
+    },
+    {
+     "en": "eagle",
+     "tr": "aigle",
+     "say": "I-gueul"
+    },
+    {
+     "en": "feather",
+     "tr": "plume",
+     "say": "FÈ-zeur"
+    },
+    {
+     "en": "penguin",
+     "tr": "pingouin",
+     "say": "PEN-gouine"
+    }
+   ],
+   "phrases": [
+    [
+     "I see a bird.",
+     "Je vois un oiseau."
+    ],
+    [
+     "The duck says quack.",
+     "Le canard dit coin-coin."
+    ],
+    [
+     "The eagle has big wings.",
+     "L'aigle a de grandes ailes."
+    ]
+   ],
+   "tips": [
+    "Montrez un oiseau sur un dessin ou par la fenêtre et dites <b>bird</b>. Votre enfant le répète.",
+    "Jouez à imiter : battez des bras et dites <b>wing</b>, ou marchez comme un <b>penguin</b>.",
+    "Ne corrigez pas la prononciation. Répétez le mot calmement vous-même et continuez à jouer."
+   ],
+   "answer": "Les oiseaux en anglais se disent ainsi : <b>bird</b> veut dire oiseau, <b>duck</b> canard, <b>owl</b> hibou et <b>parrot</b> perroquet. Ian les enseigne avec des dessins et des phrases courtes, pour que votre enfant les répète tranquillement.",
+   "faq": [
+    {
+     "q": "À quel âge les enfants peuvent-ils apprendre les noms des oiseaux en anglais ?",
+     "a": "Cette page est pensée pour les enfants de 2 à 6 ans. Les plus petits commencent en montrant et en répétant un ou deux mots, et les plus grands peuvent déjà dire des phrases comme I see a bird."
+    },
+    {
+     "q": "Quels mots faut-il enseigner en premier ?",
+     "a": "Commencez par <b>bird</b>, <b>duck</b> et <b>owl</b>, qui sont courts et faciles à dire. Ajoutez ensuite <b>parrot</b>, <b>eagle</b> et <b>penguin</b>, un nouveau mot tous les quelques jours, sans vous presser."
+    },
+    {
+     "q": "Comment pratiquer les oiseaux en anglais à la maison ?",
+     "a": "Jouez à faire les sons et les mouvements de chaque oiseau en disant son nom, par exemple battre des bras avec <b>wing</b>. Encouragez chaque essai de votre enfant, même si la prononciation n'est pas parfaite."
+    }
+   ]
+  },
+  "de": {
+   "slug": "voegel-auf-englisch-fuer-kinder",
+   "topic": "Vögel",
+   "title": "Vögel auf Englisch: 8 Wörter mit Aussprache | Learn with Ian",
+   "h1": "Vögel auf Englisch für Kinder",
+   "desc": "Vögel auf Englisch für Kinder von 2 bis 6 Jahren: 8 Wörter mit Bedeutung und Aussprache, einfache Sätze und ein kostenloser Cartoon zum Anhören.",
+   "lead": "Acht Vogelwörter auf Englisch, mit Bedeutung und Aussprache. Lies die Liste gemeinsam mit deinem Kind, schaut euch die Folge an und sprecht zusammen nach.",
+   "words": [
+    {
+     "en": "bird",
+     "tr": "Vogel",
+     "say": "börd"
+    },
+    {
+     "en": "duck",
+     "tr": "Ente",
+     "say": "dack"
+    },
+    {
+     "en": "owl",
+     "tr": "Eule",
+     "say": "aul"
+    },
+    {
+     "en": "wing",
+     "tr": "Flügel",
+     "say": "uing"
+    },
+    {
+     "en": "parrot",
+     "tr": "Papagei",
+     "say": "PÄ-rot"
+    },
+    {
+     "en": "eagle",
+     "tr": "Adler",
+     "say": "IE-gel"
+    },
+    {
+     "en": "feather",
+     "tr": "Feder",
+     "say": "FÄ-der"
+    },
+    {
+     "en": "penguin",
+     "tr": "Pinguin",
+     "say": "PENG-gwin"
+    }
+   ],
+   "phrases": [
+    [
+     "I see a bird.",
+     "Ich sehe einen Vogel."
+    ],
+    [
+     "The duck says quack.",
+     "Die Ente sagt „quak“."
+    ],
+    [
+     "The eagle has big wings.",
+     "Der Adler hat große Flügel."
+    ]
+   ],
+   "tips": [
+    "Zeig auf einen Vogel in einem Bild oder am Fenster und sag <b>bird</b>. Dein Kind spricht es nach.",
+    "Spielt Nachahmen: Flattert mit den Armen und sagt <b>wing</b>, oder watschelt wie ein <b>penguin</b>.",
+    "Verbessere die Aussprache nicht. Sag das Wort selbst noch einmal in Ruhe und spielt weiter."
+   ],
+   "answer": "Vögel heißen auf Englisch so: <b>bird</b> ist Vogel, <b>duck</b> ist Ente, <b>owl</b> ist Eule und <b>parrot</b> ist Papagei. Ian zeigt sie mit Bildern und kurzen Sätzen, damit dein Kind sie in Ruhe nachsprechen kann.",
+   "faq": [
+    {
+     "q": "Ab welchem Alter können Kinder die Vogelnamen auf Englisch lernen?",
+     "a": "Diese Seite ist für Kinder von 2 bis 6 Jahren gedacht. Die Kleinsten zeigen und sprechen ein oder zwei Wörter nach, die Größeren können schon Sätze sagen wie I see a bird."
+    },
+    {
+     "q": "Welche Wörter sollte ich zuerst beibringen?",
+     "a": "Fang mit <b>bird</b>, <b>duck</b> und <b>owl</b> an, denn sie sind kurz und leicht zu sagen. Danach nimmst du <b>parrot</b>, <b>eagle</b> und <b>penguin</b> dazu, alle paar Tage ein neues Wort, ganz ohne Eile."
+    },
+    {
+     "q": "Wie übe ich die Vögel auf Englisch zu Hause?",
+     "a": "Spielt die Laute und Bewegungen jedes Vogels nach und sagt dabei seinen Namen, zum Beispiel flattern mit <b>wing</b>. Freu dich über jeden Versuch deines Kindes, auch wenn die Aussprache nicht perfekt ist."
+    }
+   ]
+  },
+  "it": {
+   "slug": "uccelli-in-inglese-per-bambini",
+   "topic": "Uccelli",
+   "title": "Gli uccelli in inglese: 8 parole con pronuncia | Learn with Ian",
+   "h1": "Gli uccelli in inglese per bambini",
+   "desc": "Gli uccelli in inglese per bambini da 2 a 6 anni: 8 parole con significato e pronuncia, frasi facili e un cartone animato gratis da ascoltare.",
+   "lead": "Otto parole sugli uccelli in inglese, con il loro significato e la pronuncia. Leggi la lista con il tuo bambino, guarda l'episodio e ripetete insieme.",
+   "words": [
+    {
+     "en": "bird",
+     "tr": "uccello",
+     "say": "berd"
+    },
+    {
+     "en": "duck",
+     "tr": "anatra",
+     "say": "dak"
+    },
+    {
+     "en": "owl",
+     "tr": "gufo",
+     "say": "aul"
+    },
+    {
+     "en": "wing",
+     "tr": "ala",
+     "say": "uing"
+    },
+    {
+     "en": "parrot",
+     "tr": "pappagallo",
+     "say": "PÀ-rot"
+    },
+    {
+     "en": "eagle",
+     "tr": "aquila",
+     "say": "Ì-gol"
+    },
+    {
+     "en": "feather",
+     "tr": "piuma",
+     "say": "FÈ-der"
+    },
+    {
+     "en": "penguin",
+     "tr": "pinguino",
+     "say": "PÈN-guin"
+    }
+   ],
+   "phrases": [
+    [
+     "I see a bird.",
+     "Vedo un uccello."
+    ],
+    [
+     "The duck says quack.",
+     "L'anatra fa qua qua."
+    ],
+    [
+     "The eagle has big wings.",
+     "L'aquila ha grandi ali."
+    ]
+   ],
+   "tips": [
+    "Indica un uccello in un disegno o dalla finestra e di' <b>bird</b>. Il tuo bambino lo ripete.",
+    "Giocate a imitare: sbattete le braccia e dite <b>wing</b>, oppure camminate come un <b>penguin</b>.",
+    "Non correggere la pronuncia. Ripeti tu la parola con calma e continua a giocare."
+   ],
+   "answer": "Gli uccelli in inglese si dicono così: <b>bird</b> è uccello, <b>duck</b> è anatra, <b>owl</b> è gufo e <b>parrot</b> è pappagallo. Ian li insegna con disegni e frasi brevi, perché il tuo bambino li ripeta con calma.",
+   "faq": [
+    {
+     "q": "A che età si possono imparare i nomi degli uccelli in inglese?",
+     "a": "Questa pagina è pensata per bambini da 2 a 6 anni. I più piccoli iniziano indicando e ripetendo una o due parole, mentre i più grandi possono già dire frasi come I see a bird."
+    },
+    {
+     "q": "Quali parole conviene insegnare per prime?",
+     "a": "Comincia con <b>bird</b>, <b>duck</b> e <b>owl</b>, che sono corte e facili da dire. Poi aggiungi <b>parrot</b>, <b>eagle</b> e <b>penguin</b>, una nuova ogni pochi giorni, senza fretta."
+    },
+    {
+     "q": "Come posso far praticare gli uccelli in inglese a casa?",
+     "a": "Giocate a fare i versi e i movimenti di ogni uccello mentre dite il suo nome, per esempio sbattere le braccia dicendo <b>wing</b>. Festeggia ogni tentativo del tuo bambino, anche se la pronuncia non è perfetta."
+    }
+   ]
+  }
  }
 ]

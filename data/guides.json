@@ -10377,5 +10377,707 @@
     "url": "https://developingchild.harvard.edu/science/key-concepts/serve-and-return/"
    }
   }
+ },
+ {
+  "id": "child-rewatches-same-english-episode",
+  "by": "auto-refill",
+  "written": "2026-12-08",
+  "episode": "",
+  "en": {
+   "slug": "why-does-my-child-rewatch-same-english-episode",
+   "title": "Why does my child watch the same English episode again and again? | Learn with Ian",
+   "h1": "Why does my child want to watch the same English episode again and again?",
+   "desc": "Free 15-minute guide for ages 2 to 6: why children replay the same English episode, and simple ways to use it for learning at home or in class.",
+   "answer": "Repeating is how children aged 2 to 6 learn. The first time they follow the story. The next times they notice new words, guess what comes next, and feel proud and safe because they know it. This is normal and good for learning English.",
+   "steps": [
+    "Let your child watch their favourite episode once, and sit beside them for a few minutes.",
+    "Pause and say one English word you hear, for example &ldquo;shoe&rdquo; or &ldquo;rain&rdquo;, and let your child say it back.",
+    "Ask a small question like <b>&ldquo;What happens next?&rdquo;</b> and wait calmly for the answer.",
+    "Turn the screen off and act out one favourite part with soft toys or pillows.",
+    "Next time, listen together for one new word, then end with a calm <b>&ldquo;all done&rdquo;</b>."
+   ],
+   "tips": [
+    "For 2-year-olds: just point and say one English word, and be happy with a smile or a sound as the answer.",
+    "For 5-6-year-olds: ask them to tell the story back to you in their own words, with a few English words.",
+    "Avoid forcing a new episode or worrying about the repeats. Watching together and talking is better than watching alone."
+   ],
+   "faq": [
+    [
+     "Is it bad that my child wants the same episode every day?",
+     "No. Repeating a favourite is normal for ages 2 to 6. It helps children feel safe and lets them understand more each time."
+    ],
+    [
+     "Should I make my child watch something new?",
+     "You can offer a new episode sometimes, gently. If your child says no, keep the favourite and add a short talk or game after it."
+    ],
+    [
+     "How can I keep screen time short?",
+     "Watch one episode together, then move to a play activity. A calm &ldquo;all done&rdquo; routine helps children stop without upset."
+    ]
+   ],
+   "fact": "Young children's brains grow through repeated back-and-forth moments with caring adults, such as talking, smiling and responding together.",
+   "fact_src": {
+    "name": "Harvard Center on the Developing Child: Serve and Return",
+    "url": "https://developingchild.harvard.edu/science/key-concepts/serve-and-return/"
+   }
+  },
+  "es": {
+   "slug": "por-que-mi-hijo-repite-episodio-ingles",
+   "title": "¿Por qué mi hijo ve el mismo episodio en inglés una y otra vez? | Learn with Ian",
+   "h1": "¿Por qué mi hijo quiere ver el mismo episodio en inglés una y otra vez?",
+   "desc": "Guía gratis de 15 minutos para niños de 2 a 6 años: por qué repiten el mismo episodio en inglés y cómo aprovecharlo en casa o en clase.",
+   "answer": "Repetir es la forma en que aprenden los niños de 2 a 6 años. La primera vez siguen la historia. Las siguientes notan palabras nuevas, adivinan lo que viene y se sienten seguros y orgullosos porque ya lo conocen. Es normal y ayuda a aprender inglés.",
+   "steps": [
+    "Deja que tu hijo vea su episodio favorito una vez y siéntate a su lado unos minutos.",
+    "Pausa y di una palabra en inglés que escuches, por ejemplo &ldquo;shoe&rdquo; o &ldquo;rain&rdquo;, y deja que la repita.",
+    "Haz una pregunta sencilla como <b>&ldquo;¿Qué pasa después?&rdquo;</b> y espera con calma la respuesta.",
+    "Apaga la pantalla y representen una parte favorita con peluches o almohadas.",
+    "La próxima vez, escuchen juntos una palabra nueva y terminen con un tranquilo <b>&ldquo;all done&rdquo;</b>."
+   ],
+   "tips": [
+    "Para niños de 2 años: señala y di solo una palabra en inglés, y celebra una sonrisa o un sonido como respuesta.",
+    "Para niños de 5 a 6 años: pídeles que cuenten la historia con sus propias palabras y algunas palabras en inglés.",
+    "Evita obligar a ver algo nuevo o preocuparte por las repeticiones. Ver juntos y conversar es mejor que ver solo."
+   ],
+   "faq": [
+    [
+     "¿Es malo que mi hijo quiera el mismo episodio todos los días?",
+     "No. Repetir un favorito es normal entre los 2 y 6 años. Les da seguridad y entienden un poco más cada vez."
+    ],
+    [
+     "¿Debo obligarlo a ver algo nuevo?",
+     "Puedes ofrecer un episodio nuevo de vez en cuando, con suavidad. Si dice que no, deja el favorito y añade una charla o un juego corto después."
+    ],
+    [
+     "¿Cómo mantengo el tiempo de pantalla corto?",
+     "Vean un episodio juntos y pasen a una actividad de juego. Una rutina tranquila de &ldquo;all done&rdquo; ayuda a terminar sin enojos."
+    ]
+   ],
+   "fact": "El cerebro de los niños pequeños se desarrolla con momentos repetidos de ida y vuelta con adultos que los cuidan, como hablar, sonreír y responder juntos.",
+   "fact_src": {
+    "name": "Harvard Center on the Developing Child: Serve and Return",
+    "url": "https://developingchild.harvard.edu/science/key-concepts/serve-and-return/"
+   }
+  },
+  "pt": {
+   "slug": "por-que-meu-filho-repete-episodio-ingles",
+   "title": "Por que meu filho vê o mesmo episódio em inglês de novo e de novo? | Learn with Ian",
+   "h1": "Por que meu filho quer assistir ao mesmo episódio em inglês de novo e de novo?",
+   "desc": "Guia grátis de 15 minutos para crianças de 2 a 6 anos: por que repetem o mesmo episódio em inglês e como aproveitar isso em casa ou na escola.",
+   "answer": "Repetir é como as crianças de 2 a 6 anos aprendem. Na primeira vez, elas seguem a história. Nas próximas, notam palavras novas, adivinham o que vem depois e se sentem seguras e orgulhosas porque já conhecem. É normal e ajuda a aprender inglês.",
+   "steps": [
+    "Deixe seu filho ver o episódio favorito uma vez e sente ao lado dele por alguns minutos.",
+    "Pause e diga uma palavra em inglês que você ouvir, por exemplo &ldquo;shoe&rdquo; ou &ldquo;rain&rdquo;, e deixe a criança repetir.",
+    "Faça uma pergunta simples como <b>&ldquo;O que acontece depois?&rdquo;</b> e espere com calma a resposta.",
+    "Desligue a tela e encenem uma parte favorita com bichinhos de pelúcia ou almofadas.",
+    "Na próxima vez, escutem juntos uma palavra nova e terminem com um tranquilo <b>&ldquo;all done&rdquo;</b>."
+   ],
+   "tips": [
+    "Para crianças de 2 anos: aponte e diga só uma palavra em inglês, e comemore um sorriso ou um som como resposta.",
+    "Para crianças de 5 a 6 anos: peça que contem a história com as próprias palavras e algumas palavras em inglês.",
+    "Evite forçar um episódio novo ou se preocupar com as repetições. Assistir junto e conversar é melhor do que assistir sozinho."
+   ],
+   "faq": [
+    [
+     "É ruim meu filho querer o mesmo episódio todos os dias?",
+     "Não. Repetir um favorito é normal dos 2 aos 6 anos. Isso dá segurança e a criança entende um pouco mais a cada vez."
+    ],
+    [
+     "Devo obrigar meu filho a ver algo novo?",
+     "Você pode oferecer um episódio novo de vez em quando, com jeitinho. Se ele disser não, mantenha o favorito e faça uma conversa ou brincadeira curta depois."
+    ],
+    [
+     "Como manter o tempo de tela curto?",
+     "Assistam a um episódio juntos e passem para uma brincadeira. Uma rotina calma de &ldquo;all done&rdquo; ajuda a terminar sem choro."
+    ]
+   ],
+   "fact": "O cérebro das crianças pequenas se desenvolve com momentos repetidos de troca com adultos que cuidam delas, como conversar, sorrir e responder juntos.",
+   "fact_src": {
+    "name": "Harvard Center on the Developing Child: Serve and Return",
+    "url": "https://developingchild.harvard.edu/science/key-concepts/serve-and-return/"
+   }
+  },
+  "fr": {
+   "slug": "pourquoi-mon-enfant-revoit-le-meme-episode-anglais",
+   "title": "Même épisode en anglais en boucle : pourquoi ? | Learn with Ian",
+   "h1": "Pourquoi mon enfant veut-il revoir le même épisode en anglais encore et encore ?",
+   "desc": "Guide gratuit de 15 minutes pour enfants de 2 à 6 ans : pourquoi ils revoient le même épisode en anglais et comment en profiter à la maison ou en classe.",
+   "answer": "Répéter, c'est ainsi que les enfants de 2 à 6 ans apprennent. La première fois, ils suivent l'histoire. Les fois suivantes, ils remarquent de nouveaux mots, devinent la suite et se sentent en confiance et fiers, car ils connaissent déjà l'épisode. C'est normal et cela aide à apprendre l'anglais.",
+   "steps": [
+    "Laissez votre enfant regarder son épisode préféré une fois, et asseyez-vous près de lui quelques minutes.",
+    "Faites une pause et dites un mot en anglais que vous entendez, par exemple &ldquo;shoe&rdquo; ou &ldquo;rain&rdquo;, puis laissez votre enfant le répéter.",
+    "Posez une question simple comme <b>&ldquo;What happens next?&rdquo;</b> et attendez calmement la réponse.",
+    "Éteignez l'écran et rejouez ensemble un passage préféré avec des peluches ou des coussins.",
+    "La fois suivante, écoutez ensemble un nouveau mot, puis terminez par un calme <b>&ldquo;all done&rdquo;</b>."
+   ],
+   "tips": [
+    "Pour les enfants de 2 ans : montrez du doigt et dites un seul mot en anglais. Un sourire ou un son en réponse, c'est déjà très bien.",
+    "Pour les enfants de 5 à 6 ans : demandez-leur de raconter l'histoire avec leurs propres mots, en ajoutant quelques mots en anglais.",
+    "Évitez d'imposer un nouvel épisode ou de vous inquiéter des répétitions. Regarder ensemble et discuter vaut mieux que regarder seul."
+   ],
+   "faq": [
+    [
+     "Est-ce grave que mon enfant veuille le même épisode tous les jours ?",
+     "Non. Répéter un favori est normal entre 2 et 6 ans. Cela rassure les enfants, et ils comprennent un peu mieux à chaque fois."
+    ],
+    [
+     "Faut-il l'obliger à regarder autre chose ?",
+     "Vous pouvez proposer un nouvel épisode de temps en temps, avec douceur. Si votre enfant refuse, gardez le favori et ajoutez ensuite une courte discussion ou un petit jeu."
+    ],
+    [
+     "Comment limiter le temps d'écran ?",
+     "Regardez un épisode ensemble, puis passez à une activité de jeu. Un rituel calme avec &ldquo;all done&rdquo; aide à arrêter sans larmes."
+    ]
+   ],
+   "fact": "Le cerveau des jeunes enfants se développe grâce à des échanges répétés, à tour de rôle, avec des adultes attentionnés : parler, sourire et répondre ensemble.",
+   "fact_src": {
+    "name": "Harvard Center on the Developing Child: Serve and Return",
+    "url": "https://developingchild.harvard.edu/science/key-concepts/serve-and-return/"
+   }
+  },
+  "de": {
+   "slug": "kind-schaut-immer-dieselbe-englische-folge",
+   "title": "Kind schaut immer dieselbe englische Folge: Warum? | Learn with Ian",
+   "h1": "Warum will mein Kind immer wieder dieselbe Folge auf Englisch sehen?",
+   "desc": "Gratis-Ratgeber für Kinder von 2 bis 6 Jahren: Warum sie dieselbe Folge auf Englisch wiederholen und wie du das zu Hause oder in der Kita nutzt.",
+   "answer": "Wiederholen ist die Art, wie Kinder von 2 bis 6 Jahren lernen. Beim ersten Mal folgen sie der Geschichte. Danach bemerken sie neue Wörter, ahnen, was als Nächstes kommt, und fühlen sich sicher und stolz, weil sie die Folge schon kennen. Das ist normal und hilft beim Englischlernen.",
+   "steps": [
+    "Lass dein Kind seine Lieblingsfolge einmal anschauen und setz dich ein paar Minuten neben es.",
+    "Drück auf Pause und sag ein englisches Wort, das du hörst, zum Beispiel &ldquo;shoe&rdquo; oder &ldquo;rain&rdquo;. Dein Kind darf es nachsprechen.",
+    "Stell eine einfache Frage wie <b>&ldquo;What happens next?&rdquo;</b> und warte ruhig auf die Antwort.",
+    "Schalte den Bildschirm aus und spielt eine Lieblingsstelle mit Kuscheltieren oder Kissen nach.",
+    "Hört beim nächsten Mal gemeinsam auf ein neues Wort und beendet die Folge mit einem ruhigen <b>&ldquo;all done&rdquo;</b>."
+   ],
+   "tips": [
+    "Bei 2-Jährigen: Zeig auf etwas und sag nur ein englisches Wort. Freu dich über ein Lächeln oder einen Laut als Antwort.",
+    "Für Kinder ab 5 Jahren: Bitte sie, die Geschichte mit eigenen Worten und ein paar englischen Wörtern zu erzählen.",
+    "Zwing dein Kind nicht zu einer neuen Folge und mach dir keine Sorgen wegen der Wiederholungen. Gemeinsam schauen und sprechen ist besser als allein schauen."
+   ],
+   "faq": [
+    [
+     "Ist es schlimm, wenn mein Kind jeden Tag dieselbe Folge sehen will?",
+     "Nein. Mit 2 bis 6 Jahren ist es normal, einen Liebling immer wieder anzuschauen. Das gibt den Kindern Sicherheit, und sie verstehen jedes Mal ein bisschen mehr."
+    ],
+    [
+     "Soll ich mein Kind zu etwas Neuem drängen?",
+     "Du kannst ab und zu ganz sanft eine neue Folge anbieten. Sagt dein Kind nein, bleib beim Liebling und häng danach ein kurzes Gespräch oder ein kleines Spiel an."
+    ],
+    [
+     "Wie halte ich die Bildschirmzeit kurz?",
+     "Schaut eine Folge gemeinsam an und geht dann zu einem Spiel über. Ein ruhiges &ldquo;all done&rdquo; als feste Routine hilft, ohne Ärger aufzuhören."
+    ]
+   ],
+   "fact": "Das Gehirn kleiner Kinder entwickelt sich durch immer wiederkehrende Hin-und-her-Momente mit vertrauten Erwachsenen, zum Beispiel beim gemeinsamen Sprechen, Lächeln und Antworten.",
+   "fact_src": {
+    "name": "Harvard Center on the Developing Child: Serve and Return",
+    "url": "https://developingchild.harvard.edu/science/key-concepts/serve-and-return/"
+   }
+  },
+  "it": {
+   "slug": "perche-mio-figlio-rivede-stesso-episodio-inglese",
+   "title": "Perché mio figlio rivede lo stesso video in inglese? | Learn with Ian",
+   "h1": "Perché mio figlio vuole guardare sempre lo stesso episodio in inglese?",
+   "desc": "Guida gratis di 15 minuti per bambini da 2 a 6 anni: perché rivedono lo stesso episodio in inglese e come usarlo a casa o in classe.",
+   "answer": "Ripetere è il modo in cui imparano i bambini da 2 a 6 anni. La prima volta seguono la storia. Le volte dopo notano parole nuove, indovinano cosa succede e si sentono sicuri e orgogliosi, perché la conoscono già. È normale e aiuta a imparare l'inglese.",
+   "steps": [
+    "Lascia che tuo figlio guardi il suo episodio preferito una volta e siediti accanto a lui per qualche minuto.",
+    "Metti in pausa e di' una parola in inglese che senti, per esempio &ldquo;shoe&rdquo; o &ldquo;rain&rdquo;, e lascia che la ripeta.",
+    "Fai una domanda semplice come <b>&ldquo;What happens next?&rdquo;</b> e aspetta con calma la risposta.",
+    "Spegni lo schermo e rappresentate insieme una parte preferita con peluche o cuscini.",
+    "La prossima volta, ascoltate insieme una parola nuova e finite con un tranquillo <b>&ldquo;all done&rdquo;</b>."
+   ],
+   "tips": [
+    "Per i bambini di 2 anni: indica e di' una sola parola in inglese, e festeggia un sorriso o un suono come risposta.",
+    "Per i bambini di 5-6 anni: chiedi loro di raccontare la storia con parole proprie e con qualche parola in inglese.",
+    "Evita di costringerlo a guardare qualcosa di nuovo e di preoccuparti per le ripetizioni. Guardare insieme e parlare è meglio che guardare da soli."
+   ],
+   "faq": [
+    [
+     "È un problema se mio figlio vuole lo stesso episodio ogni giorno?",
+     "No. Ripetere un episodio preferito è normale tra i 2 e i 6 anni. Dà sicurezza e ogni volta i bambini capiscono un po' di più."
+    ],
+    [
+     "Devo obbligarlo a guardare qualcosa di nuovo?",
+     "Puoi proporre un episodio nuovo ogni tanto, con dolcezza. Se dice di no, lascia il preferito e aggiungi dopo una chiacchierata o un breve gioco."
+    ],
+    [
+     "Come posso tenere breve il tempo davanti allo schermo?",
+     "Guardate un episodio insieme e passate poi a un'attività di gioco. Una routine tranquilla con &ldquo;all done&rdquo; aiuta a finire senza capricci."
+    ]
+   ],
+   "fact": "Il cervello dei bambini piccoli si sviluppa grazie a momenti ripetuti di scambio con gli adulti che si prendono cura di loro, come parlare, sorridere e rispondere insieme.",
+   "fact_src": {
+    "name": "Harvard Center on the Developing Child: Serve and Return",
+    "url": "https://developingchild.harvard.edu/science/key-concepts/serve-and-return/"
+   }
+  }
+ },
+ {
+  "id": "teach-vehicle-words-english-toddler",
+  "by": "auto-refill",
+  "written": "2026-12-08",
+  "episode": "",
+  "en": {
+   "slug": "teach-toddler-vehicle-words-english",
+   "title": "Teach toddlers vehicle words in English: car, bus, airplane",
+   "h1": "How do I teach vehicle words like car, bus and airplane in English to a toddler?",
+   "desc": "A free 15-minute activity for ages 2 to 6: teach car, bus and airplane in English with toys, pillows and drawings you already have at home.",
+   "answer": "Say one vehicle word at a time, show the object or a drawing, and add a sound and a movement, like <b>car</b> with &ldquo;vroom&rdquo;. Repeat the word in short, happy sentences while you play. For ages 2 to 6, a few minutes of play works better than a lesson.",
+   "steps": [
+    "Gather three things: a big toy car, a toy bus or box, and a paper airplane. Or draw each one on paper with simple shapes.",
+    "Show one at a time and say the word clearly: &ldquo;Car. This is a <b>car</b>.&rdquo; Say it three times.",
+    "Add a sound and a move to each word: car &ldquo;vroom&rdquo;, bus &ldquo;beep beep&rdquo;, airplane with arms out &ldquo;whee&rdquo;.",
+    "Make a road with cushions or a line of tape on the floor. Say &ldquo;The car goes. Stop!&rdquo; as the toy drives along.",
+    "Hide the pictures or toys around the room. Ask &ldquo;Where is the <b>bus</b>?&rdquo; and cheer when your child finds it."
+   ],
+   "tips": [
+    "For 2-year-olds, start with just two words, car and bus, and let them point or make the sound. Use only big toys with no small parts.",
+    "For 5-6-year-olds, add colors and sizes: &ldquo;a red car&rdquo;, &ldquo;a big bus&rdquo;, &ldquo;The airplane is up!&rdquo;",
+    "Avoid quizzing, like &ldquo;What is this? Say it!&rdquo; Say the word yourself, enjoy the game and let your child join in when ready."
+   ],
+   "faq": [
+    [
+     "How many vehicle words should I teach at once?",
+     "Start with two or three. When your child knows them, add one new word, like train or boat. Short, happy repeats are better than long lists."
+    ],
+    [
+     "My child answers in our home language. Is that okay?",
+     "Yes. Keep saying the English word calmly and with a smile. Understanding comes first, and speaking follows when your child feels ready."
+    ],
+    [
+     "Do I need toys for this?",
+     "No. Drawings, picture books, or spotting real vehicles from a window or on a walk all work well. Say the English word each time you see one."
+    ]
+   ],
+   "fact": "Warm back-and-forth exchanges between a child and an adult, where the adult responds to the child&rsquo;s sounds and gestures, help build language skills.",
+   "fact_src": {
+    "name": "Harvard Center on the Developing Child: Serve and Return",
+    "url": "https://developingchild.harvard.edu/science/key-concepts/serve-and-return/"
+   }
+  },
+  "es": {
+   "slug": "ensenar-palabras-vehiculos-ingles-ninos",
+   "title": "Cómo enseñar palabras de vehículos en inglés a un niño pequeño",
+   "h1": "¿Cómo le enseño a un niño pequeño palabras de vehículos en inglés como carro, autobús y avión?",
+   "desc": "Actividad gratis de 15 minutos para niños de 2 a 6 años: enseña car, bus y airplane en inglés con juguetes, cojines y dibujos que ya tienes en casa.",
+   "answer": "Di una palabra a la vez, muestra el objeto o un dibujo, y añade un sonido y un movimiento, como <b>car</b> con &ldquo;vroom&rdquo;. Repite la palabra en frases cortas mientras juegan. Para niños de 2 a 6 años, unos minutos de juego funcionan mejor que una lección.",
+   "steps": [
+    "Reúne tres cosas: un carrito grande, un autobús de juguete o una caja, y un avión de papel. O dibuja cada uno con formas simples.",
+    "Muestra uno a la vez y di la palabra con claridad: &ldquo;Car. This is a <b>car</b>.&rdquo; Repítela tres veces.",
+    "Añade un sonido y un movimiento a cada palabra: car &ldquo;vroom&rdquo;, bus &ldquo;beep beep&rdquo;, airplane con los brazos abiertos &ldquo;whee&rdquo;.",
+    "Haz una calle con cojines o una línea de cinta en el piso. Di &ldquo;The car goes. Stop!&rdquo; mientras el juguete avanza.",
+    "Esconde los dibujos o juguetes por el cuarto. Pregunta &ldquo;Where is the <b>bus</b>?&rdquo; y celebra cuando tu hijo lo encuentre."
+   ],
+   "tips": [
+    "Para niños de 2 años, empieza con solo dos palabras, car y bus, y deja que señalen o hagan el sonido. Usa solo juguetes grandes, sin piezas pequeñas.",
+    "Para niños de 5 a 6 años, añade colores y tamaños: &ldquo;a red car&rdquo;, &ldquo;a big bus&rdquo;, &ldquo;The airplane is up!&rdquo;",
+    "Evita hacer preguntas de examen como &ldquo;¿Qué es esto? ¡Dilo!&rdquo; Di la palabra tú, disfruta el juego y deja que se una cuando esté listo."
+   ],
+   "faq": [
+    [
+     "¿Cuántas palabras de vehículos enseño a la vez?",
+     "Empieza con dos o tres. Cuando las conozca, añade una nueva, como train o boat. Repeticiones cortas y alegres son mejores que listas largas."
+    ],
+    [
+     "Mi hijo responde en español. ¿Está bien?",
+     "Sí. Sigue diciendo la palabra en inglés con calma y una sonrisa. Primero llega la comprensión, y hablar viene cuando se sienta listo."
+    ],
+    [
+     "¿Necesito juguetes para esto?",
+     "No. Sirven los dibujos, los cuentos con imágenes o ver vehículos reales desde la ventana o en un paseo. Di la palabra en inglés cada vez que veas uno."
+    ]
+   ],
+   "fact": "Los intercambios cálidos de ida y vuelta entre un niño y un adulto, donde el adulto responde a los sonidos y gestos del niño, ayudan a desarrollar el lenguaje.",
+   "fact_src": {
+    "name": "Harvard Center on the Developing Child: Serve and Return",
+    "url": "https://developingchild.harvard.edu/science/key-concepts/serve-and-return/"
+   }
+  },
+  "pt": {
+   "slug": "ensinar-palavras-veiculos-ingles-crianca",
+   "title": "Como ensinar palavras de veículos em inglês a uma criança pequena",
+   "h1": "Como ensino a uma criança pequena palavras de veículos em inglês, como carro, ônibus e avião?",
+   "desc": "Atividade grátis de 15 minutos para crianças de 2 a 6 anos: ensine car, bus e airplane em inglês com brinquedos, almofadas e desenhos que você já tem em casa.",
+   "answer": "Diga uma palavra de cada vez, mostre o objeto ou um desenho e acrescente um som e um movimento, como <b>car</b> com &ldquo;vroom&rdquo;. Repita a palavra em frases curtas durante a brincadeira. Para crianças de 2 a 6 anos, poucos minutos de brincadeira funcionam melhor que uma aula.",
+   "steps": [
+    "Reúna três coisas: um carrinho grande, um ônibus de brinquedo ou uma caixa, e um avião de papel. Ou desenhe cada um com formas simples.",
+    "Mostre um de cada vez e diga a palavra com clareza: &ldquo;Car. This is a <b>car</b>.&rdquo; Repita três vezes.",
+    "Acrescente um som e um movimento a cada palavra: car &ldquo;vroom&rdquo;, bus &ldquo;beep beep&rdquo;, airplane com os braços abertos &ldquo;whee&rdquo;.",
+    "Faça uma estrada com almofadas ou uma linha de fita no chão. Diga &ldquo;The car goes. Stop!&rdquo; enquanto o brinquedo anda.",
+    "Esconda os desenhos ou brinquedos pela sala. Pergunte &ldquo;Where is the <b>bus</b>?&rdquo; e comemore quando seu filho achar."
+   ],
+   "tips": [
+    "Para crianças de 2 anos, comece com só duas palavras, car e bus, e deixe apontar ou fazer o som. Use apenas brinquedos grandes, sem peças pequenas.",
+    "Para crianças de 5 a 6 anos, acrescente cores e tamanhos: &ldquo;a red car&rdquo;, &ldquo;a big bus&rdquo;, &ldquo;The airplane is up!&rdquo;",
+    "Evite perguntas de prova, como &ldquo;O que é isso? Fala!&rdquo; Diga a palavra você, curta a brincadeira e deixe a criança participar quando estiver pronta."
+   ],
+   "faq": [
+    [
+     "Quantas palavras de veículos devo ensinar de uma vez?",
+     "Comece com duas ou três. Quando ela souber, acrescente uma nova, como train ou boat. Repetições curtas e alegres funcionam melhor que listas longas."
+    ],
+    [
+     "Meu filho responde em português. Tudo bem?",
+     "Sim. Continue dizendo a palavra em inglês com calma e um sorriso. Primeiro vem a compreensão, e a fala vem quando a criança se sentir pronta."
+    ],
+    [
+     "Preciso de brinquedos para isso?",
+     "Não. Desenhos, livros com figuras ou ver veículos de verdade da janela ou no passeio também servem. Diga a palavra em inglês toda vez que vir um."
+    ]
+   ],
+   "fact": "Trocas carinhosas de ida e volta entre a criança e um adulto, em que o adulto responde aos sons e gestos dela, ajudam a desenvolver a linguagem.",
+   "fact_src": {
+    "name": "Harvard Center on the Developing Child: Serve and Return",
+    "url": "https://developingchild.harvard.edu/science/key-concepts/serve-and-return/"
+   }
+  },
+  "fr": {
+   "slug": "enseigner-mots-vehicules-anglais-enfant",
+   "title": "Enseigner les véhicules en anglais à un tout-petit | Learn with Ian",
+   "h1": "Comment apprendre à un tout-petit des mots de véhicules en anglais, comme voiture, bus et avion ?",
+   "desc": "Activité gratuite de 15 minutes pour les enfants de 2 à 6 ans : enseignez car, bus et airplane en anglais avec des jouets, des coussins et des dessins.",
+   "answer": "Dites un mot à la fois, montrez l'objet ou un dessin, et ajoutez un son et un geste, comme <b>car</b> avec &ldquo;vroom&rdquo;. Répétez le mot dans de courtes phrases pendant que vous jouez. Pour les enfants de 2 à 6 ans, quelques minutes de jeu valent mieux qu'une leçon.",
+   "steps": [
+    "Rassemblez trois objets : une grande voiture, un autobus jouet ou une boîte, et un avion en papier. Ou dessinez chacun avec des formes simples.",
+    "Montrez-les un par un et dites le mot clairement : &ldquo;Car. This is a <b>car</b>.&rdquo; Répétez-le trois fois.",
+    "Ajoutez un son et un geste à chaque mot : car &ldquo;vroom&rdquo;, bus &ldquo;beep beep&rdquo;, airplane avec les bras écartés &ldquo;whee&rdquo;.",
+    "Faites une route avec des coussins ou une ligne de ruban adhésif au sol. Dites &ldquo;The car goes. Stop!&rdquo; pendant que le jouet avance.",
+    "Cachez les dessins ou les jouets dans la pièce. Demandez &ldquo;Where is the <b>bus</b>?&rdquo; et félicitez votre enfant quand il le trouve."
+   ],
+   "tips": [
+    "Pour les enfants de 2 ans, commencez avec deux mots seulement, car et bus, et laissez-les pointer du doigt ou faire le bruit. Utilisez uniquement de grands jouets, sans petites pièces.",
+    "Pour les enfants de 5 à 6 ans, ajoutez des couleurs et des tailles : &ldquo;a red car&rdquo;, &ldquo;a big bus&rdquo;, &ldquo;The airplane is up!&rdquo;",
+    "Évitez les questions d'examen comme &ldquo;Qu'est-ce que c'est ? Dis-le !&rdquo; Dites le mot vous-même, profitez du jeu et laissez votre enfant se joindre à vous quand il est prêt."
+   ],
+   "faq": [
+    [
+     "Combien de mots de véhicules faut-il enseigner à la fois ?",
+     "Commencez par deux ou trois. Quand votre enfant les connaît, ajoutez un mot nouveau, comme train ou boat. De courtes répétitions joyeuses valent mieux que de longues listes."
+    ],
+    [
+     "Mon enfant répond en français. Est-ce un problème ?",
+     "Non. Continuez à dire le mot en anglais calmement, avec le sourire. La compréhension vient d'abord, et la parole suit quand votre enfant se sent prêt."
+    ],
+    [
+     "Ai-je besoin de jouets pour cette activité ?",
+     "Non. Des dessins, des livres d'images ou de vrais véhicules vus par la fenêtre ou pendant une promenade conviennent très bien. Dites le mot en anglais chaque fois que vous en voyez un."
+    ]
+   ],
+   "fact": "Les échanges chaleureux de va-et-vient entre un enfant et un adulte, où l'adulte répond aux sons et aux gestes de l'enfant, aident à développer le langage.",
+   "fact_src": {
+    "name": "Harvard Center on the Developing Child: Serve and Return",
+    "url": "https://developingchild.harvard.edu/science/key-concepts/serve-and-return/"
+   }
+  },
+  "de": {
+   "slug": "fahrzeuge-auf-englisch-lernen-kleinkind",
+   "title": "Kleinkindern Fahrzeuge auf Englisch beibringen | Learn with Ian",
+   "h1": "Wie bringe ich einem Kleinkind Fahrzeug-Wörter wie car, bus und airplane auf Englisch bei?",
+   "desc": "Kostenlose 15-Minuten-Aktivität für Kinder von 2 bis 6 Jahren: car, bus und airplane auf Englisch lernen, mit Spielzeug, Kissen und Zeichnungen von zu Hause.",
+   "answer": "Sag immer nur ein Wort, zeig den Gegenstand oder ein Bild und füge ein Geräusch und eine Bewegung hinzu, zum Beispiel <b>car</b> mit &ldquo;vroom&rdquo;. Wiederhole das Wort in kurzen Sätzen, während ihr spielt. Für Kinder von 2 bis 6 Jahren funktionieren ein paar Minuten Spiel besser als eine Lektion.",
+   "steps": [
+    "Sammle drei Dinge: ein großes Spielzeugauto, einen Spielzeugbus oder eine Schachtel und ein Papierflugzeug. Oder zeichne jedes Fahrzeug mit einfachen Formen.",
+    "Zeig immer nur eins und sag das Wort deutlich: &ldquo;Car. This is a <b>car</b>.&rdquo; Sag es dreimal.",
+    "Gib jedem Wort ein Geräusch und eine Bewegung: car &ldquo;vroom&rdquo;, bus &ldquo;beep beep&rdquo;, airplane mit ausgebreiteten Armen &ldquo;whee&rdquo;.",
+    "Bau eine Straße aus Kissen oder klebe einen Streifen Klebeband auf den Boden. Sag &ldquo;The car goes. Stop!&rdquo;, während das Spielzeug fährt.",
+    "Versteck die Bilder oder Spielzeuge im Zimmer. Frag &ldquo;Where is the <b>bus</b>?&rdquo; und freu dich mit, wenn dein Kind es findet."
+   ],
+   "tips": [
+    "Für Kinder mit 2 Jahren fang mit nur zwei Wörtern an, car und bus, und lass sie zeigen oder das Geräusch machen. Nimm nur große Spielzeuge ohne Kleinteile.",
+    "Für Kinder von 5 bis 6 Jahren kannst du Farben und Größen ergänzen: &ldquo;a red car&rdquo;, &ldquo;a big bus&rdquo;, &ldquo;The airplane is up!&rdquo;",
+    "Vermeide Prüfungsfragen wie &ldquo;Was ist das? Sag es!&rdquo; Sag das Wort selbst, genieß das Spiel und lass dein Kind mitmachen, wenn es so weit ist."
+   ],
+   "faq": [
+    [
+     "Wie viele Fahrzeug-Wörter bringe ich auf einmal bei?",
+     "Fang mit zwei oder drei an. Wenn dein Kind sie kennt, nimm ein neues dazu, zum Beispiel train oder boat. Kurze, fröhliche Wiederholungen sind besser als lange Listen."
+    ],
+    [
+     "Mein Kind antwortet auf Deutsch. Ist das in Ordnung?",
+     "Ja. Sag das Wort weiter ruhig und mit einem Lächeln auf Englisch. Zuerst kommt das Verstehen, und das Sprechen folgt, wenn dein Kind bereit ist."
+    ],
+    [
+     "Brauche ich dafür Spielzeug?",
+     "Nein. Bilder, Bilderbücher oder echte Fahrzeuge, die ihr am Fenster oder beim Spaziergang seht, funktionieren auch. Sag das Wort jedes Mal auf Englisch, wenn du eins siehst."
+    ]
+   ],
+   "fact": "Warme Hin-und-her-Momente zwischen Kind und Erwachsenem, in denen der Erwachsene auf die Laute und Gesten des Kindes antwortet, fördern die Sprachentwicklung.",
+   "fact_src": {
+    "name": "Harvard Center on the Developing Child: Serve and Return",
+    "url": "https://developingchild.harvard.edu/science/key-concepts/serve-and-return/"
+   }
+  },
+  "it": {
+   "slug": "insegnare-parole-veicoli-inglese-bambini",
+   "title": "Come insegnare i veicoli in inglese ai bambini | Learn with Ian",
+   "h1": "Come insegno a un bambino piccolo le parole dei veicoli in inglese, come car, bus e airplane?",
+   "desc": "Attività gratis di 15 minuti per bambini da 2 a 6 anni: insegna car, bus e airplane in inglese con giocattoli, cuscini e disegni che hai già in casa.",
+   "answer": "Di' una parola alla volta, mostra l'oggetto o un disegno e aggiungi un suono e un movimento, come <b>car</b> con &ldquo;vroom&rdquo;. Ripeti la parola in frasi brevi mentre giocate. Per bambini da 2 a 6 anni, qualche minuto di gioco funziona meglio di una lezione.",
+   "steps": [
+    "Prepara tre cose: una macchinina grande, un autobus giocattolo o una scatola e un aeroplano di carta. Oppure disegna ogni veicolo con forme semplici.",
+    "Mostra un oggetto alla volta e di' la parola con chiarezza: &ldquo;Car. This is a <b>car</b>.&rdquo; Ripetila tre volte.",
+    "Aggiungi un suono e un movimento a ogni parola: car &ldquo;vroom&rdquo;, bus &ldquo;beep beep&rdquo;, airplane con le braccia aperte &ldquo;whee&rdquo;.",
+    "Fai una strada con i cuscini o con una striscia di nastro adesivo sul pavimento. Di' &ldquo;The car goes. Stop!&rdquo; mentre il giocattolo avanza.",
+    "Nascondi i disegni o i giocattoli per la stanza. Chiedi &ldquo;Where is the <b>bus</b>?&rdquo; e fai festa quando il tuo bambino lo trova."
+   ],
+   "tips": [
+    "Per i bambini di 2 anni, comincia con sole due parole, car e bus, e lascia che indichino o facciano il suono. Usa solo giocattoli grandi, senza pezzi piccoli.",
+    "Per i bambini da 5 a 6 anni, aggiungi colori e dimensioni: &ldquo;a red car&rdquo;, &ldquo;a big bus&rdquo;, &ldquo;The airplane is up!&rdquo;",
+    "Evita le domande da interrogazione, come &ldquo;Cos'è questo? Dillo!&rdquo; Di' tu la parola, goditi il gioco e lascia che il tuo bambino si unisca quando è pronto."
+   ],
+   "faq": [
+    [
+     "Quante parole dei veicoli insegno alla volta?",
+     "Comincia con due o tre. Quando le conosce, aggiungi una parola nuova, come train o boat. Ripetizioni brevi e allegre sono meglio di lunghi elenchi."
+    ],
+    [
+     "Mio figlio risponde in italiano. Va bene?",
+     "Sì. Continua a dire la parola in inglese con calma e un sorriso. Prima arriva la comprensione, poi il bambino parla quando si sente pronto."
+    ],
+    [
+     "Mi servono dei giocattoli per questa attività?",
+     "No. Vanno bene i disegni, i libri illustrati o i veicoli veri che vedi dalla finestra o durante una passeggiata. Di' la parola in inglese ogni volta che ne vedi uno."
+    ]
+   ],
+   "fact": "Gli scambi affettuosi di botta e risposta tra un bambino e un adulto, in cui l'adulto risponde ai suoni e ai gesti del bambino, aiutano a sviluppare il linguaggio.",
+   "fact_src": {
+    "name": "Harvard Center on the Developing Child: Serve and Return",
+    "url": "https://developingchild.harvard.edu/science/key-concepts/serve-and-return/"
+   }
+  }
+ },
+ {
+  "id": "teach-days-of-week-english--year-old",
+  "by": "auto-refill",
+  "written": "2026-12-08",
+  "episode": "",
+  "en": {
+   "slug": "teach-days-of-the-week-english-5-year-old",
+   "title": "How do I teach the days of the week in English to a 5 year old? | Learn with Ian",
+   "h1": "How do I teach the days of the week in English to a 5 year old?",
+   "desc": "A free 15-minute activity to teach the days of the week in English to a 5 year old, with a chant, a paper calendar and simple games. For ages 2 to 6.",
+   "answer": "Use a short daily routine. Say the days in order as a chant, point to a simple paper calendar, and ask &ldquo;What day is it today?&rdquo; every morning. Five minutes a day works better than one long lesson, and it suits children aged 2 to 6.",
+   "steps": [
+    "Fold a sheet of paper into seven boxes and write <b>Monday</b> to <b>Sunday</b>, one in each box, with a small drawing of something you do that day.",
+    "Point to each box and say the day slowly, then chant them together and clap once for each day.",
+    "Every morning ask &ldquo;What day is it today?&rdquo; and help your child answer &ldquo;Today is Tuesday.&rdquo; Then they draw a star in that box.",
+    "Play a guessing game: cover one box with a sock and ask &ldquo;Which day is hiding?&rdquo;",
+    "Tear a second sheet into seven pieces (an adult does this), write one day on each, and let your child put them in order, then mix them up and try again."
+   ],
+   "tips": [
+    "For 2-year-olds, learn only two or three days at first, such as Monday, Tuesday and Wednesday, and just enjoy the clapping chant.",
+    "For 5-6-year-olds, ask &ldquo;What day is tomorrow?&rdquo; or &ldquo;What day comes after Wednesday?&rdquo; and talk about school days and the weekend.",
+    "Avoid drilling all seven days at once or correcting every mistake. Keep it short, playful and repeat it often."
+   ],
+   "faq": [
+    [
+     "Should I start with Monday?",
+     "Yes. Start with Monday and go in order, because the chant and the order help memory. You can add a special song or clap for Saturday and Sunday so the weekend feels fun."
+    ],
+    [
+     "How long will it take?",
+     "Every child is different. With a few minutes each day, many children say the days in order within a few weeks. Using the days in real life helps them stay in memory."
+    ],
+    [
+     "Does my child need to read the words?",
+     "No. At this age listening, saying and recognising the days is enough. Showing the written words next to drawings is a nice extra, but not required."
+    ]
+   ],
+   "fact": "Play is one of the main ways young children learn, including language and early thinking skills.",
+   "fact_src": {
+    "name": "NAEYC: Play",
+    "url": "https://www.naeyc.org/resources/topics/play"
+   }
+  },
+  "es": {
+   "slug": "ensenar-dias-de-la-semana-ingles-nino-5-anos",
+   "title": "¿Cómo le enseño los días de la semana en inglés a un niño de 5 años? | Learn with Ian",
+   "h1": "¿Cómo le enseño los días de la semana en inglés a un niño de 5 años?",
+   "desc": "Una actividad gratis de 15 minutos para enseñar los días de la semana en inglés a un niño de 5 años, con canto y juegos. Para niños de 2 a 6 años.",
+   "answer": "Usa una rutina diaria corta. Di los días en orden como una cancioncita, señala un calendario sencillo de papel y pregunta cada mañana &ldquo;What day is it today?&rdquo;. Cinco minutos al día funcionan mejor que una clase larga, y sirve para niños de 2 a 6 años.",
+   "steps": [
+    "Dobla una hoja en siete cuadros y escribe <b>Monday</b> a <b>Sunday</b>, uno en cada cuadro, con un dibujito de algo que hacen ese día.",
+    "Señala cada cuadro y di el día despacio; luego cántenlos juntos y den una palmada por cada día.",
+    "Cada mañana pregunta &ldquo;What day is it today?&rdquo; y ayuda a tu hijo a responder &ldquo;Today is Tuesday.&rdquo; Después dibuja una estrella en ese cuadro.",
+    "Juega a adivinar: tapa un cuadro con un calcetín y pregunta &ldquo;Which day is hiding?&rdquo;",
+    "Un adulto rompe otra hoja en siete pedazos y escribe un día en cada uno; tu hijo los pone en orden, y luego los mezclan y lo repiten."
+   ],
+   "tips": [
+    "Con niños de 2 años, empieza con solo dos o tres días, como Monday, Tuesday y Wednesday, y disfruten de las palmadas.",
+    "Con niños de 5 o 6 años, pregunta &ldquo;What day is tomorrow?&rdquo; o &ldquo;What day comes after Wednesday?&rdquo; y hablen de los días de escuela y del fin de semana.",
+    "Evita repetir los siete días de golpe o corregir cada error. Que sea corto, divertido y frecuente."
+   ],
+   "faq": [
+    [
+     "¿Debo empezar por Monday?",
+     "Sí. Empieza por Monday y sigue en orden, porque la canción y el orden ayudan a recordar. Puedes añadir un aplauso especial para Saturday y Sunday y así el fin de semana sea divertido."
+    ],
+    [
+     "¿Cuánto tarda en aprenderlos?",
+     "Cada niño es distinto. Con unos minutos al día, muchos niños dicen los días en orden en pocas semanas. Usarlos en la vida diaria ayuda a que no se olviden."
+    ],
+    [
+     "¿Mi hijo tiene que leer las palabras?",
+     "No. A esta edad basta con escuchar, decir y reconocer los días. Mostrar las palabras escritas junto a dibujos es un buen extra, pero no es obligatorio."
+    ]
+   ],
+   "fact": "El juego es una de las principales formas en que los niños pequeños aprenden, incluido el lenguaje y el pensamiento temprano.",
+   "fact_src": {
+    "name": "NAEYC: Play",
+    "url": "https://www.naeyc.org/resources/topics/play"
+   }
+  },
+  "pt": {
+   "slug": "ensinar-dias-da-semana-ingles-crianca-5-anos",
+   "title": "Como ensino os dias da semana em inglês para uma criança de 5 anos? | Learn with Ian",
+   "h1": "Como ensino os dias da semana em inglês para uma criança de 5 anos?",
+   "desc": "Uma atividade grátis de 15 minutos para ensinar os dias da semana em inglês a uma criança de 5 anos, com música e jogos. Para crianças de 2 a 6 anos.",
+   "answer": "Use uma rotina diária curta. Diga os dias em ordem como uma musiquinha, aponte para um calendário simples de papel e pergunte toda manhã &ldquo;What day is it today?&rdquo;. Cinco minutos por dia funcionam melhor do que uma aula longa, e serve para crianças de 2 a 6 anos.",
+   "steps": [
+    "Dobre uma folha em sete quadrados e escreva <b>Monday</b> a <b>Sunday</b>, um em cada quadrado, com um desenhinho de algo que vocês fazem naquele dia.",
+    "Aponte para cada quadrado e diga o dia devagar; depois cantem juntos e batam uma palma para cada dia.",
+    "Toda manhã pergunte &ldquo;What day is it today?&rdquo; e ajude seu filho a responder &ldquo;Today is Tuesday.&rdquo; Depois ele desenha uma estrela naquele quadrado.",
+    "Brinque de adivinhar: cubra um quadrado com uma meia e pergunte &ldquo;Which day is hiding?&rdquo;",
+    "Um adulto rasga outra folha em sete pedaços e escreve um dia em cada um; a criança coloca em ordem, depois vocês misturam e repetem."
+   ],
+   "tips": [
+    "Com crianças de 2 anos, comece com apenas dois ou três dias, como Monday, Tuesday e Wednesday, e curtam as palmas.",
+    "Com crianças de 5 ou 6 anos, pergunte &ldquo;What day is tomorrow?&rdquo; ou &ldquo;What day comes after Wednesday?&rdquo; e conversem sobre os dias de escola e o fim de semana.",
+    "Evite repetir os sete dias de uma vez ou corrigir cada erro. Mantenha curto, divertido e frequente."
+   ],
+   "faq": [
+    [
+     "Devo começar por Monday?",
+     "Sim. Comece por Monday e siga em ordem, pois a música e a sequência ajudam a lembrar. Você pode criar uma palma especial para Saturday e Sunday para o fim de semana ser divertido."
+    ],
+    [
+     "Quanto tempo leva para aprender?",
+     "Cada criança é diferente. Com alguns minutos por dia, muitas crianças dizem os dias em ordem em poucas semanas. Usar os dias na vida real ajuda a não esquecer."
+    ],
+    [
+     "Meu filho precisa ler as palavras?",
+     "Não. Nessa idade basta ouvir, falar e reconhecer os dias. Mostrar as palavras escritas junto de desenhos é um bom extra, mas não é obrigatório."
+    ]
+   ],
+   "fact": "A brincadeira é uma das principais formas de as crianças pequenas aprenderem, incluindo a linguagem e o pensamento inicial.",
+   "fact_src": {
+    "name": "NAEYC: Play",
+    "url": "https://www.naeyc.org/resources/topics/play"
+   }
+  },
+  "fr": {
+   "slug": "apprendre-jours-semaine-anglais-enfant-5-ans",
+   "title": "Apprendre les jours de la semaine en anglais à 5 ans | Learn with Ian",
+   "h1": "Comment apprendre les jours de la semaine en anglais à un enfant de 5 ans ?",
+   "desc": "Activité gratuite de 15 minutes pour apprendre les jours de la semaine en anglais à un enfant de 5 ans, avec chant et jeux. Pour les 2 à 6 ans.",
+   "answer": "Instaurez une courte routine quotidienne. Dites les jours dans l'ordre comme une comptine, montrez-les sur un calendrier en papier tout simple et demandez chaque matin &ldquo;What day is it today?&rdquo;. Cinq minutes par jour fonctionnent mieux qu'une longue leçon, et cela convient aux enfants de 2 à 6 ans.",
+   "steps": [
+    "Pliez une feuille en sept cases et écrivez <b>Monday</b> à <b>Sunday</b>, un jour par case, avec un petit dessin de quelque chose que votre enfant fait ce jour-là.",
+    "Montrez chaque case et dites le jour lentement. Puis chantez-les ensemble et frappez dans vos mains une fois par jour.",
+    "Chaque matin, demandez &ldquo;What day is it today?&rdquo; et aidez votre enfant à répondre &ldquo;Today is Tuesday.&rdquo; Ensuite, votre enfant dessine une étoile dans cette case.",
+    "Jouez à deviner : cachez une case sous une chaussette et demandez &ldquo;Which day is hiding?&rdquo;",
+    "Un adulte déchire une autre feuille en sept morceaux et écrit un jour sur chacun. Votre enfant les remet dans l'ordre, puis vous les mélangez et vous recommencez."
+   ],
+   "tips": [
+    "Avec un enfant de 2 ans, commencez par deux ou trois jours seulement, comme Monday, Tuesday et Wednesday, et profitez des battements de mains.",
+    "Avec un enfant de 5 ou 6 ans, demandez &ldquo;What day is tomorrow?&rdquo; ou &ldquo;What day comes after Wednesday?&rdquo; et parlez des jours d'école et du week-end.",
+    "Évitez de réciter les sept jours d'un coup ou de corriger chaque erreur. Gardez un moment court, amusant et fréquent."
+   ],
+   "faq": [
+    [
+     "Faut-il commencer par Monday ?",
+     "Oui. Commencez par Monday et suivez l'ordre, car la chanson et l'ordre aident à retenir. Vous pouvez ajouter un applaudissement spécial pour Saturday et Sunday afin que le week-end soit amusant."
+    ],
+    [
+     "Combien de temps faut-il pour les apprendre ?",
+     "Chaque enfant est différent. Avec quelques minutes par jour, beaucoup d'enfants disent les jours dans l'ordre en quelques semaines. Les utiliser dans la vie de tous les jours aide à ne pas les oublier."
+    ],
+    [
+     "Mon enfant doit-il savoir lire les mots ?",
+     "Non. À cet âge, il suffit d'écouter, de dire et de reconnaître les jours. Montrer les mots écrits à côté de dessins est un petit plus, mais ce n'est pas obligatoire."
+    ]
+   ],
+   "fact": "Le jeu est l'une des principales façons dont les jeunes enfants apprennent, y compris le langage et les premières capacités de réflexion.",
+   "fact_src": {
+    "name": "NAEYC: Play",
+    "url": "https://www.naeyc.org/resources/topics/play"
+   }
+  },
+  "de": {
+   "slug": "wochentage-auf-englisch-beibringen-kind-5-jahre",
+   "title": "Wochentage auf Englisch beibringen (5 Jahre) | Learn with Ian",
+   "h1": "Wie bringe ich meinem 5-jährigen Kind die Wochentage auf Englisch bei?",
+   "desc": "Eine kostenlose 15-Minuten-Aktivität mit Lied und Spielen für die Wochentage auf Englisch. Für Kinder von 2 bis 6 Jahren.",
+   "answer": "Nutze eine kurze tägliche Routine. Sag die Wochentage der Reihe nach wie ein Liedchen, zeig auf einen einfachen Papierkalender und frag jeden Morgen &ldquo;What day is it today?&rdquo;. Fünf Minuten am Tag helfen mehr als eine lange Stunde, und das passt für Kinder von 2 bis 6 Jahren.",
+   "steps": [
+    "Falte ein Blatt Papier in sieben Felder und schreib <b>Monday</b> bis <b>Sunday</b> hinein, ein Wort pro Feld, dazu eine kleine Zeichnung von etwas, das ihr an diesem Tag macht.",
+    "Zeig auf jedes Feld und sag den Tag langsam. Dann singt ihr die Tage zusammen und klatscht für jeden Tag einmal.",
+    "Frag jeden Morgen &ldquo;What day is it today?&rdquo; und hilf deinem Kind, zu antworten: &ldquo;Today is Tuesday.&rdquo; Danach malt es einen Stern in dieses Feld.",
+    "Spielt ein Ratespiel: Deck ein Feld mit einer Socke zu und frag &ldquo;Which day is hiding?&rdquo;",
+    "Ein Erwachsener reißt ein zweites Blatt in sieben Stücke und schreibt auf jedes einen Tag. Dein Kind legt sie in die richtige Reihenfolge, dann mischt ihr sie und fangt noch einmal von vorn an."
+   ],
+   "tips": [
+    "Bei 2-jährigen Kindern fang nur mit zwei oder drei Tagen an, zum Beispiel Monday, Tuesday und Wednesday, und habt Spaß am Klatschen.",
+    "Bei Kindern von 5 oder 6 Jahren frag &ldquo;What day is tomorrow?&rdquo; oder &ldquo;What day comes after Wednesday?&rdquo; und sprecht über Kita- oder Schultage und das Wochenende.",
+    "Vermeide es, alle sieben Tage auf einmal zu üben oder jeden Fehler zu verbessern. Halte es kurz, spielerisch und wiederhole es oft."
+   ],
+   "faq": [
+    [
+     "Soll ich mit Monday anfangen?",
+     "Ja. Fang mit Monday an und geh der Reihe nach vor, denn das Lied und die Reihenfolge helfen beim Merken. Du kannst für Saturday und Sunday einen besonderen Applaus einführen, damit das Wochenende Spaß macht."
+    ],
+    [
+     "Wie lange dauert es, bis mein Kind sie kann?",
+     "Jedes Kind ist anders. Mit ein paar Minuten am Tag können viele Kinder die Wochentage nach wenigen Wochen der Reihe nach sagen. Wenn ihr sie im Alltag benutzt, vergisst das Kind sie nicht so schnell."
+    ],
+    [
+     "Muss mein Kind die Wörter lesen können?",
+     "Nein. In diesem Alter reicht es, die Tage zu hören, zu sagen und wiederzuerkennen. Die geschriebenen Wörter neben Bildern zu zeigen ist ein schönes Extra, aber nicht nötig."
+    ]
+   ],
+   "fact": "Spielen ist eine der wichtigsten Arten, wie kleine Kinder lernen, auch Sprache und frühes Denken.",
+   "fact_src": {
+    "name": "NAEYC: Play",
+    "url": "https://www.naeyc.org/resources/topics/play"
+   }
+  },
+  "it": {
+   "slug": "insegnare-giorni-settimana-inglese-bambino-5-anni",
+   "title": "Giorni della settimana in inglese a 5 anni | Learn with Ian",
+   "h1": "Come insegnare i giorni della settimana in inglese a un bambino di 5 anni?",
+   "desc": "Un'attività gratis di 15 minuti per insegnare i giorni della settimana in inglese a un bambino di 5 anni, con canto e giochi. Per bambini da 2 a 6 anni.",
+   "answer": "Usa una breve routine quotidiana. Di' i giorni in ordine come una filastrocca, indica un semplice calendario di carta e chiedi ogni mattina &ldquo;What day is it today?&rdquo;. Cinque minuti al giorno funzionano meglio di una lezione lunga e vanno bene per bambini da 2 a 6 anni.",
+   "steps": [
+    "Piega un foglio in sette riquadri e scrivi da <b>Monday</b> a <b>Sunday</b>, un giorno per riquadro, con un piccolo disegno di qualcosa che fate quel giorno.",
+    "Indica ogni riquadro e di' il giorno lentamente; poi cantateli insieme e battete le mani una volta per ogni giorno.",
+    "Ogni mattina chiedi &ldquo;What day is it today?&rdquo; e aiuta il tuo bambino a rispondere &ldquo;Today is Tuesday.&rdquo; Poi disegna una stella in quel riquadro.",
+    "Gioca a indovinare: copri un riquadro con un calzino e chiedi &ldquo;Which day is hiding?&rdquo;",
+    "Un adulto strappa un altro foglio in sette pezzi e scrive un giorno su ciascuno; il tuo bambino li mette in ordine, poi li mescolate e ripetete."
+   ],
+   "tips": [
+    "Con i bambini di 2 anni, comincia con due o tre giorni soltanto, come Monday, Tuesday e Wednesday, e divertitevi con le battute di mani.",
+    "Con i bambini di 5 o 6 anni, chiedi &ldquo;What day is tomorrow?&rdquo; o &ldquo;What day comes after Wednesday?&rdquo; e parlate dei giorni di scuola e del fine settimana.",
+    "Evita di ripetere tutti e sette i giorni in una volta sola o di correggere ogni errore. Fai in modo che sia breve, divertente e frequente."
+   ],
+   "faq": [
+    [
+     "Devo cominciare da Monday?",
+     "Sì. Comincia da Monday e vai in ordine, perché la canzone e l'ordine aiutano a ricordare. Puoi aggiungere un applauso speciale per Saturday e Sunday, così il fine settimana diventa divertente."
+    ],
+    [
+     "Quanto tempo ci vuole per impararli?",
+     "Ogni bambino è diverso. Con pochi minuti al giorno, molti bambini dicono i giorni in ordine in poche settimane. Usarli nella vita di tutti i giorni aiuta a non dimenticarli."
+    ],
+    [
+     "Il mio bambino deve leggere le parole?",
+     "No. A questa età basta ascoltare, dire e riconoscere i giorni. Mostrare le parole scritte accanto ai disegni è un bel extra, ma non è obbligatorio."
+    ]
+   ],
+   "fact": "Il gioco è uno dei modi principali in cui i bambini piccoli imparano, compresi il linguaggio e le prime capacità di pensiero.",
+   "fact_src": {
+    "name": "NAEYC: Play",
+    "url": "https://www.naeyc.org/resources/topics/play"
+   }
+  }
  }
 ]

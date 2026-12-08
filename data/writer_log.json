@@ -7,10 +7,10 @@
    "out": 76960
   },
   "2026-12": {
-   "usd": 37.3136,
-   "calls": 818,
-   "in": 2042146,
-   "out": 2079146
+   "usd": 39.3641,
+   "calls": 850,
+   "in": 2143904,
+   "out": 2195507
   }
  },
  "runs": [
@@ -251,6 +251,20 @@
    "skipped": [],
    "planned": [],
    "reason": "no topic is waiting"
+  },
+  {
+   "date": "2026-12-08",
+   "written": [
+    "snow-activities-for-toddlers",
+    "daily-routines-activities-for-kids"
+   ],
+   "skipped": [],
+   "planned": []
+  },
+  {
+   "date": "2026-12-08",
+   "robot": "geo",
+   "topics": 2
   }
  ]
 }
