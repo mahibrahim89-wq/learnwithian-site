@@ -311,8 +311,26 @@ def ep_title(e):
 def build_pages(eps, plans, xt, style):
     pages = []  # (url, path) for the sitemap
     by_num = {int(p["episode"]): p for p in plans}
-    plan = lambda e: next((p for p in plans if p["youtube_id"] == e["id"]), None) or by_num.get(e["num"])
-    xtra = lambda e: xt.get(e["id"]) or next((x for x in xt.values() if x.get("episode") == str(e["num"])), {})
+    # Bug found 8 Dec 2026, the third place with the same shape (after seo_pages.py).
+    # A compilation or a bedtime story has NO lesson plan and NO extras row of its own,
+    # so the plain "fall back to whatever shares my number" lookup handed it the row of
+    # the episode with that number. The compilation TflwfJDSJMQ (num 17) was built as
+    # "Ian's Doctor Visit" in five languages, and those titles were pasted onto the real
+    # video on YouTube on 8 Dec. A row is only borrowed when NO video of our own owns it.
+    own_ids = {e["id"] for e in eps}
+
+    def _unowned(row, key):
+        return row if row and row.get(key) not in own_ids else None
+
+    def plan(e):
+        return (next((p for p in plans if p["youtube_id"] == e["id"]), None)
+                or _unowned(by_num.get(e["num"]), "youtube_id"))
+
+    def xtra(e):
+        return (xt.get(e["id"])
+                or _unowned(next((x for x in xt.values() if x.get("episode") == str(e["num"])), None),
+                            "youtube_id")
+                or {})
     ordered = sorted(eps, key=lambda e: e["num"], reverse=True)
 
     # Free printables page
