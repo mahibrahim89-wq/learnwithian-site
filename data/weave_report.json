@@ -1,6 +1,12 @@
 {
- "pages_checked": 885,
+ "pages_checked": 863,
  "orphans": [],
- "broken": [],
+ "broken": [
+  "de/woerter/gesundheit-auf-englisch-fuer-kinder.html -> /de/ep/toddler-learning-with-ian-bath-clothes-f.html",
+  "es/palabras/salud-en-ingles.html -> /es/ep/toddler-learning-with-ian-bath-clothes-f.html",
+  "fr/mots/sante-en-anglais-pour-enfants.html -> /fr/ep/toddler-learning-with-ian-bath-clothes-f.html",
+  "it/parole/salute-in-inglese-per-bambini.html -> /it/ep/toddler-learning-with-ian-bath-clothes-f.html",
+  "pt/palavras/saude-em-ingles.html -> /pt/ep/toddler-learning-with-ian-bath-clothes-f.html"
+ ],
  "max_clicks_from_home": 4
 }
