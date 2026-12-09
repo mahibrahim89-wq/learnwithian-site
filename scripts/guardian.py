@@ -208,6 +208,25 @@ def check_links():
             + (f" و{len(r['broken']) - 5} تانيين" if len(r["broken"]) > 5 else "") + ".")
 
 
+def check_no_drive():
+    """Mahmoud's rule of 8 Dec 2026: no page may send a visitor to Google Drive.
+    Free PDFs are served from /dl/ (scripts/dl_sync.py). Any Drive address in a page is a problem."""
+    bad = []
+    for f in ROOT.rglob("*.html"):
+        rel = f.relative_to(ROOT)
+        if rel.parts[0] in (".git", "node_modules"):
+            continue
+        if "drive.google.com" in f.read_text(encoding="utf-8", errors="ignore"):
+            bad.append(str(rel))
+    if bad:
+        add("drive-links", f"{len(bad)} صفحة فيها لينك Google Drive، وده ممنوع (قاعدة 8 ديسمبر: الزائر مايتحوّلش للدرايف): "
+            + "، ".join(sorted(bad)[:5]) + ". الملف لازم يتنسخ لـ /dl/ (scripts/dl_sync.py).")
+    d = ROOT / "dl"
+    size = sum(x.stat().st_size for x in d.glob("*.pdf")) if d.exists() else 0
+    if size > 250 * 1024 * 1024:
+        add("dl-size", f"مجلد /dl/ بقى {size // (1024 * 1024)} ميجا. حد الأمان 300، وحد GitHub Pages للموقع كله 1 جيجا.")
+
+
 def check_scout():
     p = ROOT / "data" / "scout_report.json"
     if not p.exists() or (ROOT / "data" / "PAUSE_SCOUT").exists():
@@ -348,7 +367,7 @@ def body_text():
 
 
 def main():
-    for check in (check_site, check_robots, check_youtube_feed, check_writer, check_pinterest, check_episodes, check_translations, check_links, check_scout, check_program, check_stores, check_content_flow):
+    for check in (check_site, check_robots, check_youtube_feed, check_writer, check_pinterest, check_episodes, check_translations, check_links, check_no_drive, check_scout, check_program, check_stores, check_content_flow):
         try:
             check()
         except Exception as e:
