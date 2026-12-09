@@ -596,7 +596,7 @@ def main():
         p.write_text(s)
 
     # Menu link and styles everywhere
-    for f in ["index.html", "episodes.html", "lessons.html", "shop.html", "free.html", "teachers.html"]:
+    for f in ["index.html", "episodes.html", "lessons.html", "shop.html", "free.html", "free-books.html", "teachers.html"]:
         if (ROOT / f).exists():
             decorate(ROOT / f)
     for f in list((ROOT / "ep").glob("*.html")) + list((ROOT / "topic").glob("*.html")) + [f for l in langs.EXTRA for f in (ROOT / l).rglob("*.html")]:
