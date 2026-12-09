@@ -19,6 +19,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import dl  # noqa: E402
 import langs  # noqa: E402
 import lessons  # noqa: E402
 import update  # noqa: E402
@@ -233,7 +234,7 @@ def signup(lang="en", mini=False):
       <input type="hidden" name="page" value="">
       <button class="btn btn-green" type="submit">{t[2]}</button>
     </form>
-    <p class="ok" hidden>{t[4]} <a href="https://drive.google.com/file/d/{PACK_ID}/view">Teacher Pack (PDF)</a></p>
+    <p class="ok" hidden>{t[4]}{' <a href="' + dl.local(PACK_ID) + '">Teacher Pack (PDF)</a>' if dl.local(PACK_ID) else ''}</p>
     <p class="small">{t[3]}</p>
   </section>'''
 
@@ -297,10 +298,13 @@ document.querySelectorAll('a[href^="http"]').forEach((a) => {{ if (a.host !== lo
 
 
 def free_card(title, about, fid, extra=""):
+    href = dl.local(fid)  # our own site, never Google Drive (Mahmoud, 8 Dec 2026)
+    if not href:
+        return ""
     return (f'<article class="freecard"><span class="badge-free">FREE</span>'
-            f'<a href="https://drive.google.com/file/d/{fid}/view" tabindex="-1" aria-hidden="true"><img src="{thumb(fid)}" alt="" loading="lazy" width="300" height="400"></a>'
+            f'<a href="{href}" tabindex="-1" aria-hidden="true"><img src="{thumb(fid)}" alt="" loading="lazy" width="300" height="400"></a>'
             f'<h3>{esc(title)}</h3><p>{esc(about)}</p>{extra}'
-            f'<a class="btn btn-green" href="https://drive.google.com/file/d/{fid}/view">Download free PDF</a></article>')
+            f'<a class="btn btn-green" href="{href}">Download free PDF</a></article>')
 
 
 def ep_title(e):
@@ -346,6 +350,29 @@ def build_pages(eps, plans, xt, style):
   <div class="freegrid">{"".join(cards)}</div>
   {signup()}
   {SIGNUP_JS}'''
+    # Free books page (Mahmoud said yes on 9 Dec 2026). The PDFs are small web copies on our own site.
+    try:
+        books = json.loads((ROOT / "data" / "free_books.json").read_text(encoding="utf-8")).get("books", [])
+    except Exception:
+        books = []
+    slugs = {e["slug"] for e in eps}
+    bcards = [free_card(b["title"], b.get("about", ""), b["drive_id"],
+                        (f'<p><a href="/ep/{esc(b["episode"])}.html">Watch the episode</a></p>' if b.get("episode") in slugs else ""))
+              for b in books]
+    bcards = [c for c in bcards if c]
+    if bcards:
+        bbody = f'''<span class="badge-free">FREE</span>
+  <h1>Free storybooks and coloring books for toddlers</h1>
+  <p class="lead">A free printable storybook for every Learn with Ian episode, plus free coloring books. For ages 2 to 6. Print at home or for your whole class. No sign-up needed.</p>
+  <div class="freegrid">{"".join(bcards)}</div>
+  <p><a class="btn btn-white" href="/free.html">Free worksheets for every episode</a></p>
+  {signup()}
+  {SIGNUP_JS}'''
+        (ROOT / "free-books.html").write_text(shell("Free Printable Storybooks & Coloring Books for Toddlers – Learn with Ian",
+                                                    "Free printable storybooks and coloring books for toddlers and preschool, ages 2 to 6. One story for every Learn with Ian episode. No sign-up needed.",
+                                                    SITE + "/free-books.html", bbody, style))
+        pages.append(SITE + "/free-books.html")
+        body = body.replace('<div class="freegrid">', '<p><a class="btn btn-white" href="/free-books.html">Free storybooks and coloring books</a></p>\n  <div class="freegrid">', 1)
     (ROOT / "free.html").write_text(shell("Free Printables for Toddlers & Preschool – Learn with Ian",
                                           "Free printable worksheets for ages 2 to 6: counting, number tracing, shapes and colors, each with a free cartoon episode and lesson plan.",
                                           SITE + "/free.html", body, style))
@@ -368,7 +395,7 @@ def build_pages(eps, plans, xt, style):
     <li>Ask the "before you press play" question to wake up curiosity.</li>
     <li>Play the episode on a classroom screen (5 to 15 minutes). Pause at the questions.</li>
     <li>Do the hands-on activity, then hand out the free printable page.</li></ol>
-    <p><a class="btn btn-green" href="https://drive.google.com/file/d/{PACK_ID}/view">Download the free Teacher Pack</a>
+    <p>{'<a class="btn btn-green" href="' + dl.local(PACK_ID) + '">Download the free Teacher Pack</a>' if dl.local(PACK_ID) else ''}
     <a class="btn btn-white" href="/free.html">All free printables</a>
     <button class="btn btn-white" type="button" onclick="window.print()">Print all lesson plans</button></p></section>
   {plan_html}
@@ -393,7 +420,7 @@ def build_pages(eps, plans, xt, style):
         for e in sorted(tes, key=lambda e: e["num"]):
             p, x = plan(e), xtra(e)
             fid = drive_id(x.get("free_pdf"))
-            free = (f'<p><span class="badge-free">FREE</span> <a href="https://drive.google.com/file/d/{fid}/view">Download the free printable page</a></p>' if fid else "")
+            free = (f'<p><span class="badge-free">FREE</span> <a href="{dl.local(fid)}">Download the free printable page</a></p>' if dl.local(fid) else "")
             tips = f'<h3>Play at home</h3><ul>{items(x.get("tips"))}</ul>' if x.get("tips") else ""
             blocks += (f'<section class="sbox"><h2><a href="/ep/{esc(e["slug"])}.html">{esc(ep_title(e))}</a></h2>'
                        f'<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/{esc(e["id"])}?rel=0" title="{esc(ep_title(e))}" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>'
@@ -420,12 +447,14 @@ def build_pages(eps, plans, xt, style):
             if not x.get("title"):
                 continue
             # Latin plan (2 Dec 2026): a free page with instructions in this language, when the worksheet task made one
-            fid = drive_id(xtra(e).get(f"free_pdf_{lang}")) or drive_id(xtra(e).get("free_pdf"))
+            fid = drive_id(xtra(e).get(f"free_pdf_{lang}"))
+            if not dl.local(fid):  # this language's page is not on the site: offer the English one
+                fid = drive_id(xtra(e).get("free_pdf"))
             alt = (f'\n<link rel="alternate" hreflang="en" href="{SITE}/ep/{e["slug"]}.html">'
                    + "".join(f'\n<link rel="alternate" hreflang="{l}" href="{SITE}/{l}/ep/{e["slug"]}.html">'
                              for l in L10N if (xtra(e).get(l) or {}).get("title")))
             free = (f'<section class="freebox"><img src="{thumb(fid, 300)}" alt="" loading="lazy" width="120" height="160"><div><span class="badge-free">FREE</span>'
-                    f'<h2>{t["free"]}</h2><a class="btn btn-green" href="https://drive.google.com/file/d/{fid}/view">{t["dl"]}</a></div></section>' if fid else "")
+                    f'<h2>{t["free"]}</h2><a class="btn btn-green" href="{dl.local(fid)}">{t["dl"]}</a></div></section>' if dl.local(fid) else "")
             body = f'''<p class="crumbs"><a href="/{lang}/">{t["all"]}</a> · <a href="/ep/{esc(e["slug"])}.html">{t["english"]}</a></p>
   <h1>{esc(x["title"])}</h1>
   <p class="lead"><b>{t["learns"]}</b> {esc(x.get("goal", ""))}</p>
@@ -550,7 +579,7 @@ def main():
         fid = drive_id(x.get("free_pdf"))
         box = (f'<section class="freebox"><img src="{thumb(fid, 300)}" alt="Free printable page preview" loading="lazy" width="120" height="160">'
                f'<div><span class="badge-free">FREE</span><h2>Free printable page</h2><p>Print it after the episode. Free for home and class.</p>'
-               f'<a class="btn btn-green" href="https://drive.google.com/file/d/{fid}/view">Download free PDF</a></div></section>' if fid else "")
+               f'<a class="btn btn-green" href="{dl.local(fid)}">Download free PDF</a></div></section>' if dl.local(fid) else "")
         also = "".join(f' · <a href="/{l}/ep/{esc(e["slug"])}.html" hreflang="{l}">{n}</a>' for l, n in ((l, langs.NAME[l]) for l in langs.EXTRA) if (x.get(l) or {}).get("title"))
         if also:
             box += f'<p class="langs">Also in{also}</p>'

@@ -13,7 +13,9 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = "https://learnwithian.com"
-FREE_PACK = "https://drive.google.com/file/d/1v_QMRmjt9kUwq4TWjq3l_vBXLdii6hn5/view"
+import sys
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import dl  # noqa: E402  free PDFs come from our own site, never Google Drive (8 Dec 2026)
 CHANNEL = "https://www.youtube.com/@LearnWithIanKids"
 
 
@@ -73,7 +75,7 @@ def products_html(e):
   <section class="sbox" id="printables">
     <span class="kicker">Printables</span>
     <h2>Worksheets for this episode</h2>
-    <ul>{"".join(rows)}<li><a href="{FREE_PACK}">Free printable teacher pack</a> <span>Counting, tracing and shapes. Free for every class.</span></li></ul>
+    <ul>{"".join(rows)}{'<li><a href="' + dl.local(dl.PACK_ID) + '">Free printable teacher pack</a> <span>Counting, tracing and shapes. Free for every class.</span></li>' if dl.local(dl.PACK_ID) else ''}</ul>
     {shop}
   </section>'''
 
