@@ -141,11 +141,17 @@ def main():
         print("pins_videos: channel feed not read:", e)
     LIST.write_text(json.dumps(doc, indent=1) + "\n", encoding="utf-8")
     plan = json.loads(P.PLAN.read_text(encoding="utf-8")) if P.PLAN.exists() else {"boards": {}, "pins": []}
+    # scripts/pins.py tells pins apart by the id without its last "-xx" part, so every id ends in "-en"
+    fixed = 0
+    for p in plan["pins"]:
+        if p.get("topic") == "youtube-video" and not p["id"].endswith("-en"):
+            p["id"] += "-en"
+            fixed += 1
     have = {p["id"] for p in plan["pins"]}
     today = P.today().isoformat()
     made = 0
     for vid, v in sorted(vids.items(), key=lambda kv: kv[1]["short"]):  # long videos first
-        pid = f"yt-{vid}"
+        pid = f"yt-{vid}-en"
         if pid in have or made >= MAX_PER_RUN:
             continue
         short = bool(v.get("short"))
@@ -154,7 +160,7 @@ def main():
             pic = picture_of(vid, short)
             if not title or pic is None:
                 raise ValueError("no title or picture")
-            make(title, pic, short, P.IMG / f"{pid}.jpg")
+            make(title, pic, short, P.IMG / f"yt-{vid}.jpg")
         except Exception as e:
             print(f"pins_videos: could not make {pid}: {e!r}")
             continue
@@ -167,10 +173,10 @@ def main():
                              if short else
                              f"{name}. A free learning cartoon for toddlers and preschoolers, ages 2 to 6, on the Learn with Ian YouTube channel. Calm, simple English words to say together."))[:480],
             "link": f"https://www.youtube.com/shorts/{vid}" if short else f"https://www.youtube.com/watch?v={vid}",
-            "img": f"/img/pins/{pid}.jpg"})
+            "img": f"/img/pins/yt-{vid}.jpg"})
         have.add(pid)
         made += 1
-    if made:
+    if made or fixed:
         P.PLAN.write_text(json.dumps(plan, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print(f"pins_videos: {made} new, {sum(1 for p in plan['pins'] if p.get('topic') == 'youtube-video')} YouTube pins in all, {len(vids)} videos known")
 
