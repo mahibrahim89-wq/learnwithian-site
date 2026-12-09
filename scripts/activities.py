@@ -22,6 +22,10 @@ import re
 import time
 import urllib.request
 from pathlib import Path
+import sys
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import dl  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = "https://learnwithian.com"
@@ -144,13 +148,14 @@ def learning_ld(slug, lst):
 
 
 def card(a, img):
-    links = f'<a href="{esc(DL.format(a["letter_id"]))}">Letter</a>'
-    if a.get("a4_id"):
-        links += f' · <a href="{esc(DL.format(a["a4_id"]))}">A4</a>'
+    # The PDFs are on our own site (/dl/), never Google Drive (Mahmoud, 8 Dec 2026).
+    # A size that is not on the site yet gets no link at all.
+    links = " · ".join(f'<a href="{esc(dl.local(a.get(k)))}">{n}</a>'
+                       for k, n in (("letter_id", "Letter"), ("a4_id", "A4")) if dl.local(a.get(k)))
     return (f'<div class="actcard" id="free-{esc(a["kind"])}"><img src="{img}" alt="{esc(a.get("title", ""))}" loading="lazy" width="200" height="300">'
             f'<b>{esc(NAMES.get(a["kind"], a["kind"].title()))}</b>'
             + (f'<span class="how">{esc(HOW[a["kind"]])}</span>' if a["kind"] in HOW else "")
-            + f'<span class="dl">Free PDF: {links}</span></div>')
+            + (f'<span class="dl">Free PDF: {links}</span>' if links else "") + "</div>")
 
 
 def main():
