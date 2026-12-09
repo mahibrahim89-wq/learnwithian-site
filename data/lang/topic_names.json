@@ -63,7 +63,9 @@
   "Rutinas Diarias": "Routines quotidiennes",
   "Nieve": "Neige",
   "Dulces y snacks": "Bonbons et goûters",
-  "Bebidas": "Boissons"
+  "Bebidas": "Boissons",
+  "Muebles": "Meubles",
+  "Partes del día": "Les moments de la journée"
  },
  "de": {
   "Colores": "Farben",
@@ -129,7 +131,9 @@
   "Nieve": "Schnee",
   "Rutinas Diarias": "Tagesroutine",
   "Bebidas": "Getränke",
-  "Dulces y snacks": "Süßigkeiten und Snacks"
+  "Dulces y snacks": "Süßigkeiten und Snacks",
+  "Partes del día": "Tageszeiten",
+  "Muebles": "Möbel"
  },
  "it": {
   "Colores": "Colori",
@@ -195,6 +199,8 @@
   "Rutinas Diarias": "Routine quotidiane",
   "Nieve": "Neve",
   "Bebidas": "Bevande",
-  "Dulces y snacks": "Dolci e snack"
+  "Dulces y snacks": "Dolci e snack",
+  "Muebles": "Mobili",
+  "Partes del día": "Parti del giorno"
  }
 }

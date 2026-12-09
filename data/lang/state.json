@@ -169,7 +169,11 @@
   "pages:activities-about-breakfast-for-kids": "2dbdf76438764874",
   "guides:teach-household-objects-rooms-english-toddler": "d38b477a43759feb",
   "guides:teach-preschooler-say-name-and-age-english": "3ad0e1337bbfe234",
-  "guides:toddler-single-words-to-short-sentences-english": "5581677edce25def"
+  "guides:toddler-single-words-to-short-sentences-english": "5581677edce25def",
+  "words:ian-s-toast-and-jam:muebles-en-ingles": "153de368c3a50dc2",
+  "words:ian-s-sparkly-teeth:partes-del-dia-en-ingles": "5fbcb4425ef1d190",
+  "guides:teach-in-on-under-english-preschooler": "2b460eb74207e465",
+  "guides:keep-two-year-old-attention-english-lesson": "09dd019120bcf940"
  },
  "de": {
   "ui:extras_nav": "48e3c518b20b396f",
@@ -341,7 +345,11 @@
   "pages:activities-about-breakfast-for-kids": "2dbdf76438764874",
   "guides:teach-household-objects-rooms-english-toddler": "d38b477a43759feb",
   "guides:toddler-single-words-to-short-sentences-english": "5581677edce25def",
-  "guides:teach-preschooler-say-name-and-age-english": "3ad0e1337bbfe234"
+  "guides:teach-preschooler-say-name-and-age-english": "3ad0e1337bbfe234",
+  "words:ian-s-sparkly-teeth:partes-del-dia-en-ingles": "5fbcb4425ef1d190",
+  "words:ian-s-toast-and-jam:muebles-en-ingles": "153de368c3a50dc2",
+  "guides:keep-two-year-old-attention-english-lesson": "09dd019120bcf940",
+  "guides:teach-in-on-under-english-preschooler": "2b460eb74207e465"
  },
  "it": {
   "_fails": {},
@@ -513,6 +521,10 @@
   "pages:activities-about-breakfast-for-kids": "2dbdf76438764874",
   "guides:toddler-single-words-to-short-sentences-english": "5581677edce25def",
   "guides:teach-household-objects-rooms-english-toddler": "d38b477a43759feb",
-  "guides:teach-preschooler-say-name-and-age-english": "3ad0e1337bbfe234"
+  "guides:teach-preschooler-say-name-and-age-english": "3ad0e1337bbfe234",
+  "words:ian-s-toast-and-jam:muebles-en-ingles": "153de368c3a50dc2",
+  "words:ian-s-sparkly-teeth:partes-del-dia-en-ingles": "5fbcb4425ef1d190",
+  "guides:teach-in-on-under-english-preschooler": "2b460eb74207e465",
+  "guides:keep-two-year-old-attention-english-lesson": "09dd019120bcf940"
  }
 }

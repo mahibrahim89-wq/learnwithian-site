@@ -479,5 +479,215 @@
   "evidence": "google",
   "es": "muebles",
   "pt": "móveis"
+ },
+ {
+  "id": "kitchen",
+  "name": {
+   "en": "Kitchen"
+  },
+  "words": [
+   "spoon",
+   "fork",
+   "plate",
+   "cup",
+   "bowl",
+   "pot",
+   "pan",
+   "table"
+  ],
+  "by": "auto",
+  "added": "2026-12-09",
+  "evidence": "google",
+  "es": "la cocina",
+  "pt": "cozinha"
+ },
+ {
+  "id": "jobs",
+  "name": {
+   "en": "Jobs"
+  },
+  "words": [
+   "farmer",
+   "chef",
+   "driver",
+   "pilot",
+   "baker",
+   "teacher",
+   "artist",
+   "singer"
+  ],
+  "by": "auto",
+  "added": "2026-12-09",
+  "evidence": "google",
+  "es": "profesiones",
+  "pt": "profissões"
+ },
+ {
+  "id": "city-places",
+  "name": {
+   "en": "City Places"
+  },
+  "words": [
+   "store",
+   "street",
+   "bridge",
+   "library",
+   "bakery",
+   "hospital",
+   "restaurant",
+   "station"
+  ],
+  "by": "auto",
+  "added": "2026-12-09",
+  "evidence": "google",
+  "es": "lugares de la ciudad",
+  "pt": "lugares da cidade"
+ },
+ {
+  "id": "camping",
+  "name": {
+   "en": "Camping"
+  },
+  "words": [
+   "tent",
+   "fire",
+   "flashlight",
+   "backpack",
+   "map",
+   "boots",
+   "forest",
+   "lake"
+  ],
+  "by": "auto",
+  "added": "2026-12-09",
+  "evidence": "google",
+  "es": "campamento",
+  "pt": "acampamento"
+ },
+ {
+  "id": "musical-instruments",
+  "name": {
+   "en": "Musical Instruments"
+  },
+  "words": [
+   "drum",
+   "guitar",
+   "piano",
+   "flute",
+   "trumpet",
+   "violin",
+   "bell",
+   "xylophone"
+  ],
+  "by": "auto",
+  "added": "2026-12-09",
+  "evidence": "google",
+  "es": "instrumentos musicales",
+  "pt": "instrumentos musicais"
+ },
+ {
+  "id": "sports",
+  "name": {
+   "en": "Sports"
+  },
+  "words": [
+   "soccer",
+   "tennis",
+   "basketball",
+   "swimming",
+   "skating",
+   "bike",
+   "goal",
+   "race"
+  ],
+  "by": "auto",
+  "added": "2026-12-09",
+  "evidence": "google",
+  "es": "deportes",
+  "pt": "esportes"
+ },
+ {
+  "id": "tools",
+  "name": {
+   "en": "Tools"
+  },
+  "words": [
+   "hammer",
+   "saw",
+   "nail",
+   "screwdriver",
+   "drill",
+   "ladder",
+   "paintbrush",
+   "bucket"
+  ],
+  "by": "auto",
+  "added": "2026-12-09",
+  "evidence": "google",
+  "es": "herramientas",
+  "pt": "ferramentas"
+ },
+ {
+  "id": "chores",
+  "name": {
+   "en": "Chores"
+  },
+  "words": [
+   "broom",
+   "mop",
+   "sponge",
+   "soap",
+   "basket",
+   "trash",
+   "bucket",
+   "towel"
+  ],
+  "by": "auto",
+  "added": "2026-12-09",
+  "evidence": "google",
+  "es": "tareas del hogar",
+  "pt": "tarefas de casa"
+ },
+ {
+  "id": "fairy-tales",
+  "name": {
+   "en": "Fairy Tales"
+  },
+  "words": [
+   "king",
+   "queen",
+   "princess",
+   "dragon",
+   "castle",
+   "wizard",
+   "fairy",
+   "crown"
+  ],
+  "by": "auto",
+  "added": "2026-12-09",
+  "evidence": "google",
+  "es": "cuentos de hadas",
+  "pt": "contos de fadas"
+ },
+ {
+  "id": "animal-sounds",
+  "name": {
+   "en": "Animal Sounds"
+  },
+  "words": [
+   "moo",
+   "woof",
+   "meow",
+   "quack",
+   "oink",
+   "baa",
+   "roar",
+   "buzz"
+  ],
+  "by": "auto",
+  "added": "2026-12-09",
+  "evidence": "google",
+  "es": "sonidos de animales",
+  "pt": "sons de animais"
  }
 ]

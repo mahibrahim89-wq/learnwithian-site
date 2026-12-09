@@ -21300,5 +21300,832 @@
     }
    ]
   }
+ },
+ {
+  "episode": "ian-s-sparkly-teeth",
+  "group": "parts-of-the-day",
+  "live_from": "2026-12-09",
+  "written_by": "robot",
+  "es": {
+   "slug": "partes-del-dia-en-ingles",
+   "topic": "Partes del día",
+   "title": "Las partes del día en inglés para niños: 8 palabras con pronunciación | Learn with Ian",
+   "h1": "Las partes del día en inglés para niños",
+   "desc": "Las partes del día en inglés para niños de 2 a 6 años: 8 palabras con su significado y cómo se pronuncian, frases fáciles y un dibujo animado gratis para escucharlas.",
+   "lead": "Ocho palabras en inglés para hablar del día, con lo que significan y cómo se dicen. Lee la lista con tu hijo, mira el episodio y repitan juntos.",
+   "words": [
+    {
+     "en": "morning",
+     "tr": "mañana",
+     "say": "MÓR-ning"
+    },
+    {
+     "en": "night",
+     "tr": "noche",
+     "say": "nait"
+    },
+    {
+     "en": "today",
+     "tr": "hoy",
+     "say": "tu-DEI"
+    },
+    {
+     "en": "afternoon",
+     "tr": "tarde",
+     "say": "af-ter-NUN"
+    },
+    {
+     "en": "noon",
+     "tr": "mediodía",
+     "say": "nun"
+    },
+    {
+     "en": "evening",
+     "tr": "tarde-noche",
+     "say": "IIV-ning"
+    },
+    {
+     "en": "sunrise",
+     "tr": "amanecer",
+     "say": "SAN-rais"
+    },
+    {
+     "en": "sunset",
+     "tr": "atardecer",
+     "say": "SAN-set"
+    }
+   ],
+   "phrases": [
+    [
+     "It is morning.",
+     "Es de mañana."
+    ],
+    [
+     "I play today.",
+     "Hoy juego."
+    ],
+    [
+     "Good night!",
+     "¡Buenas noches!"
+    ]
+   ],
+   "tips": [
+    "Al despertar, di <b>morning</b> y abre la cortina. Tu hijo repite la palabra.",
+    "Antes de dormir, apaga la luz y dile <b>night</b> con voz suave.",
+    "No corrijas la pronunciación. Repite tú la palabra con calma y sigue jugando."
+   ],
+   "answer": "Las partes del día en inglés se dicen así: <b>morning</b> es mañana, <b>afternoon</b> es tarde, <b>evening</b> es el final de la tarde y <b>night</b> es noche. Ian las enseña con su rutina y frases cortas, para que tu hijo las repita con calma.",
+   "faq": [
+    {
+     "q": "¿A qué edad pueden aprender las partes del día en inglés?",
+     "a": "Esta página está pensada para niños de 2 a 6 años. Los más pequeños empiezan repitiendo <b>morning</b> o <b>night</b>, y los mayores ya pueden decir frases como It is morning."
+    },
+    {
+     "q": "¿Cuál es la diferencia entre afternoon y evening?",
+     "a": "<b>Afternoon</b> es la tarde, después del mediodía. <b>Evening</b> es el final de la tarde, cuando ya casi es de noche. Con los niños pequeños basta con empezar por <b>morning</b> y <b>night</b>."
+    },
+    {
+     "q": "¿Cómo practico las partes del día en inglés en casa?",
+     "a": "Usa la rutina de cada día. Al levantarse digan <b>morning</b>, al ver el sol bajar digan <b>sunset</b> y al acostarse digan <b>night</b>. Celebra cada intento aunque la pronunciación no sea perfecta."
+    }
+   ]
+  },
+  "pt": {
+   "slug": "partes-do-dia-em-ingles",
+   "topic": "Partes do dia",
+   "title": "As partes do dia em inglês para crianças: 8 palavras com pronúncia | Learn with Ian",
+   "h1": "As partes do dia em inglês para crianças",
+   "desc": "As partes do dia em inglês para crianças de 2 a 6 anos: 8 palavras com o significado e como se pronunciam, frases fáceis e um desenho animado grátis para ouvir.",
+   "lead": "Oito palavras em inglês para falar do dia, com o que significam e como se falam. Leia a lista com seu filho, assistam ao episódio e repitam juntos.",
+   "words": [
+    {
+     "en": "morning",
+     "tr": "manhã",
+     "say": "MÓR-nin"
+    },
+    {
+     "en": "night",
+     "tr": "noite",
+     "say": "náit"
+    },
+    {
+     "en": "today",
+     "tr": "hoje",
+     "say": "tu-DÊI"
+    },
+    {
+     "en": "afternoon",
+     "tr": "tarde",
+     "say": "éf-ter-NUN"
+    },
+    {
+     "en": "noon",
+     "tr": "meio-dia",
+     "say": "nun"
+    },
+    {
+     "en": "evening",
+     "tr": "início da noite",
+     "say": "ÍV-nin"
+    },
+    {
+     "en": "sunrise",
+     "tr": "nascer do sol",
+     "say": "SÂN-ráiz"
+    },
+    {
+     "en": "sunset",
+     "tr": "pôr do sol",
+     "say": "SÂN-sét"
+    }
+   ],
+   "phrases": [
+    [
+     "It is morning.",
+     "É de manhã."
+    ],
+    [
+     "I play today.",
+     "Hoje eu brinco."
+    ],
+    [
+     "Good night!",
+     "Boa noite!"
+    ]
+   ],
+   "tips": [
+    "Ao acordar, fale <b>morning</b> e abra a cortina. Seu filho repete a palavra.",
+    "Antes de dormir, apague a luz e diga <b>night</b> com voz suave.",
+    "Não corrija a pronúncia. Repita a palavra com calma e continue brincando."
+   ],
+   "answer": "As partes do dia em inglês se dizem assim: <b>morning</b> é manhã, <b>afternoon</b> é tarde, <b>evening</b> é o início da noite e <b>night</b> é noite. O Ian ensina com a sua rotina e frases curtas, para a criança repetir com calma.",
+   "faq": [
+    {
+     "q": "Com que idade a criança pode aprender as partes do dia em inglês?",
+     "a": "Esta página foi feita para crianças de 2 a 6 anos. Os menores começam repetindo <b>morning</b> ou <b>night</b>, e os maiores já conseguem dizer frases como It is morning."
+    },
+    {
+     "q": "Qual é a diferença entre afternoon e evening?",
+     "a": "<b>Afternoon</b> é a tarde, depois do meio-dia. <b>Evening</b> é o fim da tarde, quando já está quase de noite. Com os pequenos, basta começar por <b>morning</b> e <b>night</b>."
+    },
+    {
+     "q": "Como praticar as partes do dia em inglês em casa?",
+     "a": "Use a rotina de cada dia. Ao levantar, digam <b>morning</b>, ao ver o sol descer, digam <b>sunset</b> e na hora de dormir, digam <b>night</b>. Comemore cada tentativa, mesmo que a pronúncia não saia perfeita."
+    }
+   ]
+  },
+  "fr": {
+   "slug": "moments-de-la-journee-en-anglais",
+   "topic": "Les moments de la journée",
+   "title": "Les moments de la journée en anglais pour enfants | Learn with Ian",
+   "h1": "Les moments de la journée en anglais pour enfants",
+   "desc": "Les moments de la journée en anglais pour enfants de 2 à 6 ans : 8 mots avec leur sens et leur prononciation, des phrases simples et un dessin animé gratuit.",
+   "lead": "Huit mots en anglais pour parler de la journée, avec leur sens et leur prononciation. Lisez la liste avec votre enfant, regardez l'épisode et répétez ensemble.",
+   "words": [
+    {
+     "en": "morning",
+     "tr": "le matin",
+     "say": "MOR-ningue"
+    },
+    {
+     "en": "night",
+     "tr": "la nuit",
+     "say": "naïte"
+    },
+    {
+     "en": "today",
+     "tr": "aujourd'hui",
+     "say": "tou-DÉ"
+    },
+    {
+     "en": "afternoon",
+     "tr": "l'après-midi",
+     "say": "af-teur-NOUNE"
+    },
+    {
+     "en": "noon",
+     "tr": "midi",
+     "say": "noune"
+    },
+    {
+     "en": "evening",
+     "tr": "le soir",
+     "say": "IV-ningue"
+    },
+    {
+     "en": "sunrise",
+     "tr": "le lever du soleil",
+     "say": "SANE-raïze"
+    },
+    {
+     "en": "sunset",
+     "tr": "le coucher du soleil",
+     "say": "SANE-sète"
+    }
+   ],
+   "phrases": [
+    [
+     "It is morning.",
+     "C'est le matin."
+    ],
+    [
+     "I play today.",
+     "Je joue aujourd'hui."
+    ],
+    [
+     "Good night!",
+     "Bonne nuit !"
+    ]
+   ],
+   "tips": [
+    "Au réveil, dites <b>morning</b> et ouvrez le rideau. Votre enfant répète le mot.",
+    "Avant le coucher, éteignez la lumière et dites <b>night</b> d'une voix douce.",
+    "Ne corrigez pas la prononciation. Répétez le mot calmement et continuez à jouer."
+   ],
+   "answer": "Les moments de la journée en anglais se disent ainsi : <b>morning</b> est le matin, <b>afternoon</b> est l'après-midi, <b>evening</b> est le soir et <b>night</b> est la nuit. Ian les enseigne avec sa routine et des phrases courtes, pour que votre enfant les répète calmement.",
+   "faq": [
+    {
+     "q": "À partir de quel âge peut-on apprendre les moments de la journée en anglais ?",
+     "a": "Cette page est pensée pour les enfants de 2 à 6 ans. Les plus petits commencent par répéter <b>morning</b> ou <b>night</b>, et les plus grands peuvent déjà dire des phrases comme It is morning."
+    },
+    {
+     "q": "Quelle est la différence entre afternoon et evening ?",
+     "a": "<b>Afternoon</b> est l'après-midi, après midi. <b>Evening</b> est la fin de l'après-midi et le début de la soirée, quand la nuit va bientôt arriver. Avec les tout-petits, commencez simplement par <b>morning</b> et <b>night</b>."
+    },
+    {
+     "q": "Comment pratiquer les moments de la journée en anglais à la maison ?",
+     "a": "Servez-vous de la routine de chaque jour. Au lever, dites <b>morning</b>, quand le soleil descend, dites <b>sunset</b>, et au coucher, dites <b>night</b>. Félicitez chaque essai, même si la prononciation n'est pas parfaite."
+    }
+   ]
+  },
+  "de": {
+   "slug": "tageszeiten-auf-englisch-kinder",
+   "topic": "Tageszeiten",
+   "title": "Tageszeiten auf Englisch: 8 Wörter mit Aussprache | Learn with Ian",
+   "h1": "Tageszeiten auf Englisch für Kinder",
+   "desc": "Tageszeiten auf Englisch für Kinder von 2 bis 6 Jahren: 8 Wörter mit Bedeutung und Aussprache, einfache Sätze und ein kostenloser Cartoon zum Zuhören.",
+   "lead": "Acht englische Wörter, um über den Tag zu sprechen, mit Bedeutung und Aussprache. Lies die Liste mit deinem Kind, schaut euch die Folge an und sprecht gemeinsam nach.",
+   "words": [
+    {
+     "en": "morning",
+     "tr": "Morgen",
+     "say": "MOR-ning"
+    },
+    {
+     "en": "night",
+     "tr": "Nacht",
+     "say": "nait"
+    },
+    {
+     "en": "today",
+     "tr": "heute",
+     "say": "tu-DEI"
+    },
+    {
+     "en": "afternoon",
+     "tr": "Nachmittag",
+     "say": "af-ter-NUUN"
+    },
+    {
+     "en": "noon",
+     "tr": "Mittag",
+     "say": "nuun"
+    },
+    {
+     "en": "evening",
+     "tr": "Abend",
+     "say": "IIW-ning"
+    },
+    {
+     "en": "sunrise",
+     "tr": "Sonnenaufgang",
+     "say": "SÄN-rais"
+    },
+    {
+     "en": "sunset",
+     "tr": "Sonnenuntergang",
+     "say": "SÄN-set"
+    }
+   ],
+   "phrases": [
+    [
+     "It is morning.",
+     "Es ist Morgen."
+    ],
+    [
+     "I play today.",
+     "Heute spiele ich."
+    ],
+    [
+     "Good night!",
+     "Gute Nacht!"
+    ]
+   ],
+   "tips": [
+    "Sag beim Aufwachen <b>morning</b> und öffne den Vorhang. Dein Kind spricht das Wort nach.",
+    "Mach vor dem Schlafen das Licht aus und sag leise <b>night</b>.",
+    "Verbessere die Aussprache nicht. Sprich das Wort selbst noch einmal ruhig vor und spielt weiter."
+   ],
+   "answer": "Die Tageszeiten heißen auf Englisch so: <b>morning</b> ist der Morgen, <b>afternoon</b> der Nachmittag, <b>evening</b> der Abend und <b>night</b> die Nacht. Ian zeigt sie mit seinem Tagesablauf und kurzen Sätzen, damit dein Kind sie in Ruhe nachsprechen kann.",
+   "faq": [
+    {
+     "q": "Ab welchem Alter können Kinder die Tageszeiten auf Englisch lernen?",
+     "a": "Diese Seite ist für Kinder von 2 bis 6 Jahren gedacht. Die Kleinsten beginnen damit, <b>morning</b> oder <b>night</b> nachzusprechen, und die Größeren können schon Sätze sagen wie It is morning."
+    },
+    {
+     "q": "Was ist der Unterschied zwischen afternoon und evening?",
+     "a": "<b>Afternoon</b> ist der Nachmittag, nach dem Mittag. <b>Evening</b> ist der Abend, wenn es fast Nacht ist. Bei kleinen Kindern reicht es, mit <b>morning</b> und <b>night</b> zu beginnen."
+    },
+    {
+     "q": "Wie übe ich die Tageszeiten auf Englisch zu Hause?",
+     "a": "Nutze den Alltag. Sagt beim Aufstehen <b>morning</b>, wenn ihr die Sonne untergehen seht <b>sunset</b> und beim Schlafengehen <b>night</b>. Freu dich über jeden Versuch, auch wenn die Aussprache nicht perfekt ist."
+    }
+   ]
+  },
+  "it": {
+   "slug": "parti-del-giorno-in-inglese-per-bambini",
+   "topic": "Parti del giorno",
+   "title": "Le parti del giorno in inglese per bambini: 8 parole | Learn with Ian",
+   "h1": "Le parti del giorno in inglese per bambini",
+   "desc": "Le parti del giorno in inglese per bambini da 2 a 6 anni: 8 parole con significato e pronuncia, frasi facili e un cartone animato gratis.",
+   "lead": "Otto parole in inglese per parlare della giornata, con il loro significato e come si pronunciano. Leggi la lista con il tuo bambino, guarda l'episodio e ripetete insieme.",
+   "words": [
+    {
+     "en": "morning",
+     "tr": "mattina",
+     "say": "MÒR-ning"
+    },
+    {
+     "en": "night",
+     "tr": "notte",
+     "say": "nait"
+    },
+    {
+     "en": "today",
+     "tr": "oggi",
+     "say": "tu-DEI"
+    },
+    {
+     "en": "afternoon",
+     "tr": "pomeriggio",
+     "say": "af-ter-NUN"
+    },
+    {
+     "en": "noon",
+     "tr": "mezzogiorno",
+     "say": "nun"
+    },
+    {
+     "en": "evening",
+     "tr": "sera",
+     "say": "ÌV-ning"
+    },
+    {
+     "en": "sunrise",
+     "tr": "alba",
+     "say": "SAN-rais"
+    },
+    {
+     "en": "sunset",
+     "tr": "tramonto",
+     "say": "SAN-set"
+    }
+   ],
+   "phrases": [
+    [
+     "It is morning.",
+     "È mattina."
+    ],
+    [
+     "I play today.",
+     "Oggi gioco."
+    ],
+    [
+     "Good night!",
+     "Buonanotte!"
+    ]
+   ],
+   "tips": [
+    "Al risveglio, di' <b>morning</b> e apri la tenda. Il tuo bambino ripete la parola.",
+    "Prima di dormire, spegni la luce e digli <b>night</b> con voce dolce.",
+    "Non correggere la pronuncia. Ripeti tu la parola con calma e continua a giocare."
+   ],
+   "answer": "Le parti del giorno in inglese si dicono così: <b>morning</b> è mattina, <b>afternoon</b> è pomeriggio, <b>evening</b> è sera e <b>night</b> è notte. Ian le insegna con la sua routine e con frasi brevi, perché il tuo bambino le ripeta con calma.",
+   "faq": [
+    {
+     "q": "A che età si possono imparare le parti del giorno in inglese?",
+     "a": "Questa pagina è pensata per bambini da 2 a 6 anni. I più piccoli iniziano ripetendo <b>morning</b> o <b>night</b>, e i più grandi possono già dire frasi come It is morning."
+    },
+    {
+     "q": "Qual è la differenza tra afternoon ed evening?",
+     "a": "<b>Afternoon</b> è il pomeriggio, dopo mezzogiorno. <b>Evening</b> è la sera, quando sta per fare buio. Con i bambini piccoli basta iniziare da <b>morning</b> e <b>night</b>."
+    },
+    {
+     "q": "Come posso praticare le parti del giorno in inglese a casa?",
+     "a": "Usa la routine di ogni giorno. Quando vi alzate dite <b>morning</b>, quando vedete il sole scendere dite <b>sunset</b> e quando andate a letto dite <b>night</b>. Festeggia ogni tentativo, anche se la pronuncia non è perfetta."
+    }
+   ]
+  }
+ },
+ {
+  "episode": "ian-s-toast-and-jam",
+  "group": "furniture",
+  "live_from": "2026-12-09",
+  "written_by": "robot",
+  "es": {
+   "slug": "muebles-en-ingles",
+   "topic": "Muebles",
+   "title": "Los muebles en inglés para niños: 7 palabras con pronunciación | Learn with Ian",
+   "h1": "Los muebles en inglés para niños",
+   "desc": "Los muebles en inglés para niños de 2 a 6 años: 7 palabras con su significado y cómo se pronuncian, frases fáciles y un dibujo animado gratis para escucharlas.",
+   "lead": "Siete muebles de casa en inglés, con lo que significan y cómo se dicen. Lee la lista con tu hijo, mira el episodio y repitan juntos.",
+   "words": [
+    {
+     "en": "bed",
+     "tr": "cama",
+     "say": "bed"
+    },
+    {
+     "en": "chair",
+     "tr": "silla",
+     "say": "cher"
+    },
+    {
+     "en": "table",
+     "tr": "mesa",
+     "say": "TEI-bol"
+    },
+    {
+     "en": "lamp",
+     "tr": "lámpara",
+     "say": "lamp"
+    },
+    {
+     "en": "sofa",
+     "tr": "sofá",
+     "say": "SOU-fa"
+    },
+    {
+     "en": "desk",
+     "tr": "escritorio",
+     "say": "desk"
+    },
+    {
+     "en": "shelf",
+     "tr": "estante",
+     "say": "shelf"
+    }
+   ],
+   "phrases": [
+    [
+     "I sit on the chair.",
+     "Me siento en la silla."
+    ],
+    [
+     "The lamp is on the table.",
+     "La lámpara está sobre la mesa."
+    ],
+    [
+     "Good night, bed!",
+     "¡Buenas noches, cama!"
+    ]
+   ],
+   "tips": [
+    "Camina por la casa, señala un mueble y di la palabra en inglés. Tu hijo la repite.",
+    "Un mueble por día: hoy cada vez que se siente en la silla dice <b>chair</b>.",
+    "No corrijas la pronunciación. Repite tú la palabra con calma y sigue jugando."
+   ],
+   "answer": "Los muebles en inglés se dicen así: <b>bed</b> es cama, <b>chair</b> es silla, <b>table</b> es mesa y <b>sofa</b> es sofá. Ian los enseña con dibujos de cosas de casa y frases cortas, para que tu hijo los repita con calma.",
+   "faq": [
+    {
+     "q": "¿A qué edad pueden aprender los muebles en inglés?",
+     "a": "Esta página está pensada para niños de 2 a 6 años. Los más pequeños empiezan señalando y repitiendo una o dos palabras, y los mayores ya pueden decir frases como I sit on the chair."
+    },
+    {
+     "q": "¿Qué muebles conviene enseñar primero?",
+     "a": "Empieza con los que tu hijo usa todos los días, por ejemplo <b>bed</b>, <b>chair</b> y <b>table</b>. Cuando los diga sin dudar, agrega uno nuevo cada pocos días, sin apuro."
+    },
+    {
+     "q": "¿Cómo practico los muebles en inglés en casa?",
+     "a": "Juega a encontrar muebles mientras caminan por la casa. Señala uno, di su nombre en inglés, como <b>sofa</b>, y deja que tu hijo lo repita. Celebra cada intento aunque la pronunciación no sea perfecta."
+    }
+   ]
+  },
+  "pt": {
+   "slug": "moveis-em-ingles",
+   "topic": "Móveis",
+   "title": "Os móveis em inglês para crianças: 7 palavras com pronúncia | Learn with Ian",
+   "h1": "Os móveis em inglês para crianças",
+   "desc": "Os móveis em inglês para crianças de 2 a 6 anos: 7 palavras com o significado e como se pronunciam, frases fáceis e um desenho animado grátis para ouvir.",
+   "lead": "Sete móveis da casa em inglês, com o que significam e como se falam. Leia a lista com seu filho, assistam ao episódio e repitam juntos.",
+   "words": [
+    {
+     "en": "bed",
+     "tr": "cama",
+     "say": "béd"
+    },
+    {
+     "en": "chair",
+     "tr": "cadeira",
+     "say": "chér"
+    },
+    {
+     "en": "table",
+     "tr": "mesa",
+     "say": "TÊI-bou"
+    },
+    {
+     "en": "lamp",
+     "tr": "abajur",
+     "say": "lémp"
+    },
+    {
+     "en": "sofa",
+     "tr": "sofá",
+     "say": "SÔU-fa"
+    },
+    {
+     "en": "desk",
+     "tr": "escrivaninha",
+     "say": "désk"
+    },
+    {
+     "en": "shelf",
+     "tr": "prateleira",
+     "say": "shélf"
+    }
+   ],
+   "phrases": [
+    [
+     "I sit on the chair.",
+     "Eu me sento na cadeira."
+    ],
+    [
+     "The lamp is on the table.",
+     "O abajur está em cima da mesa."
+    ],
+    [
+     "Good night, bed!",
+     "Boa noite, cama!"
+    ]
+   ],
+   "tips": [
+    "Passeie pela casa, aponte para um móvel e fale a palavra em inglês. Seu filho repete.",
+    "Um móvel por dia: hoje, toda vez que sentar na cadeira, diga <b>chair</b>.",
+    "Não corrija a pronúncia. Repita a palavra com calma e continue brincando."
+   ],
+   "answer": "Os móveis em inglês se dizem assim: <b>bed</b> é cama, <b>chair</b> é cadeira, <b>table</b> é mesa e <b>sofa</b> é sofá. O Ian ensina com desenhos de coisas da casa e frases curtas, para a criança repetir com calma.",
+   "faq": [
+    {
+     "q": "Com que idade a criança pode aprender os móveis em inglês?",
+     "a": "Esta página foi feita para crianças de 2 a 6 anos. Os menores começam apontando e repetindo uma ou duas palavras, e os maiores já conseguem dizer frases como I sit on the chair."
+    },
+    {
+     "q": "Quais móveis devo ensinar primeiro?",
+     "a": "Comece pelos que a criança usa todo dia, por exemplo <b>bed</b>, <b>chair</b> e <b>table</b>. Quando ela disser sem hesitar, acrescente um novo a cada poucos dias, sem pressa."
+    },
+    {
+     "q": "Como praticar os móveis em inglês em casa?",
+     "a": "Brinque de achar móveis enquanto vocês passeiam pela casa. Aponte um, fale o nome em inglês, como <b>sofa</b>, e deixe a criança repetir. Comemore cada tentativa, mesmo que a pronúncia não saia perfeita."
+    }
+   ]
+  },
+  "fr": {
+   "slug": "meubles-en-anglais-pour-enfants",
+   "topic": "Meubles",
+   "title": "Les meubles en anglais : 7 mots avec prononciation | Learn with Ian",
+   "h1": "Les meubles en anglais pour enfants",
+   "desc": "Les meubles en anglais pour enfants de 2 à 6 ans : 7 mots avec leur sens et leur prononciation, des phrases simples et un dessin animé gratuit.",
+   "lead": "Sept meubles de la maison en anglais, avec leur sens et leur prononciation. Lisez la liste avec votre enfant, regardez l'épisode et répétez ensemble.",
+   "words": [
+    {
+     "en": "bed",
+     "tr": "lit",
+     "say": "bèd"
+    },
+    {
+     "en": "chair",
+     "tr": "chaise",
+     "say": "tchère"
+    },
+    {
+     "en": "table",
+     "tr": "table",
+     "say": "TÉ-beul"
+    },
+    {
+     "en": "lamp",
+     "tr": "lampe",
+     "say": "lamp"
+    },
+    {
+     "en": "sofa",
+     "tr": "canapé",
+     "say": "SÔ-fa"
+    },
+    {
+     "en": "desk",
+     "tr": "bureau",
+     "say": "dèsk"
+    },
+    {
+     "en": "shelf",
+     "tr": "étagère",
+     "say": "chèlf"
+    }
+   ],
+   "phrases": [
+    [
+     "I sit on the chair.",
+     "Je m'assois sur la chaise."
+    ],
+    [
+     "The lamp is on the table.",
+     "La lampe est sur la table."
+    ],
+    [
+     "Good night, bed!",
+     "Bonne nuit, lit !"
+    ]
+   ],
+   "tips": [
+    "Promenez-vous dans la maison, montrez un meuble et dites son nom en anglais. Votre enfant le répète.",
+    "Un meuble par jour : aujourd'hui, chaque fois qu'il s'assoit sur la chaise, il dit <b>chair</b>.",
+    "Ne corrigez pas la prononciation. Répétez le mot calmement et continuez à jouer."
+   ],
+   "answer": "Voici les meubles en anglais : <b>bed</b> veut dire lit, <b>chair</b> veut dire chaise, <b>table</b> veut dire table et <b>sofa</b> veut dire canapé. Ian les présente avec des dessins d'objets de la maison et des phrases courtes, pour que votre enfant les répète sans se presser.",
+   "faq": [
+    {
+     "q": "À quel âge peut-on apprendre les meubles en anglais ?",
+     "a": "Cette page est pensée pour les enfants de 2 à 6 ans. Les plus petits commencent en montrant du doigt et en répétant un ou deux mots. Les plus grands peuvent déjà dire des phrases comme I sit on the chair."
+    },
+    {
+     "q": "Quels meubles faut-il enseigner en premier ?",
+     "a": "Commencez par ceux que votre enfant utilise tous les jours, par exemple <b>bed</b>, <b>chair</b> et <b>table</b>. Quand il les dit sans hésiter, ajoutez un mot nouveau tous les quelques jours, sans vous presser."
+    },
+    {
+     "q": "Comment pratiquer les meubles en anglais à la maison ?",
+     "a": "Jouez à trouver les meubles en vous promenant dans la maison. Montrez-en un, dites son nom en anglais, par exemple <b>sofa</b>, et laissez votre enfant le répéter. Félicitez chaque essai, même si la prononciation n'est pas parfaite."
+    }
+   ]
+  },
+  "de": {
+   "slug": "moebel-auf-englisch-lernen-kinder",
+   "topic": "Möbel",
+   "title": "Möbel auf Englisch: 7 Wörter mit Aussprache | Learn with Ian",
+   "h1": "Möbel auf Englisch für Kinder",
+   "desc": "Möbel auf Englisch für Kinder von 2 bis 6 Jahren: 7 Wörter mit Bedeutung und Aussprache, einfache Sätze und ein kostenloser Cartoon zum Zuhören.",
+   "lead": "Sieben Möbelstücke aus dem Zuhause auf Englisch, mit Bedeutung und Aussprache. Lies die Liste mit deinem Kind, schaut euch die Folge an und sprecht gemeinsam nach.",
+   "words": [
+    {
+     "en": "bed",
+     "tr": "Bett",
+     "say": "bäd"
+    },
+    {
+     "en": "chair",
+     "tr": "Stuhl",
+     "say": "tschär"
+    },
+    {
+     "en": "table",
+     "tr": "Tisch",
+     "say": "TEI-bel"
+    },
+    {
+     "en": "lamp",
+     "tr": "Lampe",
+     "say": "lämp"
+    },
+    {
+     "en": "sofa",
+     "tr": "Sofa",
+     "say": "SOU-fa"
+    },
+    {
+     "en": "desk",
+     "tr": "Schreibtisch",
+     "say": "däsk"
+    },
+    {
+     "en": "shelf",
+     "tr": "Regal",
+     "say": "schelf"
+    }
+   ],
+   "phrases": [
+    [
+     "I sit on the chair.",
+     "Ich sitze auf dem Stuhl."
+    ],
+    [
+     "The lamp is on the table.",
+     "Die Lampe steht auf dem Tisch."
+    ],
+    [
+     "Good night, bed!",
+     "Gute Nacht, Bett!"
+    ]
+   ],
+   "tips": [
+    "Geh durch die Wohnung, zeig auf ein Möbelstück und sag das Wort auf Englisch. Dein Kind spricht es nach.",
+    "Ein Möbelstück pro Tag: Heute sagt dein Kind jedes Mal <b>chair</b>, wenn es sich auf den Stuhl setzt.",
+    "Verbessere die Aussprache nicht. Sag das Wort selbst noch einmal in Ruhe und spielt weiter."
+   ],
+   "answer": "Möbel auf Englisch heißen so: <b>bed</b> ist das Bett, <b>chair</b> der Stuhl, <b>table</b> der Tisch und <b>sofa</b> das Sofa. Ian zeigt sie mit Bildern von Dingen aus dem Zuhause und mit kurzen Sätzen, damit dein Kind sie in Ruhe nachsprechen kann.",
+   "faq": [
+    {
+     "q": "Ab welchem Alter können Kinder Möbel auf Englisch lernen?",
+     "a": "Diese Seite ist für Kinder von 2 bis 6 Jahren gedacht. Die Kleinsten zeigen auf Dinge und sprechen ein oder zwei Wörter nach. Die Größeren können schon Sätze sagen wie I sit on the chair."
+    },
+    {
+     "q": "Welche Möbel sollte ich zuerst zeigen?",
+     "a": "Fang mit den Möbeln an, die dein Kind jeden Tag benutzt, zum Beispiel <b>bed</b>, <b>chair</b> und <b>table</b>. Wenn dein Kind sie ohne Zögern sagt, nimm alle paar Tage ein neues Wort dazu, ganz ohne Eile."
+    },
+    {
+     "q": "Wie übe ich Möbel auf Englisch zu Hause?",
+     "a": "Spielt ein Suchspiel, während ihr durch die Wohnung geht. Zeig auf ein Möbelstück, sag den englischen Namen, zum Beispiel <b>sofa</b>, und lass dein Kind ihn nachsprechen. Freu dich über jeden Versuch, auch wenn die Aussprache nicht perfekt ist."
+    }
+   ]
+  },
+  "it": {
+   "slug": "mobili-in-inglese-per-bambini",
+   "topic": "Mobili",
+   "title": "I mobili in inglese: 7 parole con pronuncia | Learn with Ian",
+   "h1": "I mobili in inglese per bambini",
+   "desc": "I mobili in inglese per bambini da 2 a 6 anni: 7 parole con significato e pronuncia, frasi facili e un cartone animato gratis per ascoltarle.",
+   "lead": "Sette mobili di casa in inglese, con il loro significato e come si dicono. Leggi la lista con il tuo bambino, guarda l'episodio e ripetete insieme.",
+   "words": [
+    {
+     "en": "bed",
+     "tr": "letto",
+     "say": "bed"
+    },
+    {
+     "en": "chair",
+     "tr": "sedia",
+     "say": "cer"
+    },
+    {
+     "en": "table",
+     "tr": "tavolo",
+     "say": "TEI-bol"
+    },
+    {
+     "en": "lamp",
+     "tr": "lampada",
+     "say": "lemp"
+    },
+    {
+     "en": "sofa",
+     "tr": "divano",
+     "say": "SOU-fa"
+    },
+    {
+     "en": "desk",
+     "tr": "scrivania",
+     "say": "desk"
+    },
+    {
+     "en": "shelf",
+     "tr": "mensola",
+     "say": "scelf"
+    }
+   ],
+   "phrases": [
+    [
+     "I sit on the chair.",
+     "Mi siedo sulla sedia."
+    ],
+    [
+     "The lamp is on the table.",
+     "La lampada è sul tavolo."
+    ],
+    [
+     "Good night, bed!",
+     "Buonanotte, letto!"
+    ]
+   ],
+   "tips": [
+    "Cammina per casa, indica un mobile e di' la parola in inglese. Il tuo bambino la ripete.",
+    "Un mobile al giorno: oggi, ogni volta che si siede sulla sedia, dice <b>chair</b>.",
+    "Non correggere la pronuncia. Ripeti tu la parola con calma e continua a giocare."
+   ],
+   "answer": "I mobili in inglese si dicono così: <b>bed</b> è letto, <b>chair</b> è sedia, <b>table</b> è tavolo e <b>sofa</b> è divano. Ian li insegna con disegni di cose di casa e frasi brevi, perché il tuo bambino li ripeta con calma.",
+   "faq": [
+    {
+     "q": "A che età si possono imparare i mobili in inglese?",
+     "a": "Questa pagina è pensata per bambini da 2 a 6 anni. I più piccoli iniziano indicando e ripetendo una o due parole, mentre i più grandi possono già dire frasi come I sit on the chair."
+    },
+    {
+     "q": "Quali mobili conviene insegnare per primi?",
+     "a": "Parti da quelli che il tuo bambino usa ogni giorno, per esempio <b>bed</b>, <b>chair</b> e <b>table</b>. Quando li dice senza esitare, aggiungine uno nuovo ogni pochi giorni, senza fretta."
+    },
+    {
+     "q": "Come faccio a praticare i mobili in inglese a casa?",
+     "a": "Gioca a trovare i mobili mentre camminate per casa. Indicane uno, di' il suo nome in inglese, come <b>sofa</b>, e lascia che il tuo bambino lo ripeta. Festeggia ogni tentativo, anche se la pronuncia non è perfetta."
+    }
+   ]
+  }
  }
 ]
