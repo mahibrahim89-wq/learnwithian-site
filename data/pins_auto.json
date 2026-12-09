@@ -11,7 +11,16 @@
   "ian-s-pet-friends": "zoo-garden",
   "flash-colors": "basics",
   "flash-shapes": "basics",
-  "flash-numbers": "basics"
+  "flash-numbers": "basics",
+  "book-ians-christmas-eve-free-printable-storybook-for-toddlers": "christmas",
+  "book-ians-snowy-day-free-printable-storybook-for-toddlers": "winter",
+  "book-ians-shape-hunt-free-printable-storybook-for-toddlers": "basics",
+  "book-ians-number-walk-free-printable-storybook-for-toddlers": "basics",
+  "book-ians-color-day-free-printable-storybook-for-toddlers": "basics",
+  "book-ians-new-year-party-free-printable-storybook-for-toddlers": "basics",
+  "book-ians-zoo-day-free-printable-storybook-for-toddlers": "zoo-garden",
+  "book-ians-little-garden-free-printable-storybook-for-toddlers": "zoo-garden",
+  "book-ians-pet-friends-free-printable-storybook-for-toddlers": "zoo-garden"
  },
  "pins": [
   {
@@ -5593,6 +5602,78 @@
    "description": "Brush Your Teeth Song for Kids Mama Sana | Learn with Ian. A short free learning video for toddlers and preschoolers, ages 2 to 6, from the Learn with Ian YouTube channel. Simple English words, calm and friendly.",
    "link": "https://www.youtube.com/shorts/DQ9qnBsSmDk",
    "img": "/img/pins/yt-DQ9qnBsSmDk.jpg"
+  },
+  {
+   "id": "words-cocina-en-ingles-fr",
+   "lang": "fr",
+   "date": "2027-02-25",
+   "topic": "words-cocina-en-ingles",
+   "episode": "ian-s-toast-and-jam",
+   "board": "fr-anglais",
+   "title": "La cuisine en anglais pour enfants",
+   "description": "La cuisine en anglais pour les enfants de 2 à 6 ans : 8 mots avec sens et prononciation, des phrases simples et un dessin animé gratuit.",
+   "link": "https://learnwithian.com/fr/mots/cuisine-en-anglais-pour-enfants.html?pin=words",
+   "img": "/img/pins/words-cocina-en-ingles-fr.jpg"
+  },
+  {
+   "id": "words-cocina-en-ingles-de",
+   "lang": "de",
+   "date": "2027-02-26",
+   "topic": "words-cocina-en-ingles",
+   "episode": "ian-s-toast-and-jam",
+   "board": "de-englisch",
+   "title": "Die Küche auf Englisch für Kinder",
+   "description": "Küchenwörter auf Englisch für Kinder von 2 bis 6 Jahren: 8 Wörter mit Bedeutung und Aussprache, einfache Sätze und ein kostenloser Cartoon.",
+   "link": "https://learnwithian.com/de/woerter/kueche-auf-englisch-fuer-kinder.html?pin=words",
+   "img": "/img/pins/words-cocina-en-ingles-de.jpg"
+  },
+  {
+   "id": "words-cocina-en-ingles-it",
+   "lang": "it",
+   "date": "2027-02-26",
+   "topic": "words-cocina-en-ingles",
+   "episode": "ian-s-toast-and-jam",
+   "board": "it-inglese",
+   "title": "La cucina in inglese per bambini",
+   "description": "Gli oggetti della cucina in inglese per bambini da 2 a 6 anni: 8 parole con significato e pronuncia, frasi facili e un cartone animato gratis.",
+   "link": "https://learnwithian.com/it/parole/cucina-in-inglese-per-bambini.html?pin=words",
+   "img": "/img/pins/words-cocina-en-ingles-it.jpg"
+  },
+  {
+   "id": "words-profesiones-en-ingles-fr",
+   "lang": "fr",
+   "date": "2027-02-26",
+   "topic": "words-profesiones-en-ingles",
+   "episode": "ian-s-doctor-visit",
+   "board": "fr-anglais",
+   "title": "Les métiers en anglais pour enfants",
+   "description": "Les métiers en anglais pour enfants de 2 à 6 ans : 8 mots avec leur sens et leur prononciation, des phrases simples et un dessin animé gratuit.",
+   "link": "https://learnwithian.com/fr/mots/metiers-en-anglais-pour-enfants.html?pin=words",
+   "img": "/img/pins/words-profesiones-en-ingles-fr.jpg"
+  },
+  {
+   "id": "words-profesiones-en-ingles-de",
+   "lang": "de",
+   "date": "2027-02-27",
+   "topic": "words-profesiones-en-ingles",
+   "episode": "ian-s-doctor-visit",
+   "board": "de-englisch",
+   "title": "Berufe auf Englisch für Kinder",
+   "description": "Berufe auf Englisch für Kinder von 2 bis 6 Jahren: 8 Wörter mit Bedeutung und Aussprache, einfache Sätze und ein kostenloser Cartoon zum Zuhören.",
+   "link": "https://learnwithian.com/de/woerter/berufe-auf-englisch-fuer-kinder.html?pin=words",
+   "img": "/img/pins/words-profesiones-en-ingles-de.jpg"
+  },
+  {
+   "id": "words-profesiones-en-ingles-it",
+   "lang": "it",
+   "date": "2027-02-27",
+   "topic": "words-profesiones-en-ingles",
+   "episode": "ian-s-doctor-visit",
+   "board": "it-inglese",
+   "title": "Le professioni in inglese per bambini",
+   "description": "Le professioni in inglese per bambini da 2 a 6 anni: 8 parole con significato e pronuncia, frasi facili e un cartone animato gratis per ascoltarle.",
+   "link": "https://learnwithian.com/it/parole/professioni-in-inglese-per-bambini.html?pin=words",
+   "img": "/img/pins/words-profesiones-en-ingles-it.jpg"
   }
  ]
 }
