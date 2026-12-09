@@ -29,6 +29,7 @@ PACK_ID = "1v_QMRmjt9kUwq4TWjq3l_vBXLdii6hn5"
 IMG_DIR = ROOT / "img" / "free"
 DRIVE = re.compile(r"https://drive\.google\.com/thumbnail\?id=([A-Za-z0-9_-]{20,})&(?:amp;)?sz=w\d+")
 PDF_LINK = re.compile(r"https://drive\.google\.com/file/d/([A-Za-z0-9_-]{20,})/view(?:\?usp=[a-z_]+)?")
+PDF_DL = re.compile(r"https://drive\.google\.com/uc\?export=download&(?:amp;)?id=([A-Za-z0-9_-]{20,})")
 YT = re.compile(r"https://i\.ytimg\.com/vi/([A-Za-z0-9_-]{11})/")
 
 
@@ -244,6 +245,7 @@ def main():
         # Backstop for Mahmoud's rule of 8 Dec 2026: a link to a free PDF on Google Drive
         # becomes the copy on our own site, on every page, whoever built the page.
         s = PDF_LINK.sub(lambda m: dl.local(m.group(1)) or m.group(0), s)
+        s = PDF_DL.sub(lambda m: dl.local(m.group(1)) or m.group(0), s)
         if s != before:
             p.write_text(s)
             changed += 1

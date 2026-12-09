@@ -57,6 +57,16 @@ def wanted():
             out[fid] = stem
     except Exception as e:
         print("dl_sync: worksheet list not read:", e)
+    try:  # the free games: a Letter and an A4 PDF each
+        import re
+        import activities
+        for a in activities.load():
+            base = re.sub(r"[^a-z0-9]+", "-", (a.get("title") or f'{a["slug"]} {a["kind"]}').lower()).strip("-")
+            for key, size in (("letter_id", "letter"), ("a4_id", "a4")):
+                if a.get(key):
+                    out[a[key]] = f"{base}-{size}"
+    except Exception as e:
+        print("dl_sync: free games list not read:", e)
     try:
         for b in json.loads(BOOKS.read_text(encoding="utf-8")).get("books", []):
             if b.get("drive_id") and b.get("file"):
