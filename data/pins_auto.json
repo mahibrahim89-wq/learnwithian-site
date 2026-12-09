@@ -10,7 +10,8 @@
   "ian-s-new-year-countdown": "basics",
   "ian-s-pet-friends": "zoo-garden",
   "flash-colors": "basics",
-  "flash-shapes": "basics"
+  "flash-shapes": "basics",
+  "flash-numbers": "basics"
  },
  "pins": [
   {
@@ -4188,6 +4189,78 @@
    "description": "Dolci e snack in inglese per bambini da 2 a 6 anni: 8 parole con significato e pronuncia, frasi facili e un cartone animato gratis.",
    "link": "https://learnwithian.com/it/parole/dolci-e-snack-in-inglese-per-bambini.html?pin=words",
    "img": "/img/pins/words-dulces-y-snacks-en-ingles-it.jpg"
+  },
+  {
+   "id": "words-partes-del-dia-en-ingles-fr",
+   "lang": "fr",
+   "date": "2027-02-23",
+   "topic": "words-partes-del-dia-en-ingles",
+   "episode": "ian-s-sparkly-teeth",
+   "board": "fr-anglais",
+   "title": "Les moments de la journée en anglais pour enfants",
+   "description": "Les moments de la journée en anglais pour enfants de 2 à 6 ans : 8 mots avec leur sens et leur prononciation, des phrases simples et un dessin animé gratuit.",
+   "link": "https://learnwithian.com/fr/mots/moments-de-la-journee-en-anglais.html?pin=words",
+   "img": "/img/pins/words-partes-del-dia-en-ingles-fr.jpg"
+  },
+  {
+   "id": "words-partes-del-dia-en-ingles-de",
+   "lang": "de",
+   "date": "2027-02-24",
+   "topic": "words-partes-del-dia-en-ingles",
+   "episode": "ian-s-sparkly-teeth",
+   "board": "de-englisch",
+   "title": "Tageszeiten auf Englisch für Kinder",
+   "description": "Tageszeiten auf Englisch für Kinder von 2 bis 6 Jahren: 8 Wörter mit Bedeutung und Aussprache, einfache Sätze und ein kostenloser Cartoon zum Zuhören.",
+   "link": "https://learnwithian.com/de/woerter/tageszeiten-auf-englisch-kinder.html?pin=words",
+   "img": "/img/pins/words-partes-del-dia-en-ingles-de.jpg"
+  },
+  {
+   "id": "words-partes-del-dia-en-ingles-it",
+   "lang": "it",
+   "date": "2027-02-24",
+   "topic": "words-partes-del-dia-en-ingles",
+   "episode": "ian-s-sparkly-teeth",
+   "board": "it-inglese",
+   "title": "Le parti del giorno in inglese per bambini",
+   "description": "Le parti del giorno in inglese per bambini da 2 a 6 anni: 8 parole con significato e pronuncia, frasi facili e un cartone animato gratis.",
+   "link": "https://learnwithian.com/it/parole/parti-del-giorno-in-inglese-per-bambini.html?pin=words",
+   "img": "/img/pins/words-partes-del-dia-en-ingles-it.jpg"
+  },
+  {
+   "id": "words-muebles-en-ingles-fr",
+   "lang": "fr",
+   "date": "2027-02-24",
+   "topic": "words-muebles-en-ingles",
+   "episode": "ian-s-toast-and-jam",
+   "board": "fr-anglais",
+   "title": "Les meubles en anglais pour enfants",
+   "description": "Les meubles en anglais pour enfants de 2 à 6 ans : 7 mots avec leur sens et leur prononciation, des phrases simples et un dessin animé gratuit.",
+   "link": "https://learnwithian.com/fr/mots/meubles-en-anglais-pour-enfants.html?pin=words",
+   "img": "/img/pins/words-muebles-en-ingles-fr.jpg"
+  },
+  {
+   "id": "words-muebles-en-ingles-de",
+   "lang": "de",
+   "date": "2027-02-25",
+   "topic": "words-muebles-en-ingles",
+   "episode": "ian-s-toast-and-jam",
+   "board": "de-englisch",
+   "title": "Möbel auf Englisch für Kinder",
+   "description": "Möbel auf Englisch für Kinder von 2 bis 6 Jahren: 7 Wörter mit Bedeutung und Aussprache, einfache Sätze und ein kostenloser Cartoon zum Zuhören.",
+   "link": "https://learnwithian.com/de/woerter/moebel-auf-englisch-lernen-kinder.html?pin=words",
+   "img": "/img/pins/words-muebles-en-ingles-de.jpg"
+  },
+  {
+   "id": "words-muebles-en-ingles-it",
+   "lang": "it",
+   "date": "2027-02-25",
+   "topic": "words-muebles-en-ingles",
+   "episode": "ian-s-toast-and-jam",
+   "board": "it-inglese",
+   "title": "I mobili in inglese per bambini",
+   "description": "I mobili in inglese per bambini da 2 a 6 anni: 7 parole con significato e pronuncia, frasi facili e un cartone animato gratis per ascoltarle.",
+   "link": "https://learnwithian.com/it/parole/mobili-in-inglese-per-bambini.html?pin=words",
+   "img": "/img/pins/words-muebles-en-ingles-it.jpg"
   }
  ]
 }
