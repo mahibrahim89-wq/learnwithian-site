@@ -65,7 +65,9 @@
   "Dulces y snacks": "Bonbons et goûters",
   "Bebidas": "Boissons",
   "Muebles": "Meubles",
-  "Partes del día": "Les moments de la journée"
+  "Partes del día": "Les moments de la journée",
+  "Cocina": "Cuisine",
+  "Profesiones": "Métiers"
  },
  "de": {
   "Colores": "Farben",
@@ -133,7 +135,9 @@
   "Bebidas": "Getränke",
   "Dulces y snacks": "Süßigkeiten und Snacks",
   "Partes del día": "Tageszeiten",
-  "Muebles": "Möbel"
+  "Muebles": "Möbel",
+  "Cocina": "Küche",
+  "Profesiones": "Berufe"
  },
  "it": {
   "Colores": "Colori",
@@ -201,6 +205,8 @@
   "Bebidas": "Bevande",
   "Dulces y snacks": "Dolci e snack",
   "Muebles": "Mobili",
-  "Partes del día": "Parti del giorno"
+  "Partes del día": "Parti del giorno",
+  "Cocina": "Cucina",
+  "Profesiones": "Professioni"
  }
 }

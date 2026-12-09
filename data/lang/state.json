@@ -173,7 +173,12 @@
   "words:ian-s-toast-and-jam:muebles-en-ingles": "153de368c3a50dc2",
   "words:ian-s-sparkly-teeth:partes-del-dia-en-ingles": "5fbcb4425ef1d190",
   "guides:teach-in-on-under-english-preschooler": "2b460eb74207e465",
-  "guides:keep-two-year-old-attention-english-lesson": "09dd019120bcf940"
+  "guides:keep-two-year-old-attention-english-lesson": "09dd019120bcf940",
+  "guides:teach-simple-english-instructions-sit-come-stop": "3f496a9e6ebebceb",
+  "words:ian-s-toast-and-jam:cocina-en-ingles": "260540edb6bf3feb",
+  "words:ian-s-doctor-visit:profesiones-en-ingles": "23195471e5a34973",
+  "guides:how-to-know-child-progress-english-preschool": "6aed3e1b6ad06c7b",
+  "guides:should-i-correct-child-english-mistakes": "d51f05b24a99c36f"
  },
  "de": {
   "ui:extras_nav": "48e3c518b20b396f",
@@ -349,7 +354,12 @@
   "words:ian-s-sparkly-teeth:partes-del-dia-en-ingles": "5fbcb4425ef1d190",
   "words:ian-s-toast-and-jam:muebles-en-ingles": "153de368c3a50dc2",
   "guides:keep-two-year-old-attention-english-lesson": "09dd019120bcf940",
-  "guides:teach-in-on-under-english-preschooler": "2b460eb74207e465"
+  "guides:teach-in-on-under-english-preschooler": "2b460eb74207e465",
+  "guides:teach-simple-english-instructions-sit-come-stop": "3f496a9e6ebebceb",
+  "guides:how-to-know-child-progress-english-preschool": "6aed3e1b6ad06c7b",
+  "guides:should-i-correct-child-english-mistakes": "d51f05b24a99c36f",
+  "words:ian-s-toast-and-jam:cocina-en-ingles": "260540edb6bf3feb",
+  "words:ian-s-doctor-visit:profesiones-en-ingles": "23195471e5a34973"
  },
  "it": {
   "_fails": {},
@@ -525,6 +535,11 @@
   "words:ian-s-toast-and-jam:muebles-en-ingles": "153de368c3a50dc2",
   "words:ian-s-sparkly-teeth:partes-del-dia-en-ingles": "5fbcb4425ef1d190",
   "guides:teach-in-on-under-english-preschooler": "2b460eb74207e465",
-  "guides:keep-two-year-old-attention-english-lesson": "09dd019120bcf940"
+  "guides:keep-two-year-old-attention-english-lesson": "09dd019120bcf940",
+  "words:ian-s-toast-and-jam:cocina-en-ingles": "260540edb6bf3feb",
+  "guides:teach-simple-english-instructions-sit-come-stop": "3f496a9e6ebebceb",
+  "words:ian-s-doctor-visit:profesiones-en-ingles": "23195471e5a34973",
+  "guides:how-to-know-child-progress-english-preschool": "6aed3e1b6ad06c7b",
+  "guides:should-i-correct-child-english-mistakes": "d51f05b24a99c36f"
  }
 }

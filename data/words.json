@@ -22136,5 +22136,857 @@
     }
    ]
   }
+ },
+ {
+  "episode": "ian-s-toast-and-jam",
+  "group": "kitchen",
+  "live_from": "2026-12-10",
+  "written_by": "robot",
+  "es": {
+   "slug": "cocina-en-ingles",
+   "topic": "Cocina",
+   "title": "La cocina en inglés para niños: 8 palabras con pronunciación | Learn with Ian",
+   "h1": "La cocina en inglés para niños",
+   "desc": "Los objetos de la cocina en inglés para niños de 2 a 6 años: 8 palabras con su significado y su pronunciación, frases fáciles y un dibujo animado gratis.",
+   "lead": "Ocho palabras de la cocina en inglés, con lo que significan y cómo se dicen. Léelas con tu hijo, mira el episodio y repitan juntos.",
+   "words": [
+    {
+     "en": "cup",
+     "tr": "taza",
+     "say": "cap"
+    },
+    {
+     "en": "spoon",
+     "tr": "cuchara",
+     "say": "spuun"
+    },
+    {
+     "en": "fork",
+     "tr": "tenedor",
+     "say": "fork"
+    },
+    {
+     "en": "plate",
+     "tr": "plato",
+     "say": "pleit"
+    },
+    {
+     "en": "bowl",
+     "tr": "tazón",
+     "say": "boul"
+    },
+    {
+     "en": "table",
+     "tr": "mesa",
+     "say": "TÉI-bol"
+    },
+    {
+     "en": "pot",
+     "tr": "olla",
+     "say": "pat"
+    },
+    {
+     "en": "pan",
+     "tr": "sartén",
+     "say": "pan"
+    }
+   ],
+   "phrases": [
+    [
+     "It is a spoon.",
+     "Es una cuchara."
+    ],
+    [
+     "A cup on the table.",
+     "Una taza sobre la mesa."
+    ],
+    [
+     "I see a bowl.",
+     "Veo un tazón."
+    ]
+   ],
+   "tips": [
+    "A la hora de comer, di la palabra en inglés y muestra el objeto. Tu hijo la repite.",
+    "Una palabra por comida: hoy la cuchara es <b>spoon</b>.",
+    "No corrijas la pronunciación. Repite tú la palabra con calma y sigue jugando."
+   ],
+   "answer": "Las palabras de la cocina en inglés se dicen así: <b>spoon</b> es cuchara, <b>fork</b> es tenedor, <b>plate</b> es plato y <b>cup</b> es taza. Ian las enseña con dibujos y frases cortas, para que tu hijo las repita con calma.",
+   "faq": [
+    {
+     "q": "¿A qué edad pueden aprender las palabras de la cocina en inglés?",
+     "a": "Esta página está pensada para niños de 2 a 6 años. Los más pequeños empiezan señalando y repitiendo una o dos palabras, y los mayores ya pueden decir frases como It is a spoon."
+    },
+    {
+     "q": "¿Cuántas palabras conviene enseñar al principio?",
+     "a": "Empieza con tres o cuatro, por ejemplo <b>cup</b>, <b>spoon</b>, <b>fork</b> y <b>plate</b>. Cuando las reconozca sin dudar, agrega una nueva cada pocos días, sin apuro."
+    },
+    {
+     "q": "¿Cómo practico estas palabras en inglés en casa?",
+     "a": "Aprovecha la hora de la comida. Levanta un objeto y pregunta What is it? Deja que tu hijo responda con una sola palabra, como <b>spoon</b>, y celebra cada intento aunque la pronunciación no sea perfecta."
+    }
+   ]
+  },
+  "pt": {
+   "slug": "cozinha-em-ingles",
+   "topic": "Cozinha",
+   "title": "A cozinha em inglês para crianças: 8 palavras com pronúncia | Learn with Ian",
+   "h1": "A cozinha em inglês para crianças",
+   "desc": "Os objetos da cozinha em inglês para crianças de 2 a 6 anos: 8 palavras com o significado e a pronúncia, frases fáceis e um desenho animado grátis para ouvir.",
+   "lead": "Oito palavras da cozinha em inglês, com o que significam e como se falam. Leia a lista com seu filho, assistam ao episódio e repitam juntos.",
+   "words": [
+    {
+     "en": "cup",
+     "tr": "xícara",
+     "say": "câp"
+    },
+    {
+     "en": "spoon",
+     "tr": "colher",
+     "say": "spun"
+    },
+    {
+     "en": "fork",
+     "tr": "garfo",
+     "say": "fórk"
+    },
+    {
+     "en": "plate",
+     "tr": "prato",
+     "say": "plêit"
+    },
+    {
+     "en": "bowl",
+     "tr": "tigela",
+     "say": "bôul"
+    },
+    {
+     "en": "table",
+     "tr": "mesa",
+     "say": "TÊI-bou"
+    },
+    {
+     "en": "pot",
+     "tr": "panela",
+     "say": "pót"
+    },
+    {
+     "en": "pan",
+     "tr": "frigideira",
+     "say": "pén"
+    }
+   ],
+   "phrases": [
+    [
+     "It is a spoon.",
+     "É uma colher."
+    ],
+    [
+     "A cup on the table.",
+     "Uma xícara na mesa."
+    ],
+    [
+     "I see a bowl.",
+     "Eu vejo uma tigela."
+    ]
+   ],
+   "tips": [
+    "Na hora de comer, fale a palavra em inglês e mostre o objeto. Seu filho repete.",
+    "Uma palavra por refeição: hoje a colher é <b>spoon</b>.",
+    "Não corrija a pronúncia. Repita a palavra com calma e continue brincando."
+   ],
+   "answer": "As palavras da cozinha em inglês se dizem assim: <b>spoon</b> é colher, <b>fork</b> é garfo, <b>plate</b> é prato e <b>cup</b> é xícara. O Ian ensina com desenhos e frases curtas, para a criança repetir com calma.",
+   "faq": [
+    {
+     "q": "Com que idade a criança pode aprender as palavras da cozinha em inglês?",
+     "a": "Esta página foi feita para crianças de 2 a 6 anos. Os menores começam apontando e repetindo uma ou duas palavras, e os maiores já conseguem dizer frases como It is a spoon."
+    },
+    {
+     "q": "Quantas palavras devo ensinar no começo?",
+     "a": "Comece com três ou quatro, por exemplo <b>cup</b>, <b>spoon</b>, <b>fork</b> e <b>plate</b>. Quando a criança reconhecer sem hesitar, acrescente uma palavra nova a cada poucos dias, sem pressa."
+    },
+    {
+     "q": "Como praticar essas palavras em inglês em casa?",
+     "a": "Aproveite a hora da refeição. Levante um objeto e pergunte What is it? Deixe a criança responder com uma palavra só, como <b>spoon</b>, e comemore cada tentativa, mesmo que a pronúncia não saia perfeita."
+    }
+   ]
+  },
+  "fr": {
+   "slug": "cuisine-en-anglais-pour-enfants",
+   "topic": "Cuisine",
+   "title": "La cuisine en anglais pour enfants : 8 mots | Learn with Ian",
+   "h1": "La cuisine en anglais pour enfants",
+   "desc": "La cuisine en anglais pour les enfants de 2 à 6 ans : 8 mots avec sens et prononciation, des phrases simples et un dessin animé gratuit.",
+   "lead": "Huit mots de la cuisine en anglais, avec leur sens et leur prononciation. Lisez-les avec votre enfant, regardez l'épisode et répétez ensemble.",
+   "words": [
+    {
+     "en": "cup",
+     "tr": "tasse",
+     "say": "keup"
+    },
+    {
+     "en": "spoon",
+     "tr": "cuillère",
+     "say": "spoune"
+    },
+    {
+     "en": "fork",
+     "tr": "fourchette",
+     "say": "fork"
+    },
+    {
+     "en": "plate",
+     "tr": "assiette",
+     "say": "pleït"
+    },
+    {
+     "en": "bowl",
+     "tr": "bol",
+     "say": "bôl"
+    },
+    {
+     "en": "table",
+     "tr": "table",
+     "say": "TEÏ-beul"
+    },
+    {
+     "en": "pot",
+     "tr": "casserole",
+     "say": "pot"
+    },
+    {
+     "en": "pan",
+     "tr": "poêle",
+     "say": "pane"
+    }
+   ],
+   "phrases": [
+    [
+     "It is a spoon.",
+     "C'est une cuillère."
+    ],
+    [
+     "A cup on the table.",
+     "Une tasse sur la table."
+    ],
+    [
+     "I see a bowl.",
+     "Je vois un bol."
+    ]
+   ],
+   "tips": [
+    "Au moment du repas, dites le mot en anglais et montrez l'objet. Votre enfant le répète.",
+    "Un mot par repas : aujourd'hui, la cuillère, c'est <b>spoon</b>.",
+    "Ne corrigez pas la prononciation. Répétez le mot calmement et continuez à jouer."
+   ],
+   "answer": "Voici comment dire les mots de la cuisine en anglais : <b>spoon</b> est la cuillère, <b>fork</b> la fourchette, <b>plate</b> l'assiette et <b>cup</b> la tasse. Ian les présente avec des dessins et des phrases courtes, pour que votre enfant les répète calmement.",
+   "faq": [
+    {
+     "q": "À quel âge les enfants peuvent-ils apprendre les mots de la cuisine en anglais ?",
+     "a": "Cette page est pensée pour les enfants de 2 à 6 ans. Les plus petits commencent en montrant et en répétant un ou deux mots. Les plus grands peuvent déjà dire des phrases comme It is a spoon."
+    },
+    {
+     "q": "Combien de mots faut-il enseigner au début ?",
+     "a": "Commencez par trois ou quatre mots, par exemple <b>cup</b>, <b>spoon</b>, <b>fork</b> et <b>plate</b>. Quand votre enfant les reconnaît sans hésiter, ajoutez un nouveau mot tous les quelques jours, sans vous presser."
+    },
+    {
+     "q": "Comment pratiquer ces mots en anglais à la maison ?",
+     "a": "Profitez de l'heure du repas. Levez un objet et demandez : What is it? Laissez votre enfant répondre avec un seul mot, comme <b>spoon</b>, et félicitez chaque essai, même si la prononciation n'est pas parfaite."
+    }
+   ]
+  },
+  "de": {
+   "slug": "kueche-auf-englisch-fuer-kinder",
+   "topic": "Küche",
+   "title": "Küche auf Englisch: 8 Wörter mit Aussprache | Learn with Ian",
+   "h1": "Die Küche auf Englisch für Kinder",
+   "desc": "Küchenwörter auf Englisch für Kinder von 2 bis 6 Jahren: 8 Wörter mit Bedeutung und Aussprache, einfache Sätze und ein kostenloser Cartoon.",
+   "lead": "Acht Wörter aus der Küche auf Englisch, mit Bedeutung und Aussprache. Lies sie mit deinem Kind, schaut euch die Folge an und sprecht gemeinsam nach.",
+   "words": [
+    {
+     "en": "cup",
+     "tr": "Tasse",
+     "say": "kapp"
+    },
+    {
+     "en": "spoon",
+     "tr": "Löffel",
+     "say": "spuhn"
+    },
+    {
+     "en": "fork",
+     "tr": "Gabel",
+     "say": "fohrk"
+    },
+    {
+     "en": "plate",
+     "tr": "Teller",
+     "say": "pleit"
+    },
+    {
+     "en": "bowl",
+     "tr": "Schüssel",
+     "say": "boul"
+    },
+    {
+     "en": "table",
+     "tr": "Tisch",
+     "say": "TEI-bl"
+    },
+    {
+     "en": "pot",
+     "tr": "Topf",
+     "say": "pott"
+    },
+    {
+     "en": "pan",
+     "tr": "Pfanne",
+     "say": "pän"
+    }
+   ],
+   "phrases": [
+    [
+     "It is a spoon.",
+     "Das ist ein Löffel."
+    ],
+    [
+     "A cup on the table.",
+     "Eine Tasse auf dem Tisch."
+    ],
+    [
+     "I see a bowl.",
+     "Ich sehe eine Schüssel."
+    ]
+   ],
+   "tips": [
+    "Sag beim Essen das Wort auf Englisch und zeig den Gegenstand. Dein Kind spricht es nach.",
+    "Ein Wort pro Mahlzeit: Heute heißt der Löffel <b>spoon</b>.",
+    "Verbessere die Aussprache nicht. Sag das Wort selbst noch einmal in Ruhe und spielt weiter."
+   ],
+   "answer": "Die Wörter für die Küche auf Englisch heißen so: <b>spoon</b> ist der Löffel, <b>fork</b> die Gabel, <b>plate</b> der Teller und <b>cup</b> die Tasse. Ian zeigt sie mit Bildern und kurzen Sätzen, damit dein Kind sie in Ruhe nachsprechen kann.",
+   "faq": [
+    {
+     "q": "Ab welchem Alter können Kinder die Wörter aus der Küche auf Englisch lernen?",
+     "a": "Diese Seite ist für Kinder von 2 bis 6 Jahren gedacht. Die Kleinsten zeigen auf die Dinge und sprechen ein oder zwei Wörter nach. Die Größeren können schon Sätze sagen wie It is a spoon."
+    },
+    {
+     "q": "Wie viele Wörter sollte ich am Anfang beibringen?",
+     "a": "Fang mit drei oder vier Wörtern an, zum Beispiel <b>cup</b>, <b>spoon</b>, <b>fork</b> und <b>plate</b>. Wenn dein Kind sie sicher erkennt, nimm alle paar Tage ein neues dazu, ganz ohne Eile."
+    },
+    {
+     "q": "Wie übe ich diese englischen Wörter zu Hause?",
+     "a": "Nutze die Essenszeit. Heb einen Gegenstand hoch und frag What is it? Lass dein Kind mit einem Wort antworten, zum Beispiel <b>spoon</b>, und freu dich über jeden Versuch, auch wenn die Aussprache nicht perfekt ist."
+    }
+   ]
+  },
+  "it": {
+   "slug": "cucina-in-inglese-per-bambini",
+   "topic": "Cucina",
+   "title": "Cucina in inglese per bambini: 8 parole e pronuncia | Learn with Ian",
+   "h1": "La cucina in inglese per bambini",
+   "desc": "Gli oggetti della cucina in inglese per bambini da 2 a 6 anni: 8 parole con significato e pronuncia, frasi facili e un cartone animato gratis.",
+   "lead": "Otto parole della cucina in inglese, con il loro significato e il modo in cui si pronunciano. Leggile con il tuo bambino, guarda l'episodio e ripetete insieme.",
+   "words": [
+    {
+     "en": "cup",
+     "tr": "tazza",
+     "say": "cap"
+    },
+    {
+     "en": "spoon",
+     "tr": "cucchiaio",
+     "say": "spun"
+    },
+    {
+     "en": "fork",
+     "tr": "forchetta",
+     "say": "fork"
+    },
+    {
+     "en": "plate",
+     "tr": "piatto",
+     "say": "pleit"
+    },
+    {
+     "en": "bowl",
+     "tr": "ciotola",
+     "say": "boul"
+    },
+    {
+     "en": "table",
+     "tr": "tavolo",
+     "say": "TEI-bol"
+    },
+    {
+     "en": "pot",
+     "tr": "pentola",
+     "say": "pot"
+    },
+    {
+     "en": "pan",
+     "tr": "padella",
+     "say": "pen"
+    }
+   ],
+   "phrases": [
+    [
+     "It is a spoon.",
+     "È un cucchiaio."
+    ],
+    [
+     "A cup on the table.",
+     "Una tazza sul tavolo."
+    ],
+    [
+     "I see a bowl.",
+     "Vedo una ciotola."
+    ]
+   ],
+   "tips": [
+    "All'ora dei pasti, di' la parola in inglese e mostra l'oggetto. Il tuo bambino la ripete.",
+    "Una parola per pasto: oggi il cucchiaio è <b>spoon</b>.",
+    "Non correggere la pronuncia. Ripeti tu la parola con calma e continua a giocare."
+   ],
+   "answer": "Le parole della cucina in inglese si dicono così: <b>spoon</b> è cucchiaio, <b>fork</b> è forchetta, <b>plate</b> è piatto e <b>cup</b> è tazza. Ian le insegna con disegni e frasi brevi, perché il tuo bambino le ripeta con calma.",
+   "faq": [
+    {
+     "q": "A che età si possono imparare le parole della cucina in inglese?",
+     "a": "Questa pagina è pensata per bambini da 2 a 6 anni. I più piccoli iniziano indicando e ripetendo una o due parole, mentre i più grandi riescono già a dire frasi come It is a spoon."
+    },
+    {
+     "q": "Quante parole conviene insegnare all'inizio?",
+     "a": "Comincia con tre o quattro, per esempio <b>cup</b>, <b>spoon</b>, <b>fork</b> e <b>plate</b>. Quando le riconosce senza esitare, aggiungine una nuova ogni qualche giorno, senza fretta."
+    },
+    {
+     "q": "Come posso esercitare queste parole in inglese a casa?",
+     "a": "Approfitta dell'ora dei pasti. Alza un oggetto e chiedi What is it? Lascia che il tuo bambino risponda con una sola parola, come <b>spoon</b>, e festeggia ogni tentativo, anche se la pronuncia non è perfetta."
+    }
+   ]
+  }
+ },
+ {
+  "episode": "ian-s-doctor-visit",
+  "group": "jobs",
+  "live_from": "2026-12-10",
+  "written_by": "robot",
+  "es": {
+   "slug": "profesiones-en-ingles",
+   "topic": "Profesiones",
+   "title": "Las profesiones en inglés para niños: 8 palabras con pronunciación | Learn with Ian",
+   "h1": "Las profesiones en inglés para niños",
+   "desc": "Las profesiones en inglés para niños de 2 a 6 años: 8 palabras con su significado y cómo se pronuncian, frases fáciles y un dibujo animado gratis para escucharlas.",
+   "lead": "Ocho profesiones en inglés, con lo que significan y cómo se dicen. Lee la lista con tu hijo, mira el episodio y repitan juntos.",
+   "words": [
+    {
+     "en": "chef",
+     "tr": "cocinero",
+     "say": "shef"
+    },
+    {
+     "en": "pilot",
+     "tr": "piloto",
+     "say": "PÁI-lot"
+    },
+    {
+     "en": "teacher",
+     "tr": "maestro",
+     "say": "TÍ-cher"
+    },
+    {
+     "en": "singer",
+     "tr": "cantante",
+     "say": "SÍN-guer"
+    },
+    {
+     "en": "baker",
+     "tr": "panadero",
+     "say": "BÉI-ker"
+    },
+    {
+     "en": "driver",
+     "tr": "conductor",
+     "say": "DRÁI-ver"
+    },
+    {
+     "en": "farmer",
+     "tr": "agricultor",
+     "say": "FÁR-mer"
+    },
+    {
+     "en": "artist",
+     "tr": "artista",
+     "say": "ÁR-tist"
+    }
+   ],
+   "phrases": [
+    [
+     "I am a singer.",
+     "Soy cantante."
+    ],
+    [
+     "She is a chef.",
+     "Ella es cocinera."
+    ],
+    [
+     "He is a pilot.",
+     "Él es piloto."
+    ]
+   ],
+   "tips": [
+    "Juega a ser un oficio. Di <b>chef</b> y haz como que cocinas. Tu hijo te imita y repite la palabra.",
+    "Cuando veas a alguien trabajando en la calle, dile la palabra en inglés, por ejemplo <b>driver</b>.",
+    "No corrijas la pronunciación. Repite tú la palabra con calma y sigue jugando."
+   ],
+   "answer": "Las profesiones en inglés se dicen así: <b>teacher</b> es maestro, <b>chef</b> es cocinero, <b>pilot</b> es piloto y <b>baker</b> es panadero. Ian las enseña con dibujos y frases cortas, para que tu hijo las repita con calma.",
+   "faq": [
+    {
+     "q": "¿A qué edad pueden aprender las profesiones en inglés?",
+     "a": "Esta página está pensada para niños de 2 a 6 años. Los más pequeños empiezan señalando y repitiendo una o dos palabras, y los mayores ya pueden decir frases como I am a singer."
+    },
+    {
+     "q": "¿Cuántas profesiones conviene enseñar al principio?",
+     "a": "Empieza con tres o cuatro que tu hijo conozca, por ejemplo <b>teacher</b>, <b>chef</b>, <b>driver</b> y <b>baker</b>. Cuando las reconozca sin dudar, agrega una nueva cada pocos días, sin apuro."
+    },
+    {
+     "q": "¿Cómo practico las profesiones en inglés en casa?",
+     "a": "Jueguen a imitar oficios: tú dices <b>pilot</b> y tu hijo abre los brazos como un avión. Celebra cada intento aunque la pronunciación no sea perfecta."
+    }
+   ]
+  },
+  "pt": {
+   "slug": "profissoes-em-ingles",
+   "topic": "Profissões",
+   "title": "As profissões em inglês para crianças: 8 palavras com pronúncia | Learn with Ian",
+   "h1": "As profissões em inglês para crianças",
+   "desc": "As profissões em inglês para crianças de 2 a 6 anos: 8 palavras com o significado e como se pronunciam, frases fáceis e um desenho animado grátis para ouvir.",
+   "lead": "Oito profissões em inglês, com o que significam e como se falam. Leia a lista com seu filho, assistam ao episódio e repitam juntos.",
+   "words": [
+    {
+     "en": "chef",
+     "tr": "cozinheiro",
+     "say": "xéf"
+    },
+    {
+     "en": "pilot",
+     "tr": "piloto",
+     "say": "PÁI-lot"
+    },
+    {
+     "en": "teacher",
+     "tr": "professor",
+     "say": "TÍ-tchêr"
+    },
+    {
+     "en": "singer",
+     "tr": "cantor",
+     "say": "SÍN-guer"
+    },
+    {
+     "en": "baker",
+     "tr": "padeiro",
+     "say": "BÊI-ker"
+    },
+    {
+     "en": "driver",
+     "tr": "motorista",
+     "say": "DRÁI-ver"
+    },
+    {
+     "en": "farmer",
+     "tr": "agricultor",
+     "say": "FÁR-mer"
+    },
+    {
+     "en": "artist",
+     "tr": "artista",
+     "say": "ÁR-tist"
+    }
+   ],
+   "phrases": [
+    [
+     "I am a singer.",
+     "Eu sou cantor."
+    ],
+    [
+     "She is a chef.",
+     "Ela é cozinheira."
+    ],
+    [
+     "He is a pilot.",
+     "Ele é piloto."
+    ]
+   ],
+   "tips": [
+    "Brinque de ser uma profissão. Diga <b>chef</b> e faça de conta que cozinha. Seu filho imita e repete a palavra.",
+    "Quando vir alguém trabalhando na rua, diga a palavra em inglês, por exemplo <b>driver</b>.",
+    "Não corrija a pronúncia. Repita a palavra com calma e continue brincando."
+   ],
+   "answer": "As profissões em inglês se dizem assim: <b>teacher</b> é professor, <b>chef</b> é cozinheiro, <b>pilot</b> é piloto e <b>baker</b> é padeiro. O Ian ensina com desenhos e frases curtas, para a criança repetir com calma.",
+   "faq": [
+    {
+     "q": "Com que idade a criança pode aprender as profissões em inglês?",
+     "a": "Esta página foi feita para crianças de 2 a 6 anos. Os menores começam apontando e repetindo uma ou duas palavras, e os maiores já conseguem dizer frases como I am a singer."
+    },
+    {
+     "q": "Quantas profissões devo ensinar no começo?",
+     "a": "Comece com três ou quatro que a criança já conheça, por exemplo <b>teacher</b>, <b>chef</b>, <b>driver</b> e <b>baker</b>. Quando ela reconhecer sem hesitar, acrescente uma nova a cada poucos dias, sem pressa."
+    },
+    {
+     "q": "Como praticar as profissões em inglês em casa?",
+     "a": "Brinquem de imitar profissões: você diz <b>pilot</b> e seu filho abre os braços como um avião. Comemore cada tentativa, mesmo que a pronúncia não saia perfeita."
+    }
+   ]
+  },
+  "fr": {
+   "slug": "metiers-en-anglais-pour-enfants",
+   "topic": "Métiers",
+   "title": "Les métiers en anglais : 8 mots et prononciation | Learn with Ian",
+   "h1": "Les métiers en anglais pour enfants",
+   "desc": "Les métiers en anglais pour enfants de 2 à 6 ans : 8 mots avec leur sens et leur prononciation, des phrases simples et un dessin animé gratuit.",
+   "lead": "Huit métiers en anglais, avec leur sens et leur prononciation. Lisez la liste avec votre enfant, regardez l'épisode et répétez ensemble.",
+   "words": [
+    {
+     "en": "chef",
+     "tr": "cuisinier",
+     "say": "chèf"
+    },
+    {
+     "en": "pilot",
+     "tr": "pilote",
+     "say": "PAÏ-leut"
+    },
+    {
+     "en": "teacher",
+     "tr": "maître ou maîtresse",
+     "say": "TI-tcheur"
+    },
+    {
+     "en": "singer",
+     "tr": "chanteur ou chanteuse",
+     "say": "SING-eur"
+    },
+    {
+     "en": "baker",
+     "tr": "boulanger",
+     "say": "BEÏ-keur"
+    },
+    {
+     "en": "driver",
+     "tr": "conducteur",
+     "say": "DRAÏ-veur"
+    },
+    {
+     "en": "farmer",
+     "tr": "agriculteur",
+     "say": "FAR-meur"
+    },
+    {
+     "en": "artist",
+     "tr": "artiste",
+     "say": "AR-tist"
+    }
+   ],
+   "phrases": [
+    [
+     "I am a singer.",
+     "Je suis chanteuse."
+    ],
+    [
+     "She is a chef.",
+     "Elle est cuisinière."
+    ],
+    [
+     "He is a pilot.",
+     "Il est pilote."
+    ]
+   ],
+   "tips": [
+    "Jouez à imiter un métier. Dites <b>chef</b> et faites semblant de cuisiner. Votre enfant vous imite et répète le mot.",
+    "Quand vous voyez quelqu'un travailler dans la rue, dites le mot en anglais, par exemple <b>driver</b>.",
+    "Ne corrigez pas la prononciation. Répétez le mot calmement et continuez à jouer."
+   ],
+   "answer": "Voici les métiers en anglais : <b>teacher</b> veut dire maître ou maîtresse, <b>chef</b> veut dire cuisinier, <b>pilot</b> veut dire pilote et <b>baker</b> veut dire boulanger. Ian les présente avec des images et des phrases courtes, pour que votre enfant les répète tranquillement.",
+   "faq": [
+    {
+     "q": "À quel âge peut-on apprendre les métiers en anglais ?",
+     "a": "Cette page est pensée pour les enfants de 2 à 6 ans. Les plus petits commencent par montrer et répéter un ou deux mots, et les plus grands peuvent déjà dire des phrases comme I am a singer."
+    },
+    {
+     "q": "Combien de métiers faut-il apprendre au début ?",
+     "a": "Commencez par trois ou quatre métiers que votre enfant connaît, par exemple <b>teacher</b>, <b>chef</b>, <b>driver</b> et <b>baker</b>. Quand il les reconnaît sans hésiter, ajoutez un nouveau mot tous les quelques jours, sans vous presser."
+    },
+    {
+     "q": "Comment pratiquer les métiers en anglais à la maison ?",
+     "a": "Jouez à imiter les métiers : vous dites <b>pilot</b> et votre enfant ouvre les bras comme un avion. Félicitez chaque essai, même si la prononciation n'est pas parfaite."
+    }
+   ]
+  },
+  "de": {
+   "slug": "berufe-auf-englisch-fuer-kinder",
+   "topic": "Berufe",
+   "title": "Berufe auf Englisch für Kinder: 8 Wörter | Learn with Ian",
+   "h1": "Berufe auf Englisch für Kinder",
+   "desc": "Berufe auf Englisch für Kinder von 2 bis 6 Jahren: 8 Wörter mit Bedeutung und Aussprache, einfache Sätze und ein kostenloser Cartoon zum Zuhören.",
+   "lead": "Acht Berufe auf Englisch, mit Bedeutung und Aussprache. Lies die Liste mit deinem Kind, schaut euch die Folge an und sprecht gemeinsam nach.",
+   "words": [
+    {
+     "en": "chef",
+     "tr": "Koch / Köchin",
+     "say": "schäff"
+    },
+    {
+     "en": "pilot",
+     "tr": "Pilot / Pilotin",
+     "say": "PAI-lot"
+    },
+    {
+     "en": "teacher",
+     "tr": "Lehrer / Lehrerin",
+     "say": "TIH-tscher"
+    },
+    {
+     "en": "singer",
+     "tr": "Sänger / Sängerin",
+     "say": "SING-er"
+    },
+    {
+     "en": "baker",
+     "tr": "Bäcker / Bäckerin",
+     "say": "BEI-ker"
+    },
+    {
+     "en": "driver",
+     "tr": "Fahrer / Fahrerin",
+     "say": "DRAI-wer"
+    },
+    {
+     "en": "farmer",
+     "tr": "Bauer / Bäuerin",
+     "say": "FAR-mer"
+    },
+    {
+     "en": "artist",
+     "tr": "Künstler / Künstlerin",
+     "say": "AR-tist"
+    }
+   ],
+   "phrases": [
+    [
+     "I am a singer.",
+     "Ich bin Sängerin."
+    ],
+    [
+     "She is a chef.",
+     "Sie ist Köchin."
+    ],
+    [
+     "He is a pilot.",
+     "Er ist Pilot."
+    ]
+   ],
+   "tips": [
+    "Spielt einen Beruf vor. Sag <b>chef</b> und tu so, als würdest du kochen. Dein Kind macht dich nach und wiederholt das Wort.",
+    "Wenn du jemanden bei der Arbeit siehst, sag deinem Kind das Wort auf Englisch, zum Beispiel <b>driver</b>.",
+    "Verbessere die Aussprache nicht. Sag das Wort selbst noch einmal in Ruhe und spielt einfach weiter."
+   ],
+   "answer": "Berufe auf Englisch sagt man so: <b>teacher</b> heißt Lehrer, <b>chef</b> heißt Koch, <b>pilot</b> heißt Pilot und <b>baker</b> heißt Bäcker. Ian zeigt sie mit Bildern und kurzen Sätzen, damit dein Kind sie in Ruhe nachsprechen kann.",
+   "faq": [
+    {
+     "q": "Ab welchem Alter können Kinder Berufe auf Englisch lernen?",
+     "a": "Diese Seite ist für Kinder von 2 bis 6 Jahren gedacht. Die Kleinsten zeigen und wiederholen zuerst ein oder zwei Wörter. Die Größeren können schon Sätze sagen wie I am a singer."
+    },
+    {
+     "q": "Wie viele Berufe sollte ich am Anfang zeigen?",
+     "a": "Fang mit drei oder vier Berufen an, die dein Kind kennt, zum Beispiel <b>teacher</b>, <b>chef</b>, <b>driver</b> und <b>baker</b>. Wenn dein Kind sie sicher erkennt, nimm alle paar Tage einen neuen dazu, ohne Eile."
+    },
+    {
+     "q": "Wie übe ich Berufe auf Englisch zu Hause?",
+     "a": "Spielt Berufe nach: Du sagst <b>pilot</b> und dein Kind breitet die Arme aus wie ein Flugzeug. Lobe jeden Versuch, auch wenn die Aussprache nicht perfekt ist."
+    }
+   ]
+  },
+  "it": {
+   "slug": "professioni-in-inglese-per-bambini",
+   "topic": "Professioni",
+   "title": "Professioni in inglese per bambini: 8 parole | Learn with Ian",
+   "h1": "Le professioni in inglese per bambini",
+   "desc": "Le professioni in inglese per bambini da 2 a 6 anni: 8 parole con significato e pronuncia, frasi facili e un cartone animato gratis per ascoltarle.",
+   "lead": "Otto professioni in inglese, con il loro significato e come si dicono. Leggi l'elenco con il tuo bambino, guarda l'episodio e ripetete insieme.",
+   "words": [
+    {
+     "en": "chef",
+     "tr": "cuoco",
+     "say": "scef"
+    },
+    {
+     "en": "pilot",
+     "tr": "pilota",
+     "say": "PAI-lot"
+    },
+    {
+     "en": "teacher",
+     "tr": "maestro",
+     "say": "TI-cer"
+    },
+    {
+     "en": "singer",
+     "tr": "cantante",
+     "say": "SIN-ger"
+    },
+    {
+     "en": "baker",
+     "tr": "panettiere",
+     "say": "BEI-ker"
+    },
+    {
+     "en": "driver",
+     "tr": "autista",
+     "say": "DRAI-ver"
+    },
+    {
+     "en": "farmer",
+     "tr": "agricoltore",
+     "say": "FAR-mer"
+    },
+    {
+     "en": "artist",
+     "tr": "artista",
+     "say": "AR-tist"
+    }
+   ],
+   "phrases": [
+    [
+     "I am a singer.",
+     "Sono un cantante."
+    ],
+    [
+     "She is a chef.",
+     "Lei è una cuoca."
+    ],
+    [
+     "He is a pilot.",
+     "Lui è un pilota."
+    ]
+   ],
+   "tips": [
+    "Gioca a fare i mestieri. Dì <b>chef</b> e fai finta di cucinare. Il tuo bambino ti imita e ripete la parola.",
+    "Quando vedi qualcuno che lavora per strada, dì al tuo bambino la parola in inglese, per esempio <b>driver</b>.",
+    "Non correggere la pronuncia. Ripeti tu la parola con calma e continua a giocare."
+   ],
+   "answer": "Le professioni in inglese si dicono così: <b>teacher</b> è maestro, <b>chef</b> è cuoco, <b>pilot</b> è pilota e <b>baker</b> è panettiere. Ian le insegna con disegni e frasi brevi, perché il tuo bambino le ripeta con calma.",
+   "faq": [
+    {
+     "q": "A che età si possono imparare le professioni in inglese?",
+     "a": "Questa pagina è pensata per bambini da 2 a 6 anni. I più piccoli iniziano indicando e ripetendo una o due parole, mentre i più grandi possono già dire frasi come I am a singer."
+    },
+    {
+     "q": "Quante professioni conviene insegnare all'inizio?",
+     "a": "Comincia con tre o quattro che il tuo bambino conosce, per esempio <b>teacher</b>, <b>chef</b>, <b>driver</b> e <b>baker</b>. Quando le riconosce senza esitare, aggiungine una nuova ogni pochi giorni, senza fretta."
+    },
+    {
+     "q": "Come posso praticare le professioni in inglese a casa?",
+     "a": "Giocate a imitare i mestieri: tu dici <b>pilot</b> e il tuo bambino apre le braccia come un aereo. Festeggia ogni tentativo, anche se la pronuncia non è perfetta."
+    }
+   ]
+  }
  }
 ]
