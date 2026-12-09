@@ -21,6 +21,8 @@ jobs:
         run: python3 scripts/shop_merge.py
       - name: Read the YouTube channel and rebuild the pages
         run: python3 scripts/update.py
+      - name: Copy the free PDFs from Drive onto the site itself (no visitor is ever sent to Google Drive)
+        run: python3 scripts/dl_sync.py
       - name: Build the search pages (one page per episode, sitemap, robots.txt)
         run: python3 scripts/seo_pages.py
       - name: The translator robot fills the other languages - French first (never stops the site)

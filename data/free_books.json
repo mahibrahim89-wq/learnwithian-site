@@ -1,0 +1,165 @@
+{
+ "note": "The free books on /free-books.html. Web copies (under 10 MB each) made by the Ian shop bot on 8 Dec 2026; scripts/dl_sync.py copies them from Drive into /dl/ so no visitor is sent to Google Drive. To add a book: add an entry here with the Drive id of its small _web.pdf.",
+ "books": [
+  {
+   "drive_id": "1VJSr-Pawqg1ai4ZVi_GjOfpu5vF58d36",
+   "episode": "",
+   "title": "Free Coloring Sampler (11 pages)",
+   "file": "free-coloring-sampler-for-toddlers-learn-with-ian.pdf",
+   "about": "Eleven coloring pages with Ian to try at home or in class.",
+   "kind": "coloring"
+  },
+  {
+   "drive_id": "1dB3flPryPeKJJ36VdypUn9MTgcwvwgke",
+   "episode": "",
+   "title": "Free Coloring Book with Ian (28 pages)",
+   "file": "free-coloring-book-for-toddlers-learn-with-ian-28-pages.pdf",
+   "about": "A 28-page coloring book with Ian. Print the pages you want.",
+   "kind": "coloring"
+  },
+  {
+   "drive_id": "1I1xRLWl5tcaLOstsh26hjaIn6rZAigX9",
+   "episode": "zoo-day",
+   "title": "Ian's Zoo Day: free storybook",
+   "file": "ians-zoo-day-free-printable-storybook-for-toddlers.pdf",
+   "about": "The story of the episode as a free printable book. Read it together after watching.",
+   "kind": "storybook"
+  },
+  {
+   "drive_id": "1tyLj7FmEoARfXaFt7sGG2-A7vokTYtPC",
+   "episode": "little-garden",
+   "title": "Ian's Little Garden: free storybook",
+   "file": "ians-little-garden-free-printable-storybook-for-toddlers.pdf",
+   "about": "The story of the episode as a free printable book. Read it together after watching.",
+   "kind": "storybook"
+  },
+  {
+   "drive_id": "1ULdzo_zPY7D8s5F00QRubaCmLIyUCWhQ",
+   "episode": "shape-hunt",
+   "title": "Ian's Shape Hunt: free storybook",
+   "file": "ians-shape-hunt-free-printable-storybook-for-toddlers.pdf",
+   "about": "The story of the episode as a free printable book. Read it together after watching.",
+   "kind": "storybook"
+  },
+  {
+   "drive_id": "1E-hZe7XrtvrxE6WCu6lXr9gpjIkcwbDN",
+   "episode": "number-walk",
+   "title": "Ian's Number Walk: free storybook",
+   "file": "ians-number-walk-free-printable-storybook-for-toddlers.pdf",
+   "about": "The story of the episode as a free printable book. Read it together after watching.",
+   "kind": "storybook"
+  },
+  {
+   "drive_id": "1d_uQU-KcHBeS9W5ewW3ZrM6x-a-vilTn",
+   "episode": "ian-s-color-day",
+   "title": "Ian's Color Day: free storybook",
+   "file": "ians-color-day-free-printable-storybook-for-toddlers.pdf",
+   "about": "The story of the episode as a free printable book. Read it together after watching.",
+   "kind": "storybook"
+  },
+  {
+   "drive_id": "12HaOP7WyoSBgLMucNQpFlalKub-BOPsa",
+   "episode": "ian-s-snowy-day",
+   "title": "Ian's Snowy Day: free storybook",
+   "file": "ians-snowy-day-free-printable-storybook-for-toddlers.pdf",
+   "about": "The story of the episode as a free printable book. Read it together after watching.",
+   "kind": "storybook"
+  },
+  {
+   "drive_id": "1nGY_VC-sCt8_OaNHhz92BdPiT1LKWgs_",
+   "episode": "ian-s-christmas-eve",
+   "title": "Ian's Christmas Eve: free storybook",
+   "file": "ians-christmas-eve-free-printable-storybook-for-toddlers.pdf",
+   "about": "The story of the episode as a free printable book. Read it together after watching.",
+   "kind": "storybook"
+  },
+  {
+   "drive_id": "1sx98OBDQBYAp-TBSW2SSHUyCtf1jEGmT",
+   "episode": "ian-s-new-year-countdown",
+   "title": "Ian's New Year Party: free storybook",
+   "file": "ians-new-year-party-free-printable-storybook-for-toddlers.pdf",
+   "about": "The story of the episode as a free printable book. Read it together after watching.",
+   "kind": "storybook"
+  },
+  {
+   "drive_id": "1iNrmFMqJxc_YokMZIiazp2heLSe1p-Q2",
+   "episode": "ian-s-supermarket-trip",
+   "title": "Ian's Supermarket Trip: free storybook",
+   "file": "ians-supermarket-trip-free-printable-storybook-for-toddlers.pdf",
+   "about": "The story of the episode as a free printable book. Read it together after watching.",
+   "kind": "storybook"
+  },
+  {
+   "drive_id": "1MNM6LxlV2X6iqVkmpTr3XTIgagSntX30",
+   "episode": "ian-s-bubble-bath",
+   "title": "Ian's Bubble Bath: free storybook",
+   "file": "ians-bubble-bath-free-printable-storybook-for-toddlers.pdf",
+   "about": "The story of the episode as a free printable book. Read it together after watching.",
+   "kind": "storybook"
+  },
+  {
+   "drive_id": "1ASCJjtQxRoOfDMEvzNTMzFRszRdw9ciY",
+   "episode": "ian-s-red-shoes",
+   "title": "Ian's Red Shoes: free storybook",
+   "file": "ians-red-shoes-free-printable-storybook-for-toddlers.pdf",
+   "about": "The story of the episode as a free printable book. Read it together after watching.",
+   "kind": "storybook"
+  },
+  {
+   "drive_id": "10stCSARFcWwt0Z_EdPjCMdBmE6UubSa0",
+   "episode": "ian-s-toast-and-jam",
+   "title": "Ian's Toast and Jam: free storybook",
+   "file": "ians-toast-and-jam-free-printable-storybook-for-toddlers.pdf",
+   "about": "The story of the episode as a free printable book. Read it together after watching.",
+   "kind": "storybook"
+  },
+  {
+   "drive_id": "1u92V9bjzS5PYQGXr9A8weDhHQvZ0-rGf",
+   "episode": "ian-s-kite-day",
+   "title": "Ian's Kite Day: free storybook",
+   "file": "ians-kite-day-free-printable-storybook-for-toddlers.pdf",
+   "about": "The story of the episode as a free printable book. Read it together after watching.",
+   "kind": "storybook"
+  },
+  {
+   "drive_id": "1UHwOI9tSYa0uiWq61YNPDBnG0YSmd8J4",
+   "episode": "ian-s-puddle-day",
+   "title": "Ian's Puddle Day: free storybook",
+   "file": "ians-puddle-day-free-printable-storybook-for-toddlers.pdf",
+   "about": "The story of the episode as a free printable book. Read it together after watching.",
+   "kind": "storybook"
+  },
+  {
+   "drive_id": "10lWJYBDJygo1ng87e1uac2Q6jTpHZFqY",
+   "episode": "ian-s-beach-day",
+   "title": "Ian's Beach Day: free storybook",
+   "file": "ians-beach-day-free-printable-storybook-for-toddlers.pdf",
+   "about": "The story of the episode as a free printable book. Read it together after watching.",
+   "kind": "storybook"
+  },
+  {
+   "drive_id": "1NGXUZ-DZerpYHPLdcLva282OcmniGxPF",
+   "episode": "ian-s-pet-friends",
+   "title": "Ian's Pet Friends: free storybook",
+   "file": "ians-pet-friends-free-printable-storybook-for-toddlers.pdf",
+   "about": "The story of the episode as a free printable book. Read it together after watching.",
+   "kind": "storybook"
+  },
+  {
+   "drive_id": "14nwTR9NVM0b7NUV-J4ekdZm4kp9Nb76T",
+   "episode": "ian-s-doctor-visit",
+   "title": "Ian's Doctor Visit: free storybook",
+   "file": "ians-doctor-visit-free-printable-storybook-for-toddlers.pdf",
+   "about": "The story of the episode as a free printable book. Read it together after watching.",
+   "kind": "storybook"
+  },
+  {
+   "drive_id": "1n1oDB9SSW-_fGv2Vy17v6vdz2ZbeW1vm",
+   "episode": "ian-s-sparkly-teeth",
+   "title": "Ian's Sparkly Teeth: free storybook",
+   "file": "ians-sparkly-teeth-free-printable-storybook-for-toddlers.pdf",
+   "about": "The story of the episode as a free printable book. Read it together after watching.",
+   "kind": "storybook"
+  }
+ ]
+}

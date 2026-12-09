@@ -20,6 +20,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import dl  # noqa: E402
 import langs  # noqa: E402
 import update  # noqa: E402
 
@@ -27,6 +28,7 @@ SITE = "https://learnwithian.com"
 PACK_ID = "1v_QMRmjt9kUwq4TWjq3l_vBXLdii6hn5"
 IMG_DIR = ROOT / "img" / "free"
 DRIVE = re.compile(r"https://drive\.google\.com/thumbnail\?id=([A-Za-z0-9_-]{20,})&(?:amp;)?sz=w\d+")
+PDF_LINK = re.compile(r"https://drive\.google\.com/file/d/([A-Za-z0-9_-]{20,})/view(?:\?usp=[a-z_]+)?")
 YT = re.compile(r"https://i\.ytimg\.com/vi/([A-Za-z0-9_-]{11})/")
 
 
@@ -65,6 +67,12 @@ def free_files(names):
     """Drive file id -> (file name stem, alt text)."""
     out = {PACK_ID: ("free-preschool-teacher-pack-counting-tracing-worksheets",
                      "Free printable teacher pack for toddlers and preschool: counting, tracing and shapes worksheets – Learn with Ian")}
+    try:  # the free books keep their pictures on the site too
+        for b in json.loads((ROOT / "data" / "free_books.json").read_text(encoding="utf-8")).get("books", []):
+            stem = b["file"][:-4] if b["file"].endswith(".pdf") else b["file"]
+            out[b["drive_id"]] = (stem, f'{b["title"]} – free printable for ages 2 to 6, Learn with Ian')
+    except Exception:
+        pass
     cache = ROOT / "data" / "extras.csv"
     if not cache.exists():
         return out
@@ -233,6 +241,9 @@ def main():
             return set_alt(tag, "Learn with Ian")
 
         s = re.sub(r"<img\b[^>]*>", fix, s)
+        # Backstop for Mahmoud's rule of 8 Dec 2026: a link to a free PDF on Google Drive
+        # becomes the copy on our own site, on every page, whoever built the page.
+        s = PDF_LINK.sub(lambda m: dl.local(m.group(1)) or m.group(0), s)
         if s != before:
             p.write_text(s)
             changed += 1
