@@ -40,6 +40,8 @@ BOARDS = {
     "basics": "Shapes, colors and counting activities for toddlers",
     "zoo-garden": "Zoo and garden activities for preschool",
     "videos": "Learning videos for toddlers",
+    "youtube": "Learn with Ian on YouTube: free cartoons for toddlers",
+    "youtube-shorts": "Learn with Ian Shorts: quick English words for toddlers",
     "fr-anglais": "Anglais pour enfants de maternelle : activités gratuites",
     "de-englisch": "Englisch für Kinder im Kindergarten: kostenlose Aktivitäten",
     "it-inglese": "Inglese per bambini della scuola dell'infanzia: attività gratis",

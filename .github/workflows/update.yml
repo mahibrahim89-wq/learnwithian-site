@@ -58,6 +58,7 @@ jobs:
         run: |
           python3 -m pip install --quiet pillow || true
           python3 scripts/pins_auto.py || true
+          python3 scripts/pins_videos.py || true
       - name: Daily Pinterest feeds (a few new Pins every day)
         run: python3 scripts/pins.py
       - name: Worksheet pictures on the site, picture descriptions and llms.txt
