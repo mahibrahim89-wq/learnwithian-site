@@ -15117,19 +15117,19 @@
   "fr": {
    "slug": "sante-en-anglais-pour-enfants",
    "topic": "Santé",
-   "title": "Santé en anglais : 6 mots avec prononciation | Learn with Ian",
-   "h1": "La santé en anglais pour les enfants",
-   "desc": "La santé et le docteur en anglais pour les enfants de 2 à 6 ans : 6 mots avec leur sens et leur prononciation, des phrases faciles et un dessin animé gratuit.",
+   "title": "Santé en anglais pour enfants : 6 mots | Learn with Ian",
+   "h1": "La santé en anglais pour enfants",
+   "desc": "La santé et le docteur en anglais pour enfants de 2 à 6 ans : 6 mots avec leur sens et leur prononciation, des phrases faciles et un dessin animé gratuit.",
    "lead": "Six mots en anglais pour parler du docteur, avec leur sens et leur prononciation. Lisez la liste avec votre enfant, regardez l'épisode et répétez ensemble.",
    "words": [
     {
      "en": "doctor",
-     "tr": "le docteur",
+     "tr": "docteur",
      "say": "DOK-teur"
     },
     {
      "en": "nurse",
-     "tr": "l'infirmière",
+     "tr": "infirmière",
      "say": "neurs"
     },
     {
@@ -15140,16 +15140,16 @@
     {
      "en": "sneeze",
      "tr": "éternuer",
-     "say": "sniz"
+     "say": "sniiz"
     },
     {
      "en": "bandage",
-     "tr": "le pansement",
-     "say": "BAN-dèdj"
+     "tr": "pansement",
+     "say": "BAN-didj"
     },
     {
      "en": "medicine",
-     "tr": "le médicament",
+     "tr": "médicament",
      "say": "MÈ-di-sinn"
     }
    ],
@@ -15170,12 +15170,12 @@
    "tips": [
     "Faites semblant de tousser dans votre coude et dites <b>cough</b>. Votre enfant vous imite et répète le mot.",
     "Jouez au docteur avec les mains : vous êtes le <b>doctor</b> et votre enfant est le patient. Ensuite, changez de rôle.",
-    "Ne corrigez pas la prononciation. Répétez le mot calmement et continuez à jouer."
+    "Ne corrigez pas la prononciation. Répétez simplement le mot calmement et continuez à jouer."
    ],
-   "answer": "Voici les mots du docteur en anglais : <b>doctor</b> veut dire docteur, <b>nurse</b> veut dire infirmière, <b>cough</b> veut dire tousser et <b>sneeze</b> veut dire éternuer. Ian les enseigne avec des dessins et des phrases courtes, pour que votre enfant se sente courageux chez le docteur.",
+   "answer": "Voici les mots du docteur en anglais : <b>doctor</b> veut dire docteur, <b>nurse</b> infirmière, <b>cough</b> tousser et <b>sneeze</b> éternuer. Ian les enseigne avec des dessins et des phrases courtes, pour que votre enfant se sente courageux chez le docteur.",
    "faq": [
     {
-     "q": "À quel âge peut-on apprendre ces mots en anglais ?",
+     "q": "À partir de quel âge peut-on apprendre ces mots en anglais ?",
      "a": "Cette page est pensée pour les enfants de 2 à 6 ans. Les plus petits commencent par répéter un ou deux mots, et les plus grands peuvent déjà dire des phrases comme I see the doctor."
     },
     {
@@ -15194,11 +15194,11 @@
    "title": "Gesundheit auf Englisch: 6 Wörter mit Aussprache | Learn with Ian",
    "h1": "Gesundheit auf Englisch für Kinder",
    "desc": "Gesundheit und Arzt auf Englisch für Kinder von 2 bis 6 Jahren: 6 Wörter mit Bedeutung und Aussprache, einfache Sätze und ein kostenloser Cartoon.",
-   "lead": "Sechs englische Wörter rund um den Arztbesuch, mit Bedeutung und Aussprache. Lies die Liste mit deinem Kind, schaut euch die Folge an und sprecht gemeinsam nach.",
+   "lead": "Sechs englische Wörter rund um den Arztbesuch, mit Bedeutung und Aussprache. Lies die Liste mit deinem Kind, seht euch die Folge an und sprecht gemeinsam nach.",
    "words": [
     {
      "en": "doctor",
-     "tr": "Arzt",
+     "tr": "Arzt, Ärztin",
      "say": "DOK-ter"
     },
     {
@@ -15209,12 +15209,12 @@
     {
      "en": "cough",
      "tr": "husten",
-     "say": "koff"
+     "say": "kof"
     },
     {
      "en": "sneeze",
      "tr": "niesen",
-     "say": "sniis"
+     "say": "ßniis"
     },
     {
      "en": "bandage",
@@ -15224,7 +15224,7 @@
     {
      "en": "medicine",
      "tr": "Medizin",
-     "say": "MED-i-ssin"
+     "say": "MÄ-di-ßin"
     }
    ],
    "phrases": [
@@ -15242,23 +15242,23 @@
     ]
    ],
    "tips": [
-    "Tu so, als würdest du in den Ellbogen husten, und sag <b>cough</b>. Dein Kind macht es nach und wiederholt das Wort.",
-    "Spielt Arzt mit den Händen: Du bist der <b>doctor</b> und dein Kind ist der Patient. Danach tauscht ihr.",
+    "Tu so, als würdest du in die Armbeuge husten, und sag <b>cough</b>. Dein Kind macht es nach und wiederholt das Wort.",
+    "Spielt mit den Händen Arzt: Du bist der <b>doctor</b> und dein Kind der Patient. Danach tauscht ihr.",
     "Verbessere die Aussprache nicht. Sag das Wort selbst noch einmal in Ruhe und spielt weiter."
    ],
-   "answer": "So sagst du die Wörter rund um den Arzt auf Englisch: <b>doctor</b> heißt Arzt, <b>nurse</b> heißt Krankenschwester, <b>cough</b> heißt husten und <b>sneeze</b> heißt niesen. Ian zeigt sie mit Bildern und kurzen Sätzen, damit sich dein Kind beim Arzt mutig fühlt.",
+   "answer": "Die Wörter rund um den Arzt heißen auf Englisch so: <b>doctor</b> heißt Arzt, <b>nurse</b> heißt Krankenschwester, <b>cough</b> heißt husten und <b>sneeze</b> heißt niesen. Ian zeigt sie mit Bildern und kurzen Sätzen, damit sich dein Kind beim Arzt mutig fühlt.",
    "faq": [
     {
      "q": "Ab welchem Alter können Kinder diese Wörter auf Englisch lernen?",
-     "a": "Diese Seite ist für Kinder von 2 bis 6 Jahren gedacht. Die Kleinsten wiederholen zuerst ein oder zwei Wörter, die Größeren können schon Sätze sagen wie I see the doctor."
+     "a": "Diese Seite ist für Kinder von 2 bis 6 Jahren gedacht. Die Kleinsten beginnen damit, ein oder zwei Wörter nachzusprechen. Die Größeren können schon Sätze sagen wie I see the doctor."
     },
     {
-     "q": "Wie viele Wörter sollte ich am Anfang beibringen?",
-     "a": "Fang mit drei an, zum Beispiel <b>doctor</b>, <b>cough</b> und <b>sneeze</b>. Wenn dein Kind sie sicher sagt, nimm alle paar Tage ein neues dazu, ganz ohne Eile."
+     "q": "Wie viele Wörter sollte ich am Anfang üben?",
+     "a": "Fang mit dreien an, zum Beispiel <b>doctor</b>, <b>cough</b> und <b>sneeze</b>. Wenn dein Kind sie ohne Zögern sagt, nimm alle paar Tage ein neues Wort dazu, ganz ohne Eile."
     },
     {
-     "q": "Wie übe ich diese Wörter zu Hause auf Englisch?",
-     "a": "Spielt Arzt und Patient. Wenn jemand hustet oder niest, sag <b>cough</b> oder <b>sneeze</b> und zeig, wie man sich die Armbeuge vor den Mund hält. Freu dich über jeden Versuch, auch wenn die Aussprache nicht perfekt ist."
+     "q": "Wie übe ich diese Wörter auf Englisch zu Hause?",
+     "a": "Spielt Arzt und Patient. Wenn jemand hustet oder niest, sag <b>cough</b> oder <b>sneeze</b> und zeig deinem Kind, wie es sich die Armbeuge vor den Mund hält. Freu dich über jeden Versuch, auch wenn die Aussprache noch nicht perfekt ist."
     }
    ]
   },
@@ -15268,12 +15268,12 @@
    "title": "Salute in inglese per bambini: 6 parole e pronuncia | Learn with Ian",
    "h1": "Salute in inglese per bambini",
    "desc": "La salute e il dottore in inglese per bambini da 2 a 6 anni: 6 parole con significato e pronuncia, frasi facili e un cartone animato gratis.",
-   "lead": "Sei parole in inglese per parlare del dottore, con il loro significato e il modo in cui si pronunciano. Leggi la lista con il tuo bambino, guarda l'episodio e ripetete insieme.",
+   "lead": "Sei parole in inglese per parlare del dottore, con il loro significato e come si dicono. Leggi la lista con il tuo bambino, guarda l'episodio e ripetete insieme.",
    "words": [
     {
      "en": "doctor",
      "tr": "dottore",
-     "say": "DÒK-tor"
+     "say": "DOK-tor"
     },
     {
      "en": "nurse",
@@ -15288,12 +15288,12 @@
     {
      "en": "sneeze",
      "tr": "starnutire",
-     "say": "sniz"
+     "say": "sniiz"
     },
     {
      "en": "bandage",
      "tr": "benda",
-     "say": "BÈN-didg"
+     "say": "BAN-didj"
     },
     {
      "en": "medicine",
@@ -15317,10 +15317,10 @@
    ],
    "tips": [
     "Fai finta di tossire nel gomito e di' <b>cough</b>. Il tuo bambino ti imita e ripete la parola.",
-    "Giocate al dottore con le mani: tu sei il <b>doctor</b> e il tuo bambino è il paziente. Poi cambiate.",
+    "Giocate al dottore con le mani: tu sei il <b>doctor</b> e il tuo bambino è il paziente. Poi scambiatevi i ruoli.",
     "Non correggere la pronuncia. Ripeti tu la parola con calma e continua a giocare."
    ],
-   "answer": "Le parole del dottore in inglese si dicono così: <b>doctor</b> è dottore, <b>nurse</b> è infermiera, <b>cough</b> è tossire e <b>sneeze</b> è starnutire. Ian le insegna con disegni e frasi brevi, così il tuo bambino si sente coraggioso dal dottore.",
+   "answer": "Le parole del dottore in inglese si dicono così: <b>doctor</b> è dottore, <b>nurse</b> è infermiera, <b>cough</b> è tossire e <b>sneeze</b> è starnutire. Ian le insegna con disegni e frasi corte, perché il tuo bambino si senta coraggioso dal dottore.",
    "faq": [
     {
      "q": "A che età si possono imparare queste parole in inglese?",
@@ -15328,10 +15328,10 @@
     },
     {
      "q": "Quante parole conviene insegnare all'inizio?",
-     "a": "Parti da tre, per esempio <b>doctor</b>, <b>cough</b> e <b>sneeze</b>. Quando le dice senza esitare, aggiungine una nuova ogni pochi giorni, senza fretta."
+     "a": "Comincia con tre, per esempio <b>doctor</b>, <b>cough</b> e <b>sneeze</b>. Quando le dice senza esitare, aggiungine una nuova ogni pochi giorni, senza fretta."
     },
     {
-     "q": "Come posso praticare queste parole in inglese a casa?",
+     "q": "Come pratico queste parole in inglese a casa?",
      "a": "Giocate a fare il dottore e il paziente. Quando qualcuno tossisce o starnutisce, di' <b>cough</b> o <b>sneeze</b> e insegnagli a coprirsi con il gomito. Festeggia ogni tentativo, anche se la pronuncia non è perfetta."
     }
    ]
