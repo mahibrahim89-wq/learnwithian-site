@@ -3164,10 +3164,10 @@
   },
   "pt": {
    "slug": "rotina-diaria-simples-ingles-educacao-infantil",
-   "title": "Rotina diária simples de inglês para educação infantil | Learn with Ian",
+   "title": "Rotina diária em inglês para crianças de 2 a 6 anos | Learn with Ian",
    "h1": "Qual rotina diária simples de inglês posso fazer com meu filho da educação infantil?",
-   "desc": "Rotina diária grátis de inglês para crianças de 2 a 6 anos: cinco momentos curtos, uns 15 minutos no total, com coisas que você já tem em casa ou na sala.",
-   "answer": "Escolha cinco momentos curtos do dia e use as mesmas poucas palavras em inglês a cada vez: manhã, hora de se vestir, arrumar, um tempo de brincadeira ou episódio e hora de dormir. No total são uns 15 minutos. De 2 a 6 anos, repetições curtas e alegres funcionam melhor.",
+   "desc": "Rotina diária em inglês grátis para crianças de 2 a 6 anos: cinco momentos curtos de uns 15 minutos no total, com coisas que você já tem em casa ou na sala.",
+   "answer": "Uma rotina diária simples em inglês tem cinco momentos curtos: manhã, hora de se vestir, arrumar, brincadeira ou episódio e hora de dormir. Use as mesmas poucas palavras em inglês a cada vez, uns 15 minutos no total. De 2 a 6 anos, repetições curtas e alegres funcionam melhor.",
    "steps": [
     "<b>De manhã (2 minutos):</b> Acene e diga &ldquo;Good morning!&rdquo;, depois nomeie algo que vocês fazem, como &ldquo;We wash hands.&rdquo;",
     "<b>Ao se vestir ou tomar café (3 minutos):</b> Nomeie as cores que vocês veem, por exemplo &ldquo;red cup, blue socks.&rdquo;",
@@ -3198,7 +3198,16 @@
    "fact_src": {
     "name": "Harvard Center on the Developing Child: Serve and Return",
     "url": "https://developingchild.harvard.edu/science/key-concepts/serve-and-return/"
-   }
+   },
+   "boosted": "2026-12-11",
+   "title_history": [
+    {
+     "date": "2026-12-11",
+     "old": "Rotina diária simples de inglês para educação infantil | Learn with Ian",
+     "impressions": 5,
+     "position": 4.6
+    }
+   ]
   },
   "fr": {
    "slug": "routine-quotidienne-anglais-enfant-maternelle",
@@ -5216,10 +5225,10 @@
   },
   "es": {
    "slug": "ensenar-hola-adios-por-favor-gracias-ingles",
-   "title": "Cómo enseñar hola, adiós, por favor y gracias en inglés a un niño",
+   "title": "Enseñar hello, goodbye, please y thank you en inglés a niños | Learn with Ian",
    "h1": "¿Cómo le enseño a un niño de preescolar a decir hola, adiós, por favor y gracias en inglés?",
-   "desc": "Actividad gratis de 15 minutos para niños de 2 a 6 años: practica hello, goodbye, please y thank you en inglés con peluches y meriendas de juguete.",
-   "answer": "Enseña las cuatro palabras en momentos cortos y reales. Saluda con la mano para <b>hello</b> y <b>goodbye</b>, y di <b>please</b> y <b>thank you</b> cuando pasen algo. Primero un peluche da el ejemplo y luego le toca a tu hijo. Unos minutos felices al día bastan para niños de 2 a 6 años.",
+   "desc": "Actividad gratis de 15 minutos para niños de 2 a 6 años: aprende hello, goodbye, please y thank you en inglés jugando con peluches y meriendas de juguete.",
+   "answer": "Para enseñar <b>hello</b>, <b>goodbye</b>, <b>please</b> y <b>thank you</b> en inglés, practica cada palabra en un momento corto y real. Saluda con la mano, y pide y da cosas diciendo la palabra. Primero un peluche da el ejemplo y luego le toca a tu hijo; bastan unos minutos felices al día para niños de 2 a 6 años.",
    "steps": [
     "Siéntate con un peluche y salúdalo con la mano. Di &ldquo;<b>Hello!</b>&rdquo; con una gran sonrisa y deja que tu hijo salude también.",
     "Haz que el peluche pida un juguete o una merienda de juguete: &ldquo;<b>Please!</b>&rdquo; Junta las manos y luego entrégalo.",
@@ -5250,7 +5259,16 @@
    "fact_src": {
     "name": "Harvard Center on the Developing Child: Serve and Return",
     "url": "https://developingchild.harvard.edu/science/key-concepts/serve-and-return/"
-   }
+   },
+   "boosted": "2026-12-11",
+   "title_history": [
+    {
+     "date": "2026-12-11",
+     "old": "Cómo enseñar hola, adiós, por favor y gracias en inglés a un niño",
+     "impressions": 17,
+     "position": 10
+    }
+   ]
   },
   "pt": {
    "slug": "ensinar-ola-tchau-por-favor-obrigado-ingles",
@@ -6528,10 +6546,10 @@
   "episode": "",
   "en": {
    "slug": "picture-books-teach-english-toddler",
-   "title": "How do I use picture books to teach English to a toddler? | Learn with Ian",
+   "title": "Teach English to a Toddler with Picture Books: Free 15-Minute Guide | Learn with Ian",
    "h1": "How do I use picture books to teach English to a toddler?",
-   "desc": "Free 15-minute guide for ages 2 to 6: read picture books in English by pointing, naming, pausing and repeating, using books you already have.",
-   "answer": "Pick a picture book with big, clear pictures. Point, say one English word, then pause and wait for your child to answer in any way. Talk about the pictures more than you read the text, and read the same book again on other days. This works for ages 2 to 6.",
+   "desc": "Free 15-minute guide for ages 2 to 6: use picture books you already have to teach English to a toddler by pointing, naming, pausing and repeating.",
+   "answer": "Choose a book with big, clear pictures. Point to a picture, say one English word, then pause and let your child answer in any way. Talk about the pictures more than the text, and read the same book again on other days. This works for ages 2 to 6.",
    "steps": [
     "Choose a picture book you already have, with big, clear pictures of everyday things. It can be in any language, because you will describe the pictures in English.",
     "Sit close together and look at the cover. Point and say, for example, <b>&ldquo;Look, a dog!&rdquo;</b>",
@@ -6562,7 +6580,16 @@
    "fact_src": {
     "name": "Harvard Center on the Developing Child: Serve and Return",
     "url": "https://developingchild.harvard.edu/science/key-concepts/serve-and-return/"
-   }
+   },
+   "boosted": "2026-12-11",
+   "title_history": [
+    {
+     "date": "2026-12-11",
+     "old": "How do I use picture books to teach English to a toddler? | Learn with Ian",
+     "impressions": 1,
+     "position": 5
+    }
+   ]
   },
   "es": {
    "slug": "libros-ilustrados-ensenar-ingles-nino-pequeno",
