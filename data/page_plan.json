@@ -554,6 +554,50 @@
     "es": "actividades de desayuno en ingles",
     "pt": "atividades de café da manhã em inglês"
    }
+  },
+  {
+   "id": "be-nice-to-animals-game",
+   "episode": "ian-s-pet-friends",
+   "idea": "Children meet soft toys as pretend pets (dog, cat, fish, bunny, bird). They show gentle hands by stroking softly, say 'gentle' and 'kind', and offer a pretend bone or a bowl of food while naming each pet in English.",
+   "slugs": {
+    "en": "be-nice-to-animals-game",
+    "es": "mascotas-en-ingles-ninos",
+    "pt": "animais-de-estimacao-em-ingles"
+   },
+   "phrases": {
+    "en": "teaching kids to be nice to animals",
+    "es": "mascotas en inglés para niños",
+    "pt": "atividades de animais de estimação em inglês"
+   },
+   "added_by": "scout",
+   "added": "2026-12-11",
+   "from_suggestions": {
+    "en": "teaching kids to be nice to animals",
+    "es": "mascotas en inglés para niños",
+    "pt": "atividades de animais de estimação em inglês"
+   }
+  },
+  {
+   "id": "colors-for-2-year-olds",
+   "episode": "ian-s-color-day",
+   "idea": "Children lay a scarf path and place one household item of each color (red, blue, yellow, orange, green, purple) along it. They walk the color parade, touching and naming each color in English, one color at a time for the youngest.",
+   "slugs": {
+    "en": "colors-for-2-year-olds",
+    "es": "colores-en-ingles-3-anos",
+    "pt": "cores-em-ingles-2-anos"
+   },
+   "phrases": {
+    "en": "teaching colors to 2 year olds",
+    "es": "colores en inglés para niños de 3 años",
+    "pt": "cores em inglês para criança de 2 anos"
+   },
+   "added_by": "scout",
+   "added": "2026-12-11",
+   "from_suggestions": {
+    "en": "teaching colors to 2 year olds",
+    "es": "colores en inglés para niños de 3 años",
+    "pt": "cores em inglês para criança de 2 anos"
+   }
   }
  ]
 }
