@@ -165,9 +165,26 @@ def added_days_ago(path):
     return 0
 
 
+def numbered_slugs():
+    """Slugs of the real numbered episodes (the ones with a row in the extras sheet).
+    Compilations and bedtime stories have no language pages and no games on purpose,
+    so they are not checked for them (found 10 Dec 2026: a false alarm on the compilation)."""
+    try:
+        import csv
+        sys.path.insert(0, str(ROOT / "scripts"))
+        import update
+        ids = {r.get("youtube_id") for r in csv.DictReader((ROOT / "data" / "extras.csv").open(encoding="utf-8"))}
+        return {e["slug"] for e in update.episode_entries(json.loads((ROOT / "data" / "episodes.json").read_text(encoding="utf-8"))) if e["id"] in ids}
+    except Exception:
+        return None
+
+
 def check_episodes():
+    real = numbered_slugs()
     for p in sorted((ROOT / "ep").glob("*.html")):
         slug = p.stem
+        if real is not None and slug not in real:
+            continue
         if added_days_ago(f"ep/{slug}.html") < 2:
             continue  # a new episode gets 2 days to get everything
         missing = []

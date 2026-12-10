@@ -1,5 +1,5 @@
 {
- "note": "Prices the Guardian saw on the store pages on 2026-11-28. The Guardian alerts when a page shows a different price. Change a line here only when Mahmoud says the new price is meant. A link that is not listed is not price-checked (Zazzle store page left out: it shows many products). A list means both prices are fine for now: on 28 Nov the shop bot was asked to change the all-books bundle from 5.98 to 9.99; when it is done keep only 9.99.",
+ "note": "Prices the Guardian saw on the store pages on 2026-11-28. The Guardian alerts when a page shows a different price. Change a line here only when Mahmoud says the new price is meant. A link that is not listed is not price-checked (Zazzle store page left out: it shows many products). A list means both prices are fine for now: on 28 Nov the shop bot was asked to change the all-books bundle from 5.98 to 9.99; when it is done keep only 9.99. Lulu Zoo Day print set to 3.96 on 10 Dec 2026: at-cost price confirmed by Mahmoud on 9 Dec 2026 (growth sale until 7 Mar 2027).",
  "date": "2026-11-28",
  "prices": {
   "https://ko-fi.com/s/9710aa2221": "USD 3.99",
@@ -20,7 +20,7 @@
   "https://learnwithian.itch.io/ians-little-garden-plant-life-cycle-ages-25": "USD 2.99",
   "https://learnwithian.itch.io/zoo-animals-coloring-book-with-ian-ages-25": "USD 3.99",
   "https://www.lulu.com/shop/learn-with-ian/ians-zoo-day/ebook/product-p685j56.html": "USD 2.99",
-  "https://www.lulu.com/shop/learn-with-ian/ians-zoo-day/paperback/product-nvempn8.html": "USD 6.99",
+  "https://www.lulu.com/shop/learn-with-ian/ians-zoo-day/paperback/product-nvempn8.html": "USD 3.96",
   "https://www.tes.com/teaching-resource/count-with-ian-zoo-counting-1-10-ages-2-5-13659403": "GBP 2.50",
   "https://www.tes.com/teaching-resource/ian-s-little-garden-plant-life-cycle-ages-2-5-13659414": "GBP 2.50",
   "https://www.tes.com/teaching-resource/zoo-animals-coloring-book-with-ian-ages-2-5-13659397": "GBP 3.00"
