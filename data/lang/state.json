@@ -178,7 +178,12 @@
   "words:ian-s-toast-and-jam:cocina-en-ingles": "260540edb6bf3feb",
   "words:ian-s-doctor-visit:profesiones-en-ingles": "23195471e5a34973",
   "guides:how-to-know-child-progress-english-preschool": "6aed3e1b6ad06c7b",
-  "guides:should-i-correct-child-english-mistakes": "d51f05b24a99c36f"
+  "guides:should-i-correct-child-english-mistakes": "d51f05b24a99c36f",
+  "words:ian-s-supermarket-trip:lugares-de-la-ciudad-en-ingles": "ec2d9327a3ea92ea",
+  "words:number-walk:camping-en-ingles": "9a064ab0b3236074",
+  "guides:teach-english-two-children-different-ages": "72a2421c6835cb9a",
+  "guides:teach-nursery-rhymes-english-preschooler": "7913251a7b38abce",
+  "guides:teach-simple-questions-english": "906f7b63b4f91310"
  },
  "de": {
   "ui:extras_nav": "48e3c518b20b396f",
@@ -359,7 +364,12 @@
   "guides:how-to-know-child-progress-english-preschool": "6aed3e1b6ad06c7b",
   "guides:should-i-correct-child-english-mistakes": "d51f05b24a99c36f",
   "words:ian-s-toast-and-jam:cocina-en-ingles": "260540edb6bf3feb",
-  "words:ian-s-doctor-visit:profesiones-en-ingles": "23195471e5a34973"
+  "words:ian-s-doctor-visit:profesiones-en-ingles": "23195471e5a34973",
+  "words:number-walk:camping-en-ingles": "9a064ab0b3236074",
+  "guides:teach-simple-questions-english": "906f7b63b4f91310",
+  "guides:teach-nursery-rhymes-english-preschooler": "7913251a7b38abce",
+  "guides:teach-english-two-children-different-ages": "72a2421c6835cb9a",
+  "words:ian-s-supermarket-trip:lugares-de-la-ciudad-en-ingles": "ec2d9327a3ea92ea"
  },
  "it": {
   "_fails": {},
@@ -540,6 +550,11 @@
   "guides:teach-simple-english-instructions-sit-come-stop": "3f496a9e6ebebceb",
   "words:ian-s-doctor-visit:profesiones-en-ingles": "23195471e5a34973",
   "guides:how-to-know-child-progress-english-preschool": "6aed3e1b6ad06c7b",
-  "guides:should-i-correct-child-english-mistakes": "d51f05b24a99c36f"
+  "guides:should-i-correct-child-english-mistakes": "d51f05b24a99c36f",
+  "guides:teach-english-two-children-different-ages": "72a2421c6835cb9a",
+  "words:ian-s-supermarket-trip:lugares-de-la-ciudad-en-ingles": "ec2d9327a3ea92ea",
+  "words:number-walk:camping-en-ingles": "9a064ab0b3236074",
+  "guides:teach-nursery-rhymes-english-preschooler": "7913251a7b38abce",
+  "guides:teach-simple-questions-english": "906f7b63b4f91310"
  }
 }

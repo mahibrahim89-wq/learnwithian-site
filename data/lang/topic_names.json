@@ -67,7 +67,9 @@
   "Muebles": "Meubles",
   "Partes del día": "Les moments de la journée",
   "Cocina": "Cuisine",
-  "Profesiones": "Métiers"
+  "Profesiones": "Métiers",
+  "Lugares de la ciudad": "Lieux de la ville",
+  "Camping": "Camping"
  },
  "de": {
   "Colores": "Farben",
@@ -137,7 +139,9 @@
   "Partes del día": "Tageszeiten",
   "Muebles": "Möbel",
   "Cocina": "Küche",
-  "Profesiones": "Berufe"
+  "Profesiones": "Berufe",
+  "Camping": "Camping",
+  "Lugares de la ciudad": "Orte in der Stadt"
  },
  "it": {
   "Colores": "Colori",
@@ -207,6 +211,8 @@
   "Muebles": "Mobili",
   "Partes del día": "Parti del giorno",
   "Cocina": "Cucina",
-  "Profesiones": "Professioni"
+  "Profesiones": "Professioni",
+  "Lugares de la ciudad": "Luoghi della città",
+  "Camping": "Campeggio"
  }
 }
