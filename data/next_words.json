@@ -88,6 +88,17 @@
     "scared",
     "hungry"
    ]
+  },
+  {
+   "topic": "the market",
+   "words": [
+    "basket",
+    "carrot",
+    "pear",
+    "cheese",
+    "flower",
+    "coin"
+   ]
   }
  ],
  "used": [
