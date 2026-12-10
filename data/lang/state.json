@@ -184,7 +184,12 @@
   "guides:teach-english-two-children-different-ages": "72a2421c6835cb9a",
   "guides:teach-nursery-rhymes-english-preschooler": "7913251a7b38abce",
   "guides:teach-simple-questions-english": "906f7b63b4f91310",
-  "words:ian-s-doctor-visit:salud-en-ingles": "b2f0670417067b18"
+  "words:ian-s-doctor-visit:salud-en-ingles": "b2f0670417067b18",
+  "words:ian-s-kite-day:deportes-en-ingles": "b5cbf894ef1c6fe2",
+  "words:ian-s-christmas-eve:instrumentos-musicales-en-ingles": "cebbbc2361ff86fe",
+  "guides:teach-toy-words-english-toddler": "2165f43e476634d8",
+  "guides:teach-letter-sounds-english--year-old": "21115372e4d87fcb",
+  "guides:teach-school-words-english-preschooler": "54c45a3dbbc5881c"
  },
  "de": {
   "ui:extras_nav": "48e3c518b20b396f",
@@ -371,7 +376,12 @@
   "guides:teach-nursery-rhymes-english-preschooler": "7913251a7b38abce",
   "guides:teach-english-two-children-different-ages": "72a2421c6835cb9a",
   "words:ian-s-supermarket-trip:lugares-de-la-ciudad-en-ingles": "ec2d9327a3ea92ea",
-  "words:ian-s-doctor-visit:salud-en-ingles": "b2f0670417067b18"
+  "words:ian-s-doctor-visit:salud-en-ingles": "b2f0670417067b18",
+  "words:ian-s-kite-day:deportes-en-ingles": "b5cbf894ef1c6fe2",
+  "words:ian-s-christmas-eve:instrumentos-musicales-en-ingles": "cebbbc2361ff86fe",
+  "guides:teach-letter-sounds-english--year-old": "21115372e4d87fcb",
+  "guides:teach-toy-words-english-toddler": "2165f43e476634d8",
+  "guides:teach-school-words-english-preschooler": "54c45a3dbbc5881c"
  },
  "it": {
   "_fails": {},
@@ -558,6 +568,11 @@
   "words:number-walk:camping-en-ingles": "9a064ab0b3236074",
   "guides:teach-nursery-rhymes-english-preschooler": "7913251a7b38abce",
   "guides:teach-simple-questions-english": "906f7b63b4f91310",
-  "words:ian-s-doctor-visit:salud-en-ingles": "b2f0670417067b18"
+  "words:ian-s-doctor-visit:salud-en-ingles": "b2f0670417067b18",
+  "words:ian-s-kite-day:deportes-en-ingles": "b5cbf894ef1c6fe2",
+  "guides:teach-letter-sounds-english--year-old": "21115372e4d87fcb",
+  "guides:teach-toy-words-english-toddler": "2165f43e476634d8",
+  "words:ian-s-christmas-eve:instrumentos-musicales-en-ingles": "cebbbc2361ff86fe",
+  "guides:teach-school-words-english-preschooler": "54c45a3dbbc5881c"
  }
 }

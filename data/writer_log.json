@@ -7,10 +7,10 @@
    "out": 76960
   },
   "2026-12": {
-   "usd": 45.8259,
-   "calls": 970,
-   "in": 2514643,
-   "out": 2552149
+   "usd": 47.0796,
+   "calls": 990,
+   "in": 2575668,
+   "out": 2623530
   }
  },
  "runs": [
@@ -281,6 +281,13 @@
   },
   {
    "date": "2026-12-09",
+   "written": [],
+   "skipped": [],
+   "planned": [],
+   "reason": "no topic is waiting"
+  },
+  {
+   "date": "2026-12-10",
    "written": [],
    "skipped": [],
    "planned": [],

@@ -23815,5 +23815,857 @@
     }
    ]
   }
+ },
+ {
+  "episode": "ian-s-christmas-eve",
+  "group": "musical-instruments",
+  "live_from": "2026-12-10",
+  "written_by": "robot",
+  "es": {
+   "slug": "instrumentos-musicales-en-ingles",
+   "topic": "Instrumentos musicales",
+   "title": "Instrumentos musicales en inglés para niños: 8 palabras con pronunciación | Learn with Ian",
+   "h1": "Instrumentos musicales en inglés para niños",
+   "desc": "Instrumentos musicales en inglés para niños de 2 a 6 años: 8 palabras con su significado y cómo se pronuncian, frases fáciles y un dibujo animado gratis.",
+   "lead": "Ocho instrumentos musicales en inglés, con lo que significan y cómo se dicen. Lee la lista con tu hijo, mira el episodio y repitan juntos.",
+   "words": [
+    {
+     "en": "drum",
+     "tr": "tambor",
+     "say": "drom"
+    },
+    {
+     "en": "bell",
+     "tr": "campana",
+     "say": "bel"
+    },
+    {
+     "en": "piano",
+     "tr": "piano",
+     "say": "pi-Á-no"
+    },
+    {
+     "en": "guitar",
+     "tr": "guitarra",
+     "say": "gui-TÁR"
+    },
+    {
+     "en": "flute",
+     "tr": "flauta",
+     "say": "flut"
+    },
+    {
+     "en": "violin",
+     "tr": "violín",
+     "say": "vai-o-LÍN"
+    },
+    {
+     "en": "trumpet",
+     "tr": "trompeta",
+     "say": "TRÓM-pet"
+    },
+    {
+     "en": "xylophone",
+     "tr": "xilófono",
+     "say": "SÁI-lo-fon"
+    }
+   ],
+   "phrases": [
+    [
+     "I hear a drum.",
+     "Oigo un tambor."
+    ],
+    [
+     "I like the piano.",
+     "Me gusta el piano."
+    ],
+    [
+     "Ring the bell.",
+     "Toca la campana."
+    ]
+   ],
+   "tips": [
+    "Haz el gesto de tocar un instrumento y di su nombre en inglés. Tu hijo lo repite.",
+    "Imiten el sonido juntos: un <b>drum</b> suena bum, bum, bum.",
+    "No corrijas la pronunciación. Repite tú la palabra con calma y sigue jugando."
+   ],
+   "answer": "Los instrumentos musicales en inglés se dicen así: <b>drum</b> es tambor, <b>guitar</b> es guitarra, <b>piano</b> es piano y <b>bell</b> es campana. Ian los enseña con dibujos y frases cortas, para que tu hijo los repita con calma.",
+   "faq": [
+    {
+     "q": "¿A qué edad pueden aprender los instrumentos en inglés?",
+     "a": "Esta página está pensada para niños de 2 a 6 años. Los más pequeños empiezan imitando el sonido y repitiendo una palabra, y los mayores ya pueden decir frases como I hear a drum."
+    },
+    {
+     "q": "¿Cuántos instrumentos conviene enseñar al principio?",
+     "a": "Empieza con tres o cuatro, por ejemplo <b>drum</b>, <b>bell</b>, <b>piano</b> y <b>guitar</b>. Cuando los reconozca sin dudar, agrega uno nuevo cada pocos días, sin apuro."
+    },
+    {
+     "q": "¿Cómo practico los instrumentos en inglés en casa?",
+     "a": "Jueguen a tocar instrumentos imaginarios y pregunta What do you play? Deja que tu hijo responda con una sola palabra, como <b>drum</b>, y celebra cada intento aunque la pronunciación no sea perfecta."
+    }
+   ]
+  },
+  "pt": {
+   "slug": "instrumentos-musicais-em-ingles",
+   "topic": "Instrumentos musicais",
+   "title": "Instrumentos musicais em inglês para crianças: 8 palavras com pronúncia | Learn with Ian",
+   "h1": "Instrumentos musicais em inglês para crianças",
+   "desc": "Instrumentos musicais em inglês para crianças de 2 a 6 anos: 8 palavras com o significado e como se pronunciam, frases fáceis e um desenho animado grátis.",
+   "lead": "Oito instrumentos musicais em inglês, com o que significam e como se falam. Leia a lista com seu filho, assistam ao episódio e repitam juntos.",
+   "words": [
+    {
+     "en": "drum",
+     "tr": "tambor",
+     "say": "drâm"
+    },
+    {
+     "en": "bell",
+     "tr": "sino",
+     "say": "bél"
+    },
+    {
+     "en": "piano",
+     "tr": "piano",
+     "say": "pi-Â-no"
+    },
+    {
+     "en": "guitar",
+     "tr": "guitarra",
+     "say": "gui-TÁR"
+    },
+    {
+     "en": "flute",
+     "tr": "flauta",
+     "say": "flut"
+    },
+    {
+     "en": "violin",
+     "tr": "violino",
+     "say": "vai-o-LÍN"
+    },
+    {
+     "en": "trumpet",
+     "tr": "trompete",
+     "say": "TRÂM-pet"
+    },
+    {
+     "en": "xylophone",
+     "tr": "xilofone",
+     "say": "SÁI-lo-fon"
+    }
+   ],
+   "phrases": [
+    [
+     "I hear a drum.",
+     "Eu ouço um tambor."
+    ],
+    [
+     "I like the piano.",
+     "Eu gosto do piano."
+    ],
+    [
+     "Ring the bell.",
+     "Toque o sino."
+    ]
+   ],
+   "tips": [
+    "Faça o gesto de tocar um instrumento e diga o nome em inglês. Seu filho repete.",
+    "Imitem o som juntos: um <b>drum</b> faz bum, bum, bum.",
+    "Não corrija a pronúncia. Repita a palavra com calma e continue brincando."
+   ],
+   "answer": "Os instrumentos musicais em inglês se dizem assim: <b>drum</b> é tambor, <b>guitar</b> é guitarra, <b>piano</b> é piano e <b>bell</b> é sino. O Ian ensina com desenhos e frases curtas, para a criança repetir com calma.",
+   "faq": [
+    {
+     "q": "Com que idade a criança pode aprender os instrumentos em inglês?",
+     "a": "Esta página foi feita para crianças de 2 a 6 anos. Os menores começam imitando o som e repetindo uma palavra, e os maiores já conseguem dizer frases como I hear a drum."
+    },
+    {
+     "q": "Quantos instrumentos devo ensinar no começo?",
+     "a": "Comece com três ou quatro, por exemplo <b>drum</b>, <b>bell</b>, <b>piano</b> e <b>guitar</b>. Quando a criança reconhecer sem hesitar, acrescente um novo a cada poucos dias, sem pressa."
+    },
+    {
+     "q": "Como praticar os instrumentos em inglês em casa?",
+     "a": "Brinquem de tocar instrumentos imaginários e pergunte What do you play? Deixe a criança responder com uma palavra só, como <b>drum</b>, e comemore cada tentativa, mesmo que a pronúncia não saia perfeita."
+    }
+   ]
+  },
+  "fr": {
+   "slug": "instruments-de-musique-en-anglais-enfants",
+   "topic": "Instruments de musique",
+   "title": "Instruments de musique en anglais pour enfants | Learn with Ian",
+   "h1": "Instruments de musique en anglais pour enfants",
+   "desc": "Instruments de musique en anglais pour les enfants de 2 à 6 ans : 8 mots avec leur sens et leur prononciation, des phrases faciles et un dessin animé gratuit.",
+   "lead": "Huit instruments de musique en anglais, avec leur sens et leur prononciation. Lisez la liste avec votre enfant, regardez l'épisode et répétez ensemble.",
+   "words": [
+    {
+     "en": "drum",
+     "tr": "tambour",
+     "say": "dreum"
+    },
+    {
+     "en": "bell",
+     "tr": "cloche",
+     "say": "bèl"
+    },
+    {
+     "en": "piano",
+     "tr": "piano",
+     "say": "pi-A-nô"
+    },
+    {
+     "en": "guitar",
+     "tr": "guitare",
+     "say": "ghi-TAR"
+    },
+    {
+     "en": "flute",
+     "tr": "flûte",
+     "say": "floute"
+    },
+    {
+     "en": "violin",
+     "tr": "violon",
+     "say": "vaï-o-LINN"
+    },
+    {
+     "en": "trumpet",
+     "tr": "trompette",
+     "say": "TREUM-pet"
+    },
+    {
+     "en": "xylophone",
+     "tr": "xylophone",
+     "say": "ZAÏ-lo-fône"
+    }
+   ],
+   "phrases": [
+    [
+     "I hear a drum.",
+     "J'entends un tambour."
+    ],
+    [
+     "I like the piano.",
+     "J'aime le piano."
+    ],
+    [
+     "Ring the bell.",
+     "Sonne la cloche."
+    ]
+   ],
+   "tips": [
+    "Faites le geste de jouer d'un instrument et dites son nom en anglais. Votre enfant le répète.",
+    "Imitez le son ensemble : un <b>drum</b> fait boum, boum, boum.",
+    "Ne corrigez pas la prononciation. Répétez le mot calmement et continuez de jouer."
+   ],
+   "answer": "Voici les instruments de musique en anglais : <b>drum</b> veut dire tambour, <b>guitar</b> guitare, <b>piano</b> piano et <b>bell</b> cloche. Ian les présente avec des images et des phrases courtes, pour que votre enfant les répète sans se presser.",
+   "faq": [
+    {
+     "q": "À partir de quel âge peut-on apprendre les instruments en anglais ?",
+     "a": "Cette page s'adresse aux enfants de 2 à 6 ans. Les plus petits commencent par imiter le son et répéter un mot. Les plus grands peuvent déjà dire des phrases comme I hear a drum."
+    },
+    {
+     "q": "Combien d'instruments faut-il enseigner au début ?",
+     "a": "Commencez par trois ou quatre, par exemple <b>drum</b>, <b>bell</b>, <b>piano</b> et <b>guitar</b>. Quand votre enfant les reconnaît sans hésiter, ajoutez-en un nouveau tous les quelques jours, sans vous presser."
+    },
+    {
+     "q": "Comment pratiquer les instruments en anglais à la maison ?",
+     "a": "Jouez à faire semblant de jouer d'un instrument et demandez : What do you play? Laissez votre enfant répondre en un seul mot, comme <b>drum</b>, et félicitez chaque essai, même si la prononciation n'est pas parfaite."
+    }
+   ]
+  },
+  "de": {
+   "slug": "musikinstrumente-auf-englisch-kinder",
+   "topic": "Musikinstrumente",
+   "title": "Musikinstrumente auf Englisch für Kinder | Learn with Ian",
+   "h1": "Musikinstrumente auf Englisch für Kinder",
+   "desc": "Musikinstrumente auf Englisch für Kinder von 2 bis 6 Jahren: 8 Wörter mit Bedeutung und Aussprache, einfache Sätze und ein kostenloser Cartoon.",
+   "lead": "Acht Musikinstrumente auf Englisch, mit Bedeutung und Aussprache. Lies die Liste gemeinsam mit deinem Kind, schaut euch die Folge an und sprecht die Wörter zusammen nach.",
+   "words": [
+    {
+     "en": "drum",
+     "tr": "Trommel",
+     "say": "dramm"
+    },
+    {
+     "en": "bell",
+     "tr": "Glocke",
+     "say": "bell"
+    },
+    {
+     "en": "piano",
+     "tr": "Klavier",
+     "say": "pi-Ä-no"
+    },
+    {
+     "en": "guitar",
+     "tr": "Gitarre",
+     "say": "gi-TAR"
+    },
+    {
+     "en": "flute",
+     "tr": "Flöte",
+     "say": "fluht"
+    },
+    {
+     "en": "violin",
+     "tr": "Geige",
+     "say": "wai-o-LIN"
+    },
+    {
+     "en": "trumpet",
+     "tr": "Trompete",
+     "say": "TRAMM-pet"
+    },
+    {
+     "en": "xylophone",
+     "tr": "Xylofon",
+     "say": "SAI-lo-fohn"
+    }
+   ],
+   "phrases": [
+    [
+     "I hear a drum.",
+     "Ich höre eine Trommel."
+    ],
+    [
+     "I like the piano.",
+     "Ich mag das Klavier."
+    ],
+    [
+     "Ring the bell.",
+     "Läute die Glocke."
+    ]
+   ],
+   "tips": [
+    "Mach die Bewegung zum Spielen eines Instruments und sag den Namen auf Englisch. Dein Kind spricht ihn nach.",
+    "Ahmt den Klang gemeinsam nach: Die <b>drum</b> macht bum, bum, bum.",
+    "Verbessere die Aussprache nicht. Sag das Wort einfach noch einmal in Ruhe und spielt weiter."
+   ],
+   "answer": "Musikinstrumente heißen auf Englisch so: <b>drum</b> ist die Trommel, <b>guitar</b> die Gitarre, <b>piano</b> das Klavier und <b>bell</b> die Glocke. Ian zeigt sie mit Bildern und kurzen Sätzen, damit dein Kind sie in Ruhe nachsprechen kann.",
+   "faq": [
+    {
+     "q": "Ab welchem Alter können Kinder Musikinstrumente auf Englisch lernen?",
+     "a": "Diese Seite ist für Kinder von 2 bis 6 Jahren gedacht. Die Kleinsten ahmen zuerst den Klang nach und sprechen ein einzelnes Wort nach. Ältere Kinder können schon Sätze sagen wie I hear a drum."
+    },
+    {
+     "q": "Wie viele Instrumente sollte ich am Anfang zeigen?",
+     "a": "Fang mit drei oder vier an, zum Beispiel <b>drum</b>, <b>bell</b>, <b>piano</b> und <b>guitar</b>. Wenn dein Kind sie sicher erkennt, nimm alle paar Tage ein neues dazu, ganz ohne Eile."
+    },
+    {
+     "q": "Wie übe ich die Instrumente zu Hause auf Englisch?",
+     "a": "Spielt zusammen auf Fantasie-Instrumenten und frag What do you play? Lass dein Kind mit nur einem Wort antworten, zum Beispiel <b>drum</b>, und freu dich über jeden Versuch, auch wenn die Aussprache nicht perfekt ist."
+    }
+   ]
+  },
+  "it": {
+   "slug": "strumenti-musicali-in-inglese-per-bambini",
+   "topic": "Strumenti musicali",
+   "title": "Strumenti musicali in inglese per bambini | Learn with Ian",
+   "h1": "Strumenti musicali in inglese per bambini",
+   "desc": "Strumenti musicali in inglese per bambini da 2 a 6 anni: 8 parole con significato e pronuncia, frasi facili e un cartone animato gratis.",
+   "lead": "Otto strumenti musicali in inglese, con il loro significato e la pronuncia. Leggi la lista con il tuo bambino, guarda l'episodio e ripetete insieme.",
+   "words": [
+    {
+     "en": "drum",
+     "tr": "tamburo",
+     "say": "dram"
+    },
+    {
+     "en": "bell",
+     "tr": "campana",
+     "say": "bel"
+    },
+    {
+     "en": "piano",
+     "tr": "pianoforte",
+     "say": "pi-A-nou"
+    },
+    {
+     "en": "guitar",
+     "tr": "chitarra",
+     "say": "ghi-TAR"
+    },
+    {
+     "en": "flute",
+     "tr": "flauto",
+     "say": "flut"
+    },
+    {
+     "en": "violin",
+     "tr": "violino",
+     "say": "vai-o-LIN"
+    },
+    {
+     "en": "trumpet",
+     "tr": "tromba",
+     "say": "TRAM-pet"
+    },
+    {
+     "en": "xylophone",
+     "tr": "xilofono",
+     "say": "ZAI-lo-fon"
+    }
+   ],
+   "phrases": [
+    [
+     "I hear a drum.",
+     "Sento un tamburo."
+    ],
+    [
+     "I like the piano.",
+     "Mi piace il pianoforte."
+    ],
+    [
+     "Ring the bell.",
+     "Suona la campana."
+    ]
+   ],
+   "tips": [
+    "Fai il gesto di suonare uno strumento e di' il suo nome in inglese. Il tuo bambino lo ripete.",
+    "Imitate il suono insieme: un <b>drum</b> fa bum, bum, bum.",
+    "Non correggere la pronuncia. Ripeti tu la parola con calma e continua a giocare."
+   ],
+   "answer": "Gli strumenti musicali in inglese si dicono così: <b>drum</b> è tamburo, <b>guitar</b> è chitarra, <b>piano</b> è pianoforte e <b>bell</b> è campana. Ian li insegna con disegni e frasi brevi, perché il tuo bambino li ripeta con calma.",
+   "faq": [
+    {
+     "q": "A che età si possono imparare gli strumenti in inglese?",
+     "a": "Questa pagina è pensata per bambini da 2 a 6 anni. I più piccoli iniziano imitando il suono e ripetendo una parola, mentre i più grandi possono già dire frasi come I hear a drum."
+    },
+    {
+     "q": "Quanti strumenti conviene insegnare all'inizio?",
+     "a": "Comincia con tre o quattro, per esempio <b>drum</b>, <b>bell</b>, <b>piano</b> e <b>guitar</b>. Quando li riconosce senza esitare, aggiungine uno nuovo ogni pochi giorni, senza fretta."
+    },
+    {
+     "q": "Come posso far esercitare mio figlio con gli strumenti in inglese a casa?",
+     "a": "Giocate a suonare strumenti immaginari e chiedi What do you play? Lascia che il tuo bambino risponda con una sola parola, come <b>drum</b>, e festeggia ogni tentativo, anche se la pronuncia non è perfetta."
+    }
+   ]
+  }
+ },
+ {
+  "episode": "ian-s-kite-day",
+  "group": "sports",
+  "live_from": "2026-12-10",
+  "written_by": "robot",
+  "es": {
+   "slug": "deportes-en-ingles",
+   "topic": "Deportes",
+   "title": "Deportes en inglés para niños: 8 palabras con pronunciación | Learn with Ian",
+   "h1": "Deportes en inglés para niños",
+   "desc": "Los deportes en inglés para niños de 2 a 6 años: 8 palabras con su significado y cómo se pronuncian, frases fáciles y un dibujo animado gratis para escucharlas.",
+   "lead": "Ocho palabras de deportes y juegos al aire libre en inglés, con lo que significan y cómo se dicen. Lee la lista con tu hijo, mira el episodio y repitan juntos.",
+   "words": [
+    {
+     "en": "bike",
+     "tr": "bicicleta",
+     "say": "baik"
+    },
+    {
+     "en": "goal",
+     "tr": "gol",
+     "say": "goul"
+    },
+    {
+     "en": "race",
+     "tr": "carrera",
+     "say": "reis"
+    },
+    {
+     "en": "soccer",
+     "tr": "fútbol",
+     "say": "SÓ-quer"
+    },
+    {
+     "en": "tennis",
+     "tr": "tenis",
+     "say": "TÉ-nis"
+    },
+    {
+     "en": "swimming",
+     "tr": "natación",
+     "say": "SUÍ-ming"
+    },
+    {
+     "en": "skating",
+     "tr": "patinaje",
+     "say": "SKEI-ting"
+    },
+    {
+     "en": "basketball",
+     "tr": "básquetbol",
+     "say": "BÁS-quet-bol"
+    }
+   ],
+   "phrases": [
+    [
+     "I like soccer.",
+     "Me gusta el fútbol."
+    ],
+    [
+     "I ride my bike.",
+     "Yo ando en mi bicicleta."
+    ],
+    [
+     "It is a goal!",
+     "¡Es un gol!"
+    ]
+   ],
+   "tips": [
+    "Di la palabra en inglés y haz el movimiento: patea para <b>soccer</b>, mueve los brazos para <b>swimming</b>. Tu hijo te imita.",
+    "Cuando salgan a jugar, grita <b>goal</b> cada vez que metan la pelota en un lugar. A los niños les encanta.",
+    "No corrijas la pronunciación. Repite tú la palabra con calma y sigue jugando."
+   ],
+   "answer": "Los deportes en inglés se dicen así: <b>soccer</b> es fútbol, <b>tennis</b> es tenis, <b>swimming</b> es natación y <b>bike</b> es bicicleta. Ian los enseña con dibujos y frases cortas, para que tu hijo los repita con calma.",
+   "faq": [
+    {
+     "q": "¿A qué edad pueden aprender los deportes en inglés?",
+     "a": "Esta página está pensada para niños de 2 a 6 años. Los más pequeños empiezan repitiendo una o dos palabras con un movimiento, y los mayores ya pueden decir frases como I like soccer."
+    },
+    {
+     "q": "¿Cuántas palabras de deportes conviene enseñar al principio?",
+     "a": "Empieza con tres o cuatro, por ejemplo <b>bike</b>, <b>goal</b>, <b>race</b> y <b>soccer</b>. Cuando las reconozca sin dudar, agrega una nueva cada pocos días, sin apuro."
+    },
+    {
+     "q": "¿Cómo practico los deportes en inglés en casa?",
+     "a": "Jueguen a hacer el movimiento de cada deporte mientras dicen la palabra, como <b>swimming</b> o <b>skating</b>. Celebra cada intento de tu hijo, aunque la pronunciación no sea perfecta."
+    }
+   ]
+  },
+  "pt": {
+   "slug": "esportes-em-ingles",
+   "topic": "Esportes",
+   "title": "Esportes em inglês para crianças: 8 palavras com pronúncia | Learn with Ian",
+   "h1": "Esportes em inglês para crianças",
+   "desc": "Os esportes em inglês para crianças de 2 a 6 anos: 8 palavras com o significado e como se pronunciam, frases fáceis e um desenho animado grátis para ouvir.",
+   "lead": "Oito palavras de esportes e brincadeiras ao ar livre em inglês, com o que significam e como se falam. Leia a lista com seu filho, assistam ao episódio e repitam juntos.",
+   "words": [
+    {
+     "en": "bike",
+     "tr": "bicicleta",
+     "say": "báik"
+    },
+    {
+     "en": "goal",
+     "tr": "gol",
+     "say": "gôul"
+    },
+    {
+     "en": "race",
+     "tr": "corrida",
+     "say": "rêis"
+    },
+    {
+     "en": "soccer",
+     "tr": "futebol",
+     "say": "SÓ-quer"
+    },
+    {
+     "en": "tennis",
+     "tr": "tênis",
+     "say": "TÉ-nis"
+    },
+    {
+     "en": "swimming",
+     "tr": "natação",
+     "say": "SUÍ-ming"
+    },
+    {
+     "en": "skating",
+     "tr": "patinação",
+     "say": "SKÊI-ting"
+    },
+    {
+     "en": "basketball",
+     "tr": "basquete",
+     "say": "BÉS-quet-bol"
+    }
+   ],
+   "phrases": [
+    [
+     "I like soccer.",
+     "Eu gosto de futebol."
+    ],
+    [
+     "I ride my bike.",
+     "Eu ando de bicicleta."
+    ],
+    [
+     "It is a goal!",
+     "É gol!"
+    ]
+   ],
+   "tips": [
+    "Fale a palavra em inglês e faça o movimento: chute para <b>soccer</b>, mexa os braços para <b>swimming</b>. Seu filho imita.",
+    "Quando forem brincar lá fora, grite <b>goal</b> toda vez que a bola entrar no lugar combinado. As crianças adoram.",
+    "Não corrija a pronúncia. Repita a palavra com calma e continue brincando."
+   ],
+   "answer": "Os esportes em inglês se dizem assim: <b>soccer</b> é futebol, <b>tennis</b> é tênis, <b>swimming</b> é natação e <b>bike</b> é bicicleta. O Ian ensina com desenhos e frases curtas, para a criança repetir com calma.",
+   "faq": [
+    {
+     "q": "Com que idade a criança pode aprender os esportes em inglês?",
+     "a": "Esta página foi feita para crianças de 2 a 6 anos. Os menores começam repetindo uma ou duas palavras com um movimento, e os maiores já conseguem dizer frases como I like soccer."
+    },
+    {
+     "q": "Quantas palavras de esportes devo ensinar no começo?",
+     "a": "Comece com três ou quatro, por exemplo <b>bike</b>, <b>goal</b>, <b>race</b> e <b>soccer</b>. Quando a criança reconhecer sem hesitar, acrescente uma nova a cada poucos dias, sem pressa."
+    },
+    {
+     "q": "Como praticar os esportes em inglês em casa?",
+     "a": "Brinquem de fazer o movimento de cada esporte enquanto falam a palavra, como <b>swimming</b> ou <b>skating</b>. Comemore cada tentativa da criança, mesmo que a pronúncia não saia perfeita."
+    }
+   ]
+  },
+  "fr": {
+   "slug": "sports-en-anglais-pour-enfants",
+   "topic": "Sports",
+   "title": "Sports en anglais pour enfants : 8 mots | Learn with Ian",
+   "h1": "Les sports en anglais pour enfants",
+   "desc": "Les sports en anglais pour enfants de 2 à 6 ans : 8 mots avec leur sens et leur prononciation, des phrases faciles et un dessin animé gratuit.",
+   "lead": "Huit mots de sports et de jeux de plein air en anglais, avec leur sens et leur prononciation. Lisez la liste avec votre enfant, regardez l'épisode et répétez ensemble.",
+   "words": [
+    {
+     "en": "bike",
+     "tr": "vélo",
+     "say": "baïk"
+    },
+    {
+     "en": "goal",
+     "tr": "but",
+     "say": "gôl"
+    },
+    {
+     "en": "race",
+     "tr": "course",
+     "say": "rèïs"
+    },
+    {
+     "en": "soccer",
+     "tr": "football",
+     "say": "SO-keur"
+    },
+    {
+     "en": "tennis",
+     "tr": "tennis",
+     "say": "TÈ-nis"
+    },
+    {
+     "en": "swimming",
+     "tr": "natation",
+     "say": "SOUI-ming"
+    },
+    {
+     "en": "skating",
+     "tr": "patinage",
+     "say": "SKÈI-ting"
+    },
+    {
+     "en": "basketball",
+     "tr": "basket-ball",
+     "say": "BAS-kit-bôl"
+    }
+   ],
+   "phrases": [
+    [
+     "I like soccer.",
+     "J'aime le football."
+    ],
+    [
+     "I ride my bike.",
+     "Je fais du vélo."
+    ],
+    [
+     "It is a goal!",
+     "C'est un but !"
+    ]
+   ],
+   "tips": [
+    "Dites le mot en anglais et faites le geste : donnez un coup de pied pour <b>soccer</b>, bougez les bras pour <b>swimming</b>. Votre enfant vous imite.",
+    "Quand vous jouez dehors, criez <b>goal</b> chaque fois que la balle entre dans le but. Les enfants adorent ça.",
+    "Ne corrigez pas la prononciation. Répétez le mot calmement et continuez à jouer."
+   ],
+   "answer": "Voici les sports en anglais : <b>soccer</b> veut dire football, <b>tennis</b> veut dire tennis, <b>swimming</b> veut dire natation et <b>bike</b> veut dire vélo. Ian les enseigne avec des images et des phrases courtes, pour que votre enfant les répète tranquillement.",
+   "faq": [
+    {
+     "q": "À quel âge peut-on apprendre les sports en anglais ?",
+     "a": "Cette page est faite pour les enfants de 2 à 6 ans. Les plus petits commencent par répéter un ou deux mots avec un geste, et les plus grands peuvent déjà dire des phrases comme I like soccer."
+    },
+    {
+     "q": "Combien de mots de sports faut-il enseigner au début ?",
+     "a": "Commencez par trois ou quatre mots, par exemple <b>bike</b>, <b>goal</b>, <b>race</b> et <b>soccer</b>. Quand votre enfant les reconnaît sans hésiter, ajoutez un mot nouveau tous les quelques jours, sans vous presser."
+    },
+    {
+     "q": "Comment pratiquer les sports en anglais à la maison ?",
+     "a": "Jouez à faire le geste de chaque sport en disant le mot, comme <b>swimming</b> ou <b>skating</b>. Félicitez chaque essai de votre enfant, même si la prononciation n'est pas parfaite."
+    }
+   ]
+  },
+  "de": {
+   "slug": "sport-auf-englisch-fuer-kinder",
+   "topic": "Sport",
+   "title": "Sport auf Englisch für Kinder: 8 Wörter | Learn with Ian",
+   "h1": "Sport auf Englisch für Kinder",
+   "desc": "Sport auf Englisch für Kinder von 2 bis 6 Jahren: 8 Wörter mit Bedeutung und Aussprache, einfache Sätze und ein kostenloser Cartoon zum Anhören.",
+   "lead": "Acht Wörter zu Sport und Spielen im Freien auf Englisch, mit Bedeutung und Aussprache. Lies die Liste mit deinem Kind, schaut euch die Folge an und sprecht gemeinsam nach.",
+   "words": [
+    {
+     "en": "bike",
+     "tr": "Fahrrad",
+     "say": "baik"
+    },
+    {
+     "en": "goal",
+     "tr": "Tor",
+     "say": "gohl"
+    },
+    {
+     "en": "race",
+     "tr": "Rennen",
+     "say": "rehs"
+    },
+    {
+     "en": "soccer",
+     "tr": "Fußball",
+     "say": "SO-ker"
+    },
+    {
+     "en": "tennis",
+     "tr": "Tennis",
+     "say": "TÄ-niss"
+    },
+    {
+     "en": "swimming",
+     "tr": "Schwimmen",
+     "say": "SWI-ming"
+    },
+    {
+     "en": "skating",
+     "tr": "Skaten",
+     "say": "SKEH-ting"
+    },
+    {
+     "en": "basketball",
+     "tr": "Basketball",
+     "say": "BASS-ket-bohl"
+    }
+   ],
+   "phrases": [
+    [
+     "I like soccer.",
+     "Ich mag Fußball."
+    ],
+    [
+     "I ride my bike.",
+     "Ich fahre mit meinem Fahrrad."
+    ],
+    [
+     "It is a goal!",
+     "Das ist ein Tor!"
+    ]
+   ],
+   "tips": [
+    "Sag das Wort auf Englisch und mach die Bewegung dazu: Tritt einen Ball für <b>soccer</b>, bewege die Arme für <b>swimming</b>. Dein Kind macht es dir nach.",
+    "Wenn ihr draußen spielt, ruf jedes Mal <b>goal</b>, wenn der Ball im Tor landet. Kinder lieben das.",
+    "Verbessere die Aussprache nicht. Sprich das Wort selbst noch einmal in Ruhe und spielt einfach weiter."
+   ],
+   "answer": "So heißen Sportarten auf Englisch: <b>soccer</b> ist Fußball, <b>tennis</b> ist Tennis, <b>swimming</b> ist Schwimmen und <b>bike</b> ist Fahrrad. Ian zeigt sie mit Bildern und kurzen Sätzen, damit dein Kind sie in Ruhe nachsprechen kann.",
+   "faq": [
+    {
+     "q": "Ab welchem Alter können Kinder Sportwörter auf Englisch lernen?",
+     "a": "Diese Seite ist für Kinder von 2 bis 6 Jahren gedacht. Die Kleinsten sprechen zuerst ein oder zwei Wörter mit einer Bewegung nach. Die Größeren können schon Sätze sagen, zum Beispiel I like soccer."
+    },
+    {
+     "q": "Wie viele Sportwörter sollte ich am Anfang üben?",
+     "a": "Fang mit drei oder vier Wörtern an, zum Beispiel <b>bike</b>, <b>goal</b>, <b>race</b> und <b>soccer</b>. Wenn dein Kind sie sicher erkennt, nimm alle paar Tage ein neues dazu, ganz ohne Eile."
+    },
+    {
+     "q": "Wie übe ich Sport auf Englisch zu Hause?",
+     "a": "Macht zu jedem Wort die passende Bewegung, zum Beispiel bei <b>swimming</b> oder <b>skating</b>. Freu dich über jeden Versuch deines Kindes, auch wenn die Aussprache noch nicht perfekt ist."
+    }
+   ]
+  },
+  "it": {
+   "slug": "sport-in-inglese-per-bambini",
+   "topic": "Sport",
+   "title": "Sport in inglese per bambini: 8 parole con pronuncia | Learn with Ian",
+   "h1": "Sport in inglese per bambini",
+   "desc": "Gli sport in inglese per bambini da 2 a 6 anni: 8 parole con significato e pronuncia, frasi facili e un cartone animato gratis per ascoltarle.",
+   "lead": "Otto parole di sport e giochi all'aperto in inglese, con il significato e la pronuncia. Leggi la lista con il tuo bambino, guarda l'episodio e ripetete insieme.",
+   "words": [
+    {
+     "en": "bike",
+     "tr": "bicicletta",
+     "say": "baik"
+    },
+    {
+     "en": "goal",
+     "tr": "gol",
+     "say": "goul"
+    },
+    {
+     "en": "race",
+     "tr": "gara",
+     "say": "reis"
+    },
+    {
+     "en": "soccer",
+     "tr": "calcio",
+     "say": "SÒ-cher"
+    },
+    {
+     "en": "tennis",
+     "tr": "tennis",
+     "say": "TÈ-nis"
+    },
+    {
+     "en": "swimming",
+     "tr": "nuoto",
+     "say": "SUÌ-ming"
+    },
+    {
+     "en": "skating",
+     "tr": "pattinaggio",
+     "say": "SCHÈI-ting"
+    },
+    {
+     "en": "basketball",
+     "tr": "basket",
+     "say": "BÀ-sket-bol"
+    }
+   ],
+   "phrases": [
+    [
+     "I like soccer.",
+     "Mi piace il calcio."
+    ],
+    [
+     "I ride my bike.",
+     "Vado in bicicletta."
+    ],
+    [
+     "It is a goal!",
+     "È un gol!"
+    ]
+   ],
+   "tips": [
+    "Di' la parola in inglese e fai il movimento: calcia per <b>soccer</b>, muovi le braccia per <b>swimming</b>. Il tuo bambino ti imita.",
+    "Quando uscite a giocare, grida <b>goal</b> ogni volta che la palla entra in rete. Ai bambini piace tantissimo.",
+    "Non correggere la pronuncia. Ripeti tu la parola con calma e continua a giocare."
+   ],
+   "answer": "Gli sport in inglese si dicono così: <b>soccer</b> è calcio, <b>tennis</b> è tennis, <b>swimming</b> è nuoto e <b>bike</b> è bicicletta. Ian li insegna con disegni e frasi brevi, perché il tuo bambino li ripeta con calma.",
+   "faq": [
+    {
+     "q": "A che età si possono imparare gli sport in inglese?",
+     "a": "Questa pagina è pensata per bambini da 2 a 6 anni. I più piccoli iniziano ripetendo una o due parole con un movimento, mentre i più grandi riescono già a dire frasi come I like soccer."
+    },
+    {
+     "q": "Quante parole di sport conviene insegnare all'inizio?",
+     "a": "Comincia con tre o quattro, per esempio <b>bike</b>, <b>goal</b>, <b>race</b> e <b>soccer</b>. Quando le riconosce senza esitare, aggiungine una nuova ogni qualche giorno, senza fretta."
+    },
+    {
+     "q": "Come faccio a praticare gli sport in inglese a casa?",
+     "a": "Giocate a fare il movimento di ogni sport mentre dite la parola, come <b>swimming</b> o <b>skating</b>. Festeggia ogni tentativo del tuo bambino, anche se la pronuncia non è perfetta."
+    }
+   ]
+  }
  }
 ]

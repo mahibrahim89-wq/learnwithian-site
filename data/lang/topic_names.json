@@ -69,7 +69,9 @@
   "Cocina": "Cuisine",
   "Profesiones": "Métiers",
   "Lugares de la ciudad": "Lieux de la ville",
-  "Camping": "Camping"
+  "Camping": "Camping",
+  "Deportes": "Sports",
+  "Instrumentos musicales": "Instruments de musique"
  },
  "de": {
   "Colores": "Farben",
@@ -141,7 +143,9 @@
   "Cocina": "Küche",
   "Profesiones": "Berufe",
   "Camping": "Camping",
-  "Lugares de la ciudad": "Orte in der Stadt"
+  "Lugares de la ciudad": "Orte in der Stadt",
+  "Deportes": "Sport",
+  "Instrumentos musicales": "Musikinstrumente"
  },
  "it": {
   "Colores": "Colori",
@@ -213,6 +217,8 @@
   "Cocina": "Cucina",
   "Profesiones": "Professioni",
   "Lugares de la ciudad": "Luoghi della città",
-  "Camping": "Campeggio"
+  "Camping": "Campeggio",
+  "Deportes": "Sport",
+  "Instrumentos musicales": "Strumenti musicali"
  }
 }
