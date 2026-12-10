@@ -15,6 +15,7 @@ Safe to run many times. Pause file: data/PAUSE_PINS_VIDEOS. Never stops the site
 """
 import datetime
 import io
+import html
 import json
 import re
 import sys
@@ -126,6 +127,46 @@ def make(title, pic, short, dest):
     im.save(dest, "JPEG", quality=88, optimize=True)
 
 
+GO = ROOT / "v"  # one tiny page per video on our own site that sends the visitor straight to YouTube
+GO_HTML = """<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<title>{title} | Learn with Ian</title>
+<meta name="robots" content="noindex,follow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="canonical" href="{yt}">
+<meta http-equiv="refresh" content="0;url={yt}">
+<script>location.replace("{yt}");</script>
+</head><body style="font-family:sans-serif;text-align:center;padding:40px">
+<p><a href="{yt}">Watch free on YouTube: {title}</a></p>
+</body></html>
+"""
+
+
+def yt_url(vid, short):
+    return f"https://www.youtube.com/shorts/{vid}" if short else f"https://www.youtube.com/watch?v={vid}"
+
+
+def go_pages(plan, vids):
+    """Pinterest only takes feed links on our own domain (10 Dec 2026), so each pin links to /v/<id>.html,
+    which forwards to the video on YouTube at once. Mahmoud chose this on 10 Dec 2026."""
+    GO.mkdir(exist_ok=True)
+    changed = 0
+    for p in plan["pins"]:
+        if p.get("topic") != "youtube-video":
+            continue
+        vid = p["id"][3:-3]
+        short = bool(vids.get(vid, {}).get("short")) or p.get("board") == "youtube-shorts"
+        page = GO_HTML.format(title=html.escape(p["title"], quote=True), yt=yt_url(vid, short))
+        f = GO / f"{vid}.html"
+        if not f.exists() or f.read_text(encoding="utf-8") != page:
+            f.write_text(page, encoding="utf-8")
+        link = f"https://learnwithian.com/v/{vid}.html"
+        if p.get("link") != link:
+            p["link"] = link
+            changed += 1
+    return changed
+
+
 def main():
     if (ROOT / "data" / "PAUSE_PINS_VIDEOS").exists():
         print("pins_videos: paused (data/PAUSE_PINS_VIDEOS)")
@@ -172,11 +213,12 @@ def main():
             "description": ((f"{name}. A short free learning video for toddlers and preschoolers, ages 2 to 6, from the Learn with Ian YouTube channel. Simple English words, calm and friendly."
                              if short else
                              f"{name}. A free learning cartoon for toddlers and preschoolers, ages 2 to 6, on the Learn with Ian YouTube channel. Calm, simple English words to say together."))[:480],
-            "link": f"https://www.youtube.com/shorts/{vid}" if short else f"https://www.youtube.com/watch?v={vid}",
+            "link": f"https://learnwithian.com/v/{vid}.html",
             "img": f"/img/pins/yt-{vid}.jpg"})
         have.add(pid)
         made += 1
-    if made or fixed:
+    moved = go_pages(plan, vids)
+    if made or fixed or moved:
         P.PLAN.write_text(json.dumps(plan, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print(f"pins_videos: {made} new, {sum(1 for p in plan['pins'] if p.get('topic') == 'youtube-video')} YouTube pins in all, {len(vids)} videos known")
 
