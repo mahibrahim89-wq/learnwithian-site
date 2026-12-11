@@ -24676,5 +24676,857 @@
     }
    ]
   }
+ },
+ {
+  "episode": "little-garden",
+  "group": "tools",
+  "live_from": "2026-12-11",
+  "written_by": "robot",
+  "es": {
+   "slug": "herramientas-en-ingles",
+   "topic": "Herramientas",
+   "title": "Herramientas en inglés para niños: 8 palabras con pronunciación | Learn with Ian",
+   "h1": "Herramientas en inglés para niños",
+   "desc": "Las herramientas en inglés para niños de 2 a 6 años: 8 palabras con su significado y pronunciación, frases fáciles y un dibujo animado gratis para escucharlas.",
+   "lead": "Ocho herramientas en inglés, con lo que significan y cómo se dicen. Lee la lista con tu hijo, mira el episodio y repitan juntos.",
+   "words": [
+    {
+     "en": "nail",
+     "tr": "clavo",
+     "say": "neil"
+    },
+    {
+     "en": "saw",
+     "tr": "sierra",
+     "say": "so"
+    },
+    {
+     "en": "hammer",
+     "tr": "martillo",
+     "say": "JÁ-mer"
+    },
+    {
+     "en": "drill",
+     "tr": "taladro",
+     "say": "dril"
+    },
+    {
+     "en": "bucket",
+     "tr": "balde",
+     "say": "BÁ-quet"
+    },
+    {
+     "en": "ladder",
+     "tr": "escalera",
+     "say": "LÁ-der"
+    },
+    {
+     "en": "paintbrush",
+     "tr": "pincel",
+     "say": "PEINT-brash"
+    },
+    {
+     "en": "screwdriver",
+     "tr": "destornillador",
+     "say": "ESCRÚ-drai-ver"
+    }
+   ],
+   "phrases": [
+    [
+     "I have a hammer.",
+     "Tengo un martillo."
+    ],
+    [
+     "It is a bucket.",
+     "Es un balde."
+    ],
+    [
+     "Up the ladder!",
+     "¡Sube por la escalera!"
+    ]
+   ],
+   "tips": [
+    "Haz mímica: finge martillar y di <b>hammer</b>. Tu hijo te imita y repite la palabra.",
+    "Cuando veas una escalera o un balde en casa, señálalo y di <b>ladder</b> o <b>bucket</b>.",
+    "No corrijas la pronunciación. Repite tú la palabra con calma y sigue jugando."
+   ],
+   "answer": "Las herramientas en inglés se dicen así: <b>hammer</b> es martillo, <b>saw</b> es sierra, <b>nail</b> es clavo y <b>drill</b> es taladro. Ian las muestra con dibujos y frases cortas, para que tu hijo las repita con calma.",
+   "faq": [
+    {
+     "q": "¿A qué edad pueden aprender las herramientas en inglés?",
+     "a": "Esta página está pensada para niños de 2 a 6 años. Los más pequeños empiezan señalando y repitiendo una o dos palabras, y los mayores ya pueden decir frases como I have a hammer."
+    },
+    {
+     "q": "¿Cuántas palabras conviene enseñar al principio?",
+     "a": "Empieza con tres o cuatro, por ejemplo <b>hammer</b>, <b>nail</b>, <b>saw</b> y <b>bucket</b>. Cuando las reconozca sin dudar, agrega una nueva cada pocos días, sin apuro."
+    },
+    {
+     "q": "¿Cómo practico las herramientas en inglés en casa?",
+     "a": "Juega a hacer mímica de cada herramienta y a decir su nombre. Deja que tu hijo responda con una sola palabra, como <b>saw</b>, y celebra cada intento aunque la pronunciación no sea perfecta."
+    }
+   ]
+  },
+  "pt": {
+   "slug": "ferramentas-em-ingles",
+   "topic": "Ferramentas",
+   "title": "Ferramentas em inglês para crianças: 8 palavras com pronúncia | Learn with Ian",
+   "h1": "Ferramentas em inglês para crianças",
+   "desc": "As ferramentas em inglês para crianças de 2 a 6 anos: 8 palavras com o significado e a pronúncia, frases fáceis e um desenho animado grátis para ouvir.",
+   "lead": "Oito ferramentas em inglês, com o que significam e como se falam. Leia a lista com seu filho, assistam ao episódio e repitam juntos.",
+   "words": [
+    {
+     "en": "nail",
+     "tr": "prego",
+     "say": "nêil"
+    },
+    {
+     "en": "saw",
+     "tr": "serra",
+     "say": "só"
+    },
+    {
+     "en": "hammer",
+     "tr": "martelo",
+     "say": "RÉ-mer"
+    },
+    {
+     "en": "drill",
+     "tr": "furadeira",
+     "say": "dril"
+    },
+    {
+     "en": "bucket",
+     "tr": "balde",
+     "say": "BÂ-ket"
+    },
+    {
+     "en": "ladder",
+     "tr": "escada",
+     "say": "LÉ-der"
+    },
+    {
+     "en": "paintbrush",
+     "tr": "pincel",
+     "say": "PÊINT-brâx"
+    },
+    {
+     "en": "screwdriver",
+     "tr": "chave de fenda",
+     "say": "ESCRÚ-drái-ver"
+    }
+   ],
+   "phrases": [
+    [
+     "I have a hammer.",
+     "Eu tenho um martelo."
+    ],
+    [
+     "It is a bucket.",
+     "É um balde."
+    ],
+    [
+     "Up the ladder!",
+     "Suba a escada!"
+    ]
+   ],
+   "tips": [
+    "Faça mímica: finja bater um prego e diga <b>hammer</b>. Seu filho imita e repete a palavra.",
+    "Quando vir uma escada ou um balde em casa, aponte e diga <b>ladder</b> ou <b>bucket</b>.",
+    "Não corrija a pronúncia. Repita a palavra com calma e continue brincando."
+   ],
+   "answer": "As ferramentas em inglês se dizem assim: <b>hammer</b> é martelo, <b>saw</b> é serra, <b>nail</b> é prego e <b>drill</b> é furadeira. O Ian mostra com desenhos e frases curtas, para a criança repetir com calma.",
+   "faq": [
+    {
+     "q": "Com que idade a criança pode aprender as ferramentas em inglês?",
+     "a": "Esta página foi feita para crianças de 2 a 6 anos. Os menores começam apontando e repetindo uma ou duas palavras, e os maiores já conseguem dizer frases como I have a hammer."
+    },
+    {
+     "q": "Quantas palavras devo ensinar no começo?",
+     "a": "Comece com três ou quatro, por exemplo <b>hammer</b>, <b>nail</b>, <b>saw</b> e <b>bucket</b>. Quando a criança reconhecer sem hesitar, acrescente uma nova a cada poucos dias, sem pressa."
+    },
+    {
+     "q": "Como praticar as ferramentas em inglês em casa?",
+     "a": "Brinque de fazer mímica de cada ferramenta e dizer o nome dela. Deixe a criança responder com uma palavra só, como <b>saw</b>, e comemore cada tentativa, mesmo que a pronúncia não saia perfeita."
+    }
+   ]
+  },
+  "fr": {
+   "slug": "outils-en-anglais-pour-enfants",
+   "topic": "Outils",
+   "title": "Outils en anglais : 8 mots avec prononciation | Learn with Ian",
+   "h1": "Les outils en anglais pour enfants",
+   "desc": "Les outils en anglais pour enfants de 2 à 6 ans : 8 mots avec leur sens et leur prononciation, des phrases faciles et un dessin animé gratuit.",
+   "lead": "Huit outils en anglais, avec leur sens et leur prononciation. Lisez la liste avec votre enfant, regardez l'épisode et répétez ensemble.",
+   "words": [
+    {
+     "en": "nail",
+     "tr": "clou",
+     "say": "nèil"
+    },
+    {
+     "en": "saw",
+     "tr": "scie",
+     "say": "sô"
+    },
+    {
+     "en": "hammer",
+     "tr": "marteau",
+     "say": "HA-meur"
+    },
+    {
+     "en": "drill",
+     "tr": "perceuse",
+     "say": "dril"
+    },
+    {
+     "en": "bucket",
+     "tr": "seau",
+     "say": "BEU-kit"
+    },
+    {
+     "en": "ladder",
+     "tr": "échelle",
+     "say": "LA-deur"
+    },
+    {
+     "en": "paintbrush",
+     "tr": "pinceau",
+     "say": "PÈINT-breuch"
+    },
+    {
+     "en": "screwdriver",
+     "tr": "tournevis",
+     "say": "SKROU-draï-veur"
+    }
+   ],
+   "phrases": [
+    [
+     "I have a hammer.",
+     "J'ai un marteau."
+    ],
+    [
+     "It is a bucket.",
+     "C'est un seau."
+    ],
+    [
+     "Up the ladder!",
+     "Monte à l'échelle !"
+    ]
+   ],
+   "tips": [
+    "Faites des mimes : faites semblant de taper avec un marteau et dites <b>hammer</b>. Votre enfant vous imite et répète le mot.",
+    "Quand vous voyez une échelle ou un seau à la maison, montrez-le du doigt et dites <b>ladder</b> ou <b>bucket</b>.",
+    "Ne corrigez pas la prononciation. Répétez simplement le mot calmement et continuez à jouer."
+   ],
+   "answer": "Voici les outils en anglais : <b>hammer</b>, c'est le marteau, <b>saw</b>, la scie, <b>nail</b>, le clou, et <b>drill</b>, la perceuse. Ian les présente avec des dessins et des phrases courtes, pour que votre enfant les répète tranquillement.",
+   "faq": [
+    {
+     "q": "À quel âge peut-on apprendre les outils en anglais ?",
+     "a": "Cette page est pensée pour les enfants de 2 à 6 ans. Les plus petits commencent en montrant du doigt et en répétant un ou deux mots. Les plus grands peuvent déjà dire des phrases comme I have a hammer."
+    },
+    {
+     "q": "Combien de mots faut-il enseigner au début ?",
+     "a": "Commencez avec trois ou quatre mots, par exemple <b>hammer</b>, <b>nail</b>, <b>saw</b> et <b>bucket</b>. Quand votre enfant les reconnaît sans hésiter, ajoutez un nouveau mot tous les quelques jours, sans vous presser."
+    },
+    {
+     "q": "Comment pratiquer les outils en anglais à la maison ?",
+     "a": "Jouez à mimer chaque outil et à dire son nom. Laissez votre enfant répondre avec un seul mot, comme <b>saw</b>, et félicitez chaque essai, même si la prononciation n'est pas parfaite."
+    }
+   ]
+  },
+  "de": {
+   "slug": "werkzeuge-auf-englisch-fuer-kinder",
+   "topic": "Werkzeuge",
+   "title": "Werkzeuge auf Englisch: 8 Wörter mit Aussprache | Learn with Ian",
+   "h1": "Werkzeuge auf Englisch für Kinder",
+   "desc": "Werkzeuge auf Englisch für Kinder von 2 bis 6 Jahren: 8 Wörter mit Bedeutung und Aussprache, einfache Sätze und ein kostenloser Cartoon.",
+   "lead": "Acht Werkzeuge auf Englisch, mit Bedeutung und Aussprache. Lies die Liste mit deinem Kind, schaut euch die Folge an und sprecht gemeinsam nach.",
+   "words": [
+    {
+     "en": "nail",
+     "tr": "Nagel",
+     "say": "neil"
+    },
+    {
+     "en": "saw",
+     "tr": "Säge",
+     "say": "soh"
+    },
+    {
+     "en": "hammer",
+     "tr": "Hammer",
+     "say": "HÄ-ma"
+    },
+    {
+     "en": "drill",
+     "tr": "Bohrmaschine",
+     "say": "dril"
+    },
+    {
+     "en": "bucket",
+     "tr": "Eimer",
+     "say": "BA-kit"
+    },
+    {
+     "en": "ladder",
+     "tr": "Leiter",
+     "say": "LÄ-da"
+    },
+    {
+     "en": "paintbrush",
+     "tr": "Pinsel",
+     "say": "PEINT-brasch"
+    },
+    {
+     "en": "screwdriver",
+     "tr": "Schraubenzieher",
+     "say": "SKRU-drei-wa"
+    }
+   ],
+   "phrases": [
+    [
+     "I have a hammer.",
+     "Ich habe einen Hammer."
+    ],
+    [
+     "It is a bucket.",
+     "Das ist ein Eimer."
+    ],
+    [
+     "Up the ladder!",
+     "Steig die Leiter hinauf!"
+    ]
+   ],
+   "tips": [
+    "Mach es mit Gesten vor: Tu so, als würdest du hämmern, und sag <b>hammer</b>. Dein Kind macht dich nach und wiederholt das Wort.",
+    "Wenn du zu Hause eine Leiter oder einen Eimer siehst, zeig darauf und sag <b>ladder</b> oder <b>bucket</b>.",
+    "Verbessere die Aussprache nicht. Sprich das Wort selbst noch einmal ruhig aus und spielt einfach weiter."
+   ],
+   "answer": "Werkzeuge auf Englisch heißen so: <b>hammer</b> ist Hammer, <b>saw</b> ist Säge, <b>nail</b> ist Nagel und <b>drill</b> ist Bohrmaschine. Ian zeigt sie mit Bildern und kurzen Sätzen, damit dein Kind sie in Ruhe nachsprechen kann.",
+   "faq": [
+    {
+     "q": "Ab welchem Alter können Kinder Werkzeuge auf Englisch lernen?",
+     "a": "Diese Seite ist für Kinder von 2 bis 6 Jahren gedacht. Die Kleinsten zeigen zuerst auf etwas und wiederholen ein oder zwei Wörter. Die Größeren können schon Sätze sagen wie I have a hammer."
+    },
+    {
+     "q": "Wie viele Wörter sollte ich am Anfang zeigen?",
+     "a": "Fang mit drei oder vier Wörtern an, zum Beispiel <b>hammer</b>, <b>nail</b>, <b>saw</b> und <b>bucket</b>. Wenn dein Kind sie ohne Zögern erkennt, nimm alle paar Tage ein neues dazu, ganz ohne Eile."
+    },
+    {
+     "q": "Wie übe ich Werkzeuge auf Englisch zu Hause?",
+     "a": "Spielt, wie man jedes Werkzeug mit Gesten vormacht und seinen Namen sagt. Lass dein Kind mit nur einem Wort antworten, zum Beispiel <b>saw</b>, und freu dich über jeden Versuch, auch wenn die Aussprache nicht perfekt ist."
+    }
+   ]
+  },
+  "it": {
+   "slug": "attrezzi-in-inglese-per-bambini",
+   "topic": "Attrezzi",
+   "title": "Attrezzi in inglese: 8 parole con pronuncia | Learn with Ian",
+   "h1": "Attrezzi in inglese per bambini",
+   "desc": "Gli attrezzi in inglese per bambini da 2 a 6 anni: 8 parole con significato e pronuncia, frasi facili e un cartone animato gratis per ascoltarle.",
+   "lead": "Otto attrezzi in inglese, con il loro significato e come si pronunciano. Leggi la lista con il tuo bambino, guarda l'episodio e ripetete insieme.",
+   "words": [
+    {
+     "en": "nail",
+     "tr": "chiodo",
+     "say": "neil"
+    },
+    {
+     "en": "saw",
+     "tr": "sega",
+     "say": "so"
+    },
+    {
+     "en": "hammer",
+     "tr": "martello",
+     "say": "HÀ-mer"
+    },
+    {
+     "en": "drill",
+     "tr": "trapano",
+     "say": "dril"
+    },
+    {
+     "en": "bucket",
+     "tr": "secchio",
+     "say": "BÀ-kit"
+    },
+    {
+     "en": "ladder",
+     "tr": "scala",
+     "say": "LÀ-der"
+    },
+    {
+     "en": "paintbrush",
+     "tr": "pennello",
+     "say": "PEINT-brash"
+    },
+    {
+     "en": "screwdriver",
+     "tr": "cacciavite",
+     "say": "SCRÙ-drai-ver"
+    }
+   ],
+   "phrases": [
+    [
+     "I have a hammer.",
+     "Ho un martello."
+    ],
+    [
+     "It is a bucket.",
+     "È un secchio."
+    ],
+    [
+     "Up the ladder!",
+     "Su per la scala!"
+    ]
+   ],
+   "tips": [
+    "Fai finta di battere con il martello e dì <b>hammer</b>. Il tuo bambino ti imita e ripete la parola.",
+    "Quando vedi una scala o un secchio in casa, indicalo e dì <b>ladder</b> o <b>bucket</b>.",
+    "Non correggere la pronuncia. Ripeti tu la parola con calma e continua a giocare."
+   ],
+   "answer": "Gli attrezzi in inglese si dicono così: <b>hammer</b> è martello, <b>saw</b> è sega, <b>nail</b> è chiodo e <b>drill</b> è trapano. Ian li mostra con disegni e frasi brevi, perché il tuo bambino li ripeta con calma.",
+   "faq": [
+    {
+     "q": "A che età si possono imparare gli attrezzi in inglese?",
+     "a": "Questa pagina è pensata per bambini da 2 a 6 anni. I più piccoli iniziano indicando e ripetendo una o due parole, mentre i più grandi possono già dire frasi come I have a hammer."
+    },
+    {
+     "q": "Quante parole conviene insegnare all'inizio?",
+     "a": "Comincia con tre o quattro, per esempio <b>hammer</b>, <b>nail</b>, <b>saw</b> e <b>bucket</b>. Quando le riconosce senza esitare, aggiungine una nuova ogni pochi giorni, senza fretta."
+    },
+    {
+     "q": "Come posso praticare gli attrezzi in inglese a casa?",
+     "a": "Gioca a fare la mimica di ogni attrezzo e a dirne il nome. Lascia che il tuo bambino risponda con una sola parola, come <b>saw</b>, e festeggia ogni tentativo anche se la pronuncia non è perfetta."
+    }
+   ]
+  }
+ },
+ {
+  "episode": "ian-s-bubble-bath",
+  "group": "chores",
+  "live_from": "2026-12-11",
+  "written_by": "robot",
+  "es": {
+   "slug": "tareas-del-hogar-en-ingles",
+   "topic": "Tareas del hogar",
+   "title": "Tareas del hogar en inglés para niños: 8 palabras con pronunciación | Learn with Ian",
+   "h1": "Tareas del hogar en inglés para niños",
+   "desc": "Las tareas del hogar en inglés para niños de 2 a 6 años: 8 palabras con su significado y cómo se pronuncian, frases fáciles y un dibujo animado gratis.",
+   "lead": "Ocho palabras en inglés para ayudar en casa, con lo que significan y cómo se dicen. Lee la lista con tu hijo, mira el episodio y repitan juntos.",
+   "words": [
+    {
+     "en": "soap",
+     "tr": "jabón",
+     "say": "soup"
+    },
+    {
+     "en": "mop",
+     "tr": "trapeador",
+     "say": "mop"
+    },
+    {
+     "en": "broom",
+     "tr": "escoba",
+     "say": "brum"
+    },
+    {
+     "en": "basket",
+     "tr": "canasta",
+     "say": "BÁS-ket"
+    },
+    {
+     "en": "towel",
+     "tr": "toalla",
+     "say": "TÁ-uel"
+    },
+    {
+     "en": "bucket",
+     "tr": "balde",
+     "say": "BÁ-ket"
+    },
+    {
+     "en": "sponge",
+     "tr": "esponja",
+     "say": "spanch"
+    },
+    {
+     "en": "trash",
+     "tr": "basura",
+     "say": "trash"
+    }
+   ],
+   "phrases": [
+    [
+     "I have a broom.",
+     "Tengo una escoba."
+    ],
+    [
+     "Put it in the basket.",
+     "Ponlo en la canasta."
+    ],
+    [
+     "Wash with soap.",
+     "Lava con jabón."
+    ]
+   ],
+   "tips": [
+    "Mientras ayudan en casa, di la palabra en inglés y muestra el objeto. Tu hijo la repite.",
+    "Una palabra por día: hoy la escoba es <b>broom</b> y todo lo que se barre es parte del juego.",
+    "No corrijas la pronunciación. Repite tú la palabra con calma y sigue ayudando juntos."
+   ],
+   "answer": "Las tareas del hogar en inglés se dicen así: <b>broom</b> es escoba, <b>mop</b> es trapeador, <b>sponge</b> es esponja y <b>soap</b> es jabón. Ian las enseña con dibujos simples y frases cortas, para que tu hijo las repita con calma.",
+   "faq": [
+    {
+     "q": "¿A qué edad pueden aprender las tareas del hogar en inglés?",
+     "a": "Esta página está pensada para niños de 2 a 6 años. Los más pequeños empiezan señalando y repitiendo una o dos palabras, y los mayores ya pueden decir frases como I have a broom."
+    },
+    {
+     "q": "¿Cuántas palabras conviene enseñar al principio?",
+     "a": "Empieza con tres o cuatro, por ejemplo <b>soap</b>, <b>mop</b>, <b>broom</b> y <b>basket</b>. Cuando las reconozca sin dudar, agrega una nueva cada pocos días, sin apuro."
+    },
+    {
+     "q": "¿Cómo practico estas palabras en inglés en casa?",
+     "a": "Aprovecha el momento de ordenar o lavar. Muestra una <b>sponge</b> o una <b>towel</b>, di la palabra y deja que tu hijo la repita. Celebra cada intento aunque la pronunciación no sea perfecta."
+    }
+   ]
+  },
+  "pt": {
+   "slug": "tarefas-domesticas-em-ingles",
+   "topic": "Tarefas domésticas",
+   "title": "Tarefas domésticas em inglês para crianças: 8 palavras com pronúncia | Learn with Ian",
+   "h1": "Tarefas domésticas em inglês para crianças",
+   "desc": "As tarefas domésticas em inglês para crianças de 2 a 6 anos: 8 palavras com o significado e como se pronunciam, frases fáceis e um desenho animado grátis.",
+   "lead": "Oito palavras em inglês para ajudar em casa, com o que significam e como se falam. Leia a lista com seu filho, assistam ao episódio e repitam juntos.",
+   "words": [
+    {
+     "en": "soap",
+     "tr": "sabão",
+     "say": "sôup"
+    },
+    {
+     "en": "mop",
+     "tr": "esfregão",
+     "say": "móp"
+    },
+    {
+     "en": "broom",
+     "tr": "vassoura",
+     "say": "brum"
+    },
+    {
+     "en": "basket",
+     "tr": "cesto",
+     "say": "BÁS-kit"
+    },
+    {
+     "en": "towel",
+     "tr": "toalha",
+     "say": "TÁ-uel"
+    },
+    {
+     "en": "bucket",
+     "tr": "balde",
+     "say": "BÂ-kit"
+    },
+    {
+     "en": "sponge",
+     "tr": "esponja",
+     "say": "spândj"
+    },
+    {
+     "en": "trash",
+     "tr": "lixo",
+     "say": "tréch"
+    }
+   ],
+   "phrases": [
+    [
+     "I have a broom.",
+     "Eu tenho uma vassoura."
+    ],
+    [
+     "Put it in the basket.",
+     "Coloque no cesto."
+    ],
+    [
+     "Wash with soap.",
+     "Lave com sabão."
+    ]
+   ],
+   "tips": [
+    "Enquanto ajudam em casa, fale a palavra em inglês e mostre o objeto. Seu filho repete.",
+    "Uma palavra por dia: hoje a vassoura é <b>broom</b> e tudo o que se varre faz parte da brincadeira.",
+    "Não corrija a pronúncia. Repita a palavra com calma e continuem ajudando juntos."
+   ],
+   "answer": "As tarefas domésticas em inglês se dizem assim: <b>broom</b> é vassoura, <b>mop</b> é esfregão, <b>sponge</b> é esponja e <b>soap</b> é sabão. O Ian ensina com desenhos simples e frases curtas, para a criança repetir com calma.",
+   "faq": [
+    {
+     "q": "Com que idade a criança pode aprender as tarefas domésticas em inglês?",
+     "a": "Esta página foi feita para crianças de 2 a 6 anos. Os menores começam apontando e repetindo uma ou duas palavras, e os maiores já conseguem dizer frases como I have a broom."
+    },
+    {
+     "q": "Quantas palavras devo ensinar no começo?",
+     "a": "Comece com três ou quatro, por exemplo <b>soap</b>, <b>mop</b>, <b>broom</b> e <b>basket</b>. Quando a criança reconhecer sem hesitar, acrescente uma nova a cada poucos dias, sem pressa."
+    },
+    {
+     "q": "Como praticar essas palavras em inglês em casa?",
+     "a": "Aproveite a hora de arrumar ou lavar. Mostre uma <b>sponge</b> ou uma <b>towel</b>, fale a palavra e deixe a criança repetir. Comemore cada tentativa, mesmo que a pronúncia não saia perfeita."
+    }
+   ]
+  },
+  "fr": {
+   "slug": "taches-menageres-en-anglais-pour-enfants",
+   "topic": "Tâches ménagères",
+   "title": "Tâches ménagères en anglais : 8 mots à prononcer | Learn with Ian",
+   "h1": "Tâches ménagères en anglais pour enfants",
+   "desc": "Les tâches ménagères en anglais pour les enfants de 2 à 6 ans : 8 mots avec leur sens et leur prononciation, des phrases simples et un dessin animé gratuit.",
+   "lead": "Huit mots en anglais pour aider à la maison, avec leur sens et leur prononciation. Lisez la liste avec votre enfant, regardez l'épisode et répétez ensemble.",
+   "words": [
+    {
+     "en": "soap",
+     "tr": "savon",
+     "say": "sôup"
+    },
+    {
+     "en": "mop",
+     "tr": "balai à franges",
+     "say": "mop"
+    },
+    {
+     "en": "broom",
+     "tr": "balai",
+     "say": "broum"
+    },
+    {
+     "en": "basket",
+     "tr": "panier",
+     "say": "BAS-kète"
+    },
+    {
+     "en": "towel",
+     "tr": "serviette",
+     "say": "TAOU-eul"
+    },
+    {
+     "en": "bucket",
+     "tr": "seau",
+     "say": "BEU-kète"
+    },
+    {
+     "en": "sponge",
+     "tr": "éponge",
+     "say": "speundj"
+    },
+    {
+     "en": "trash",
+     "tr": "ordures",
+     "say": "trach"
+    }
+   ],
+   "phrases": [
+    [
+     "I have a broom.",
+     "J'ai un balai."
+    ],
+    [
+     "Put it in the basket.",
+     "Mets-le dans le panier."
+    ],
+    [
+     "Wash with soap.",
+     "Lave avec du savon."
+    ]
+   ],
+   "tips": [
+    "Pendant que vous aidez à la maison, dites le mot en anglais et montrez l'objet. Votre enfant le répète.",
+    "Un mot par jour : aujourd'hui, le balai se dit <b>broom</b>, et tout ce que l'on balaie fait partie du jeu.",
+    "Ne corrigez pas la prononciation. Répétez le mot calmement et continuez à aider ensemble."
+   ],
+   "answer": "Les tâches ménagères en anglais se disent ainsi : <b>broom</b> veut dire balai, <b>mop</b> balai à franges, <b>sponge</b> éponge et <b>soap</b> savon. Ian les enseigne avec des dessins simples et des phrases courtes, pour que votre enfant les répète calmement.",
+   "faq": [
+    {
+     "q": "À quel âge peut-on apprendre les tâches ménagères en anglais ?",
+     "a": "Cette page est pensée pour les enfants de 2 à 6 ans. Les plus petits commencent par montrer et répéter un ou deux mots, et les plus grands peuvent déjà dire des phrases comme I have a broom."
+    },
+    {
+     "q": "Combien de mots faut-il enseigner au début ?",
+     "a": "Commencez par trois ou quatre, par exemple <b>soap</b>, <b>mop</b>, <b>broom</b> et <b>basket</b>. Quand votre enfant les reconnaît sans hésiter, ajoutez un nouveau mot tous les quelques jours, sans vous presser."
+    },
+    {
+     "q": "Comment pratiquer ces mots en anglais à la maison ?",
+     "a": "Profitez des moments où vous rangez ou lavez. Montrez une <b>sponge</b> ou une <b>towel</b>, dites le mot et laissez votre enfant le répéter. Félicitez chaque essai, même si la prononciation n'est pas parfaite."
+    }
+   ]
+  },
+  "de": {
+   "slug": "hausarbeit-auf-englisch-fuer-kinder",
+   "topic": "Hausarbeit",
+   "title": "Hausarbeit auf Englisch: 8 Wörter mit Aussprache | Learn with Ian",
+   "h1": "Hausarbeit auf Englisch für Kinder",
+   "desc": "Hausarbeit auf Englisch für Kinder von 2 bis 6 Jahren: 8 Wörter mit Bedeutung und Aussprache, einfache Sätze und ein kostenloser Cartoon.",
+   "lead": "Acht englische Wörter zum Helfen im Haushalt, mit Bedeutung und Aussprache. Lies die Liste gemeinsam mit deinem Kind, schaut euch die Folge an und sprecht die Wörter zusammen nach.",
+   "words": [
+    {
+     "en": "soap",
+     "tr": "Seife",
+     "say": "sohp"
+    },
+    {
+     "en": "mop",
+     "tr": "Wischmopp",
+     "say": "mopp"
+    },
+    {
+     "en": "broom",
+     "tr": "Besen",
+     "say": "bruhm"
+    },
+    {
+     "en": "basket",
+     "tr": "Korb",
+     "say": "BÄS-kit"
+    },
+    {
+     "en": "towel",
+     "tr": "Handtuch",
+     "say": "TAU-el"
+    },
+    {
+     "en": "bucket",
+     "tr": "Eimer",
+     "say": "BAK-it"
+    },
+    {
+     "en": "sponge",
+     "tr": "Schwamm",
+     "say": "spandsch"
+    },
+    {
+     "en": "trash",
+     "tr": "Müll",
+     "say": "träsch"
+    }
+   ],
+   "phrases": [
+    [
+     "I have a broom.",
+     "Ich habe einen Besen."
+    ],
+    [
+     "Put it in the basket.",
+     "Leg es in den Korb."
+    ],
+    [
+     "Wash with soap.",
+     "Wasch mit Seife."
+    ]
+   ],
+   "tips": [
+    "Sag beim Helfen im Haushalt das Wort auf Englisch und zeig den Gegenstand. Dein Kind spricht es nach.",
+    "Ein Wort pro Tag: Heute ist der Besen <b>broom</b>, und alles, was man fegt, gehört zum Spiel.",
+    "Verbessere die Aussprache nicht. Sag das Wort selbst noch einmal in Ruhe und macht gemeinsam weiter."
+   ],
+   "answer": "Hausarbeit sagt man auf Englisch so: <b>broom</b> ist Besen, <b>mop</b> ist Wischmopp, <b>sponge</b> ist Schwamm und <b>soap</b> ist Seife. Ian zeigt die Wörter mit einfachen Bildern und kurzen Sätzen, damit dein Kind sie in Ruhe nachsprechen kann.",
+   "faq": [
+    {
+     "q": "Ab welchem Alter können Kinder die Hausarbeit auf Englisch lernen?",
+     "a": "Diese Seite ist für Kinder von 2 bis 6 Jahren gedacht. Die Kleinsten zeigen auf die Dinge und sprechen ein oder zwei Wörter nach. Die Größeren können schon Sätze sagen wie I have a broom."
+    },
+    {
+     "q": "Wie viele Wörter sollte ich am Anfang beibringen?",
+     "a": "Fang mit drei oder vier Wörtern an, zum Beispiel <b>soap</b>, <b>mop</b>, <b>broom</b> und <b>basket</b>. Wenn dein Kind sie ohne Zögern erkennt, nimm alle paar Tage ein neues dazu, ganz ohne Eile."
+    },
+    {
+     "q": "Wie übe ich diese englischen Wörter zu Hause?",
+     "a": "Nutze den Moment beim Aufräumen oder Waschen. Zeig einen Schwamm und sag <b>sponge</b>, oder zeig ein Handtuch und sag <b>towel</b>. Dein Kind spricht das Wort nach. Freu dich über jeden Versuch, auch wenn die Aussprache noch nicht perfekt ist."
+    }
+   ]
+  },
+  "it": {
+   "slug": "faccende-di-casa-in-inglese-per-bambini",
+   "topic": "Faccende di casa",
+   "title": "Faccende di casa in inglese: 8 parole con pronuncia | Learn with Ian",
+   "h1": "Faccende di casa in inglese per bambini",
+   "desc": "Le faccende di casa in inglese per bambini da 2 a 6 anni: 8 parole con significato e pronuncia, frasi facili e un cartone animato gratis.",
+   "lead": "Otto parole in inglese per aiutare in casa, con il significato e la pronuncia. Leggi la lista con il tuo bambino, guarda l'episodio e ripetete insieme.",
+   "words": [
+    {
+     "en": "soap",
+     "tr": "sapone",
+     "say": "sòup"
+    },
+    {
+     "en": "mop",
+     "tr": "mocio",
+     "say": "mòp"
+    },
+    {
+     "en": "broom",
+     "tr": "scopa",
+     "say": "brùm"
+    },
+    {
+     "en": "basket",
+     "tr": "cesto",
+     "say": "BÀ-sket"
+    },
+    {
+     "en": "towel",
+     "tr": "asciugamano",
+     "say": "TÀ-uel"
+    },
+    {
+     "en": "bucket",
+     "tr": "secchio",
+     "say": "BÀ-ket"
+    },
+    {
+     "en": "sponge",
+     "tr": "spugna",
+     "say": "spandj"
+    },
+    {
+     "en": "trash",
+     "tr": "spazzatura",
+     "say": "trèsc"
+    }
+   ],
+   "phrases": [
+    [
+     "I have a broom.",
+     "Ho una scopa."
+    ],
+    [
+     "Put it in the basket.",
+     "Mettilo nel cesto."
+    ],
+    [
+     "Wash with soap.",
+     "Lava con il sapone."
+    ]
+   ],
+   "tips": [
+    "Mentre aiutate in casa, di' la parola in inglese e mostra l'oggetto. Il tuo bambino la ripete.",
+    "Una parola al giorno: oggi la scopa è <b>broom</b> e tutto ciò che si spazza fa parte del gioco.",
+    "Non correggere la pronuncia. Ripeti tu la parola con calma e continuate ad aiutare insieme."
+   ],
+   "answer": "Le faccende di casa in inglese si dicono così: <b>broom</b> è scopa, <b>mop</b> è mocio, <b>sponge</b> è spugna e <b>soap</b> è sapone. Ian le insegna con disegni semplici e frasi brevi, perché il tuo bambino le ripeta con calma.",
+   "faq": [
+    {
+     "q": "A che età si possono imparare le faccende di casa in inglese?",
+     "a": "Questa pagina è pensata per bambini da 2 a 6 anni. I più piccoli iniziano indicando e ripetendo una o due parole, mentre i più grandi riescono già a dire frasi come I have a broom."
+    },
+    {
+     "q": "Quante parole conviene insegnare all'inizio?",
+     "a": "Comincia con tre o quattro, per esempio <b>soap</b>, <b>mop</b>, <b>broom</b> e <b>basket</b>. Quando le riconosce senza esitare, aggiungine una nuova ogni pochi giorni, senza fretta."
+    },
+    {
+     "q": "Come faccio a esercitare queste parole in inglese a casa?",
+     "a": "Approfitta del momento in cui riordinate o lavate. Mostra una <b>sponge</b> o una <b>towel</b>, di' la parola e lascia che il tuo bambino la ripeta. Festeggia ogni tentativo, anche se la pronuncia non è perfetta."
+    }
+   ]
+  }
  }
 ]

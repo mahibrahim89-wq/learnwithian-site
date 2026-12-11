@@ -189,7 +189,14 @@
   "words:ian-s-christmas-eve:instrumentos-musicales-en-ingles": "cebbbc2361ff86fe",
   "guides:teach-toy-words-english-toddler": "2165f43e476634d8",
   "guides:teach-letter-sounds-english--year-old": "21115372e4d87fcb",
-  "guides:teach-school-words-english-preschooler": "54c45a3dbbc5881c"
+  "guides:teach-school-words-english-preschooler": "54c45a3dbbc5881c",
+  "words:little-garden:herramientas-en-ingles": "1769999d3337a719",
+  "guides:child-mixes-english-and-home-language": "e85754925249d3d7",
+  "words:ian-s-bubble-bath:tareas-del-hogar-en-ingles": "0e7403ad21d38bd7",
+  "pages:be-nice-to-animals-game": "358f583367baa9cf",
+  "pages:colors-for-2-year-olds": "025281a651ac73ed",
+  "guides:american-or-british-english-for-kids": "7bbcdca51f5cc99f",
+  "guides:teach-english-outdoors-park": "5d8bd8a581934bca"
  },
  "de": {
   "ui:extras_nav": "48e3c518b20b396f",
@@ -381,7 +388,14 @@
   "words:ian-s-christmas-eve:instrumentos-musicales-en-ingles": "cebbbc2361ff86fe",
   "guides:teach-letter-sounds-english--year-old": "21115372e4d87fcb",
   "guides:teach-toy-words-english-toddler": "2165f43e476634d8",
-  "guides:teach-school-words-english-preschooler": "54c45a3dbbc5881c"
+  "guides:teach-school-words-english-preschooler": "54c45a3dbbc5881c",
+  "guides:child-mixes-english-and-home-language": "e85754925249d3d7",
+  "words:little-garden:herramientas-en-ingles": "1769999d3337a719",
+  "words:ian-s-bubble-bath:tareas-del-hogar-en-ingles": "0e7403ad21d38bd7",
+  "pages:be-nice-to-animals-game": "358f583367baa9cf",
+  "pages:colors-for-2-year-olds": "025281a651ac73ed",
+  "guides:american-or-british-english-for-kids": "7bbcdca51f5cc99f",
+  "guides:teach-english-outdoors-park": "5d8bd8a581934bca"
  },
  "it": {
   "_fails": {},
@@ -573,6 +587,13 @@
   "guides:teach-letter-sounds-english--year-old": "21115372e4d87fcb",
   "guides:teach-toy-words-english-toddler": "2165f43e476634d8",
   "words:ian-s-christmas-eve:instrumentos-musicales-en-ingles": "cebbbc2361ff86fe",
-  "guides:teach-school-words-english-preschooler": "54c45a3dbbc5881c"
+  "guides:teach-school-words-english-preschooler": "54c45a3dbbc5881c",
+  "guides:child-mixes-english-and-home-language": "e85754925249d3d7",
+  "words:ian-s-bubble-bath:tareas-del-hogar-en-ingles": "0e7403ad21d38bd7",
+  "words:little-garden:herramientas-en-ingles": "1769999d3337a719",
+  "pages:be-nice-to-animals-game": "358f583367baa9cf",
+  "pages:colors-for-2-year-olds": "025281a651ac73ed",
+  "guides:american-or-british-english-for-kids": "7bbcdca51f5cc99f",
+  "guides:teach-english-outdoors-park": "5d8bd8a581934bca"
  }
 }

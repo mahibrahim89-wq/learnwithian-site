@@ -71,7 +71,9 @@
   "Lugares de la ciudad": "Lieux de la ville",
   "Camping": "Camping",
   "Deportes": "Sports",
-  "Instrumentos musicales": "Instruments de musique"
+  "Instrumentos musicales": "Instruments de musique",
+  "Herramientas": "Outils",
+  "Tareas del hogar": "Tâches ménagères"
  },
  "de": {
   "Colores": "Farben",
@@ -145,7 +147,9 @@
   "Camping": "Camping",
   "Lugares de la ciudad": "Orte in der Stadt",
   "Deportes": "Sport",
-  "Instrumentos musicales": "Musikinstrumente"
+  "Instrumentos musicales": "Musikinstrumente",
+  "Herramientas": "Werkzeuge",
+  "Tareas del hogar": "Hausarbeit"
  },
  "it": {
   "Colores": "Colori",
@@ -219,6 +223,8 @@
   "Lugares de la ciudad": "Luoghi della città",
   "Camping": "Campeggio",
   "Deportes": "Sport",
-  "Instrumentos musicales": "Strumenti musicali"
+  "Instrumentos musicales": "Strumenti musicali",
+  "Tareas del hogar": "Faccende di casa",
+  "Herramientas": "Attrezzi"
  }
 }

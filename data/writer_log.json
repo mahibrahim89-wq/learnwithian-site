@@ -7,10 +7,10 @@
    "out": 76960
   },
   "2026-12": {
-   "usd": 47.7205,
-   "calls": 1001,
-   "in": 2619785,
-   "out": 2657441
+   "usd": 49.7181,
+   "calls": 1032,
+   "in": 2718253,
+   "out": 2770914
   }
  },
  "runs": [
@@ -306,6 +306,20 @@
    "skipped": [],
    "planned": [],
    "reason": "no topic is waiting"
+  },
+  {
+   "date": "2026-12-11",
+   "written": [
+    "be-nice-to-animals-game",
+    "colors-for-2-year-olds"
+   ],
+   "skipped": [],
+   "planned": []
+  },
+  {
+   "date": "2026-12-11",
+   "robot": "geo",
+   "topics": 2
   }
  ]
 }
