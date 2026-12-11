@@ -5310,59 +5310,68 @@
   },
   "fr": {
    "slug": "apprendre-bonjour-merci-anglais-enfant",
-   "title": "Dire hello, goodbye, please, thank you en anglais | Learn with Ian",
-   "h1": "Comment apprendre à un enfant de maternelle à dire hello, goodbye, please et thank you en anglais ?",
-   "desc": "Activité gratuite de 15 minutes pour les enfants de 2 à 6 ans : pratiquez hello, goodbye, please et thank you en anglais avec des peluches.",
-   "answer": "Enseignez les quatre mots dans de courts moments concrets. Faites un signe de la main pour <b>hello</b> et <b>goodbye</b>, et dites <b>please</b> et <b>thank you</b> quand vous passez un objet. Laissez d'abord une peluche montrer l'exemple, puis c'est au tour de votre enfant. Quelques minutes joyeuses par jour suffisent pour les enfants de 2 à 6 ans.",
+   "title": "Hello, goodbye, please, thank you en anglais | Learn with Ian",
+   "h1": "Comment apprendre à un jeune enfant à dire bonjour, au revoir, s'il te plaît et merci en anglais ?",
+   "desc": "Activité gratuite de 15 minutes pour les enfants de 2 à 6 ans : hello, goodbye, please et thank you en anglais, avec des peluches et une dînette.",
+   "answer": "Pour enseigner <b>hello</b>, <b>goodbye</b>, <b>please</b> et <b>thank you</b> en anglais, pratiquez chaque mot dans un moment court et réel. Faites un signe de la main pour saluer, et demandez ou donnez des objets en disant le mot. Une peluche montre d'abord l'exemple, puis c'est au tour de votre enfant. Quelques minutes joyeuses par jour suffisent pour les enfants de 2 à 6 ans.",
    "steps": [
     "Asseyez-vous avec une peluche et faites-lui un signe de la main. Dites &ldquo;<b>Hello!</b>&rdquo; avec un grand sourire et laissez votre enfant la saluer aussi.",
-    "Faites demander à la peluche un jouet ou un goûter pour jouer : &ldquo;<b>Please!</b>&rdquo; Joignez les mains, puis donnez l'objet.",
-    "Quand la peluche reçoit l'objet, dites &ldquo;<b>Thank you!</b>&rdquo; Puis changez les rôles : votre enfant demande avec &ldquo;please&rdquo; et vous répondez avec &ldquo;thank you&rdquo;.",
-    "Organisez une dînette avec des peluches. Chacune arrive (&ldquo;Hello!&rdquo;), demande (&ldquo;Please&rdquo;), remercie et s'en va (&ldquo;<b>Goodbye!</b>&rdquo;).",
+    "Faites demander un jouet ou une dînette à la peluche : &ldquo;<b>Please!</b>&rdquo; Joignez les mains, puis donnez l'objet.",
+    "Quand la peluche le reçoit, dites &ldquo;<b>Thank you!</b>&rdquo; Ensuite, changez de rôle : votre enfant demande avec &ldquo;please&rdquo; et vous répondez avec &ldquo;thank you&rdquo;.",
+    "Organisez un goûter dînette avec des peluches. Chacune arrive (&ldquo;Hello!&rdquo;), demande (&ldquo;Please&rdquo;), dit merci et s'en va (&ldquo;<b>Goodbye!</b>&rdquo;).",
     "Terminez en disant au revoir de la main à chaque jouet, puis utilisez les quatre mots dans la vie de tous les jours, par exemple à la porte ou à l'heure du repas."
    ],
    "tips": [
     "Plus facile pour les enfants de 2 ans : commencez seulement par hello et goodbye, et acceptez un signe de la main, un sourire ou un son.",
     "Plus difficile pour les enfants de 5 à 6 ans : ajoutez &ldquo;How are you?&rdquo; et &ldquo;You&rsquo;re welcome&rdquo;, ou inventez une courte scène avec deux jouets qui discutent.",
-    "Erreur fréquente : obliger l'enfant à dire les mots ou le corriger durement. Montrez l'exemple avec douceur et continuez à jouer."
+    "Erreur courante : obliger l'enfant à dire les mots ou le reprendre durement. Donnez l'exemple avec douceur et continuez à jouer."
    ],
    "faq": [
     [
-     "Mon enfant peut-il mélanger l'anglais et notre langue ?",
+     "Mon enfant peut-il mélanger l'anglais et notre langue à la maison ?",
      "Oui. Mélanger les langues est normal. Laissez votre enfant utiliser celle qu'il veut et continuez à dire le mot en anglais avec bienveillance. Votre exemple compte plus qu'un langage parfait."
     ],
     [
      "Mon enfant est timide et ne veut pas parler. Que faire ?",
-     "Faire un signe de la main, hocher la tête et pointer du doigt comptent aussi. Gardez le jeu léger, laissez la peluche parler et donnez du temps à votre enfant. On comprend d'abord, on parle ensuite."
+     "Faire un signe de la main, hocher la tête et montrer du doigt comptent aussi. Gardez le jeu léger, laissez la peluche parler et donnez du temps à votre enfant. On comprend d'abord, on parle ensuite."
     ],
     [
      "À quelle fréquence devons-nous pratiquer ?",
-     "Peu mais souvent, c'est le mieux. Essayez l'activité de 15 minutes une ou deux fois par semaine, et utilisez les mots quelques secondes dans la vie quotidienne."
+     "Mieux vaut peu, mais souvent. Essayez l'activité de 15 minutes une ou deux fois par semaine, et utilisez les mots quelques secondes dans la vie de tous les jours."
     ]
    ],
-   "fact": "Les échanges de va-et-vient entre adultes et jeunes enfants, comme se répondre à tour de rôle avec des mots et des gestes, aident à développer le langage et l'apprentissage.",
+   "fact": "Les échanges réciproques entre adultes et jeunes enfants, comme se répondre à tour de rôle avec des mots et des gestes, favorisent le développement du langage et des apprentissages.",
    "fact_src": {
     "name": "Harvard Center on the Developing Child: Serve and Return",
     "url": "https://developingchild.harvard.edu/science/key-concepts/serve-and-return/"
-   }
+   },
+   "boosted": "2026-12-11",
+   "title_history": [
+    {
+     "date": "2026-12-11",
+     "old": "Cómo enseñar hola, adiós, por favor y gracias en inglés a un niño",
+     "impressions": 17,
+     "position": 10
+    }
+   ]
   },
   "de": {
    "slug": "englisch-hallo-tschuess-bitte-danke-beibringen",
-   "title": "Hallo, Tschüss, Bitte, Danke auf Englisch beibringen | Learn with Ian",
-   "h1": "Wie bringe ich einem Kind im Vorschulalter Hallo, Tschüss, Bitte und Danke auf Englisch bei?",
-   "desc": "Kostenlose 15-Minuten-Aktivität für Kinder von 2 bis 6 Jahren: Übe hello, goodbye, please und thank you auf Englisch mit Kuscheltieren.",
-   "answer": "Bring deinem Kind die vier Wörter in kurzen, echten Momenten bei. Winke bei <b>hello</b> und <b>goodbye</b>, und sag <b>please</b> und <b>thank you</b>, wenn ihr euch etwas reicht. Zuerst macht ein Kuscheltier es vor, dann ist dein Kind dran. Ein paar fröhliche Minuten am Tag reichen für Kinder von 2 bis 6 Jahren.",
+   "title": "hello, goodbye, please, thank you auf Englisch üben | Learn with Ian",
+   "h1": "Wie bringe ich meinem Kindergartenkind bei, auf Englisch hello, goodbye, please und thank you zu sagen?",
+   "desc": "Gratis-Aktivität für Kinder von 2 bis 6 Jahren: In 15 Minuten hello, goodbye, please und thank you auf Englisch üben, mit Kuscheltier und Spielzeug-Snacks.",
+   "answer": "Um deinem Kind <b>hello</b>, <b>goodbye</b>, <b>please</b> und <b>thank you</b> auf Englisch beizubringen, übe jedes Wort in einem kurzen, echten Moment. Winke zur Begrüßung und zum Abschied, und sage das Wort, wenn du um etwas bittest oder etwas weitergibst. Zuerst macht ein Kuscheltier es vor, dann ist dein Kind dran. Ein paar fröhliche Minuten am Tag genügen für Kinder von 2 bis 6 Jahren.",
    "steps": [
     "Setz dich mit einem Kuscheltier hin und winke ihm zu. Sag &ldquo;<b>Hello!</b>&rdquo; mit einem großen Lächeln und lass dein Kind auch winken.",
-    "Lass das Kuscheltier um ein Spielzeug oder einen Spielzeug-Snack bitten: &ldquo;<b>Please!</b>&rdquo; Leg die Hände zusammen und gib es ihm dann.",
-    "Wenn das Kuscheltier es bekommt, sag &ldquo;<b>Thank you!</b>&rdquo; Dann tauscht ihr: Dein Kind bittet mit &ldquo;please&rdquo; und du antwortest mit &ldquo;thank you&rdquo;.",
-    "Macht zusammen eine Teeparty mit Kuscheltieren. Jedes kommt an (&ldquo;Hello!&rdquo;), bittet (&ldquo;Please&rdquo;), bedankt sich und geht wieder (&ldquo;<b>Goodbye!</b>&rdquo;).",
-    "Verabschiede dich zum Schluss von jedem Kuscheltier mit einem Winken. Nutze die vier Wörter auch in echten Momenten, zum Beispiel an der Tür oder beim Essen."
+    "Lass das Kuscheltier um ein Spielzeug oder einen Spielzeug-Snack bitten: &ldquo;<b>Please!</b>&rdquo; Falte die Hände und gib es ihm dann.",
+    "Wenn das Kuscheltier es bekommt, sag &ldquo;<b>Thank you!</b>&rdquo; Danach tauscht ihr die Rollen: Dein Kind bittet mit &ldquo;please&rdquo; und du antwortest mit &ldquo;thank you&rdquo;.",
+    "Macht zusammen eine Teeparty mit Kuscheltieren. Jedes kommt an (&ldquo;Hello!&rdquo;), bittet um etwas (&ldquo;Please&rdquo;), bedankt sich und geht wieder (&ldquo;<b>Goodbye!</b>&rdquo;).",
+    "Zum Schluss winkst du jedem Kuscheltier zum Abschied zu. Benutze die vier Wörter dann in echten Momenten, zum Beispiel an der Haustür oder beim Essen."
    ],
    "tips": [
-    "Leichter für 2-Jährige: Fang nur mit hello und goodbye an und nimm ein Winken, ein Lächeln oder einen Laut als Antwort.",
-    "Schwieriger für 5- bis 6-Jährige: Nimm &ldquo;How are you?&rdquo; und &ldquo;You&rsquo;re welcome&rdquo; dazu, oder spielt eine kurze Szene mit zwei Kuscheltieren, die miteinander sprechen.",
-    "Häufiger Fehler: das Kind zwingen, die Wörter zu sagen, oder es streng verbessern. Mach es liebevoll vor und spielt einfach weiter."
+    "Leichter für 2-Jährige: Beginne nur mit hello und goodbye. Ein Winken, ein Lächeln oder ein Laut ist als Antwort genug.",
+    "Schwieriger für 5- bis 6-Jährige: Nimm &ldquo;How are you?&rdquo; und &ldquo;You&rsquo;re welcome&rdquo; dazu, oder spielt eine kurze Szene mit zwei Kuscheltieren, die sich unterhalten.",
+    "Häufiger Fehler: Das Kind zum Sprechen zu zwingen oder es streng zu verbessern. Sag das Wort liebevoll vor und spielt einfach weiter."
    ],
    "faq": [
     [
@@ -5370,57 +5379,75 @@
      "Ja. Sprachen zu mischen ist ganz normal. Lass dein Kind die Sprache benutzen, die es möchte, und sag das englische Wort weiter liebevoll vor. Dein Vorbild ist wichtiger als perfektes Sprechen."
     ],
     [
-     "Mein Kind ist schüchtern und will nicht sprechen. Was kann ich tun?",
-     "Winken, nicken und zeigen zählen auch. Halte das Spiel locker, lass das Kuscheltier sprechen und gib deinem Kind Zeit. Erst versteht ein Kind, dann spricht es."
+     "Mein Kind ist schüchtern und möchte nicht sprechen. Was kann ich tun?",
+     "Winken, nicken und zeigen zählen auch. Halte das Spiel leicht, lass das Kuscheltier sprechen und gib deinem Kind Zeit. Erst versteht es, dann spricht es."
     ],
     [
      "Wie oft sollen wir üben?",
-     "Am besten kurz und oft. Probiert die 15-Minuten-Aktivität ein- bis zweimal pro Woche aus und nutzt die Wörter im Alltag für ein paar Sekunden."
+     "Am besten wenig, aber oft. Probiert die 15-Minuten-Aktivität ein- bis zweimal pro Woche aus und nutzt die Wörter im Alltag für ein paar Sekunden."
     ]
    ],
-   "fact": "Wechselseitige Momente zwischen Erwachsenen und kleinen Kindern, zum Beispiel abwechselnd mit Worten und Gesten, fördern die Sprachentwicklung und das Lernen.",
+   "fact": "Wechselseitiger Austausch zwischen Erwachsenen und kleinen Kindern, zum Beispiel abwechselnd mit Worten und Gesten, hilft beim Aufbau von Sprache und Lernen.",
    "fact_src": {
     "name": "Harvard Center on the Developing Child: Serve and Return",
     "url": "https://developingchild.harvard.edu/science/key-concepts/serve-and-return/"
-   }
+   },
+   "boosted": "2026-12-11",
+   "title_history": [
+    {
+     "date": "2026-12-11",
+     "old": "Cómo enseñar hola, adiós, por favor y gracias en inglés a un niño",
+     "impressions": 17,
+     "position": 10
+    }
+   ]
   },
   "it": {
    "slug": "insegnare-hello-goodbye-please-thank-you-inglese",
-   "title": "Hello, goodbye, please, thank you in inglese | Learn with Ian",
-   "h1": "Come insegno a un bambino della scuola dell'infanzia a dire hello, goodbye, please e thank you in inglese?",
-   "desc": "Attività gratis di 15 minuti per bambini da 2 a 6 anni: pratica hello, goodbye, please e thank you in inglese con peluche e merende finte.",
-   "answer": "Insegna le quattro parole in momenti brevi e reali. Saluta con la mano per <b>hello</b> e <b>goodbye</b>, e di' <b>please</b> e <b>thank you</b> quando vi passate qualcosa. Prima un peluche dà l'esempio, poi tocca al tuo bambino. Pochi minuti felici al giorno bastano per bambini da 2 a 6 anni.",
+   "title": "Insegna hello, goodbye, please, thank you in inglese | Learn with Ian",
+   "h1": "Come insegno a un bambino in età prescolare a dire ciao, arrivederci, per favore e grazie in inglese?",
+   "desc": "Attività gratis di 15 minuti per bambini da 2 a 6 anni: per imparare hello, goodbye, please e thank you in inglese giocando con peluche e merende finte.",
+   "answer": "Per insegnare <b>hello</b>, <b>goodbye</b>, <b>please</b> e <b>thank you</b> in inglese, esercita ogni parola in un momento breve e reale. Saluta con la mano, e chiedi e dai le cose dicendo la parola. Prima un peluche fa da esempio, poi tocca al tuo bambino; bastano pochi minuti felici al giorno per bambini da 2 a 6 anni.",
    "steps": [
-    "Siediti con un peluche e salutalo con la mano. Di' &ldquo;<b>Hello!</b>&rdquo; con un grande sorriso e lascia che il tuo bambino saluti a sua volta.",
+    "Siediti con un peluche e salutalo con la mano. Di' &ldquo;<b>Hello!</b>&rdquo; con un gran sorriso e lascia che il tuo bambino saluti a sua volta.",
     "Fai chiedere al peluche un giocattolo o una merenda finta: &ldquo;<b>Please!</b>&rdquo; Unisci le mani e poi consegnalo.",
     "Quando il peluche lo riceve, di' &ldquo;<b>Thank you!</b>&rdquo; Poi scambiatevi i ruoli: il tuo bambino chiede con &ldquo;please&rdquo; e tu rispondi con &ldquo;thank you&rdquo;.",
-    "Organizzate una festa del tè con i giocattoli morbidi. Ognuno arriva (&ldquo;Hello!&rdquo;), chiede (&ldquo;Please&rdquo;), ringrazia e se ne va (&ldquo;<b>Goodbye!</b>&rdquo;).",
-    "Concludi salutando ogni giocattolo con la mano e usa le quattro parole in momenti reali, come sulla porta di casa o a tavola."
+    "Organizzate una festa del tè con i peluche. Ognuno arriva (&ldquo;Hello!&rdquo;), chiede (&ldquo;Please&rdquo;), ringrazia e se ne va (&ldquo;<b>Goodbye!</b>&rdquo;).",
+    "Finisci salutando con la mano ogni giocattolo e usa le quattro parole nei momenti di ogni giorno, per esempio alla porta o all'ora di pranzo."
    ],
    "tips": [
-    "Più facile per i bambini di 2 anni: parti solo con hello e goodbye e accetta come risposta un saluto con la mano, un sorriso o un suono.",
-    "Più difficile per i bambini di 5 o 6 anni: aggiungi &ldquo;How are you?&rdquo; e &ldquo;You&rsquo;re welcome&rdquo;, oppure inventate una breve scena con due giocattoli che parlano.",
-    "Errore comune: obbligare il bambino a dire le parole o correggerlo con durezza. Dai l'esempio con affetto e continua a giocare."
+    "Più facile per bambini di 2 anni: inizia solo con hello e goodbye, e accetta un saluto con la mano, un sorriso o un suono.",
+    "Più difficile per bambini di 5-6 anni: aggiungi &ldquo;How are you?&rdquo; e &ldquo;You&rsquo;re welcome&rdquo;, oppure inventate una scenetta breve con due giocattoli che conversano.",
+    "Errore comune: costringere il bambino a dire le parole o correggerlo con durezza. Dai l'esempio con affetto e continua a giocare."
    ],
    "faq": [
     [
      "Il mio bambino può mescolare l'inglese con la nostra lingua?",
-     "Sì. Mescolare le lingue è normale. Lascia che usi quella che preferisce e continua a dire la parola in inglese con affetto. Il tuo esempio conta più di parlare in modo perfetto."
+     "Sì. Mescolare le lingue è normale. Lascia che usi quella che preferisce e continua a dire la parola in inglese con affetto. Il tuo esempio conta più del parlare in modo perfetto."
     ],
     [
-     "Il mio bambino è timido e non vuole parlare. Che cosa posso fare?",
-     "Anche salutare con la mano, annuire e indicare contano. Mantieni il gioco leggero, lascia parlare il peluche e dagli tempo. Prima si capisce, poi si parla."
+     "Il mio bambino è timido e non vuole parlare. Cosa faccio?",
+     "Anche salutare con la mano, annuire e indicare contano. Mantieni il gioco leggero, lascia parlare il peluche e dagli tempo. Prima si capisce e poi si parla."
     ],
     [
      "Ogni quanto dobbiamo esercitarci?",
-     "Meglio poco e spesso. Provate l'attività di 15 minuti una o due volte a settimana e usate le parole per pochi secondi nella vita di tutti i giorni."
+     "Meglio poco e spesso. Provate l'attività di 15 minuti una o due volte a settimana e usate le parole per qualche secondo nella vita di ogni giorno."
     ]
    ],
-   "fact": "Gli scambi di botta e risposta tra adulti e bambini piccoli, come darsi il turno con parole e gesti, aiutano a sviluppare il linguaggio e l'apprendimento.",
+   "fact": "Le interazioni di andata e ritorno tra adulti e bambini piccoli, come darsi il turno con parole e gesti, aiutano a sviluppare il linguaggio e l'apprendimento.",
    "fact_src": {
     "name": "Harvard Center on the Developing Child: Serve and Return",
     "url": "https://developingchild.harvard.edu/science/key-concepts/serve-and-return/"
-   }
+   },
+   "boosted": "2026-12-11",
+   "title_history": [
+    {
+     "date": "2026-12-11",
+     "old": "Cómo enseñar hola, adiós, por favor y gracias en inglés a un niño",
+     "impressions": 17,
+     "position": 10
+    }
+   ]
   }
  },
  {
@@ -6669,37 +6696,37 @@
   },
   "fr": {
    "slug": "livres-illustres-apprendre-anglais-tout-petit",
-   "title": "Enseigner l'anglais avec des livres illustrés | Learn with Ian",
-   "h1": "Comment utiliser des livres illustrés pour enseigner l'anglais à un tout-petit ?",
-   "desc": "Guide gratuit de 15 minutes pour les enfants de 2 à 6 ans : lire des livres illustrés en anglais en montrant, nommant et répétant, avec ce que vous avez déjà.",
-   "answer": "Choisissez un livre aux images grandes et claires. Montrez du doigt, dites un mot en anglais, puis faites une pause pour que votre enfant réponde comme il le peut. Parlez des images plutôt que de lire le texte, et relisez le même livre un autre jour. Cela convient aux enfants de 2 à 6 ans.",
+   "title": "Livres illustrés : l'anglais pour un petit enfant | Learn with Ian",
+   "h1": "Comment utiliser des livres illustrés pour apprendre l'anglais à un petit enfant ?",
+   "desc": "Guide gratuit de 15 minutes pour enfants de 2 à 6 ans : montrez, nommez et répétez en anglais avec les livres illustrés que vous avez déjà.",
+   "answer": "Choisissez un livre aux images grandes et claires. Montrez une image, dites un mot en anglais, puis faites une pause pour que votre enfant réponde comme il peut. Parlez des images plutôt que de lire le texte, et relisez le même livre un autre jour. Cela convient aux enfants de 2 à 6 ans.",
    "steps": [
     "Choisissez un livre illustré que vous avez déjà, avec de grandes images claires d'objets du quotidien. Il peut être dans n'importe quelle langue, car vous décrirez les images en anglais.",
-    "Installez-vous tout près de votre enfant et regardez la couverture. Montrez du doigt et dites, par exemple, <b>&ldquo;Look, a dog!&rdquo;</b>",
+    "Asseyez-vous tout près et regardez la couverture. Montrez du doigt et dites, par exemple : <b>&ldquo;Look, a dog!&rdquo;</b>",
     "Avancez page par page. Montrez, nommez une chose en anglais, puis faites une pause pour que votre enfant montre du doigt, dise un mot ou fasse un bruit.",
     "Posez des questions simples comme <b>&ldquo;Where is the cat?&rdquo;</b> et laissez votre enfant le trouver. Encouragez chaque essai.",
     "Terminez en cherchant les mêmes choses dans la pièce, par exemple une tasse ou une chaussure, et nommez-les en anglais."
    ],
    "tips": [
-    "Plus facile pour les enfants de 2 ans : utilisez seulement deux ou trois pages, nommez trois mots et laissez votre enfant tourner les pages.",
-    "Plus difficile pour les 5 et 6 ans : demandez <b>&ldquo;What happens next?&rdquo;</b> et encouragez les phrases courtes comme <b>&ldquo;The dog is big.&rdquo;</b>",
-    "Erreur fréquente : traduire chaque mot ou interroger l'enfant comme à un examen. Gardez une ambiance de jeu, pas de test."
+    "Plus facile pour les enfants de 2 ans : utilisez seulement deux ou trois pages, ne nommez que trois mots et laissez votre enfant tourner les pages.",
+    "Plus difficile pour les enfants de 5 et 6 ans : demandez <b>&ldquo;What happens next?&rdquo;</b> et encouragez votre enfant à dire de courtes phrases comme <b>&ldquo;The dog is big.&rdquo;</b>",
+    "Erreur fréquente : traduire chaque mot ou poser des questions comme à un examen. Gardez une ambiance de jeu, pas de test."
    ],
    "faq": [
     [
      "Ai-je besoin de livres écrits en anglais ?",
-     "Non. N'importe quel livre aux images claires convient. Vous pouvez nommer et commenter en anglais ce que vous voyez, même si le texte imprimé est dans une autre langue."
+     "Non. N'importe quel livre aux images claires convient. Vous pouvez nommer et commenter ce que vous voyez en anglais, même si le texte imprimé est dans une autre langue."
     ],
     [
      "Dois-je lire tous les mots de la page ?",
-     "Ce n'est pas nécessaire. Pour les tout-petits, quelques mots et phrases courtes en anglais sur les images suffisent. Votre voix, le geste de montrer et les pauses comptent plus que de finir le texte."
+     "Ce n'est pas nécessaire. Pour les petits, quelques mots et phrases courtes en anglais sur les images suffisent. Votre voix, votre doigt qui montre et vos pauses comptent plus que de finir le texte."
     ],
     [
-     "Et si mon enfant ne reste pas en place ?",
-     "Faites court et laissez-le bouger. Arrêtez quand son intérêt baisse. Quinze minutes, ce peut être plusieurs petits moments dans la journée."
+     "Et si mon enfant n'arrive pas à rester en place ?",
+     "Faites court et laissez-le bouger. Arrêtez quand son intérêt retombe. Quinze minutes peuvent être plusieurs petits moments répartis dans la journée."
     ]
    ],
-   "fact": "Les jeunes enfants apprennent grâce aux échanges avec un adulte attentionné, comme parler, montrer et répondre. C'est exactement ce qui se passe quand vous partagez un livre illustré.",
+   "fact": "Les jeunes enfants apprennent grâce aux échanges réciproques avec un adulte bienveillant, comme parler, montrer du doigt et répondre. C'est exactement ce qui se passe quand vous partagez un livre illustré.",
    "fact_src": {
     "name": "Harvard Center on the Developing Child: Serve and Return",
     "url": "https://developingchild.harvard.edu/science/key-concepts/serve-and-return/"
@@ -6707,34 +6734,34 @@
   },
   "de": {
    "slug": "bilderbuecher-englisch-beibringen-kleinkind",
-   "title": "Mit Bilderbüchern Englisch lernen: so geht's | Learn with Ian",
+   "title": "Kleinkind Englisch beibringen mit Bilderbüchern | Learn with Ian",
    "h1": "Wie bringe ich meinem Kleinkind mit Bilderbüchern Englisch bei?",
-   "desc": "Kostenlose 15-Minuten-Anleitung für Kinder von 2 bis 6 Jahren: Bilderbücher auf Englisch zeigen, benennen und wiederholen, mit Büchern, die du schon hast.",
-   "answer": "Wähle ein Buch mit großen, klaren Bildern. Zeige auf ein Bild, sage ein Wort auf Englisch und mache eine Pause, damit dein Kind auf seine Weise antworten kann. Sprich mehr über die Bilder, als den Text vorzulesen, und lies dasselbe Buch an anderen Tagen noch einmal. Das passt für Kinder von 2 bis 6 Jahren.",
+   "desc": "Kostenlose 15-Minuten-Anleitung für Kinder von 2 bis 6 Jahren: Mit Bilderbüchern, die du schon hast, zeigen, benennen und wiederholen.",
+   "answer": "Wähle ein Buch mit großen, klaren Bildern. Zeige auf ein Bild, sag ein Wort auf Englisch und mach eine Pause, damit dein Kind auf seine Weise antworten kann. Sprich mehr über die Bilder als über den Text und lies dasselbe Buch an anderen Tagen noch einmal. Das passt für Kinder von 2 bis 6 Jahren.",
    "steps": [
     "Wähle ein Bilderbuch, das du schon hast, mit großen, klaren Bildern von Dingen aus dem Alltag. Es kann in jeder Sprache sein, denn du beschreibst die Bilder auf Englisch.",
-    "Setzt euch nah zusammen und schaut euch das Titelbild an. Zeige darauf und sage zum Beispiel <b>&ldquo;Look, a dog!&rdquo;</b>",
-    "Blättert Seite für Seite weiter. Zeige auf etwas, nenne es auf Englisch und mache dann eine Pause, damit dein Kind zeigen, ein Wort sagen oder ein Geräusch machen kann.",
-    "Stelle einfache Fragen wie <b>&ldquo;Where is the cat?&rdquo;</b> und lass dein Kind die Antwort suchen. Freu dich über jeden Versuch.",
+    "Setzt euch nah zusammen und schaut euch das Titelbild an. Zeige darauf und sag zum Beispiel <b>&ldquo;Look, a dog!&rdquo;</b>",
+    "Geht Seite für Seite weiter. Zeige auf etwas, nenne es auf Englisch und mach eine Pause, damit dein Kind zeigen, ein Wort sagen oder ein Geräusch machen kann.",
+    "Stelle einfache Fragen wie <b>&ldquo;Where is the cat?&rdquo;</b> und lass dein Kind die Antwort finden. Freu dich über jeden Versuch.",
     "Zum Schluss sucht ihr dieselben Dinge im Zimmer, zum Beispiel eine Tasse oder einen Schuh, und du nennst sie auf Englisch."
    ],
    "tips": [
-    "Leichter für 2-Jährige: Nehmt nur zwei oder drei Seiten, nenne nur drei Wörter und lass dein Kind die Seiten umblättern.",
-    "Schwerer für 5- und 6-Jährige: Frage <b>&ldquo;What happens next?&rdquo;</b> und ermuntere dein Kind zu kurzen Sätzen wie <b>&ldquo;The dog is big.&rdquo;</b>",
-    "Häufiger Fehler: jedes Wort übersetzen oder dein Kind wie in einer Prüfung abfragen. Haltet es spielerisch, wie ein Spiel, nicht wie einen Test."
+    "Leichter für 2-Jährige: Nimm nur zwei oder drei Seiten, nenne nur drei Wörter und lass dein Kind die Seiten umblättern.",
+    "Schwieriger für 5- und 6-Jährige: Frage <b>&ldquo;What happens next?&rdquo;</b> und ermuntere dein Kind zu kurzen Sätzen wie <b>&ldquo;The dog is big.&rdquo;</b>",
+    "Häufiger Fehler: jedes Wort übersetzen oder dein Kind wie in einer Prüfung abfragen. Halte es spielerisch, nicht wie einen Test."
    ],
    "faq": [
     [
      "Brauche ich Bücher, die auf Englisch geschrieben sind?",
-     "Nein. Jedes Bilderbuch mit klaren Bildern passt. Du kannst auf Englisch benennen und erzählen, was ihr seht, auch wenn der gedruckte Text in einer anderen Sprache ist."
+     "Nein. Jedes Bilderbuch mit klaren Bildern eignet sich. Du kannst auf Englisch benennen und erzählen, was ihr seht, auch wenn der gedruckte Text in einer anderen Sprache ist."
     ],
     [
      "Muss ich alle Wörter auf der Seite vorlesen?",
-     "Nein, das ist nicht nötig. Für die Kleinen reichen kurze Wörter und Sätze auf Englisch zu den Bildern. Deine Stimme, das Zeigen und die Pausen sind wichtiger, als den Text zu Ende zu lesen."
+     "Das ist nicht nötig. Für die Kleinen reichen kurze Wörter und Sätze auf Englisch zu den Bildern. Deine Stimme, das Zeigen und die Pausen sind wichtiger, als den Text zu Ende zu lesen."
     ],
     [
-     "Was ist, wenn mein Kind nicht stillsitzt?",
-     "Haltet es kurz und lass dein Kind sich bewegen. Hör auf, wenn das Interesse nachlässt. Fünfzehn Minuten können auch aus mehreren kleinen Momenten über den Tag bestehen."
+     "Was ist, wenn mein Kind nicht stillsitzen kann?",
+     "Halte es kurz und lass dein Kind sich bewegen. Hör auf, wenn das Interesse nachlässt. Fünfzehn Minuten können auch aus ein paar kleinen Momenten über den Tag verteilt bestehen."
     ]
    ],
    "fact": "Kleine Kinder lernen im Hin und Her mit einem liebevollen Erwachsenen, zum Beispiel beim Sprechen, Zeigen und Antworten. Genau das passiert, wenn ihr gemeinsam ein Bilderbuch anschaut.",
@@ -6745,37 +6772,37 @@
   },
   "it": {
    "slug": "libri-illustrati-per-insegnare-inglese-ai-bambini",
-   "title": "Come insegnare l'inglese con i libri illustrati | Learn with Ian",
+   "title": "Libri illustrati per insegnare l'inglese ai piccoli | Learn with Ian",
    "h1": "Come uso i libri illustrati per insegnare l'inglese a un bambino piccolo?",
-   "desc": "Guida gratis di 15 minuti per bambini da 2 a 6 anni: leggi libri illustrati in inglese indicando, nominando e ripetendo, con quello che hai già.",
-   "answer": "Scegli un libro con immagini grandi e chiare. Indica, di' una parola in inglese e fai una pausa, così il tuo bambino può rispondere come riesce. Parla delle immagini più che leggere il testo e ripeti lo stesso libro in altri giorni. Va bene per bambini da 2 a 6 anni.",
+   "desc": "Guida gratis di 15 minuti per bambini da 2 a 6 anni: usa i libri illustrati che hai già per parlare in inglese, indicando, nominando e ripetendo.",
+   "answer": "Scegli un libro con immagini grandi e chiare. Indica un'immagine, di' una parola in inglese e fai una pausa, così il tuo bambino può rispondere come riesce. Parla delle immagini più che del testo e ripeti lo stesso libro in altri giorni. Va bene per bambini da 2 a 6 anni.",
    "steps": [
-    "Scegli un libro illustrato che hai già, con immagini grandi e chiare di cose di ogni giorno. Può essere in qualsiasi lingua, perché descriverai le immagini in inglese.",
+    "Scegli un libro illustrato che hai già, con immagini grandi e chiare di cose di tutti i giorni. Può essere in qualsiasi lingua, perché descriverai le immagini in inglese.",
     "Sedetevi vicini e guardate la copertina. Indica e di', per esempio, <b>&ldquo;Look, a dog!&rdquo;</b>",
-    "Andate avanti pagina per pagina. Indica, nomina una cosa in inglese e fai una pausa, così il tuo bambino può indicare, dire una parola o fare un suono.",
-    "Fai domande semplici come <b>&ldquo;Where is the cat?&rdquo;</b> e lascia che lo trovi. Festeggia ogni tentativo.",
+    "Andate avanti pagina per pagina. Indica, nomina una cosa in inglese e fai una pausa, così il bambino può indicare, dire una parola o fare un suono.",
+    "Fai domande semplici come <b>&ldquo;Where is the cat?&rdquo;</b> e lascia che il bambino lo cerchi. Festeggia ogni tentativo.",
     "Finisci cercando le stesse cose per la stanza, per esempio una tazza o una scarpa, e nominale in inglese."
    ],
    "tips": [
     "Più facile per i bambini di 2 anni: usa solo due o tre pagine, nomina solo tre parole e lascia che sia il bambino a girare le pagine.",
-    "Più difficile per i bambini di 5 e 6 anni: chiedi <b>&ldquo;What happens next?&rdquo;</b> e incoraggialo a dire frasi brevi come <b>&ldquo;The dog is big.&rdquo;</b>",
+    "Più difficile per i bambini di 5 e 6 anni: chiedi <b>&ldquo;What happens next?&rdquo;</b> e incoraggiali a dire frasi brevi come <b>&ldquo;The dog is big.&rdquo;</b>",
     "Errore comune: tradurre ogni parola o fare domande come in un'interrogazione. Mantieni un clima di gioco, non di verifica."
    ],
    "faq": [
     [
-     "Mi servono libri scritti in inglese?",
+     "Ho bisogno di libri scritti in inglese?",
      "No. Va bene qualsiasi libro con immagini chiare. Puoi nominare e commentare in inglese quello che vedete, anche se il testo stampato è in un'altra lingua."
     ],
     [
      "Devo leggere tutte le parole della pagina?",
-     "Non serve. Per i più piccoli bastano parole e frasi brevi in inglese sulle immagini. La tua voce, il gesto di indicare e le pause contano più che finire il testo."
+     "Non è necessario. Per i più piccoli bastano parole e frasi brevi in inglese sulle immagini. La tua voce, il gesto di indicare e le pause contano più di finire il testo."
     ],
     [
      "E se il mio bambino non sta fermo?",
      "Fai in modo breve e lascia che si muova. Fermati quando l'interesse cala. Quindici minuti possono essere tanti piccoli momenti durante la giornata."
     ]
    ],
-   "fact": "I bambini piccoli imparano negli scambi di andata e ritorno con un adulto affettuoso, come parlare, indicare e rispondere, proprio quello che succede quando si condivide un libro illustrato.",
+   "fact": "I bambini piccoli imparano negli scambi di andata e ritorno con un adulto affettuoso, come parlare, indicare e rispondere, proprio quello che succede quando condividi un libro illustrato.",
    "fact_src": {
     "name": "Harvard Center on the Developing Child: Serve and Return",
     "url": "https://developingchild.harvard.edu/science/key-concepts/serve-and-return/"
