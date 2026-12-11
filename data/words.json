@@ -1462,9 +1462,9 @@
   "pt": {
    "slug": "jardim-em-ingles",
    "topic": "Jardim",
-   "title": "O jardim em inglês para crianças: 6 palavras com pronúncia | Learn with Ian",
+   "title": "Jardim em inglês se diz garden: palavras com pronúncia | Learn with Ian",
    "h1": "O jardim em inglês para crianças",
-   "desc": "O jardim e as plantas em inglês para crianças de 2 a 6 anos: 6 palavras com o significado e como se pronunciam, frases fáceis e um desenho animado grátis.",
+   "desc": "Jardim em inglês é garden. Veja 6 palavras das plantas com significado e pronúncia, frases fáceis e um desenho animado grátis para crianças de 2 a 6 anos.",
    "lead": "Seis palavras em inglês para falar de como uma planta cresce, com o que significam e como se falam. Leia a lista com seu filho, assistam ao episódio e repitam juntos.",
    "words": [
     {
@@ -1517,7 +1517,7 @@
     "Conte a ordem nos dedos: seed, soil, water, sun, plant. Seu filho repete com você.",
     "Não corrija a pronúncia. Repita a palavra com calma e continue brincando."
    ],
-   "answer": "O jardim em inglês se diz <b>garden</b>, e as palavras básicas são <b>sun</b> (sol), <b>seed</b> (semente), <b>water</b> (água) e <b>plant</b> (planta). Você também pode ensinar <b>soil</b> (terra) e <b>grow</b> (crescer) para contar como uma planta nasce.",
+   "answer": "Jardim em inglês se diz <b>garden</b>. Para falar das plantas, use <b>sun</b> (sol), <b>seed</b> (semente), <b>water</b> (água) e <b>plant</b> (planta). Para contar como uma planta nasce, ensine também <b>soil</b> (terra) e <b>grow</b> (crescer).",
    "faq": [
     {
      "q": "Com que idade as crianças podem aprender as palavras do jardim em inglês?",
@@ -1530,6 +1530,15 @@
     {
      "q": "Como ajudar a criança a lembrar de <b>grow</b> e <b>seed</b>?",
      "a": "Use gestos: agache para <b>seed</b> e vá se levantando devagar enquanto diz <b>grow</b>. Depois repitam a frase <b>The sun helps it grow</b> como uma brincadeira de um minuto. Poucas repetições por dia ajudam as palavras a ficarem na memória."
+    }
+   ],
+   "boosted": "2026-12-12",
+   "title_history": [
+    {
+     "date": "2026-12-12",
+     "old": "O jardim em inglês para crianças: 6 palavras com pronúncia | Learn with Ian",
+     "impressions": 3,
+     "position": 11.7
     }
    ]
   },

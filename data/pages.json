@@ -7761,9 +7761,9 @@
   "en": {
    "slug": "supermarket-activities-for-preschoolers",
    "topic": "Supermarket",
-   "title": "Supermarket Activities for Preschoolers: Free 15-Minute Pretend Shop | Learn with Ian",
+   "title": "Supermarket Activities for Preschoolers: Free 15-Minute Pretend Play | Learn with Ian",
    "h1": "Supermarket Activities for Preschoolers: a 15-Minute Pretend Shop",
-   "desc": "Free supermarket activities for preschoolers, ages 2 to 6. Set up a pretend shop, name foods in English and say in the cart or in the bag. Free printables included.",
+   "desc": "Free 15-minute supermarket activity for preschoolers, ages 2 to 6. Name apple, banana, bread and milk in English and say in the cart or in the bag at home or in class.",
    "learns": "Children name supermarket foods in English (apple, banana, bread and milk) and say where they go: in the cart and in the bag.",
    "words": [
     "apple",
@@ -7790,7 +7790,7 @@
     "<b>Older children:</b> ask for two foods at once (&ldquo;Apple and milk, please&rdquo;), or let the child be the shopper and say the whole sentence: &ldquo;The banana is in the bag.&rdquo;",
     "<b>Mixed group:</b> pair a younger child with an older one. The older child asks, the younger child finds the food, and they say &ldquo;In the cart!&rdquo; together."
    ],
-   "answer": "Supermarket Activities for Preschoolers: a 15-Minute Pretend Shop is a free activity for ages 2 to 6. In about 15 minutes, children name apple, banana, bread and milk in English and say they go in the cart and the bag.",
+   "answer": "This supermarket activity for preschoolers is a free 15-minute pretend play for ages 2 to 6. Children name <b>apple</b>, <b>banana</b>, <b>bread</b> and <b>milk</b> in English. Then they say that each one goes in the <b>cart</b> or in the <b>bag</b>.",
    "faq": [
     [
      "Can a 2-year-old do this pretend shop?",
@@ -7809,7 +7809,16 @@
    "fact_src": {
     "name": "NAEYC: Play",
     "url": "https://www.naeyc.org/resources/topics/play"
-   }
+   },
+   "boosted": "2026-12-12",
+   "title_history": [
+    {
+     "date": "2026-12-12",
+     "old": "Supermarket Activities for Preschoolers: Free 15-Minute Pretend Shop | Learn with Ian",
+     "impressions": 4,
+     "position": 12.2
+    }
+   ]
   },
   "es": {
    "slug": "actividades-de-supermercado-en-ingles",
