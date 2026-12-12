@@ -689,5 +689,215 @@
   "evidence": "google",
   "es": "sonidos de animales",
   "pt": "sons de animais"
+ },
+ {
+  "id": "halloween",
+  "name": {
+   "en": "Halloween"
+  },
+  "words": [
+   "pumpkin",
+   "ghost",
+   "bat",
+   "witch",
+   "spider",
+   "moon",
+   "costume",
+   "candy"
+  ],
+  "by": "auto",
+  "added": "2026-12-12",
+  "evidence": "google",
+  "es": "halloween",
+  "pt": "halloween"
+ },
+ {
+  "id": "easter",
+  "name": {
+   "en": "Easter"
+  },
+  "words": [
+   "egg",
+   "bunny",
+   "basket",
+   "chocolate",
+   "chick",
+   "flower",
+   "grass",
+   "hunt"
+  ],
+  "by": "auto",
+  "added": "2026-12-12",
+  "evidence": "google",
+  "es": "pascua",
+  "pt": "páscoa"
+ },
+ {
+  "id": "five-senses",
+  "name": {
+   "en": "Five Senses"
+  },
+  "words": [
+   "see",
+   "hear",
+   "smell",
+   "taste",
+   "touch",
+   "eyes",
+   "ears",
+   "nose"
+  ],
+  "by": "auto",
+  "added": "2026-12-12",
+  "evidence": "google",
+  "es": "los cinco sentidos",
+  "pt": "cinco sentidos"
+ },
+ {
+  "id": "positions",
+  "name": {
+   "en": "Where Is It? Positions"
+  },
+  "words": [
+   "in",
+   "on",
+   "under",
+   "behind",
+   "next to",
+   "between",
+   "inside",
+   "outside"
+  ],
+  "by": "auto",
+  "added": "2026-12-12",
+  "evidence": "google",
+  "es": "preposiciones de lugar",
+  "pt": "preposições de lugar"
+ },
+ {
+  "id": "travel",
+  "name": {
+   "en": "Travel"
+  },
+  "words": [
+   "suitcase",
+   "ticket",
+   "passport",
+   "map",
+   "hotel",
+   "airport",
+   "camera",
+   "hat"
+  ],
+  "by": "auto",
+  "added": "2026-12-12",
+  "evidence": "google",
+  "es": "viaje",
+  "pt": "viagem"
+ },
+ {
+  "id": "pirates",
+  "name": {
+   "en": "Pirates"
+  },
+  "words": [
+   "pirate",
+   "ship",
+   "treasure",
+   "map",
+   "parrot",
+   "flag",
+   "island",
+   "captain"
+  ],
+  "by": "auto",
+  "added": "2026-12-12",
+  "evidence": "google",
+  "es": "piratas",
+  "pt": "piratas"
+ },
+ {
+  "id": "circus",
+  "name": {
+   "en": "Circus"
+  },
+  "words": [
+   "clown",
+   "tent",
+   "balloon",
+   "elephant",
+   "magician",
+   "juggler",
+   "lion",
+   "ticket"
+  ],
+  "by": "auto",
+  "added": "2026-12-12",
+  "evidence": "google",
+  "es": "circo",
+  "pt": "circo"
+ },
+ {
+  "id": "swimming-pool",
+  "name": {
+   "en": "Swimming Pool"
+  },
+  "words": [
+   "pool",
+   "swim",
+   "towel",
+   "swimsuit",
+   "goggles",
+   "float",
+   "splash",
+   "water"
+  ],
+  "by": "auto",
+  "added": "2026-12-12",
+  "evidence": "google",
+  "es": "piscina",
+  "pt": "piscina"
+ },
+ {
+  "id": "picnic",
+  "name": {
+   "en": "Picnic"
+  },
+  "words": [
+   "blanket",
+   "basket",
+   "sandwich",
+   "juice",
+   "apple",
+   "napkin",
+   "sun",
+   "grass"
+  ],
+  "by": "auto",
+  "added": "2026-12-12",
+  "evidence": "google",
+  "es": "picnic",
+  "pt": "piquenique"
+ },
+ {
+  "id": "bakery",
+  "name": {
+   "en": "Bakery"
+  },
+  "words": [
+   "bread",
+   "cake",
+   "cookie",
+   "bun",
+   "pie",
+   "flour",
+   "oven",
+   "baker"
+  ],
+  "by": "auto",
+  "added": "2026-12-12",
+  "evidence": "google",
+  "es": "panadería",
+  "pt": "padaria"
  }
 ]

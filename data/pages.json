@@ -7930,10 +7930,10 @@
   "fr": {
    "slug": "activites-supermarche-en-anglais-pour-enfants",
    "topic": "Supermarché",
-   "title": "Activités de supermarché en anglais pour enfants | Learn with Ian",
+   "title": "Activités de supermarché en anglais : jeu gratuit | Learn with Ian",
    "h1": "Activités de supermarché en anglais pour enfants : le jeu du petit magasin",
-   "desc": "Activités de supermarché en anglais pour enfants de 2 à 6 ans. Installez un petit magasin et dites apple, milk, in the cart ou in the bag. Gratuit.",
-   "learns": "Les enfants disent en anglais des aliments du supermarché (apple, banana, bread et milk) et disent où ils vont : in the cart et in the bag.",
+   "desc": "Activité de supermarché en anglais pour enfants de 2 à 6 ans. Installez un petit magasin, nommez les aliments et dites in the cart ou in the bag. Gratuit.",
+   "learns": "Les enfants nomment des aliments du supermarché en anglais (apple, banana, bread et milk) et disent où ils vont : in the cart et in the bag.",
    "words": [
     "apple &middot; pomme",
     "banana &middot; banane",
@@ -7943,27 +7943,27 @@
     "bag &middot; sac"
    ],
    "need": [
-    "4 à 6 aliments de la cuisine, par exemple une pomme, une banane, du pain et un carton de lait fermé (ou des aliments jouets, ou des aliments dessinés sur du papier)",
-    "Un panier qui sert de chariot, et un sac",
-    "L'épisode Ian&rsquo;s Supermarket Trip (gratuit sur YouTube), si vous voulez commencer par une histoire"
+    "4 à 6 aliments de la cuisine, par exemple une pomme, une banane, du pain et une brique de lait fermée (ou des aliments de jouet, ou des aliments dessinés sur papier)",
+    "Un panier qui fait office de chariot, et un sac",
+    "L&rsquo;épisode Ian&rsquo;s Supermarket Trip (gratuit sur YouTube), si vous voulez commencer par une histoire"
    ],
    "steps": [
-    "Regardez d'abord Ian&rsquo;s Supermarket Trip ensemble, ou dites simplement les mots à voix haute : apple, banana, bread, milk. Montrez le panier et dites : &ldquo;This is our <b>cart</b>.&rdquo; Montrez le sac : &ldquo;This is our <b>bag</b>.&rdquo;",
-    "Posez les aliments sur une table ou par terre. C'est votre supermarché. Laissez les enfants s'approcher comme des clients.",
-    "Demandez : &ldquo;Can you find the <b>apple</b>?&rdquo; L'enfant la trouve, la lève et dit &ldquo;Apple!&rdquo; Aidez-le avec le mot si besoin.",
-    "Dites : &ldquo;Apple, in the <b>cart</b>!&rdquo; L'enfant la met dans le panier et le dit avec vous. Faites de même avec banana, bread et milk.",
-    "Maintenant, on range. Dites : &ldquo;In the <b>bag</b>!&rdquo; et l'enfant passe chaque aliment du panier au sac. À la fin, demandez : &ldquo;What is in the bag?&rdquo; Chaque enfant sort un aliment et le nomme."
+    "Regardez d&rsquo;abord Ian&rsquo;s Supermarket Trip ensemble, ou dites simplement les mots à voix haute : apple, banana, bread, milk. Montrez le panier et dites : &ldquo;This is our <b>cart</b>.&rdquo; Montrez le sac : &ldquo;This is our <b>bag</b>.&rdquo;",
+    "Posez les aliments sur une table ou par terre. C&rsquo;est votre supermarché. Laissez les enfants s&rsquo;approcher comme des clients.",
+    "Demandez : &ldquo;Can you find the <b>apple</b>?&rdquo; L&rsquo;enfant la trouve, la lève et dit &ldquo;Apple!&rdquo; Aidez-le avec le mot si besoin.",
+    "Dites : &ldquo;Apple, in the <b>cart</b>!&rdquo; L&rsquo;enfant la met dans le panier et le dit avec vous. Faites de même avec banana, bread et milk.",
+    "Maintenant, il faut ranger. Dites : &ldquo;In the <b>bag</b>!&rdquo; et l&rsquo;enfant passe chaque aliment du panier au sac. À la fin, demandez : &ldquo;What is in the bag?&rdquo; Chaque enfant sort un aliment et le nomme."
    ],
    "easy": [
-    "<b>Plus petits :</b> utilisez seulement deux ou trois aliments et laissez-les montrer du doigt ou vous donner l'aliment au lieu de parler. Restez près d'eux avec de vrais aliments, et choisissez des aliments jouets assez grands pour leurs petites mains.",
-    "<b>Plus grands :</b> demandez deux aliments à la fois (&ldquo;Apple and milk, please&rdquo;), ou laissez l'enfant être le client et dire la phrase entière : &ldquo;The banana is in the bag.&rdquo;",
-    "<b>Groupe mixte :</b> associez un enfant plus petit à un plus grand. Le plus grand demande, le plus petit trouve l'aliment, et ensemble ils disent &ldquo;In the cart!&rdquo;"
+    "<b>Plus petits :</b> utilisez seulement deux ou trois aliments et laissez-les montrer du doigt ou vous donner l&rsquo;aliment au lieu de parler. Restez près d&rsquo;eux si vous utilisez de vrais aliments, et choisissez des aliments de jouet assez grands pour leurs petites mains.",
+    "<b>Plus grands :</b> demandez deux aliments à la fois (&ldquo;Apple and milk, please&rdquo;), ou laissez l&rsquo;enfant jouer le client et dire la phrase entière : &ldquo;The banana is in the bag.&rdquo;",
+    "<b>Groupe mixte :</b> associez un petit à un plus grand. Le plus grand demande, le plus petit cherche l&rsquo;aliment, et ensemble ils disent &ldquo;In the cart!&rdquo;"
    ],
-   "answer": "Activités de supermarché pour les petits : un jeu du petit magasin de 15 minutes, gratuit, pour les enfants de 2 à 6 ans. En 15 minutes environ, les enfants disent en anglais apple, banana, bread et milk, et disent qu'ils vont in the cart et in the bag.",
+   "answer": "Activités de supermarché pour les enfants d'âge préscolaire : un jeu de petit magasin de 15 minutes, gratuit, pour les enfants de 2 à 6 ans. En 15 minutes environ, les enfants disent en anglais apple, banana, bread et milk, et ils disent que chaque aliment va dans le cart ou dans le bag.",
    "faq": [
     [
-     "Un enfant de 2 ans peut-il faire ce jeu du petit magasin ?",
-     "Oui. Un enfant de 2 ans peut montrer du doigt une apple ou une banana, dire le mot et la mettre dans le chariot ou dans le sac. Un mot à la fois suffit."
+     "Un enfant de 2 ans peut-il faire ce jeu de petit magasin ?",
+     "Oui. Un enfant de 2 ans peut montrer du doigt une apple ou une banana, dire le mot et la mettre dans le chariot ou dans le sac. Un mot à la fois, c'est bien assez."
     ],
     [
      "Et si mon enfant ne parle pas encore anglais ?",
@@ -7971,10 +7971,10 @@
     ],
     [
      "Comment l'utiliser en classe ou à la maison ?",
-     "Regardez l'épisode gratuit, puis installez un petit magasin avec de vrais aliments ou des aliments jouets, un chariot et un sac. Chacun son tour, chaque enfant choisit un aliment et dit où il va."
+     "Regardez l'épisode gratuit, puis installez un petit magasin avec de vrais aliments ou des aliments de jouet, un chariot et un sac. Chacun son tour, chaque enfant choisit un aliment et dit où il va."
     ]
    ],
-   "fact": "Le jeu symbolique offre aux jeunes enfants une façon naturelle d'essayer de nouveaux mots, de s'exercer aux gestes du quotidien et d'apprendre en faisant avec des personnes de confiance.",
+   "fact": "Le jeu symbolique offre aux jeunes enfants une manière naturelle d'essayer de nouveaux mots, de s'exercer aux gestes du quotidien et d'apprendre en faisant avec des personnes de confiance.",
    "fact_src": {
     "name": "NAEYC: Play",
     "url": "https://www.naeyc.org/resources/topics/play"
@@ -7983,51 +7983,51 @@
   "de": {
    "slug": "supermarkt-aktivitaeten-englisch-fuer-kinder",
    "topic": "Supermarkt",
-   "title": "Supermarkt auf Englisch: Gratis Kaufladen-Spiel | Learn with Ian",
+   "title": "Supermarkt-Aktivitäten auf Englisch: Gratis-Spiel | Learn with Ian",
    "h1": "Supermarkt-Aktivitäten auf Englisch für Kinder: Das Kaufladen-Spiel",
-   "desc": "Supermarkt auf Englisch für Kinder von 2 bis 6 Jahren: Richte einen Kaufladen ein, nenne Essen auf Englisch und sag in the cart oder in the bag. Gratis.",
-   "learns": "Die Kinder nennen Lebensmittel aus dem Supermarkt auf Englisch (apple, banana, bread und milk) und sagen, wohin sie kommen: in the cart und in the bag.",
+   "desc": "Supermarkt-Aktivität auf Englisch für Kinder von 2 bis 6 Jahren: Kaufladen aufbauen, Lebensmittel benennen, in the cart oder in the bag sagen. Gratis.",
+   "learns": "Die Kinder sagen Lebensmittel aus dem Supermarkt auf Englisch (apple, banana, bread und milk) und sagen, wohin sie kommen: in the cart und in the bag.",
    "words": [
     "apple &middot; Apfel",
     "banana &middot; Banane",
     "bread &middot; Brot",
     "milk &middot; Milch",
     "cart &middot; Einkaufswagen",
-    "bag &middot; Tüte"
+    "bag &middot; Tasche"
    ],
    "need": [
-    "4 bis 6 Lebensmittel aus der Küche, zum Beispiel ein Apfel, eine Banane, Brot und eine geschlossene Packung Milch (oder Spielzeuglebensmittel oder auf Papier gemalte Lebensmittel)",
-    "Ein Korb als Einkaufswagen und eine Tüte",
+    "4 bis 6 Lebensmittel aus der Küche, zum Beispiel ein Apfel, eine Banane, Brot und eine geschlossene Milchpackung (oder Spielzeuglebensmittel oder auf Papier gemalte Lebensmittel)",
+    "Ein Korb als Einkaufswagen und eine Tasche",
     "Die Folge Ian&rsquo;s Supermarket Trip (gratis auf YouTube), wenn du mit einer Geschichte beginnen möchtest"
    ],
    "steps": [
-    "Sieh dir zuerst mit den Kindern Ian&rsquo;s Supermarket Trip an, oder sprich die Wörter einfach laut aus: apple, banana, bread, milk. Zeige den Korb und sage: &ldquo;This is our <b>cart</b>.&rdquo; Zeige die Tüte: &ldquo;This is our <b>bag</b>.&rdquo;",
-    "Lege die Lebensmittel auf einen Tisch oder auf den Boden. Das ist dein Supermarkt. Lass die Kinder wie Kunden herantreten.",
-    "Frage: &ldquo;Can you find the <b>apple</b>?&rdquo; Das Kind findet den Apfel, hält ihn hoch und sagt &ldquo;Apple!&rdquo; Hilf bei Bedarf mit dem Wort.",
-    "Sage: &ldquo;Apple, in the <b>cart</b>!&rdquo; Das Kind legt den Apfel in den Korb und sagt es mit dir. Macht dasselbe mit banana, bread und milk.",
-    "Jetzt wird eingepackt. Sage: &ldquo;In the <b>bag</b>!&rdquo; und das Kind legt jedes Lebensmittel aus dem Korb in die Tüte. Frage am Ende: &ldquo;What is in the bag?&rdquo; Jedes Kind nimmt ein Lebensmittel heraus und nennt es."
+    "Schau dir zuerst mit den Kindern Ian&rsquo;s Supermarket Trip an oder sag die Wörter einfach laut: apple, banana, bread, milk. Zeig den Korb und sag: &ldquo;This is our <b>cart</b>.&rdquo; Zeig die Tasche: &ldquo;This is our <b>bag</b>.&rdquo;",
+    "Leg die Lebensmittel auf einen Tisch oder auf den Boden. Das ist dein Supermarkt. Lass die Kinder wie Kunden zum Tisch kommen.",
+    "Frag: &ldquo;Can you find the <b>apple</b>?&rdquo; Das Kind findet den Apfel, hält ihn hoch und sagt &ldquo;Apple!&rdquo; Hilf beim Wort, wenn es nötig ist.",
+    "Sag: &ldquo;Apple, in the <b>cart</b>!&rdquo; Das Kind legt den Apfel in den Korb und sagt es mit dir. Mach dasselbe mit banana, bread und milk.",
+    "Jetzt wird eingepackt. Sag: &ldquo;In the <b>bag</b>!&rdquo; Das Kind legt jedes Lebensmittel vom Korb in die Tasche. Frag am Ende: &ldquo;What is in the bag?&rdquo; Jedes Kind nimmt ein Lebensmittel heraus und benennt es."
    ],
    "easy": [
-    "<b>Jüngere Kinder:</b> Nimm nur zwei oder drei Lebensmittel und lass die Kinder zeigen oder dir das Lebensmittel reichen, statt zu sprechen. Bleib bei echtem Essen in der Nähe, und wähle Spielzeuglebensmittel, die groß genug für kleine Hände sind.",
-    "<b>Ältere Kinder:</b> Frag nach zwei Lebensmitteln auf einmal (&ldquo;Apple and milk, please&rdquo;), oder lass das Kind der Kunde sein und den ganzen Satz sagen: &ldquo;The banana is in the bag.&rdquo;",
-    "<b>Gemischte Gruppe:</b> Bring ein jüngeres Kind mit einem älteren zusammen. Das ältere Kind fragt, das jüngere sucht das Lebensmittel, und gemeinsam sagen sie &ldquo;In the cart!&rdquo;"
+    "<b>Jüngere Kinder:</b> Nimm nur zwei oder drei Lebensmittel und lass die Kinder zeigen oder dir das Lebensmittel reichen, statt zu sprechen. Bleib in der Nähe, wenn du echte Lebensmittel benutzt, und wähle Spielzeuglebensmittel, die groß genug für kleine Hände sind.",
+    "<b>Ältere Kinder:</b> Bitte um zwei Lebensmittel auf einmal (&ldquo;Apple and milk, please&rdquo;) oder lass das Kind der Kunde sein und den ganzen Satz sagen: &ldquo;The banana is in the bag.&rdquo;",
+    "<b>Gemischte Gruppe:</b> Bring ein jüngeres Kind mit einem älteren zusammen. Das ältere Kind bittet um das Lebensmittel, das jüngere sucht es, und gemeinsam sagen sie &ldquo;In the cart!&rdquo;"
    ],
-   "answer": "Supermarkt-Aktivitäten für Vorschulkinder: Das Kaufladen-Spiel ist eine kostenlose Aktivität für Kinder von 2 bis 6 Jahren. In etwa 15 Minuten nennen die Kinder auf Englisch apple, banana, bread und milk und sagen, wohin sie kommen: in the cart und in the bag.",
+   "answer": "Supermarkt-Aktivitäten für Vorschulkinder: Ein Kaufladen-Spiel von 15 Minuten ist eine kostenlose Aktivität für Kinder von 2 bis 6 Jahren. In etwa 15 Minuten sagen die Kinder auf Englisch <b>apple</b>, <b>banana</b>, <b>bread</b> und <b>milk</b>. Danach sagen sie, dass jedes Lebensmittel in the <b>cart</b> oder in the <b>bag</b> kommt.",
    "faq": [
     [
-     "Kann ein 2-jähriges Kind dieses Kaufladen-Spiel machen?",
-     "Ja. Ein 2-jähriges Kind kann auf einen Apfel oder eine Banane zeigen, das englische Wort sagen und das Lebensmittel in den Einkaufswagen oder in die Tüte legen. Ein Wort nach dem anderen reicht völlig."
+     "Kann ein 2-jähriges Kind bei diesem Kaufladen mitmachen?",
+     "Ja. Ein 2-jähriges Kind kann auf einen Apfel oder eine Banane zeigen, das englische Wort sagen und das Lebensmittel in den Einkaufswagen oder in die Tasche legen. Ein Wort nach dem anderen reicht völlig aus."
     ],
     [
      "Was ist, wenn mein Kind noch kein Englisch spricht?",
-     "Das ist kein Problem. Die Folge und die Spiele nutzen einfache, oft wiederholte Wörter wie apple, milk, cart und bag. Dein Kind kann zuhören, zeigen und nachsprechen, und es spricht, wenn es bereit ist."
+     "Das ist kein Problem. Die Folge und die Spiele verwenden einfache Wörter, die oft wiederholt werden, wie apple, milk, cart und bag. Dein Kind kann zuhören, zeigen und nachsprechen. Sprechen darf es, wenn es bereit ist."
     ],
     [
-     "Wie kann ich das in der Kita oder zu Hause nutzen?",
-     "Sieh dir die kostenlose Folge an und baue dann einen kleinen Kaufladen mit echten oder Spielzeuglebensmitteln, einem Einkaufswagen und einer Tüte auf. Die Kinder wählen abwechselnd ein Lebensmittel und sagen, wohin es kommt."
+     "Wie kann ich das in der Gruppe oder zu Hause einsetzen?",
+     "Schau dir die kostenlose Folge mit den Kindern an und baue einen kleinen Kaufladen mit echten oder Spielzeuglebensmitteln, einem Einkaufswagen und einer Tasche auf. Reihum wählt jedes Kind ein Lebensmittel und sagt, wohin es kommt."
     ]
    ],
-   "fact": "Rollenspiele geben kleinen Kindern eine natürliche Möglichkeit, neue Wörter auszuprobieren, Alltagsabläufe zu üben und beim Tun zu lernen, gemeinsam mit vertrauten Menschen.",
+   "fact": "Rollenspiele bieten kleinen Kindern eine natürliche Möglichkeit, neue Wörter auszuprobieren, Alltagsroutinen zu üben und durch eigenes Tun mit vertrauten Menschen zu lernen.",
    "fact_src": {
     "name": "NAEYC: Play",
     "url": "https://www.naeyc.org/resources/topics/play"
@@ -8038,49 +8038,49 @@
    "topic": "Supermercato",
    "title": "Attività al supermercato in inglese: gioco gratis | Learn with Ian",
    "h1": "Attività al supermercato in inglese per bambini: il gioco del negozietto",
-   "desc": "Attività al supermercato per bambini da 2 a 6 anni. Allestisci un negozietto, nomina gli alimenti in inglese e di' in the cart o in the bag. Gratis.",
-   "learns": "I bambini nominano gli alimenti del supermercato in inglese (apple, banana, bread e milk) e dicono dove vanno: in the cart e in the bag.",
+   "desc": "Attività al supermercato in inglese per bambini da 2 a 6 anni. Allestisci un negozietto e fai dire apple, banana, in the cart o in the bag. Gratis.",
+   "learns": "I bambini dicono in inglese i cibi del supermercato (apple, banana, bread e milk) e dicono dove vanno: in the cart e in the bag.",
    "words": [
     "apple &middot; mela",
     "banana &middot; banana",
     "bread &middot; pane",
     "milk &middot; latte",
     "cart &middot; carrello",
-    "bag &middot; sacchetto"
+    "bag &middot; borsa"
    ],
    "need": [
-    "Da 4 a 6 alimenti della cucina, per esempio una mela, una banana, del pane e una confezione di latte chiusa (oppure cibo giocattolo, o alimenti disegnati su carta)",
-    "Un cestino che faccia da carrello e un sacchetto",
-    "L'episodio Ian&rsquo;s Supermarket Trip (gratis su YouTube), se vuoi iniziare con una storia"
+    "Da 4 a 6 cibi della cucina, per esempio una mela, una banana, del pane e un cartone di latte chiuso (o cibo giocattolo, o cibi disegnati su un foglio)",
+    "Un cestino che faccia da carrello, e una borsa",
+    "L&rsquo;episodio Ian&rsquo;s Supermarket Trip (gratis su YouTube), se vuoi iniziare con una storia"
    ],
    "steps": [
-    "Guarda prima Ian&rsquo;s Supermarket Trip insieme ai bambini, oppure di' semplicemente ad alta voce le parole: apple, banana, bread, milk. Mostra il cestino e di': &ldquo;This is our <b>cart</b>.&rdquo; Mostra il sacchetto: &ldquo;This is our <b>bag</b>.&rdquo;",
-    "Metti gli alimenti su un tavolo o sul pavimento. Questo è il tuo supermercato. Lascia che i bambini si avvicinino come clienti.",
+    "Guarda prima Ian&rsquo;s Supermarket Trip insieme ai bambini, oppure di&rsquo; semplicemente le parole ad alta voce: apple, banana, bread, milk. Mostra il cestino e di&rsquo;: &ldquo;This is our <b>cart</b>.&rdquo; Mostra la borsa: &ldquo;This is our <b>bag</b>.&rdquo;",
+    "Metti i cibi su un tavolo o per terra. Questo è il tuo supermercato. Lascia che i bambini si avvicinino come clienti.",
     "Chiedi: &ldquo;Can you find the <b>apple</b>?&rdquo; Il bambino la trova, la alza e dice &ldquo;Apple!&rdquo; Aiutalo con la parola, se serve.",
-    "Di': &ldquo;Apple, in the <b>cart</b>!&rdquo; Il bambino la mette nel cestino e lo dice con te. Ripeti con banana, bread e milk.",
-    "Ora si mette tutto a posto. Di': &ldquo;In the <b>bag</b>!&rdquo; e il bambino sposta ogni alimento dal cestino al sacchetto. Alla fine chiedi: &ldquo;What is in the bag?&rdquo; Ogni bambino tira fuori un alimento e lo nomina."
+    "Di&rsquo;: &ldquo;Apple, in the <b>cart</b>!&rdquo; Il bambino la mette nel cestino e lo dice con te. Fai lo stesso con banana, bread e milk.",
+    "Ora si mette via la spesa. Di&rsquo;: &ldquo;In the <b>bag</b>!&rdquo; e il bambino passa ogni cibo dal cestino alla borsa. Alla fine chiedi: &ldquo;What is in the bag?&rdquo; Ogni bambino tira fuori un cibo e lo nomina."
    ],
    "easy": [
-    "<b>Più piccoli:</b> usa solo due o tre alimenti e lascia che indichino o ti passino l'alimento invece di parlare. Resta vicino se usi cibo vero e scegli cibo giocattolo abbastanza grande per le loro manine.",
-    "<b>Più grandi:</b> chiedi due alimenti insieme (&ldquo;Apple and milk, please&rdquo;), oppure lascia che il bambino faccia il cliente e dica la frase completa: &ldquo;The banana is in the bag.&rdquo;",
-    "<b>Gruppo misto:</b> abbina un bambino piccolo a uno più grande. Il più grande chiede, il più piccolo cerca l'alimento e insieme dicono &ldquo;In the cart!&rdquo;"
+    "<b>Più piccoli:</b> usa solo due o tre cibi e lascia che indichino il cibo o te lo diano, invece di parlare. Resta vicino se usi cibo vero e scegli cibo giocattolo abbastanza grande per le loro manine.",
+    "<b>Più grandi:</b> chiedi due cibi alla volta (&ldquo;Apple and milk, please&rdquo;), oppure lascia che il bambino faccia il cliente e dica la frase completa: &ldquo;The banana is in the bag.&rdquo;",
+    "<b>Gruppo misto:</b> metti insieme un bambino più piccolo e uno più grande. Il più grande chiede, il più piccolo cerca il cibo e insieme dicono &ldquo;In the cart!&rdquo;"
    ],
-   "answer": "Attività al supermercato per bambini in età prescolare: un negozietto di 15 minuti è un'attività gratis per bambini da 2 a 6 anni. In circa 15 minuti i bambini dicono in inglese apple, banana, bread e milk, e dicono che vanno in the cart e in the bag.",
+   "answer": "Attività al supermercato per la scuola dell&rsquo;infanzia: un negozietto di 15 minuti è un&rsquo;attività gratis da 2 a 6 anni. In circa 15 minuti i bambini dicono in inglese apple, banana, bread e milk, e dicono che vanno in the cart o in the bag.",
    "faq": [
     [
      "Un bambino di 2 anni può fare questo gioco del negozietto?",
-     "Sì. Un bambino di 2 anni può indicare una apple o una banana, dire la parola e metterla nel carrello o nel sacchetto. Una parola alla volta basta."
+     "Sì. Un bambino di 2 anni può indicare apple o banana, dire la parola e metterla nel carrello o nella borsa. Una parola alla volta è più che sufficiente."
     ],
     [
      "E se mio figlio non parla ancora inglese?",
-     "Va bene lo stesso. L'episodio e i giochi usano parole semplici e ripetute come apple, milk, cart e bag. Tuo figlio può ascoltare, indicare e imitare, e parlare quando è pronto."
+     "Non c&rsquo;è problema. L&rsquo;episodio e i giochi usano parole semplici e ripetute, come apple, milk, cart e bag. Tuo figlio può ascoltare, indicare e imitare, e parlare quando si sente pronto."
     ],
     [
-     "Come posso usarlo in classe o a casa?",
-     "Guarda l'episodio gratis, poi allestisci un negozietto con alimenti veri o giocattolo, un carrello e un sacchetto. A turno, ogni bambino sceglie un alimento e dice dove va."
+     "Come posso usare questa attività in classe o a casa?",
+     "Guarda l&rsquo;episodio gratis e prepara un negozietto con cibi veri o giocattolo, un carrello e una borsa. A turno, ogni bambino sceglie un cibo e dice dove va."
     ]
    ],
-   "fact": "Il gioco simbolico offre ai bambini piccoli un modo naturale per provare parole nuove, esercitare le routine di ogni giorno e imparare facendo con persone di cui si fidano.",
+   "fact": "Il gioco simbolico offre ai bambini piccoli un modo naturale per provare parole nuove, fare pratica con le routine di ogni giorno e imparare facendo, insieme a persone di cui si fidano.",
    "fact_src": {
     "name": "NAEYC: Play",
     "url": "https://www.naeyc.org/resources/topics/play"

@@ -25537,5 +25537,857 @@
     }
    ]
   }
+ },
+ {
+  "episode": "ian-s-sparkly-teeth",
+  "group": "fairy-tales",
+  "live_from": "2026-12-12",
+  "written_by": "robot",
+  "es": {
+   "slug": "cuentos-de-hadas-en-ingles",
+   "topic": "Cuentos de hadas",
+   "title": "Cuentos de hadas en inglés para niños: 8 palabras con pronunciación | Learn with Ian",
+   "h1": "Cuentos de hadas en inglés para niños",
+   "desc": "Cuentos de hadas en inglés para niños de 2 a 6 años: 8 palabras con su significado y cómo se pronuncian, frases fáciles y un dibujo animado gratis para escucharlas.",
+   "lead": "Ocho palabras de los cuentos de hadas en inglés, con lo que significan y cómo se dicen. Lee la lista con tu hijo, mira el episodio y repitan juntos.",
+   "words": [
+    {
+     "en": "king",
+     "tr": "rey",
+     "say": "king"
+    },
+    {
+     "en": "queen",
+     "tr": "reina",
+     "say": "cuin"
+    },
+    {
+     "en": "crown",
+     "tr": "corona",
+     "say": "craun"
+    },
+    {
+     "en": "castle",
+     "tr": "castillo",
+     "say": "CÁ-sol"
+    },
+    {
+     "en": "dragon",
+     "tr": "dragón",
+     "say": "DRÁ-gon"
+    },
+    {
+     "en": "fairy",
+     "tr": "hada",
+     "say": "FÉ-ri"
+    },
+    {
+     "en": "princess",
+     "tr": "princesa",
+     "say": "PRIN-ses"
+    },
+    {
+     "en": "wizard",
+     "tr": "mago",
+     "say": "UÍ-sard"
+    }
+   ],
+   "phrases": [
+    [
+     "The king has a crown.",
+     "El rey tiene una corona."
+    ],
+    [
+     "I see a dragon.",
+     "Veo un dragón."
+    ],
+    [
+     "The princess is in the castle.",
+     "La princesa está en el castillo."
+    ]
+   ],
+   "tips": [
+    "Cuenta un cuento corto en español y di en inglés solo los nombres: <b>king</b>, <b>queen</b>, <b>dragon</b>. Tu hijo los repite.",
+    "Hagan una corona con las manos sobre la cabeza y digan <b>crown</b>. Cada uno puede ser rey o reina.",
+    "No corrijas la pronunciación. Repite tú la palabra con calma y sigue jugando."
+   ],
+   "answer": "Los cuentos de hadas en inglés se dicen así: <b>king</b> es rey, <b>queen</b> es reina, <b>castle</b> es castillo y <b>dragon</b> es dragón. Ian los enseña con dibujos y frases cortas, para que tu hijo los repita con calma.",
+   "faq": [
+    {
+     "q": "¿A qué edad pueden aprender estas palabras en inglés?",
+     "a": "Esta página está pensada para niños de 2 a 6 años. Los más pequeños empiezan señalando y repitiendo una o dos palabras, y los mayores ya pueden decir frases como I see a dragon."
+    },
+    {
+     "q": "¿Cuántas palabras conviene enseñar al principio?",
+     "a": "Empieza con tres o cuatro, por ejemplo <b>king</b>, <b>queen</b>, <b>crown</b> y <b>castle</b>. Cuando las reconozca sin dudar, agrega una nueva cada pocos días, sin apuro."
+    },
+    {
+     "q": "¿Cómo practico los cuentos de hadas en inglés en casa?",
+     "a": "Mientras cuentas un cuento conocido, para en cada personaje y pregunta What is it? Deja que tu hijo responda con una sola palabra, como <b>fairy</b>, y celebra cada intento aunque la pronunciación no sea perfecta."
+    }
+   ]
+  },
+  "pt": {
+   "slug": "contos-de-fadas-em-ingles",
+   "topic": "Contos de fadas",
+   "title": "Contos de fadas em inglês para crianças: 8 palavras com pronúncia | Learn with Ian",
+   "h1": "Contos de fadas em inglês para crianças",
+   "desc": "Contos de fadas em inglês para crianças de 2 a 6 anos: 8 palavras com o significado e como se pronunciam, frases fáceis e um desenho animado grátis para ouvir.",
+   "lead": "Oito palavras dos contos de fadas em inglês, com o que significam e como se falam. Leia a lista com seu filho, assistam ao episódio e repitam juntos.",
+   "words": [
+    {
+     "en": "king",
+     "tr": "rei",
+     "say": "king"
+    },
+    {
+     "en": "queen",
+     "tr": "rainha",
+     "say": "cuín"
+    },
+    {
+     "en": "crown",
+     "tr": "coroa",
+     "say": "cráun"
+    },
+    {
+     "en": "castle",
+     "tr": "castelo",
+     "say": "CÉ-sou"
+    },
+    {
+     "en": "dragon",
+     "tr": "dragão",
+     "say": "DRÉ-gon"
+    },
+    {
+     "en": "fairy",
+     "tr": "fada",
+     "say": "FÉ-ri"
+    },
+    {
+     "en": "princess",
+     "tr": "princesa",
+     "say": "PRIN-ses"
+    },
+    {
+     "en": "wizard",
+     "tr": "mago",
+     "say": "UÍ-zard"
+    }
+   ],
+   "phrases": [
+    [
+     "The king has a crown.",
+     "O rei tem uma coroa."
+    ],
+    [
+     "I see a dragon.",
+     "Eu vejo um dragão."
+    ],
+    [
+     "The princess is in the castle.",
+     "A princesa está no castelo."
+    ]
+   ],
+   "tips": [
+    "Conte uma história curta em português e diga em inglês só os nomes: <b>king</b>, <b>queen</b>, <b>dragon</b>. Seu filho repete.",
+    "Façam uma coroa com as mãos sobre a cabeça e digam <b>crown</b>. Cada um pode ser rei ou rainha.",
+    "Não corrija a pronúncia. Repita a palavra com calma e continue brincando."
+   ],
+   "answer": "Os contos de fadas em inglês se dizem assim: <b>king</b> é rei, <b>queen</b> é rainha, <b>castle</b> é castelo e <b>dragon</b> é dragão. O Ian ensina com desenhos e frases curtas, para a criança repetir com calma.",
+   "faq": [
+    {
+     "q": "Com que idade a criança pode aprender essas palavras em inglês?",
+     "a": "Esta página foi feita para crianças de 2 a 6 anos. Os menores começam apontando e repetindo uma ou duas palavras, e os maiores já conseguem dizer frases como I see a dragon."
+    },
+    {
+     "q": "Quantas palavras devo ensinar no começo?",
+     "a": "Comece com três ou quatro, por exemplo <b>king</b>, <b>queen</b>, <b>crown</b> e <b>castle</b>. Quando a criança reconhecer sem hesitar, acrescente uma palavra nova a cada poucos dias, sem pressa."
+    },
+    {
+     "q": "Como praticar os contos de fadas em inglês em casa?",
+     "a": "Enquanto conta uma história conhecida, pare em cada personagem e pergunte What is it? Deixe a criança responder com uma palavra só, como <b>fairy</b>, e comemore cada tentativa, mesmo que a pronúncia não saia perfeita."
+    }
+   ]
+  },
+  "fr": {
+   "slug": "contes-de-fees-en-anglais",
+   "topic": "Contes de fées",
+   "title": "Contes de fées en anglais : 8 mots et prononciation | Learn with Ian",
+   "h1": "Contes de fées en anglais pour enfants",
+   "desc": "Contes de fées en anglais pour enfants de 2 à 6 ans : 8 mots avec leur sens et leur prononciation, des phrases simples et un dessin animé gratuit.",
+   "lead": "Huit mots des contes de fées en anglais, avec leur sens et la façon de les dire. Lisez la liste avec votre enfant, regardez l'épisode et répétez ensemble.",
+   "words": [
+    {
+     "en": "king",
+     "tr": "roi",
+     "say": "king"
+    },
+    {
+     "en": "queen",
+     "tr": "reine",
+     "say": "kouine"
+    },
+    {
+     "en": "crown",
+     "tr": "couronne",
+     "say": "kraoune"
+    },
+    {
+     "en": "castle",
+     "tr": "château",
+     "say": "KASS-eul"
+    },
+    {
+     "en": "dragon",
+     "tr": "dragon",
+     "say": "DRA-gueune"
+    },
+    {
+     "en": "fairy",
+     "tr": "fée",
+     "say": "FÈ-ri"
+    },
+    {
+     "en": "princess",
+     "tr": "princesse",
+     "say": "PRIN-sèss"
+    },
+    {
+     "en": "wizard",
+     "tr": "magicien",
+     "say": "OUI-zeurd"
+    }
+   ],
+   "phrases": [
+    [
+     "The king has a crown.",
+     "Le roi a une couronne."
+    ],
+    [
+     "I see a dragon.",
+     "Je vois un dragon."
+    ],
+    [
+     "The princess is in the castle.",
+     "La princesse est dans le château."
+    ]
+   ],
+   "tips": [
+    "Racontez une histoire courte en français et dites seulement les noms en anglais : <b>king</b>, <b>queen</b>, <b>dragon</b>. Votre enfant les répète.",
+    "Faites une couronne avec vos mains au-dessus de la tête et dites <b>crown</b>. Chacun peut être roi ou reine.",
+    "Ne corrigez pas la prononciation. Répétez le mot calmement et continuez à jouer."
+   ],
+   "answer": "Voici les mots des contes de fées en anglais : <b>king</b> veut dire roi, <b>queen</b> reine, <b>castle</b> château et <b>dragon</b> dragon. Ian les présente avec des dessins et des phrases courtes, pour que votre enfant les répète tranquillement.",
+   "faq": [
+    {
+     "q": "À quel âge les enfants peuvent-ils apprendre ces mots en anglais ?",
+     "a": "Cette page est pensée pour les enfants de 2 à 6 ans. Les plus petits commencent par montrer et répéter un ou deux mots, et les plus grands peuvent déjà dire des phrases comme I see a dragon."
+    },
+    {
+     "q": "Combien de mots faut-il enseigner au début ?",
+     "a": "Commencez par trois ou quatre mots, par exemple <b>king</b>, <b>queen</b>, <b>crown</b> et <b>castle</b>. Quand votre enfant les reconnaît sans hésiter, ajoutez-en un nouveau tous les quelques jours, sans vous presser."
+    },
+    {
+     "q": "Comment pratiquer les contes de fées en anglais à la maison ?",
+     "a": "Pendant que vous racontez un conte connu, arrêtez-vous à chaque personnage et demandez : What is it? Laissez votre enfant répondre avec un seul mot, comme <b>fairy</b>, et félicitez chaque essai, même si la prononciation n'est pas parfaite."
+    }
+   ]
+  },
+  "de": {
+   "slug": "maerchen-auf-englisch-fuer-kinder",
+   "topic": "Märchen",
+   "title": "Märchen auf Englisch: 8 Wörter mit Aussprache | Learn with Ian",
+   "h1": "Märchen auf Englisch für Kinder",
+   "desc": "Märchen auf Englisch für Kinder von 2 bis 6 Jahren: 8 Wörter mit Bedeutung und Aussprache, einfache Sätze und ein kostenloser Cartoon zum Zuhören.",
+   "lead": "Acht Märchenwörter auf Englisch, mit Bedeutung und Aussprache. Lies die Liste mit deinem Kind, schau die Folge an und sprecht gemeinsam nach.",
+   "words": [
+    {
+     "en": "king",
+     "tr": "König",
+     "say": "king"
+    },
+    {
+     "en": "queen",
+     "tr": "Königin",
+     "say": "kwien"
+    },
+    {
+     "en": "crown",
+     "tr": "Krone",
+     "say": "kraun"
+    },
+    {
+     "en": "castle",
+     "tr": "Schloss",
+     "say": "KAH-ssl"
+    },
+    {
+     "en": "dragon",
+     "tr": "Drache",
+     "say": "DRÄ-gen"
+    },
+    {
+     "en": "fairy",
+     "tr": "Fee",
+     "say": "FÄ-ri"
+    },
+    {
+     "en": "princess",
+     "tr": "Prinzessin",
+     "say": "PRIN-sess"
+    },
+    {
+     "en": "wizard",
+     "tr": "Zauberer",
+     "say": "WI-sed"
+    }
+   ],
+   "phrases": [
+    [
+     "The king has a crown.",
+     "Der König hat eine Krone."
+    ],
+    [
+     "I see a dragon.",
+     "Ich sehe einen Drachen."
+    ],
+    [
+     "The princess is in the castle.",
+     "Die Prinzessin ist im Schloss."
+    ]
+   ],
+   "tips": [
+    "Erzähl eine kurze Geschichte auf Deutsch und sag nur die Namen auf Englisch: <b>king</b>, <b>queen</b>, <b>dragon</b>. Dein Kind wiederholt sie.",
+    "Formt mit den Händen eine Krone über dem Kopf und sagt <b>crown</b>. Jeder darf König oder Königin sein.",
+    "Verbessere die Aussprache nicht. Sag das Wort noch einmal ruhig vor und spielt einfach weiter."
+   ],
+   "answer": "So sagt man Märchenwörter auf Englisch: <b>king</b> heißt König, <b>queen</b> heißt Königin, <b>castle</b> heißt Schloss und <b>dragon</b> heißt Drache. Ian zeigt sie mit Bildern und kurzen Sätzen, damit dein Kind sie in Ruhe nachsprechen kann.",
+   "faq": [
+    {
+     "q": "Ab welchem Alter können Kinder diese Wörter auf Englisch lernen?",
+     "a": "Diese Seite ist für Kinder von 2 bis 6 Jahren gedacht. Die Kleinsten zeigen auf die Bilder und wiederholen ein oder zwei Wörter. Die Größeren können schon Sätze sagen wie I see a dragon."
+    },
+    {
+     "q": "Wie viele Wörter sollte ich am Anfang üben?",
+     "a": "Fang mit drei oder vier Wörtern an, zum Beispiel <b>king</b>, <b>queen</b>, <b>crown</b> und <b>castle</b>. Wenn dein Kind sie sicher erkennt, nimm alle paar Tage ein neues dazu, ganz ohne Eile."
+    },
+    {
+     "q": "Wie übe ich Märchen auf Englisch zu Hause?",
+     "a": "Wenn du ein bekanntes Märchen erzählst, bleib bei jeder Figur stehen und frag What is it? Lass dein Kind mit einem einzigen Wort antworten, zum Beispiel <b>fairy</b>, und freu dich über jeden Versuch, auch wenn die Aussprache nicht perfekt ist."
+    }
+   ]
+  },
+  "it": {
+   "slug": "fiabe-in-inglese-per-bambini",
+   "topic": "Fiabe",
+   "title": "Fiabe in inglese per bambini: 8 parole con pronuncia | Learn with Ian",
+   "h1": "Fiabe in inglese per bambini",
+   "desc": "Fiabe in inglese per bambini da 2 a 6 anni: 8 parole con significato e pronuncia, frasi facili e un cartone animato gratis per ascoltarle.",
+   "lead": "Otto parole delle fiabe in inglese, con il loro significato e come si pronunciano. Leggi la lista con il tuo bambino, guarda l'episodio e ripetete insieme.",
+   "words": [
+    {
+     "en": "king",
+     "tr": "re",
+     "say": "king"
+    },
+    {
+     "en": "queen",
+     "tr": "regina",
+     "say": "cuin"
+    },
+    {
+     "en": "crown",
+     "tr": "corona",
+     "say": "craun"
+    },
+    {
+     "en": "castle",
+     "tr": "castello",
+     "say": "CÀ-sol"
+    },
+    {
+     "en": "dragon",
+     "tr": "drago",
+     "say": "DRÀ-gon"
+    },
+    {
+     "en": "fairy",
+     "tr": "fata",
+     "say": "FÈ-ri"
+    },
+    {
+     "en": "princess",
+     "tr": "principessa",
+     "say": "PRIN-ses"
+    },
+    {
+     "en": "wizard",
+     "tr": "mago",
+     "say": "UÌ-zerd"
+    }
+   ],
+   "phrases": [
+    [
+     "The king has a crown.",
+     "Il re ha una corona."
+    ],
+    [
+     "I see a dragon.",
+     "Vedo un drago."
+    ],
+    [
+     "The princess is in the castle.",
+     "La principessa è nel castello."
+    ]
+   ],
+   "tips": [
+    "Racconta una breve fiaba in italiano e di' in inglese solo i nomi: <b>king</b>, <b>queen</b>, <b>dragon</b>. Il tuo bambino li ripete.",
+    "Fate una corona con le mani sopra la testa e dite <b>crown</b>. Ognuno può essere re o regina.",
+    "Non correggere la pronuncia. Ripeti tu la parola con calma e continua a giocare."
+   ],
+   "answer": "Le fiabe in inglese si dicono così: <b>king</b> è re, <b>queen</b> è regina, <b>castle</b> è castello e <b>dragon</b> è drago. Ian le insegna con immagini e frasi brevi, perché il tuo bambino le ripeta con calma.",
+   "faq": [
+    {
+     "q": "A che età si possono imparare queste parole in inglese?",
+     "a": "Questa pagina è pensata per bambini da 2 a 6 anni. I più piccoli iniziano indicando e ripetendo una o due parole, mentre i più grandi riescono già a dire frasi come I see a dragon."
+    },
+    {
+     "q": "Quante parole conviene insegnare all'inizio?",
+     "a": "Comincia con tre o quattro, ad esempio <b>king</b>, <b>queen</b>, <b>crown</b> e <b>castle</b>. Quando le riconosce senza esitare, aggiungine una nuova ogni pochi giorni, senza fretta."
+    },
+    {
+     "q": "Come posso fare pratica con le fiabe in inglese a casa?",
+     "a": "Mentre racconti una fiaba conosciuta, fermati a ogni personaggio e chiedi What is it? Lascia che il tuo bambino risponda con una sola parola, come <b>fairy</b>, e festeggia ogni tentativo, anche se la pronuncia non è perfetta."
+    }
+   ]
+  }
+ },
+ {
+  "episode": "zoo-day",
+  "group": "animal-sounds",
+  "live_from": "2026-12-12",
+  "written_by": "robot",
+  "es": {
+   "slug": "sonidos-de-animales-en-ingles",
+   "topic": "Sonidos de animales",
+   "title": "Sonidos de animales en inglés para niños: 8 palabras con pronunciación | Learn with Ian",
+   "h1": "Sonidos de animales en inglés para niños",
+   "desc": "Los sonidos de animales en inglés para niños de 2 a 6 años: 8 palabras con su significado y pronunciación, frases fáciles y un dibujo animado gratis.",
+   "lead": "Ocho sonidos de animales en inglés, con lo que significan y cómo se dicen. Léelos con tu hijo, mira el episodio y hagan los sonidos juntos.",
+   "words": [
+    {
+     "en": "moo",
+     "tr": "muu (la vaca)",
+     "say": "mu"
+    },
+    {
+     "en": "woof",
+     "tr": "guau (el perro)",
+     "say": "uuf"
+    },
+    {
+     "en": "meow",
+     "tr": "miau (el gato)",
+     "say": "miau"
+    },
+    {
+     "en": "quack",
+     "tr": "cuac (el pato)",
+     "say": "cuak"
+    },
+    {
+     "en": "oink",
+     "tr": "oinc (el cerdo)",
+     "say": "oink"
+    },
+    {
+     "en": "baa",
+     "tr": "beee (la oveja)",
+     "say": "baa"
+    },
+    {
+     "en": "roar",
+     "tr": "rugido (el león)",
+     "say": "ror"
+    },
+    {
+     "en": "buzz",
+     "tr": "zumbido (la abeja)",
+     "say": "bas"
+    }
+   ],
+   "phrases": [
+    [
+     "The cow says moo.",
+     "La vaca hace muu."
+    ],
+    [
+     "The duck says quack.",
+     "El pato hace cuac."
+    ],
+    [
+     "What does the lion say?",
+     "¿Qué dice el león?"
+    ]
+   ],
+   "tips": [
+    "Muestra un animal en una imagen o con tus manos y haz su sonido en inglés. Tu hijo lo repite.",
+    "Juega a adivinar: haz <b>moo</b> y deja que tu hijo diga qué animal es.",
+    "No corrijas la pronunciación. Repite el sonido con calma y sigue jugando."
+   ],
+   "answer": "Los sonidos de animales en inglés se dicen así: <b>moo</b> es el muu de la vaca, <b>woof</b> es el guau del perro, <b>meow</b> es el miau del gato y <b>quack</b> es el cuac del pato. Ian los enseña con dibujos y frases cortas, para que tu hijo los repita con calma.",
+   "faq": [
+    {
+     "q": "¿Por qué los sonidos de animales son diferentes en inglés?",
+     "a": "Cada idioma imita los sonidos a su manera. El perro hace guau en español y <b>woof</b> en inglés. Es un juego divertido para que tu hijo escuche palabras nuevas."
+    },
+    {
+     "q": "¿A qué edad pueden aprender los sonidos de animales en inglés?",
+     "a": "Esta página está pensada para niños de 2 a 6 años. Los más pequeños repiten un sonido como <b>moo</b>, y los mayores ya pueden decir frases como The cow says moo."
+    },
+    {
+     "q": "¿Cómo practico los sonidos de animales en inglés en casa?",
+     "a": "Pregunta What does the duck say? y deja que tu hijo responda con <b>quack</b>. Puedes hacerlo mientras miran un libro, la calle o el episodio. Celebra cada intento aunque no salga perfecto."
+    }
+   ]
+  },
+  "pt": {
+   "slug": "sons-de-animais-em-ingles",
+   "topic": "Sons de animais",
+   "title": "Sons de animais em inglês para crianças: 8 palavras com pronúncia | Learn with Ian",
+   "h1": "Sons de animais em inglês para crianças",
+   "desc": "Os sons de animais em inglês para crianças de 2 a 6 anos: 8 palavras com o significado e a pronúncia, frases fáceis e um desenho animado grátis para ouvir.",
+   "lead": "Oito sons de animais em inglês, com o que significam e como se falam. Leia com seu filho, assistam ao episódio e façam os sons juntos.",
+   "words": [
+    {
+     "en": "moo",
+     "tr": "muu (a vaca)",
+     "say": "mu"
+    },
+    {
+     "en": "woof",
+     "tr": "au-au (o cachorro)",
+     "say": "uúf"
+    },
+    {
+     "en": "meow",
+     "tr": "miau (o gato)",
+     "say": "miáu"
+    },
+    {
+     "en": "quack",
+     "tr": "quá (o pato)",
+     "say": "cuák"
+    },
+    {
+     "en": "oink",
+     "tr": "oinc (o porco)",
+     "say": "óink"
+    },
+    {
+     "en": "baa",
+     "tr": "méé (a ovelha)",
+     "say": "bá"
+    },
+    {
+     "en": "roar",
+     "tr": "rugido (o leão)",
+     "say": "rór"
+    },
+    {
+     "en": "buzz",
+     "tr": "zumbido (a abelha)",
+     "say": "bâz"
+    }
+   ],
+   "phrases": [
+    [
+     "The cow says moo.",
+     "A vaca faz muu."
+    ],
+    [
+     "The duck says quack.",
+     "O pato faz quá."
+    ],
+    [
+     "What does the lion say?",
+     "O que o leão diz?"
+    ]
+   ],
+   "tips": [
+    "Mostre um animal numa imagem ou com as mãos e faça o som dele em inglês. Seu filho repete.",
+    "Brinque de adivinhar: faça <b>moo</b> e deixe seu filho dizer qual é o animal.",
+    "Não corrija a pronúncia. Repita o som com calma e continue brincando."
+   ],
+   "answer": "Os sons de animais em inglês se dizem assim: <b>moo</b> é o muu da vaca, <b>woof</b> é o au-au do cachorro, <b>meow</b> é o miau do gato e <b>quack</b> é o quá do pato. O Ian ensina com desenhos e frases curtas, para a criança repetir com calma.",
+   "faq": [
+    {
+     "q": "Por que os sons de animais são diferentes em inglês?",
+     "a": "Cada idioma imita os sons do seu jeito. O cachorro faz au-au em português e <b>woof</b> em inglês. É uma brincadeira divertida para a criança ouvir palavras novas."
+    },
+    {
+     "q": "Com que idade a criança pode aprender os sons de animais em inglês?",
+     "a": "Esta página foi feita para crianças de 2 a 6 anos. Os menores repetem um som como <b>moo</b>, e os maiores já conseguem dizer frases como The cow says moo."
+    },
+    {
+     "q": "Como praticar os sons de animais em inglês em casa?",
+     "a": "Pergunte What does the duck say? e deixe a criança responder com <b>quack</b>. Dá para fazer isso olhando um livro, a rua ou o episódio. Comemore cada tentativa, mesmo que não saia perfeita."
+    }
+   ]
+  },
+  "fr": {
+   "slug": "sons-des-animaux-en-anglais",
+   "topic": "Sons des animaux",
+   "title": "Sons des animaux en anglais : 8 mots pour enfants | Learn with Ian",
+   "h1": "Les sons des animaux en anglais pour enfants",
+   "desc": "Les sons des animaux en anglais pour enfants de 2 à 6 ans : 8 mots avec leur sens et leur prononciation, des phrases simples et un dessin animé gratuit.",
+   "lead": "Huit sons d'animaux en anglais, avec leur sens et leur prononciation. Lisez-les avec votre enfant, regardez l'épisode et faites les sons ensemble.",
+   "words": [
+    {
+     "en": "moo",
+     "tr": "meuh (la vache)",
+     "say": "mou"
+    },
+    {
+     "en": "woof",
+     "tr": "ouaf (le chien)",
+     "say": "ouf"
+    },
+    {
+     "en": "meow",
+     "tr": "miaou (le chat)",
+     "say": "miaou"
+    },
+    {
+     "en": "quack",
+     "tr": "coin-coin (le canard)",
+     "say": "couak"
+    },
+    {
+     "en": "oink",
+     "tr": "grouin-grouin (le cochon)",
+     "say": "oïnk"
+    },
+    {
+     "en": "baa",
+     "tr": "bêê (le mouton)",
+     "say": "baa"
+    },
+    {
+     "en": "roar",
+     "tr": "rugissement (le lion)",
+     "say": "ror"
+    },
+    {
+     "en": "buzz",
+     "tr": "bzzz (l'abeille)",
+     "say": "beuz"
+    }
+   ],
+   "phrases": [
+    [
+     "The cow says moo.",
+     "La vache fait meuh."
+    ],
+    [
+     "The duck says quack.",
+     "Le canard fait coin-coin."
+    ],
+    [
+     "What does the lion say?",
+     "Que dit le lion ?"
+    ]
+   ],
+   "tips": [
+    "Montrez un animal sur une image ou avec vos mains et faites son son en anglais. Votre enfant le répète.",
+    "Jouez aux devinettes : faites <b>moo</b> et laissez votre enfant dire quel animal c'est.",
+    "Ne corrigez pas la prononciation. Répétez le son calmement et continuez à jouer."
+   ],
+   "answer": "Les sons des animaux en anglais se disent ainsi : <b>moo</b> est le meuh de la vache, <b>woof</b> est le ouaf du chien, <b>meow</b> est le miaou du chat et <b>quack</b> est le coin-coin du canard. Ian les enseigne avec des images et des phrases courtes, pour que votre enfant les répète calmement.",
+   "faq": [
+    {
+     "q": "Pourquoi les sons des animaux sont-ils différents en anglais ?",
+     "a": "Chaque langue imite les sons à sa façon. Le chien fait ouaf en français et <b>woof</b> en anglais. C'est un jeu amusant pour que votre enfant écoute des mots nouveaux."
+    },
+    {
+     "q": "À quel âge les enfants peuvent-ils apprendre les sons des animaux en anglais ?",
+     "a": "Cette page est pensée pour les enfants de 2 à 6 ans. Les plus petits répètent un son comme <b>moo</b>, et les plus grands peuvent déjà dire des phrases comme The cow says moo."
+    },
+    {
+     "q": "Comment pratiquer les sons des animaux en anglais à la maison ?",
+     "a": "Demandez What does the duck say? et laissez votre enfant répondre avec <b>quack</b>. Vous pouvez le faire en regardant un livre, la rue ou l'épisode. Félicitez chaque essai, même s'il n'est pas parfait."
+    }
+   ]
+  },
+  "de": {
+   "slug": "tierlaute-auf-englisch-fuer-kinder",
+   "topic": "Tierlaute",
+   "title": "Tierlaute auf Englisch: 8 Wörter mit Aussprache | Learn with Ian",
+   "h1": "Tierlaute auf Englisch für Kinder",
+   "desc": "Tierlaute auf Englisch für Kinder von 2 bis 6 Jahren: 8 Wörter mit Bedeutung und Aussprache, einfache Sätze und ein kostenloser Cartoon.",
+   "lead": "Acht Tierlaute auf Englisch, mit Bedeutung und Aussprache. Lies sie mit deinem Kind, schaut euch die Folge an und macht die Laute zusammen.",
+   "words": [
+    {
+     "en": "moo",
+     "tr": "muh (die Kuh)",
+     "say": "muh"
+    },
+    {
+     "en": "woof",
+     "tr": "wau (der Hund)",
+     "say": "wuff"
+    },
+    {
+     "en": "meow",
+     "tr": "miau (die Katze)",
+     "say": "miau"
+    },
+    {
+     "en": "quack",
+     "tr": "quak (die Ente)",
+     "say": "kwäk"
+    },
+    {
+     "en": "oink",
+     "tr": "grunz (das Schwein)",
+     "say": "oink"
+    },
+    {
+     "en": "baa",
+     "tr": "mäh (das Schaf)",
+     "say": "baa"
+    },
+    {
+     "en": "roar",
+     "tr": "Gebrüll (der Löwe)",
+     "say": "ror"
+    },
+    {
+     "en": "buzz",
+     "tr": "Summen (die Biene)",
+     "say": "bas"
+    }
+   ],
+   "phrases": [
+    [
+     "The cow says moo.",
+     "Die Kuh macht muh."
+    ],
+    [
+     "The duck says quack.",
+     "Die Ente macht quak."
+    ],
+    [
+     "What does the lion say?",
+     "Was sagt der Löwe?"
+    ]
+   ],
+   "tips": [
+    "Zeig ein Tier auf einem Bild oder mit deinen Händen und mach seinen Laut auf Englisch. Dein Kind wiederholt ihn.",
+    "Spielt Raten: Mach <b>moo</b> und lass dein Kind sagen, welches Tier das ist.",
+    "Verbessere die Aussprache nicht. Wiederhole den Laut in Ruhe und spielt weiter."
+   ],
+   "answer": "Die Tierlaute auf Englisch klingen so: <b>moo</b> ist das Muh der Kuh, <b>woof</b> ist das Wau des Hundes, <b>meow</b> ist das Miau der Katze und <b>quack</b> ist das Quak der Ente. Ian zeigt sie mit Bildern und kurzen Sätzen, damit dein Kind sie in Ruhe nachsprechen kann.",
+   "faq": [
+    {
+     "q": "Warum klingen Tierlaute auf Englisch anders?",
+     "a": "Jede Sprache ahmt die Laute auf ihre Weise nach. Auf Deutsch macht der Hund wau wau, auf Englisch <b>woof</b>. Das ist ein lustiges Spiel, bei dem dein Kind neue Wörter hört."
+    },
+    {
+     "q": "Ab welchem Alter können Kinder Tierlaute auf Englisch lernen?",
+     "a": "Diese Seite ist für Kinder von 2 bis 6 Jahren gedacht. Die Kleinsten wiederholen einen Laut wie <b>moo</b>, die Größeren können schon Sätze sagen wie The cow says moo."
+    },
+    {
+     "q": "Wie übe ich Tierlaute auf Englisch zu Hause?",
+     "a": "Frag What does the duck say? und lass dein Kind mit <b>quack</b> antworten. Das geht beim Bilderbuch, beim Spaziergang oder bei der Folge. Freu dich über jeden Versuch, auch wenn er nicht perfekt klingt."
+    }
+   ]
+  },
+  "it": {
+   "slug": "versi-degli-animali-in-inglese-per-bambini",
+   "topic": "Versi degli animali",
+   "title": "Versi degli animali in inglese per bambini | Learn with Ian",
+   "h1": "Versi degli animali in inglese per bambini",
+   "desc": "I versi degli animali in inglese per bambini da 2 a 6 anni: 8 parole con significato e pronuncia, frasi facili e un cartone animato gratis.",
+   "lead": "Otto versi di animali in inglese, con il loro significato e il modo in cui si pronunciano. Leggili con il tuo bambino, guarda l'episodio e fate i versi insieme.",
+   "words": [
+    {
+     "en": "moo",
+     "tr": "muu (la mucca)",
+     "say": "mu"
+    },
+    {
+     "en": "woof",
+     "tr": "bau (il cane)",
+     "say": "uuf"
+    },
+    {
+     "en": "meow",
+     "tr": "miao (il gatto)",
+     "say": "miau"
+    },
+    {
+     "en": "quack",
+     "tr": "qua qua (l'anatra)",
+     "say": "cuak"
+    },
+    {
+     "en": "oink",
+     "tr": "oink (il maiale)",
+     "say": "oink"
+    },
+    {
+     "en": "baa",
+     "tr": "beee (la pecora)",
+     "say": "baa"
+    },
+    {
+     "en": "roar",
+     "tr": "ruggito (il leone)",
+     "say": "ror"
+    },
+    {
+     "en": "buzz",
+     "tr": "ronzio (l'ape)",
+     "say": "baz"
+    }
+   ],
+   "phrases": [
+    [
+     "The cow says moo.",
+     "La mucca fa muu."
+    ],
+    [
+     "The duck says quack.",
+     "L'anatra fa qua qua."
+    ],
+    [
+     "What does the lion say?",
+     "Che verso fa il leone?"
+    ]
+   ],
+   "tips": [
+    "Mostra un animale in un'immagine o con le mani e fai il suo verso in inglese. Il tuo bambino lo ripete.",
+    "Gioca a indovinare: fai <b>moo</b> e lascia che il tuo bambino dica quale animale è.",
+    "Non correggere la pronuncia. Ripeti il verso con calma e continua a giocare."
+   ],
+   "answer": "I versi degli animali in inglese si dicono così: <b>moo</b> è il muu della mucca, <b>woof</b> è il bau del cane, <b>meow</b> è il miao del gatto e <b>quack</b> è il qua qua dell'anatra. Ian li insegna con disegni e frasi brevi, perché il tuo bambino li ripeta con calma.",
+   "faq": [
+    {
+     "q": "Perché i versi degli animali sono diversi in inglese?",
+     "a": "Ogni lingua imita i versi a modo suo. Il cane fa bau in italiano e <b>woof</b> in inglese. È un gioco divertente per far ascoltare al tuo bambino parole nuove."
+    },
+    {
+     "q": "Da che età si possono imparare i versi degli animali in inglese?",
+     "a": "Questa pagina è pensata per bambini da 2 a 6 anni. I più piccoli ripetono un verso come <b>moo</b>, e i più grandi possono già dire frasi come The cow says moo."
+    },
+    {
+     "q": "Come posso praticare i versi degli animali in inglese a casa?",
+     "a": "Chiedi What does the duck say? e lascia che il tuo bambino risponda con <b>quack</b>. Potete farlo mentre guardate un libro, la strada o l'episodio. Festeggia ogni tentativo, anche se non è perfetto."
+    }
+   ]
+  }
  }
 ]

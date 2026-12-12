@@ -73,7 +73,9 @@
   "Deportes": "Sports",
   "Instrumentos musicales": "Instruments de musique",
   "Herramientas": "Outils",
-  "Tareas del hogar": "Tâches ménagères"
+  "Tareas del hogar": "Tâches ménagères",
+  "Cuentos de hadas": "Contes de fées",
+  "Sonidos de animales": "Sons des animaux"
  },
  "de": {
   "Colores": "Farben",
@@ -149,7 +151,9 @@
   "Deportes": "Sport",
   "Instrumentos musicales": "Musikinstrumente",
   "Herramientas": "Werkzeuge",
-  "Tareas del hogar": "Hausarbeit"
+  "Tareas del hogar": "Hausarbeit",
+  "Cuentos de hadas": "Märchen",
+  "Sonidos de animales": "Tierlaute"
  },
  "it": {
   "Colores": "Colori",
@@ -225,6 +229,8 @@
   "Deportes": "Sport",
   "Instrumentos musicales": "Strumenti musicali",
   "Tareas del hogar": "Faccende di casa",
-  "Herramientas": "Attrezzi"
+  "Herramientas": "Attrezzi",
+  "Cuentos de hadas": "Fiabe",
+  "Sonidos de animales": "Versi degli animali"
  }
 }
