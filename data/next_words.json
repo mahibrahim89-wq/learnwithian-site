@@ -99,6 +99,17 @@
     "flower",
     "coin"
    ]
+  },
+  {
+   "topic": "birthday",
+   "words": [
+    "cake",
+    "candle",
+    "balloon",
+    "card",
+    "gift",
+    "blow"
+   ]
   }
  ],
  "used": [
