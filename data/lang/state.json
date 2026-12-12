@@ -201,7 +201,12 @@
   "words:zoo-day:sonidos-de-animales-en-ingles": "259e0471af3f1ac4",
   "guides:teach-birthday-party-words-english-preschooler": "9a767da9d9ae5aa7",
   "guides:grandparents-help-child-learn-english": "0f79afb026370c26",
-  "guides:english-bedtime-routine-toddler": "fbc94fd5a5153ec2"
+  "guides:english-bedtime-routine-toddler": "fbc94fd5a5153ec2",
+  "guides:teach-community-helpers-english-kids": "56a6f6a5e457cbf0",
+  "words:little-garden:pascua-en-ingles": "c64b09bf98f8fae0",
+  "words:ian-s-christmas-eve:halloween-en-ingles": "c80c473bcdbec374",
+  "guides:english-games-car-trips-kids": "1d51a0ada637e21a",
+  "guides:translate-words-when-teaching-english": "f776574543417a45"
  },
  "de": {
   "ui:extras_nav": "48e3c518b20b396f",
@@ -405,7 +410,12 @@
   "words:zoo-day:sonidos-de-animales-en-ingles": "259e0471af3f1ac4",
   "guides:grandparents-help-child-learn-english": "0f79afb026370c26",
   "guides:teach-birthday-party-words-english-preschooler": "9a767da9d9ae5aa7",
-  "guides:english-bedtime-routine-toddler": "fbc94fd5a5153ec2"
+  "guides:english-bedtime-routine-toddler": "fbc94fd5a5153ec2",
+  "words:ian-s-christmas-eve:halloween-en-ingles": "c80c473bcdbec374",
+  "words:little-garden:pascua-en-ingles": "c64b09bf98f8fae0",
+  "guides:teach-community-helpers-english-kids": "56a6f6a5e457cbf0",
+  "guides:translate-words-when-teaching-english": "f776574543417a45",
+  "guides:english-games-car-trips-kids": "1d51a0ada637e21a"
  },
  "it": {
   "_fails": {},
@@ -609,6 +619,11 @@
   "words:zoo-day:sonidos-de-animales-en-ingles": "259e0471af3f1ac4",
   "guides:grandparents-help-child-learn-english": "0f79afb026370c26",
   "guides:english-bedtime-routine-toddler": "fbc94fd5a5153ec2",
-  "guides:teach-birthday-party-words-english-preschooler": "9a767da9d9ae5aa7"
+  "guides:teach-birthday-party-words-english-preschooler": "9a767da9d9ae5aa7",
+  "words:ian-s-christmas-eve:halloween-en-ingles": "c80c473bcdbec374",
+  "words:little-garden:pascua-en-ingles": "c64b09bf98f8fae0",
+  "guides:teach-community-helpers-english-kids": "56a6f6a5e457cbf0",
+  "guides:translate-words-when-teaching-english": "f776574543417a45",
+  "guides:english-games-car-trips-kids": "1d51a0ada637e21a"
  }
 }

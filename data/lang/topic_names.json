@@ -75,7 +75,9 @@
   "Herramientas": "Outils",
   "Tareas del hogar": "Tâches ménagères",
   "Cuentos de hadas": "Contes de fées",
-  "Sonidos de animales": "Sons des animaux"
+  "Sonidos de animales": "Sons des animaux",
+  "Pascua": "Pâques",
+  "Halloween": "Halloween"
  },
  "de": {
   "Colores": "Farben",
@@ -153,7 +155,9 @@
   "Herramientas": "Werkzeuge",
   "Tareas del hogar": "Hausarbeit",
   "Cuentos de hadas": "Märchen",
-  "Sonidos de animales": "Tierlaute"
+  "Sonidos de animales": "Tierlaute",
+  "Halloween": "Halloween",
+  "Pascua": "Ostern"
  },
  "it": {
   "Colores": "Colori",
@@ -231,6 +235,8 @@
   "Tareas del hogar": "Faccende di casa",
   "Herramientas": "Attrezzi",
   "Cuentos de hadas": "Fiabe",
-  "Sonidos de animales": "Versi degli animali"
+  "Sonidos de animales": "Versi degli animali",
+  "Halloween": "Halloween",
+  "Pascua": "Pasqua"
  }
 }

@@ -26389,5 +26389,857 @@
     }
    ]
   }
+ },
+ {
+  "episode": "ian-s-christmas-eve",
+  "group": "halloween",
+  "live_from": "2026-12-12",
+  "written_by": "robot",
+  "es": {
+   "slug": "halloween-en-ingles",
+   "topic": "Halloween",
+   "title": "Halloween en inglés para niños: 8 palabras con pronunciación | Learn with Ian",
+   "h1": "Halloween en inglés para niños",
+   "desc": "Halloween en inglés para niños de 2 a 6 años: 8 palabras con su significado y cómo se pronuncian, frases fáciles y un dibujo animado gratis para escucharlas.",
+   "lead": "Ocho palabras de Halloween en inglés, con lo que significan y cómo se dicen. Lee la lista con tu hijo, mira el episodio y repitan juntos.",
+   "words": [
+    {
+     "en": "moon",
+     "tr": "luna",
+     "say": "mun"
+    },
+    {
+     "en": "bat",
+     "tr": "murciélago",
+     "say": "bat"
+    },
+    {
+     "en": "ghost",
+     "tr": "fantasma",
+     "say": "goust"
+    },
+    {
+     "en": "spider",
+     "tr": "araña",
+     "say": "SPAI-der"
+    },
+    {
+     "en": "witch",
+     "tr": "bruja",
+     "say": "uich"
+    },
+    {
+     "en": "candy",
+     "tr": "dulces",
+     "say": "KAN-di"
+    },
+    {
+     "en": "pumpkin",
+     "tr": "calabaza",
+     "say": "PAMP-kin"
+    },
+    {
+     "en": "costume",
+     "tr": "disfraz",
+     "say": "KÓS-tum"
+    }
+   ],
+   "phrases": [
+    [
+     "I see a bat.",
+     "Veo un murciélago."
+    ],
+    [
+     "I like candy.",
+     "Me gustan los dulces."
+    ],
+    [
+     "It is a pumpkin.",
+     "Es una calabaza."
+    ]
+   ],
+   "tips": [
+    "Di la palabra en inglés y haz el gesto: alas para <b>bat</b>, brazos arriba para <b>ghost</b>. Tu hijo te imita.",
+    "Una noche, mira por la ventana y busca la luna. Diganlo juntos: <b>moon</b>.",
+    "No corrijas la pronunciación. Repite tú la palabra con calma y sigue jugando."
+   ],
+   "answer": "Las palabras de Halloween en inglés se dicen así: <b>pumpkin</b> es calabaza, <b>ghost</b> es fantasma, <b>witch</b> es bruja y <b>spider</b> es araña. Ian las enseña con dibujos y frases cortas, para que tu hijo las repita con calma.",
+   "faq": [
+    {
+     "q": "¿A qué edad pueden aprender las palabras de Halloween en inglés?",
+     "a": "Esta página está pensada para niños de 2 a 6 años. Los más pequeños empiezan señalando y repitiendo una o dos palabras, y los mayores ya pueden decir frases como I see a bat."
+    },
+    {
+     "q": "¿Cuántas palabras conviene enseñar al principio?",
+     "a": "Empieza con tres o cuatro, por ejemplo <b>moon</b>, <b>bat</b>, <b>ghost</b> y <b>spider</b>. Cuando las reconozca sin dudar, agrega una nueva cada pocos días, sin apuro."
+    },
+    {
+     "q": "¿Cómo practico Halloween en inglés en casa?",
+     "a": "Jueguen a los disfraces con lo que tengan en casa y pregunta What is it? Deja que tu hijo responda con una sola palabra, como <b>ghost</b>, y celebra cada intento aunque la pronunciación no sea perfecta."
+    }
+   ]
+  },
+  "pt": {
+   "slug": "halloween-em-ingles",
+   "topic": "Halloween",
+   "title": "Halloween em inglês para crianças: 8 palavras com pronúncia | Learn with Ian",
+   "h1": "Halloween em inglês para crianças",
+   "desc": "Halloween em inglês para crianças de 2 a 6 anos: 8 palavras com o significado e como se pronunciam, frases fáceis e um desenho animado grátis para ouvir.",
+   "lead": "Oito palavras de Halloween em inglês, com o que significam e como se falam. Leia a lista com seu filho, assistam ao episódio e repitam juntos.",
+   "words": [
+    {
+     "en": "moon",
+     "tr": "lua",
+     "say": "mun"
+    },
+    {
+     "en": "bat",
+     "tr": "morcego",
+     "say": "bét"
+    },
+    {
+     "en": "ghost",
+     "tr": "fantasma",
+     "say": "gôust"
+    },
+    {
+     "en": "spider",
+     "tr": "aranha",
+     "say": "SPÁI-dar"
+    },
+    {
+     "en": "witch",
+     "tr": "bruxa",
+     "say": "uítch"
+    },
+    {
+     "en": "candy",
+     "tr": "doces",
+     "say": "KÉN-di"
+    },
+    {
+     "en": "pumpkin",
+     "tr": "abóbora",
+     "say": "PÂMP-kin"
+    },
+    {
+     "en": "costume",
+     "tr": "fantasia",
+     "say": "KÓS-tum"
+    }
+   ],
+   "phrases": [
+    [
+     "I see a bat.",
+     "Eu vejo um morcego."
+    ],
+    [
+     "I like candy.",
+     "Eu gosto de doces."
+    ],
+    [
+     "It is a pumpkin.",
+     "É uma abóbora."
+    ]
+   ],
+   "tips": [
+    "Fale a palavra em inglês e faça o gesto: asas para <b>bat</b>, braços para cima para <b>ghost</b>. Seu filho imita.",
+    "Numa noite, olhe pela janela e procure a lua. Digam juntos: <b>moon</b>.",
+    "Não corrija a pronúncia. Repita a palavra com calma e continue brincando."
+   ],
+   "answer": "As palavras de Halloween em inglês se dizem assim: <b>pumpkin</b> é abóbora, <b>ghost</b> é fantasma, <b>witch</b> é bruxa e <b>spider</b> é aranha. O Ian ensina com desenhos e frases curtas, para a criança repetir com calma.",
+   "faq": [
+    {
+     "q": "Com que idade a criança pode aprender as palavras de Halloween em inglês?",
+     "a": "Esta página foi feita para crianças de 2 a 6 anos. Os menores começam apontando e repetindo uma ou duas palavras, e os maiores já conseguem dizer frases como I see a bat."
+    },
+    {
+     "q": "Quantas palavras devo ensinar no começo?",
+     "a": "Comece com três ou quatro, por exemplo <b>moon</b>, <b>bat</b>, <b>ghost</b> e <b>spider</b>. Quando a criança reconhecer sem hesitar, acrescente uma nova a cada poucos dias, sem pressa."
+    },
+    {
+     "q": "Como praticar Halloween em inglês em casa?",
+     "a": "Brinquem de fantasia com o que tiverem em casa e pergunte What is it? Deixe a criança responder com uma palavra só, como <b>ghost</b>, e comemore cada tentativa, mesmo que a pronúncia não saia perfeita."
+    }
+   ]
+  },
+  "fr": {
+   "slug": "halloween-en-anglais-pour-enfants",
+   "topic": "Halloween",
+   "title": "Halloween en anglais : 8 mots avec prononciation | Learn with Ian",
+   "h1": "Halloween en anglais pour enfants",
+   "desc": "Halloween en anglais pour enfants de 2 à 6 ans : 8 mots avec leur sens et leur prononciation, des phrases faciles et un dessin animé gratuit.",
+   "lead": "Huit mots d'Halloween en anglais, avec leur sens et leur prononciation. Lisez la liste avec votre enfant, regardez l'épisode et répétez ensemble.",
+   "words": [
+    {
+     "en": "moon",
+     "tr": "lune",
+     "say": "moune"
+    },
+    {
+     "en": "bat",
+     "tr": "chauve-souris",
+     "say": "bat"
+    },
+    {
+     "en": "ghost",
+     "tr": "fantôme",
+     "say": "goust"
+    },
+    {
+     "en": "spider",
+     "tr": "araignée",
+     "say": "SPAÏ-deur"
+    },
+    {
+     "en": "witch",
+     "tr": "sorcière",
+     "say": "ouitch"
+    },
+    {
+     "en": "candy",
+     "tr": "bonbons",
+     "say": "KAN-di"
+    },
+    {
+     "en": "pumpkin",
+     "tr": "citrouille",
+     "say": "POMP-kine"
+    },
+    {
+     "en": "costume",
+     "tr": "déguisement",
+     "say": "KOS-tioum"
+    }
+   ],
+   "phrases": [
+    [
+     "I see a bat.",
+     "Je vois une chauve-souris."
+    ],
+    [
+     "I like candy.",
+     "J'aime les bonbons."
+    ],
+    [
+     "It is a pumpkin.",
+     "C'est une citrouille."
+    ]
+   ],
+   "tips": [
+    "Dites le mot en anglais et faites le geste : des ailes pour <b>bat</b>, les bras en l'air pour <b>ghost</b>. Votre enfant vous imite.",
+    "Un soir, regardez par la fenêtre et cherchez la lune. Dites ensemble : <b>moon</b>.",
+    "Ne corrigez pas la prononciation. Répétez simplement le mot, calmement, et continuez à jouer."
+   ],
+   "answer": "Les mots d'Halloween en anglais se disent ainsi : <b>pumpkin</b> veut dire citrouille, <b>ghost</b> fantôme, <b>witch</b> sorcière et <b>spider</b> araignée. Ian les enseigne avec des dessins et des phrases courtes, pour que votre enfant les répète tranquillement.",
+   "faq": [
+    {
+     "q": "À partir de quel âge peut-on apprendre les mots d'Halloween en anglais ?",
+     "a": "Cette page est pensée pour les enfants de 2 à 6 ans. Les plus petits commencent par montrer et répéter un ou deux mots. Les plus grands peuvent déjà dire des phrases comme I see a bat."
+    },
+    {
+     "q": "Combien de mots faut-il enseigner au début ?",
+     "a": "Commencez par trois ou quatre mots, par exemple <b>moon</b>, <b>bat</b>, <b>ghost</b> et <b>spider</b>. Quand votre enfant les reconnaît sans hésiter, ajoutez un nouveau mot tous les quelques jours, sans vous presser."
+    },
+    {
+     "q": "Comment pratiquer Halloween en anglais à la maison ?",
+     "a": "Jouez à vous déguiser avec ce que vous avez à la maison et demandez What is it? Laissez votre enfant répondre avec un seul mot, comme <b>ghost</b>, et félicitez chaque essai, même si la prononciation n'est pas parfaite."
+    }
+   ]
+  },
+  "de": {
+   "slug": "halloween-auf-englisch-fuer-kinder",
+   "topic": "Halloween",
+   "title": "Halloween auf Englisch: 8 Wörter mit Aussprache | Learn with Ian",
+   "h1": "Halloween auf Englisch für Kinder",
+   "desc": "Halloween auf Englisch für Kinder von 2 bis 6 Jahren: 8 Wörter mit Bedeutung und Aussprache, einfache Sätze und ein kostenloser Cartoon.",
+   "lead": "Acht Halloween-Wörter auf Englisch, mit Bedeutung und Aussprache. Lies die Liste mit deinem Kind, schaut euch die Folge an und sprecht gemeinsam nach.",
+   "words": [
+    {
+     "en": "moon",
+     "tr": "Mond",
+     "say": "muhn"
+    },
+    {
+     "en": "bat",
+     "tr": "Fledermaus",
+     "say": "bät"
+    },
+    {
+     "en": "ghost",
+     "tr": "Geist",
+     "say": "gohst"
+    },
+    {
+     "en": "spider",
+     "tr": "Spinne",
+     "say": "SPAI-der"
+    },
+    {
+     "en": "witch",
+     "tr": "Hexe",
+     "say": "wittsch"
+    },
+    {
+     "en": "candy",
+     "tr": "Süßigkeiten",
+     "say": "KÄN-di"
+    },
+    {
+     "en": "pumpkin",
+     "tr": "Kürbis",
+     "say": "PAMP-kin"
+    },
+    {
+     "en": "costume",
+     "tr": "Kostüm",
+     "say": "KOS-tuhm"
+    }
+   ],
+   "phrases": [
+    [
+     "I see a bat.",
+     "Ich sehe eine Fledermaus."
+    ],
+    [
+     "I like candy.",
+     "Ich mag Süßigkeiten."
+    ],
+    [
+     "It is a pumpkin.",
+     "Das ist ein Kürbis."
+    ]
+   ],
+   "tips": [
+    "Sag das Wort auf Englisch und mach die Bewegung dazu: Flügel für <b>bat</b>, Arme hoch für <b>ghost</b>. Dein Kind macht es dir nach.",
+    "Schau abends aus dem Fenster und such den Mond. Sagt gemeinsam: <b>moon</b>.",
+    "Verbessere die Aussprache nicht. Sag das Wort selbst noch einmal in Ruhe und spielt weiter."
+   ],
+   "answer": "So sagt man Halloween-Wörter auf Englisch: <b>pumpkin</b> heißt Kürbis, <b>ghost</b> heißt Geist, <b>witch</b> heißt Hexe und <b>spider</b> heißt Spinne. Ian zeigt sie mit Bildern und kurzen Sätzen, damit dein Kind sie in Ruhe nachsprechen kann.",
+   "faq": [
+    {
+     "q": "Ab welchem Alter können Kinder Halloween-Wörter auf Englisch lernen?",
+     "a": "Diese Seite ist für Kinder von 2 bis 6 Jahren gedacht. Die Kleinsten zeigen auf Bilder und sprechen ein oder zwei Wörter nach. Die Älteren können schon Sätze sagen wie I see a bat."
+    },
+    {
+     "q": "Wie viele Wörter sollte ich am Anfang üben?",
+     "a": "Fang mit drei oder vier an, zum Beispiel <b>moon</b>, <b>bat</b>, <b>ghost</b> und <b>spider</b>. Wenn dein Kind sie sicher erkennt, nimm alle paar Tage ein neues dazu, ganz ohne Eile."
+    },
+    {
+     "q": "Wie übe ich Halloween auf Englisch zu Hause?",
+     "a": "Spielt Verkleiden mit dem, was ihr zu Hause habt, und frag What is it? Lass dein Kind mit einem einzigen Wort antworten, zum Beispiel <b>ghost</b>, und freu dich über jeden Versuch, auch wenn die Aussprache nicht perfekt ist."
+    }
+   ]
+  },
+  "it": {
+   "slug": "halloween-in-inglese-per-bambini",
+   "topic": "Halloween",
+   "title": "Halloween in inglese per bambini: 8 parole | Learn with Ian",
+   "h1": "Halloween in inglese per bambini",
+   "desc": "Halloween in inglese per bambini da 2 a 6 anni: 8 parole con significato e pronuncia, frasi facili e un cartone animato gratis per ascoltarle.",
+   "lead": "Otto parole di Halloween in inglese, con il loro significato e come si dicono. Leggi la lista con il tuo bambino, guarda l'episodio e ripetete insieme.",
+   "words": [
+    {
+     "en": "moon",
+     "tr": "luna",
+     "say": "mun"
+    },
+    {
+     "en": "bat",
+     "tr": "pipistrello",
+     "say": "bat"
+    },
+    {
+     "en": "ghost",
+     "tr": "fantasma",
+     "say": "goust"
+    },
+    {
+     "en": "spider",
+     "tr": "ragno",
+     "say": "SPAI-der"
+    },
+    {
+     "en": "witch",
+     "tr": "strega",
+     "say": "uich"
+    },
+    {
+     "en": "candy",
+     "tr": "caramelle",
+     "say": "KEN-di"
+    },
+    {
+     "en": "pumpkin",
+     "tr": "zucca",
+     "say": "PAMP-kin"
+    },
+    {
+     "en": "costume",
+     "tr": "costume, travestimento",
+     "say": "KOS-tum"
+    }
+   ],
+   "phrases": [
+    [
+     "I see a bat.",
+     "Vedo un pipistrello."
+    ],
+    [
+     "I like candy.",
+     "Mi piacciono le caramelle."
+    ],
+    [
+     "It is a pumpkin.",
+     "È una zucca."
+    ]
+   ],
+   "tips": [
+    "Di' la parola in inglese e fai il gesto: le ali per <b>bat</b>, le braccia in alto per <b>ghost</b>. Il tuo bambino ti imita.",
+    "Una sera, guarda fuori dalla finestra e cerca la luna. Ditelo insieme: <b>moon</b>.",
+    "Non correggere la pronuncia. Ripeti tu la parola con calma e continua a giocare."
+   ],
+   "answer": "Le parole di Halloween in inglese si dicono così: <b>pumpkin</b> è zucca, <b>ghost</b> è fantasma, <b>witch</b> è strega e <b>spider</b> è ragno. Ian le insegna con disegni e frasi brevi, perché il tuo bambino le ripeta con calma.",
+   "faq": [
+    {
+     "q": "A che età si possono imparare le parole di Halloween in inglese?",
+     "a": "Questa pagina è pensata per bambini da 2 a 6 anni. I più piccoli iniziano indicando e ripetendo una o due parole, i più grandi possono già dire frasi come I see a bat."
+    },
+    {
+     "q": "Quante parole conviene insegnare all'inizio?",
+     "a": "Comincia con tre o quattro, per esempio <b>moon</b>, <b>bat</b>, <b>ghost</b> e <b>spider</b>. Quando le riconosce senza esitare, aggiungine una nuova ogni pochi giorni, senza fretta."
+    },
+    {
+     "q": "Come posso praticare Halloween in inglese a casa?",
+     "a": "Giocate ai travestimenti con quello che avete in casa e chiedi What is it? Lascia che il tuo bambino risponda con una sola parola, come <b>ghost</b>, e festeggia ogni tentativo, anche se la pronuncia non è perfetta."
+    }
+   ]
+  }
+ },
+ {
+  "episode": "little-garden",
+  "group": "easter",
+  "live_from": "2026-12-12",
+  "written_by": "robot",
+  "es": {
+   "slug": "pascua-en-ingles",
+   "topic": "Pascua",
+   "title": "Pascua en inglés para niños: 8 palabras con pronunciación | Learn with Ian",
+   "h1": "Pascua en inglés para niños",
+   "desc": "Pascua en inglés para niños de 2 a 6 años: 8 palabras con su significado y cómo se pronuncian, frases fáciles y un dibujo animado gratis para escucharlas.",
+   "lead": "Ocho palabras de Pascua en inglés, con lo que significan y cómo se dicen. Lee la lista con tu hijo, mira el episodio y repitan juntos.",
+   "words": [
+    {
+     "en": "egg",
+     "tr": "huevo",
+     "say": "eg"
+    },
+    {
+     "en": "bunny",
+     "tr": "conejito",
+     "say": "BÁ-ni"
+    },
+    {
+     "en": "chick",
+     "tr": "pollito",
+     "say": "chik"
+    },
+    {
+     "en": "flower",
+     "tr": "flor",
+     "say": "FLÁU-er"
+    },
+    {
+     "en": "grass",
+     "tr": "pasto",
+     "say": "gras"
+    },
+    {
+     "en": "basket",
+     "tr": "canasta",
+     "say": "BÁS-ket"
+    },
+    {
+     "en": "chocolate",
+     "tr": "chocolate",
+     "say": "CHÓK-let"
+    },
+    {
+     "en": "hunt",
+     "tr": "búsqueda, buscar",
+     "say": "jant"
+    }
+   ],
+   "phrases": [
+    [
+     "I see a bunny.",
+     "Veo un conejito."
+    ],
+    [
+     "The egg is in the basket.",
+     "El huevo está en la canasta."
+    ],
+    [
+     "Let's hunt for eggs.",
+     "Busquemos huevos."
+    ]
+   ],
+   "tips": [
+    "Esconde un objeto en casa y di <b>hunt</b> cuando empiecen a buscarlo. Tu hijo repite la palabra.",
+    "Señala algo y pregunta qué es. Si ves un huevo, di <b>egg</b> y deja que tu hijo la repita.",
+    "No corrijas la pronunciación. Repite tú la palabra con calma y sigue jugando."
+   ],
+   "answer": "Las palabras de Pascua en inglés se dicen así: <b>egg</b> es huevo, <b>bunny</b> es conejito, <b>chick</b> es pollito y <b>basket</b> es canasta. Ian las enseña con dibujos y frases cortas, para que tu hijo las repita con calma.",
+   "faq": [
+    {
+     "q": "¿A qué edad pueden aprender las palabras de Pascua en inglés?",
+     "a": "Esta página está pensada para niños de 2 a 6 años. Los más pequeños empiezan repitiendo una o dos palabras, y los mayores ya pueden decir frases como I see a bunny."
+    },
+    {
+     "q": "¿Cuántas palabras conviene enseñar al principio?",
+     "a": "Empieza con tres o cuatro, por ejemplo <b>egg</b>, <b>bunny</b>, <b>chick</b> y <b>flower</b>. Cuando tu hijo las reconozca sin dudar, agrega una nueva cada pocos días, sin apuro."
+    },
+    {
+     "q": "¿Cómo practico estas palabras en inglés en casa?",
+     "a": "Jueguen a buscar cosas escondidas y di <b>hunt</b> mientras buscan. Cuando encuentren algo, nómbralo en inglés, por ejemplo <b>egg</b>, y celebra cada intento aunque la pronunciación no sea perfecta."
+    }
+   ]
+  },
+  "pt": {
+   "slug": "pascoa-em-ingles",
+   "topic": "Páscoa",
+   "title": "Páscoa em inglês para crianças: 8 palavras com pronúncia | Learn with Ian",
+   "h1": "Páscoa em inglês para crianças",
+   "desc": "A Páscoa em inglês para crianças de 2 a 6 anos: 8 palavras com o significado e como se pronunciam, frases fáceis e um desenho animado grátis para ouvir.",
+   "lead": "Oito palavras da Páscoa em inglês, com o que significam e como se falam. Leia a lista com seu filho, assistam ao episódio e repitam juntos.",
+   "words": [
+    {
+     "en": "egg",
+     "tr": "ovo",
+     "say": "ég"
+    },
+    {
+     "en": "bunny",
+     "tr": "coelhinho",
+     "say": "BÂ-ni"
+    },
+    {
+     "en": "chick",
+     "tr": "pintinho",
+     "say": "tchik"
+    },
+    {
+     "en": "flower",
+     "tr": "flor",
+     "say": "FLÁU-er"
+    },
+    {
+     "en": "grass",
+     "tr": "grama",
+     "say": "grés"
+    },
+    {
+     "en": "basket",
+     "tr": "cesta",
+     "say": "BÉS-kit"
+    },
+    {
+     "en": "chocolate",
+     "tr": "chocolate",
+     "say": "TCHÓK-lit"
+    },
+    {
+     "en": "hunt",
+     "tr": "caça, procurar",
+     "say": "hânt"
+    }
+   ],
+   "phrases": [
+    [
+     "I see a bunny.",
+     "Eu vejo um coelhinho."
+    ],
+    [
+     "The egg is in the basket.",
+     "O ovo está na cesta."
+    ],
+    [
+     "Let's hunt for eggs.",
+     "Vamos procurar ovos."
+    ]
+   ],
+   "tips": [
+    "Esconda um objeto em casa e diga <b>hunt</b> quando começarem a procurar. Seu filho repete a palavra.",
+    "Aponte para algo e pergunte o que é. Se for um ovo, diga <b>egg</b> e deixe seu filho repetir.",
+    "Não corrija a pronúncia. Repita a palavra com calma e continue brincando."
+   ],
+   "answer": "As palavras da Páscoa em inglês se dizem assim: <b>egg</b> é ovo, <b>bunny</b> é coelhinho, <b>chick</b> é pintinho e <b>basket</b> é cesta. O Ian ensina com desenhos e frases curtas, para a criança repetir com calma.",
+   "faq": [
+    {
+     "q": "Com que idade a criança pode aprender as palavras da Páscoa em inglês?",
+     "a": "Esta página foi feita para crianças de 2 a 6 anos. Os menores começam repetindo uma ou duas palavras, e os maiores já conseguem dizer frases como I see a bunny."
+    },
+    {
+     "q": "Quantas palavras devo ensinar no começo?",
+     "a": "Comece com três ou quatro, por exemplo <b>egg</b>, <b>bunny</b>, <b>chick</b> e <b>flower</b>. Quando a criança reconhecer sem hesitar, acrescente uma palavra nova a cada poucos dias, sem pressa."
+    },
+    {
+     "q": "Como praticar essas palavras em inglês em casa?",
+     "a": "Brinquem de procurar coisas escondidas e diga <b>hunt</b> enquanto procuram. Quando acharem algo, fale o nome em inglês, por exemplo <b>egg</b>, e comemore cada tentativa, mesmo que a pronúncia não saia perfeita."
+    }
+   ]
+  },
+  "fr": {
+   "slug": "paques-en-anglais-pour-enfants",
+   "topic": "Pâques",
+   "title": "Pâques en anglais : 8 mots avec prononciation | Learn with Ian",
+   "h1": "Pâques en anglais pour enfants",
+   "desc": "Pâques en anglais pour enfants de 2 à 6 ans : 8 mots avec leur sens et leur prononciation, des phrases faciles et un dessin animé gratuit.",
+   "lead": "Huit mots de Pâques en anglais, avec leur sens et leur prononciation. Lisez la liste avec votre enfant, regardez l'épisode et répétez ensemble.",
+   "words": [
+    {
+     "en": "egg",
+     "tr": "œuf",
+     "say": "èg"
+    },
+    {
+     "en": "bunny",
+     "tr": "petit lapin",
+     "say": "BEU-ni"
+    },
+    {
+     "en": "chick",
+     "tr": "poussin",
+     "say": "tchik"
+    },
+    {
+     "en": "flower",
+     "tr": "fleur",
+     "say": "FLAOU-eur"
+    },
+    {
+     "en": "grass",
+     "tr": "herbe",
+     "say": "gras"
+    },
+    {
+     "en": "basket",
+     "tr": "panier",
+     "say": "BAS-kit"
+    },
+    {
+     "en": "chocolate",
+     "tr": "chocolat",
+     "say": "TCHOK-lit"
+    },
+    {
+     "en": "hunt",
+     "tr": "chasse, chercher",
+     "say": "heunt"
+    }
+   ],
+   "phrases": [
+    [
+     "I see a bunny.",
+     "Je vois un petit lapin."
+    ],
+    [
+     "The egg is in the basket.",
+     "L'œuf est dans le panier."
+    ],
+    [
+     "Let's hunt for eggs.",
+     "Cherchons des œufs."
+    ]
+   ],
+   "tips": [
+    "Cachez un objet dans la maison et dites <b>hunt</b> quand votre enfant commence à le chercher. Votre enfant répète le mot.",
+    "Montrez quelque chose du doigt et demandez ce que c'est. Si vous voyez un œuf, dites <b>egg</b> et laissez votre enfant le répéter.",
+    "Ne corrigez pas la prononciation. Répétez le mot calmement et continuez à jouer."
+   ],
+   "answer": "Les mots de Pâques en anglais se disent ainsi : <b>egg</b> veut dire œuf, <b>bunny</b> petit lapin, <b>chick</b> poussin et <b>basket</b> panier. Ian les enseigne avec des images et des phrases courtes, pour que votre enfant les répète tranquillement.",
+   "faq": [
+    {
+     "q": "À partir de quel âge peut-on apprendre les mots de Pâques en anglais ?",
+     "a": "Cette page est pensée pour les enfants de 2 à 6 ans. Les plus petits commencent par répéter un ou deux mots, et les plus grands peuvent déjà dire des phrases comme I see a bunny."
+    },
+    {
+     "q": "Combien de mots faut-il enseigner au début ?",
+     "a": "Commencez par trois ou quatre, par exemple <b>egg</b>, <b>bunny</b>, <b>chick</b> et <b>flower</b>. Quand votre enfant les reconnaît sans hésiter, ajoutez-en un nouveau tous les quelques jours, sans vous presser."
+    },
+    {
+     "q": "Comment pratiquer ces mots en anglais à la maison ?",
+     "a": "Jouez à chercher des objets cachés et dites <b>hunt</b> pendant la recherche. Quand votre enfant trouve quelque chose, nommez-le en anglais, par exemple <b>egg</b>, et félicitez chaque essai, même si la prononciation n'est pas parfaite."
+    }
+   ]
+  },
+  "de": {
+   "slug": "ostern-auf-englisch-fuer-kinder",
+   "topic": "Ostern",
+   "title": "Ostern auf Englisch für Kinder: 8 Wörter | Learn with Ian",
+   "h1": "Ostern auf Englisch für Kinder",
+   "desc": "Ostern auf Englisch für Kinder von 2 bis 6 Jahren: 8 Wörter mit Bedeutung und Aussprache, einfache Sätze und ein kostenloser Cartoon zum Zuhören.",
+   "lead": "Acht Osterwörter auf Englisch, mit Bedeutung und Aussprache. Lies die Liste gemeinsam mit deinem Kind, schaut euch die Folge an und sprecht die Wörter zusammen nach.",
+   "words": [
+    {
+     "en": "egg",
+     "tr": "Ei",
+     "say": "äg"
+    },
+    {
+     "en": "bunny",
+     "tr": "Häschen",
+     "say": "BANN-i"
+    },
+    {
+     "en": "chick",
+     "tr": "Küken",
+     "say": "tschick"
+    },
+    {
+     "en": "flower",
+     "tr": "Blume",
+     "say": "FLAU-er"
+    },
+    {
+     "en": "grass",
+     "tr": "Gras",
+     "say": "gräs"
+    },
+    {
+     "en": "basket",
+     "tr": "Korb",
+     "say": "BÄS-kit"
+    },
+    {
+     "en": "chocolate",
+     "tr": "Schokolade",
+     "say": "TSCHOK-lit"
+    },
+    {
+     "en": "hunt",
+     "tr": "Suche, suchen",
+     "say": "hannt"
+    }
+   ],
+   "phrases": [
+    [
+     "I see a bunny.",
+     "Ich sehe ein Häschen."
+    ],
+    [
+     "The egg is in the basket.",
+     "Das Ei ist im Korb."
+    ],
+    [
+     "Let's hunt for eggs.",
+     "Lass uns Eier suchen."
+    ]
+   ],
+   "tips": [
+    "Versteck einen Gegenstand im Haus und sag <b>hunt</b>, wenn ihr mit der Suche beginnt. Dein Kind spricht das Wort nach.",
+    "Zeig auf etwas und frag, was es ist. Wenn du ein Ei siehst, sag <b>egg</b> und lass dein Kind das Wort nachsprechen.",
+    "Verbessere die Aussprache nicht. Sprich das Wort selbst noch einmal ruhig vor und spielt weiter."
+   ],
+   "answer": "So sagt man die Osterwörter auf Englisch: <b>egg</b> heißt Ei, <b>bunny</b> heißt Häschen, <b>chick</b> heißt Küken und <b>basket</b> heißt Korb. Ian zeigt sie mit Bildern und kurzen Sätzen, damit dein Kind sie in Ruhe nachsprechen kann.",
+   "faq": [
+    {
+     "q": "Ab welchem Alter können Kinder die Osterwörter auf Englisch lernen?",
+     "a": "Diese Seite ist für Kinder von 2 bis 6 Jahren gedacht. Die Jüngsten fangen an, indem sie ein oder zwei Wörter nachsprechen. Die Älteren können schon Sätze sagen wie I see a bunny."
+    },
+    {
+     "q": "Wie viele Wörter sollte ich am Anfang beibringen?",
+     "a": "Fang mit drei oder vier Wörtern an, zum Beispiel <b>egg</b>, <b>bunny</b>, <b>chick</b> und <b>flower</b>. Wenn dein Kind sie ohne Zögern erkennt, nimm alle paar Tage ein neues Wort dazu, ganz ohne Eile."
+    },
+    {
+     "q": "Wie übe ich diese Wörter zu Hause auf Englisch?",
+     "a": "Spielt Verstecken und Suchen und sag <b>hunt</b>, während ihr sucht. Wenn ihr etwas findet, nenn es auf Englisch, zum Beispiel <b>egg</b>, und freu dich über jeden Versuch, auch wenn die Aussprache nicht perfekt ist."
+    }
+   ]
+  },
+  "it": {
+   "slug": "pasqua-in-inglese-per-bambini",
+   "topic": "Pasqua",
+   "title": "Pasqua in inglese: 8 parole con pronuncia | Learn with Ian",
+   "h1": "Pasqua in inglese per bambini",
+   "desc": "Pasqua in inglese per bambini da 2 a 6 anni: 8 parole con significato e pronuncia, frasi facili e un cartone animato gratis per ascoltarle.",
+   "lead": "Otto parole di Pasqua in inglese, con il loro significato e la pronuncia. Leggi la lista con il tuo bambino, guarda l'episodio e ripetete insieme.",
+   "words": [
+    {
+     "en": "egg",
+     "tr": "uovo",
+     "say": "eg"
+    },
+    {
+     "en": "bunny",
+     "tr": "coniglietto",
+     "say": "BÀ-ni"
+    },
+    {
+     "en": "chick",
+     "tr": "pulcino",
+     "say": "cik"
+    },
+    {
+     "en": "flower",
+     "tr": "fiore",
+     "say": "FLÀU-er"
+    },
+    {
+     "en": "grass",
+     "tr": "erba",
+     "say": "gras"
+    },
+    {
+     "en": "basket",
+     "tr": "cestino",
+     "say": "BÀ-sket"
+    },
+    {
+     "en": "chocolate",
+     "tr": "cioccolato",
+     "say": "CIÒK-let"
+    },
+    {
+     "en": "hunt",
+     "tr": "caccia, cercare",
+     "say": "hant"
+    }
+   ],
+   "phrases": [
+    [
+     "I see a bunny.",
+     "Vedo un coniglietto."
+    ],
+    [
+     "The egg is in the basket.",
+     "L'uovo è nel cestino."
+    ],
+    [
+     "Let's hunt for eggs.",
+     "Andiamo a caccia di uova."
+    ]
+   ],
+   "tips": [
+    "Nascondi un oggetto in casa e di' <b>hunt</b> quando iniziate a cercarlo. Il tuo bambino ripete la parola.",
+    "Indica qualcosa e chiedi che cos'è. Se vedi un uovo, di' <b>egg</b> e lascia che il tuo bambino la ripeta.",
+    "Non correggere la pronuncia. Ripeti tu la parola con calma e continua a giocare."
+   ],
+   "answer": "Le parole di Pasqua in inglese si dicono così: <b>egg</b> è uovo, <b>bunny</b> è coniglietto, <b>chick</b> è pulcino e <b>basket</b> è cestino. Ian le insegna con disegni e frasi brevi, perché il tuo bambino le ripeta con calma.",
+   "faq": [
+    {
+     "q": "A che età si possono imparare le parole di Pasqua in inglese?",
+     "a": "Questa pagina è pensata per bambini da 2 a 6 anni. I più piccoli iniziano ripetendo una o due parole, i più grandi sanno già dire frasi come I see a bunny."
+    },
+    {
+     "q": "Quante parole conviene insegnare all'inizio?",
+     "a": "Inizia con tre o quattro, per esempio <b>egg</b>, <b>bunny</b>, <b>chick</b> e <b>flower</b>. Quando il tuo bambino le riconosce senza esitare, aggiungine una nuova ogni pochi giorni, senza fretta."
+    },
+    {
+     "q": "Come posso far praticare queste parole in inglese a casa?",
+     "a": "Giocate a cercare cose nascoste e di' <b>hunt</b> mentre cercate. Quando trovate qualcosa, nominalo in inglese, per esempio <b>egg</b>, e festeggia ogni tentativo, anche se la pronuncia non è perfetta."
+    }
+   ]
+  }
  }
 ]
