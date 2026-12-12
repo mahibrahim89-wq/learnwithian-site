@@ -99,7 +99,9 @@
     "flower",
     "coin"
    ]
-  },
+  }
+ ],
+ "used": [
   {
    "topic": "helping Mama cook",
    "words": [
@@ -109,10 +111,10 @@
     "stir",
     "pour",
     "taste"
-   ]
-  }
- ],
- "used": [
+   ],
+   "taught": "2026-12-12",
+   "note": "dropped: bowl (Episode 12 Toast and Jam), spoon (Episode 12 Toast and Jam) already taught (Drive info.txt); kept here so the topic is not offered again"
+  },
   {
    "topic": "birthday",
    "words": [
