@@ -99,7 +99,9 @@
     "flower",
     "coin"
    ]
-  },
+  }
+ ],
+ "used": [
   {
    "topic": "birthday",
    "words": [
@@ -109,10 +111,10 @@
     "card",
     "gift",
     "blow"
-   ]
-  }
- ],
- "used": [
+   ],
+   "taught": "2026-12-12",
+   "note": "dropped: candle and card were already taught in Episode 7 Ian's Christmas Eve (Drive info.txt); kept here so the topic is not offered again"
+  },
   {
    "topic": "the bus",
    "words": [
