@@ -103,6 +103,19 @@
  ],
  "used": [
   {
+   "topic": "my bedroom",
+   "words": [
+    "bed",
+    "pillow",
+    "blanket",
+    "lamp",
+    "window",
+    "door"
+   ],
+   "taught": "2026-12-12",
+   "note": "never offered: bed and window were taught in Episode 8, blanket in Episode 6 (Drive info.txt) and door sits in 'the car'; the robot kept proposing it, so it is kept here so the topic is not offered again"
+  },
+  {
    "topic": "grandma's house",
    "words": [
     "grandma",
