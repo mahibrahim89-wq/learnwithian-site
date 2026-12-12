@@ -103,6 +103,19 @@
  ],
  "used": [
   {
+   "topic": "the bus",
+   "words": [
+    "bus",
+    "wheel",
+    "seat",
+    "window",
+    "door",
+    "driver"
+   ],
+   "taught": "2026-12-12",
+   "note": "never offered: the robot kept proposing it but wheel, seat and door already sit in 'the car' (and window was taught in Episode 8, Drive info.txt), so the stock was stuck at 9 since 10 Dec; kept here so the topic is not offered again"
+  },
+  {
    "topic": "a picnic",
    "words": [
     "blanket",
