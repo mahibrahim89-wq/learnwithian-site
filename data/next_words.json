@@ -99,6 +99,17 @@
     "flower",
     "coin"
    ]
+  },
+  {
+   "topic": "boats",
+   "words": [
+    "boat",
+    "ship",
+    "sail",
+    "oar",
+    "rope",
+    "float"
+   ]
   }
  ],
  "used": [
