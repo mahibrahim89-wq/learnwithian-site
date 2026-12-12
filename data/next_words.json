@@ -99,7 +99,9 @@
     "flower",
     "coin"
    ]
-  },
+  }
+ ],
+ "used": [
   {
    "topic": "grandma's house",
    "words": [
@@ -109,10 +111,10 @@
     "chair",
     "sofa",
     "clock"
-   ]
-  }
- ],
- "used": [
+   ],
+   "taught": "2026-12-12",
+   "note": "dropped: clock (Episode 8 New Year Countdown), cookie (Episode 9 Supermarket Trip) already taught (Drive info.txt); kept here so the topic is not offered again"
+  },
   {
    "topic": "helping Mama cook",
    "words": [
