@@ -598,6 +598,93 @@
     "es": "colores en inglés para niños de 3 años",
     "pt": "cores em inglês para criança de 2 anos"
    }
+  },
+  {
+   "id": "car-parts-activities-toddlers",
+   "episode": "ian-s-car-day",
+   "idea": "Build a pretend car from chairs and cushions with a spoon-lid wheel and a toy key. The adult touches each part and says 'wheel', 'door', 'seat', 'horn', 'key', and the child copies. The grown-up stays beside the pretend car, because we are always with a grown-up near a car.",
+   "slugs": {
+    "en": "car-parts-activities-toddlers",
+    "es": "actividades-partes-auto-en-ingles",
+    "pt": "atividades-partes-carro-em-ingles"
+   },
+   "phrases": {
+    "en": "car parts activities for toddlers",
+    "es": "Actividades de partes del auto en inglés para niños",
+    "pt": "Atividades de partes do carro em inglês"
+   },
+   "added_by": "scout",
+   "added": "2026-12-13",
+   "from_suggestions": {
+    "en": "car parts activities for toddlers",
+    "es": "actividades de partes del auto en ingles para niños",
+    "pt": "atividades de partes do carro em inglês"
+   }
+  },
+  {
+   "id": "farm-animals-activities-toddlers",
+   "episode": "ian-s-farm-day",
+   "idea": "Children pick soft toys or a pile of socks to be farm animals and sit them in a box barn. They name each animal ('cow', 'sheep', 'horse', 'pig', 'hen'), whisper good night to them and stroke them gently.",
+   "slugs": {
+    "en": "farm-animals-activities-toddlers",
+    "es": "actividades-animales-granja-en-ingles",
+    "pt": "atividades-animais-fazenda-em-ingles"
+   },
+   "phrases": {
+    "en": "farm animals activities for toddlers",
+    "es": "Actividades de animales de la granja en inglés",
+    "pt": "Atividades de animais da fazenda em inglês"
+   },
+   "added_by": "scout",
+   "added": "2026-12-13",
+   "from_suggestions": {
+    "en": "farm animals activities for toddlers",
+    "es": "actividades de animales de la granja en ingles",
+    "pt": "atividades de animais da fazenda em ingles"
+   }
+  },
+  {
+   "id": "teaching-kids-match-clothes",
+   "episode": "ian-s-red-shoes",
+   "idea": "Put clean socks, shoes, shirts and pants in a basket. Children pull items out, name them in English, and match each sock and shoe to its pair. Then they guess a hidden piece of clothing by touch in a cloth bag.",
+   "slugs": {
+    "en": "teaching-kids-match-clothes",
+    "es": "juego-adivina-la-ropa-en-ingles",
+    "pt": "atividades-roupas-educacao-infantil-em-ingles"
+   },
+   "phrases": {
+    "en": "teaching kids how to match clothes",
+    "es": "Juego de adivina la ropa en inglés",
+    "pt": "Atividades sobre roupas em inglês para educação infantil"
+   },
+   "added_by": "scout",
+   "added": "2026-12-13",
+   "from_suggestions": {
+    "en": "teaching kids how to match clothes",
+    "es": "juego de adivina la ropa en ingles",
+    "pt": "atividades sobre roupas em inglês para educação infantil"
+   }
+  },
+  {
+   "id": "going-to-doctor-activities-toddlers",
+   "episode": "ian-s-doctor-visit",
+   "idea": "Children play a calm waiting-room game: a nurse teddy calls names, a child pretends to cough and sneeze into the elbow, then gets a pretend bandage made of a strip of cloth. They say 'cough', 'sneeze', 'nurse', 'bandage' and practise feeling brave.",
+   "slugs": {
+    "en": "going-to-doctor-activities-toddlers",
+    "es": "actividades-doctor-en-ingles-ninos",
+    "pt": "brincadeira-tosse-espirro-em-ingles"
+   },
+   "phrases": {
+    "en": "going to the doctor activities for toddlers",
+    "es": "Actividades de doctor en inglés para niños",
+    "pt": "Brincadeira de tosse e espirro em inglês para crianças"
+   },
+   "added_by": "scout",
+   "added": "2026-12-13",
+   "from_suggestions": {
+    "en": "going to the doctor activities for toddlers",
+    "es": "actividades de doctor en ingles para niños"
+   }
   }
  ]
 }

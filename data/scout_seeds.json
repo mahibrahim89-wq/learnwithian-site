@@ -257,5 +257,33 @@
    "rotina diária",
    "primeiras palavras"
   ]
+ },
+ "ian-s-car-day": {
+  "en": [
+   "cars",
+   "car parts"
+  ],
+  "es": [
+   "autos",
+   "partes del auto"
+  ],
+  "pt": [
+   "carros",
+   "partes do carro"
+  ]
+ },
+ "ian-s-farm-day": {
+  "en": [
+   "farm animals",
+   "farm"
+  ],
+  "es": [
+   "animales de la granja",
+   "granja"
+  ],
+  "pt": [
+   "animais da fazenda",
+   "fazenda"
+  ]
  }
 }

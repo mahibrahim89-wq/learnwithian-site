@@ -1,8 +1,68 @@
 {
- "date": "2026-12-12",
+ "date": "2026-12-13",
  "dry_run": false,
- "added": [],
- "note": "0 topic(s) added; 0 were waiting",
+ "added": [
+  {
+   "id": "car-parts-activities-toddlers",
+   "episode": "ian-s-car-day",
+   "phrases": {
+    "en": "car parts activities for toddlers",
+    "es": "Actividades de partes del auto en inglés para niños",
+    "pt": "Atividades de partes do carro em inglês"
+   },
+   "evidence": {
+    "en": "car parts activities for toddlers",
+    "es": "actividades de partes del auto en ingles para niños",
+    "pt": "atividades de partes do carro em inglês"
+   },
+   "idea": "Build a pretend car from chairs and cushions with a spoon-lid wheel and a toy key. The adult touches each part and says 'wheel', 'door', 'seat', 'horn', 'key', and the child copies. The grown-up stays beside the pretend car, because we are always with a grown-up near a car."
+  },
+  {
+   "id": "farm-animals-activities-toddlers",
+   "episode": "ian-s-farm-day",
+   "phrases": {
+    "en": "farm animals activities for toddlers",
+    "es": "Actividades de animales de la granja en inglés",
+    "pt": "Atividades de animais da fazenda em inglês"
+   },
+   "evidence": {
+    "en": "farm animals activities for toddlers",
+    "es": "actividades de animales de la granja en ingles",
+    "pt": "atividades de animais da fazenda em ingles"
+   },
+   "idea": "Children pick soft toys or a pile of socks to be farm animals and sit them in a box barn. They name each animal ('cow', 'sheep', 'horse', 'pig', 'hen'), whisper good night to them and stroke them gently."
+  },
+  {
+   "id": "teaching-kids-match-clothes",
+   "episode": "ian-s-red-shoes",
+   "phrases": {
+    "en": "teaching kids how to match clothes",
+    "es": "Juego de adivina la ropa en inglés",
+    "pt": "Atividades sobre roupas em inglês para educação infantil"
+   },
+   "evidence": {
+    "en": "teaching kids how to match clothes",
+    "es": "juego de adivina la ropa en ingles",
+    "pt": "atividades sobre roupas em inglês para educação infantil"
+   },
+   "idea": "Put clean socks, shoes, shirts and pants in a basket. Children pull items out, name them in English, and match each sock and shoe to its pair. Then they guess a hidden piece of clothing by touch in a cloth bag."
+  },
+  {
+   "id": "going-to-doctor-activities-toddlers",
+   "episode": "ian-s-doctor-visit",
+   "phrases": {
+    "en": "going to the doctor activities for toddlers",
+    "es": "Actividades de doctor en inglés para niños",
+    "pt": "Brincadeira de tosse e espirro em inglês para crianças"
+   },
+   "evidence": {
+    "en": "going to the doctor activities for toddlers",
+    "es": "actividades de doctor en ingles para niños"
+   },
+   "idea": "Children play a calm waiting-room game: a nurse teddy calls names, a child pretends to cough and sneeze into the elbow, then gets a pretend bandage made of a strip of cloth. They say 'cough', 'sneeze', 'nurse', 'bandage' and practise feeling brave."
+  }
+ ],
+ "note": "4 topic(s) added; 0 were waiting",
  "sources": {
   "google": {
    "ok": 276,
@@ -13,109 +73,78 @@
    "failed": 0
   },
   "bing": {
-   "ok": 273,
-   "failed": 3
+   "ok": 276,
+   "failed": 0
   },
   "duckduckgo": {
    "ok": 276,
    "failed": 0
   }
  },
- "suggestions": 1983,
+ "suggestions": 2020,
  "top": {
-  "ian-s-christmas-eve": {
+  "ian-s-car-day": {
    "en": [
-    "christmas activities for kids",
-    "christmas activities for toddlers",
-    "christmas game for family",
-    "christmas game for kids",
-    "christmas for toddlers",
-    "christmas activities for preschoolers",
-    "a christmas carol teaching resources",
-    "christmas activities for kids nyc"
+    "cars activities for preschoolers",
+    "cars game for wii",
+    "cars for toddlers",
+    "teaching cats to talk with buttons",
+    "car parts for kids",
+    "cars activities for toddlers",
+    "cars for toddlers cartoons",
+    "cars for toddlers show"
    ],
    "es": [
-    "actividades de navidad en inglés para niños",
-    "vocabulario de navidad en inglés para niños",
-    "feliz navidad en ingles para niños",
-    "juego de navidad en inglés gratis",
-    "juegos de navidad en inglés",
-    "navidad en ingles para niños",
-    "vocabulario de navidad en inglés",
-    "ejercicios de navidad en inglés para niños"
+    "actividades de partes del auto en ingles para niños",
+    "juego de partes del auto en inglés y español",
+    "enseñar partes del auto en inglés para niños",
+    "actividades de partes del auto en ingles",
+    "juego de partes del cuerpo en inglés",
+    "partes del auto en inglés para niños",
+    "cómo aprender inglés de forma autodidacta",
+    "cómo aprender inglés de manera autodidacta"
    ],
    "pt": [
-    "atividades de inglês sobre o natal",
-    "atividades sobre o natal em inglês",
-    "atividade de inglês de natal",
-    "atividades de natal em ingles",
-    "atividades de natal em inglês",
-    "palavras de natal em inglês",
-    "atividades de natal em inglês para educação infantil",
-    "atividades de natal em ingles 6 ano"
-   ]
-  },
-  "ian-s-doctor-visit": {
-   "en": [
-    "doctor game for girls",
-    "doctor game for kids",
-    "doctor for toddlers",
-    "doctor game for kids free",
-    "doctor activities for kids",
-    "doctor activities for preschoolers",
-    "doctor activities for toddlers",
-    "doctor game for free"
-   ],
-   "es": [
-    "juego de doctor en inglés gratis",
-    "actividades de doctor en ingles para niños",
-    "juego de doctor en inglés para niños",
-    "libro en inglés para niños doctor sus",
-    "actividades de un doctor en inglés",
-    "enseñar doctor en inglés a español",
-    "actividades de doctor en ingles",
-    "doctor en ingles para niños"
-   ],
-   "pt": [
-    "jogos em inglês para jogar",
-    "jogos em inglês grátis",
-    "jogo em ingles para jogar",
-    "site de jogos em inglês",
-    "ensinar ingles para crianças",
-    "ensinar inglês para criança",
-    "jogos de ingles gratis"
-   ]
-  },
-  "ian-s-new-year-countdown": {
-   "en": [
-    "countdown game for kids",
-    "counting activities for kindergarten",
-    "counting activities for toddlers",
-    "counting game for kids",
-    "counting game for kindergarten",
-    "teaching counting to 100",
-    "teaching counting to 20",
-    "teaching counting to toddlers"
-   ],
-   "es": [
-    "contar numeros en ingles para niños",
-    "cuenta regresiva en inglés para niños",
-    "contar en ingles para niños",
-    "contar del 1 al 20 en ingles para niños",
-    "contar del 1 al 30 en ingles para niños",
-    "contar hasta 100 numeros en ingles para niños",
-    "juego de cuenta regresiva en inglés para niños",
-    "contar hasta 10 en ingles para niños"
-   ],
-   "pt": [
-    "atividades de contagem regressiva em ingles",
-    "atividades de contagem regressiva em inglês",
-    "atividades de contar em ingles",
-    "contar em inglês para crianças",
+    "atividades de partes do carro em ingles",
+    "atividades de partes do carro em inglês",
+    "jogo partes do corpo em inglês",
+    "atividades de carros em ingles",
+    "carros em inglês para crianças",
+    "jogo de carro em inglês",
     "jogo de palavras em inglês",
-    "jogo em ingles para jogar",
-    "palavras em inglês jogo",
-    "jogo de contagem regressiva em inglês para português"
+    "jogos em inglês para jogar"
+   ]
+  },
+  "ian-s-farm-day": {
+   "en": [
+    "farm animals activities for toddlers",
+    "farm activities for kids",
+    "farm activities for toddlers",
+    "farm animals for toddlers",
+    "farm game for pc",
+    "farm for toddlers",
+    "farm animals activities for 2 year olds",
+    "farm activities for 2 year olds"
+   ],
+   "es": [
+    "juego de animales de la granja en inglés para niños",
+    "enseñar animales de la granja en inglés para niños",
+    "actividades de animales de la granja en ingles",
+    "animales de la granja en inglés para niños",
+    "animales de granja en inglés para niños",
+    "animales de la granja en inglés actividades",
+    "animales granja en ingles para niños",
+    "juego de granja en inglés gratis"
+   ],
+   "pt": [
+    "atividades de animais da fazenda em ingles",
+    "atividade animais da fazenda em inglês",
+    "como ensinar inglês na educação infantil",
+    "animais em inglês educação infantil",
+    "animais em inglês para crianças",
+    "atividades com animais em inglês",
+    "atividades de animais em inglês",
+    "atividades de fazenda em ingles"
    ]
   },
   "ian-s-puddle-day": {
@@ -182,100 +211,99 @@
     "vestir-se em inglês para crianças"
    ]
   },
-  "ian-s-bubble-bath": {
+  "ian-s-christmas-eve": {
    "en": [
-    "bubbles activities for preschoolers",
-    "bubbles activities for toddlers",
-    "bubbles for toddlers",
-    "bath time activities for toddlers",
-    "bath time books for toddlers",
-    "bath time fun for toddlers",
-    "bath time games for kids",
-    "bath time toys for toddlers"
+    "christmas activities for kids",
+    "christmas activities for toddlers",
+    "christmas game for family",
+    "christmas game for kids",
+    "christmas for toddlers",
+    "christmas activities for preschoolers",
+    "a christmas carol teaching resources",
+    "christmas activities for kids nyc"
    ],
    "es": [
-    "actividades de hora del baño en ingles para niños",
-    "actividades de hora del baño en ingles",
-    "hora del baño en inglés para niños",
-    "juegos de horas en inglés para niños",
-    "juegos para aprender la hora en inglés",
-    "enseñar burbujas en inglés para niños",
-    "juego de burbujas en inglés gratis",
-    "juegos de las horas en inglés"
+    "actividades de navidad en inglés para niños",
+    "vocabulario de navidad en inglés para niños",
+    "feliz navidad en ingles para niños",
+    "juego de navidad en inglés gratis",
+    "juegos de navidad en inglés",
+    "navidad en ingles para niños",
+    "vocabulario de navidad en inglés",
+    "ejercicios de navidad en inglés para niños"
    ],
    "pt": [
-    "jogo da velha jogar em inglês",
-    "atividades de bolhas em ingles",
-    "atividades de bolhas em inglês",
-    "bolhas em inglês para crianças",
-    "jogos de horas em inglês",
-    "ensinar hora do banho em inglês para crianças",
-    "atividades de hora do banho em ingles",
-    "atividades de hora do banho em inglês"
+    "atividades de inglês sobre o natal",
+    "atividades sobre o natal em inglês",
+    "atividade de inglês de natal",
+    "atividades de natal em ingles",
+    "atividades de natal em inglês",
+    "palavras de natal em inglês",
+    "atividades de natal em inglês para educação infantil",
+    "atividades de natal em ingles 6 ano"
    ]
   },
-  "ian-s-kite-day": {
+  "ian-s-doctor-visit": {
    "en": [
-    "kite activities for toddlers",
-    "kite craft for toddlers",
-    "kite game for pc",
-    "kite making for toddlers",
-    "park activities for kids",
-    "park activities for toddlers",
-    "park games for kids",
-    "park for toddlers"
+    "doctor game for girls",
+    "doctor game for kids",
+    "doctor toys for toddlers",
+    "doctor for toddlers",
+    "doctor game for kids free",
+    "doctor activities for kids",
+    "doctor activities for preschoolers",
+    "doctor activities for toddlers"
    ],
    "es": [
-    "juego de cometa en inglés gratis",
-    "juegos de parque en inglés",
-    "parque en ingles para niños",
-    "parque infantil en inglés",
-    "juego de parque de diversiones en ingles",
-    "juego de parque en inglés para niños",
-    "parque de diversiones en ingles para niños",
-    "partes del parque en ingles para niños"
+    "juego de doctor en inglés gratis",
+    "actividades de doctor en ingles para niños",
+    "juego de doctor en inglés para niños",
+    "libro en inglés para niños doctor sus",
+    "actividades de un doctor en inglés",
+    "enseñar doctor en inglés a español",
+    "actividades de doctor en ingles",
+    "doctor en ingles para niños"
    ],
    "pt": [
-    "como ensinar inglês na educação infantil",
-    "plano de aula inglês educação infantil",
-    "atividades de parque em ingles",
-    "atividades de pipa em ingles",
-    "atividades de pipa em inglês",
+    "jogos em inglês para jogar",
+    "jogos em inglês grátis",
     "jogo em ingles para jogar",
-    "jogos para aula de inglês",
-    "parque em inglês para crianças"
+    "site de jogos em inglês",
+    "ensinar ingles para crianças",
+    "ensinar inglês para criança",
+    "jogos de ingles gratis"
    ]
   },
-  "ian-s-pet-friends": {
+  "ian-s-new-year-countdown": {
    "en": [
-    "animals activities for kids",
-    "animals activities for kindergarten",
-    "animals activities for toddlers",
-    "animals game for kids",
-    "best pets for toddlers",
-    "pets activities for preschoolers",
-    "pets activities for toddlers",
-    "animals for toddlers"
+    "countdown game for kids",
+    "counting activities for kindergarten",
+    "counting activities for toddlers",
+    "counting game for kids",
+    "counting game for kindergarten",
+    "counting game for preschoolers",
+    "teaching counting to 100",
+    "teaching counting to 20"
    ],
    "es": [
-    "juego de animales en inglés",
-    "actividades de animales en ingles",
-    "animales en ingles para niños",
-    "actividades de animales en ingles para niños",
-    "actividades de animales en inglés para niños",
-    "animales en inglés y español para niños",
-    "juegos de animales en inglés para niños",
-    "enseñar animales en ingles a niños"
+    "contar numeros en ingles para niños",
+    "cuenta regresiva en inglés para niños",
+    "contar en ingles para niños",
+    "contar del 1 al 20 en ingles para niños",
+    "contar del 1 al 30 en ingles para niños",
+    "contar hasta 100 numeros en ingles para niños",
+    "juego de cuenta regresiva en inglés para niños",
+    "contar hasta 10 en ingles para niños"
    ],
    "pt": [
-    "atividades de animais em inglês",
-    "animais em inglês para crianças",
-    "como ensinar animais em inglês para educação infantil",
-    "animais de estimação em inglês para crianças",
-    "animais em inglês educação infantil",
-    "atividades sobre animais em inglês",
-    "jogos de animais em ingles",
-    "animais em inglês atividades"
+    "atividades de contagem regressiva em ingles",
+    "atividades de contagem regressiva em inglês",
+    "atividades de contar em ingles",
+    "jogo de palavras em inglês",
+    "jogo em ingles para jogar",
+    "palavras em inglês jogo",
+    "jogo de contagem regressiva em inglês para português",
+    "ensinar contagem regressiva em inglês para português"
    ]
   },
   "ian-s-snowy-day": {
@@ -338,8 +366,8 @@
     "atividades de dentes em ingles",
     "dado de jogo em inglês",
     "dentes em inglês para crianças",
-    "ensinar dentes em inglês para crianças",
-    "atividades de dentes em inglês"
+    "jogo de escovar os dentes em inglês como fazer",
+    "jogo de escovar os dentes em inglês como usar"
    ]
   },
   "ian-s-supermarket-trip": {
@@ -404,6 +432,38 @@
     "atividades de comida em inglês",
     "atividades de inglês sobre comidas",
     "atividades sobre comidas em inglês"
+   ]
+  },
+  "little-garden": {
+   "en": [
+    "garden activities for kids",
+    "garden activities for toddlers",
+    "plants activities for kindergarten",
+    "plants activities for preschoolers",
+    "garden for toddlers",
+    "plants for toddlers",
+    "best plants for toddlers to grow",
+    "teaching garden at woodward park"
+   ],
+   "es": [
+    "juego de plantas en inglés gratis",
+    "actividades de plantas en ingles",
+    "jardín de niños en inglés",
+    "juegos para jugar en inglés",
+    "planetas en inglés para niños",
+    "plantas en ingles para niños",
+    "ciclo de vida de las plantas en ingles para niños",
+    "ciclo de las plantas en ingles para niños"
+   ],
+   "pt": [
+    "que comecem os jogos em inglês",
+    "atividade de inglês jardim 1",
+    "atividade de inglês jardim 2",
+    "atividades de jardim em ingles",
+    "atividades de jardim em inglês",
+    "atividades de plantas em ingles",
+    "jardim em inglês para crianças",
+    "jogo em ingles para jogar"
    ]
   }
  }
