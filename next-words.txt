@@ -36,8 +36,8 @@ happy, sad, angry, sleepy, scared, hungry
 READY - the market
 basket, carrot, pear, cheese, flower, coin
 
-READY - helping Mama cook
-spoon, bowl, pot, stir, pour, taste
+READY - grandma's house
+grandma, hug, cookie, chair, sofa, clock
 
 ALREADY TAUGHT - never use any of these again
 animal, apple, bag, ball, banana, bandage, bell, bench, big, bird, black, blue, bone, boots, bow, bread, brown, bubbles, bucket, bunny, button, cart, cat, circle, cloud, coat, cold, corner, cough, count, count down, crab, doctor, dog, dress, drip, dry, duck, egg, eight, fish, five, four, gloves, grass, green, grow, hat, hop, juice, kite, lights, medicine, milk, mouth, mud, nine, nurse, one, orange, pants, pink, plant, present, puddle, purple, rain, red, ribbon, run, sand, scarf, seed, seven, shape, shell, shirt, shoes, sink, six, slide, small, smile, sneeze, snow, soap, socks, soil, spade, splash, square, star, stomp, sun, swing, teeth, ten, three, toothbrush, toothpaste, towel, tree, triangle, tub, two, umbrella, waddle, wash, water, wave, white, yellow, zoo
