@@ -77,6 +77,28 @@
     "sister",
     "hug"
    ]
+  },
+  {
+   "topic": "the bus",
+   "words": [
+    "bus",
+    "driver",
+    "window",
+    "stairs",
+    "stop",
+    "road"
+   ]
+  },
+  {
+   "topic": "lunch time",
+   "words": [
+    "sandwich",
+    "soup",
+    "spoon",
+    "fork",
+    "cup",
+    "plate"
+   ]
   }
  ],
  "used": [
