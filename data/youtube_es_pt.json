@@ -805,7 +805,12 @@
     "title": "Waldtiere lernen auf Englisch für Kinder | Ians Tag im Wald | Learn with Ian",
     "description": "Englisch lernen und spielen mit Ian. Das Video ist auf Englisch: Dein Kind hört zu und spricht die englischen Wörter nach.\n\nKinder lernen Waldtiere auf Englisch zu benennen (deer, fox, owl, squirrel, hedgehog, raccoon) und spielen sie nach, zum Beispiel flattern wie eine Eule und knabbern wie ein Eichhörnchen.\nFür Kinder von 2 bis 6 Jahren, zu Hause oder im Kindergarten.\n\n🎲 Kostenlose Spiele zum Ausdrucken und Unterrichtsplan auf Deutsch: https://learnwithian.com/de/ep/ian-s-forest-day.html\n\nLearn with Ian: kurze, ruhige Zeichentrickfilme zum Englischlernen."
    },
-   "status_de": "ready"
+   "status_de": "ready",
+   "it": {
+    "title": "Gli animali del bosco in inglese per bambini | La giornata di Ian nel bosco | Learn with Ian",
+    "description": "Impara l'inglese giocando con Ian. Il video è in inglese: il tuo bambino ascolta e ripete le parole in inglese.\n\nI bambini imparano a nominare gli animali del bosco in inglese (deer, fox, owl, squirrel, hedgehog, raccoon) e giocano a fare l'gufo che sbatte le ali e lo scoiattolo che rosicchia.\nPer bambini da 2 a 6 anni, a casa o all'asilo.\n\n🎲 Giochi gratis da stampare e piano della lezione in italiano: https://learnwithian.com/it/ep/ian-s-forest-day.html\n\nLearn with Ian: cartoni animati brevi e tranquilli per imparare l'inglese."
+   },
+   "status_it": "ready"
   },
   "pBCvOHEqBaw": {
    "slug": "ian-s-music-day",
@@ -888,6 +893,62 @@
    "it": {
     "title": "I giocattoli in inglese per bambini | Il giorno dei giocattoli di Ian | Learn with Ian",
     "description": "Impara l'inglese giocando con Ian. Il video è in inglese: il tuo bambino ascolta e ripete le parole in inglese.\n\nI bambini imparano a nominare i giocattoli in inglese (doll, teddy, blocks, truck, puzzle, robot) e giocano con dolcezza a far finta, come cullare una bambola e muoversi come un robot.\nPer bambini da 2 a 6 anni, a casa o all'asilo.\n\n🎲 Giochi gratis da stampare e piano della lezione in italiano: https://learnwithian.com/it/ep/ian-s-toy-day.html\n\nLearn with Ian: cartoni animati brevi e tranquilli per imparare l'inglese."
+   },
+   "status_it": "ready"
+  },
+  "Lg2AEi45pQ0": {
+   "slug": "ian-s-train-day",
+   "added": "2026-12-14",
+   "status": "ready",
+   "es": {
+    "title": "Los trenes en inglés para niños | El día del tren de Ian | Learn with Ian",
+    "description": "Aprende inglés jugando con Ian. El video está en inglés: tu hijo escucha y repite las palabras en inglés.\n\nLos niños aprenden a nombrar palabras del tren en inglés (train, track, tunnel, ticket, whistle, engine) y juegan a ser un tren con brazos que hacen chuu-chuu y un silbato.\nPara niños de 2 a 6 años, en casa o en clase.\n\n🎲 Juegos imprimibles gratis y plan de clase en español: https://learnwithian.com/es/ep/ian-s-train-day.html\n✏️ Actividad gratis de 15 minutos: https://learnwithian.com/es/play/juego-de-vias-de-tren-para-ninos-en-ingles.html\n\nLearn with Ian: dibujos animados cortos y tranquilos para aprender inglés."
+   },
+   "pt": {
+    "title": "Os trens em inglês para crianças | O dia do trem do Ian | Learn with Ian",
+    "description": "Aprenda inglês brincando com o Ian. O vídeo é em inglês: seu filho escuta e repete as palavras em inglês.\n\nAs crianças aprendem a nomear palavras do trem em inglês (train, track, tunnel, ticket, whistle, engine) e brincam de trem com os braços fazendo chuc-chuc e um apito.\nPara crianças de 2 a 6 anos, em casa ou na escola.\n\n🎲 Jogos para imprimir grátis e plano de aula em português: https://learnwithian.com/pt/ep/ian-s-train-day.html\n✏️ Atividade grátis de 15 minutos: https://learnwithian.com/pt/play/brincadeira-de-trilho-de-trem-para-criancas-em-ingles.html\n\nLearn with Ian: desenhos curtos e calmos para aprender inglês."
+   },
+   "fr": {
+    "title": "Les trains en anglais pour enfants | La journée du train d'Ian | Learn with Ian",
+    "description": "Apprenez l'anglais en jouant avec Ian. La vidéo est en anglais : votre enfant écoute et répète les mots en anglais.\n\nLes enfants apprennent à nommer les mots du train (train, track, tunnel, ticket, whistle, engine) et jouent au train en bougeant les bras et en tirant le sifflet.\nPour les enfants de 2 à 6 ans, à la maison ou en classe.\n\n🎲 Jeux à imprimer gratuits et plan de cours en français : https://learnwithian.com/fr/ep/ian-s-train-day.html\n✏️ Activité gratuite de 15 minutes : https://learnwithian.com/fr/play/jeu-de-train-pour-enfants-en-anglais.html\n\nLearn with Ian : des dessins animés courts et doux pour apprendre l'anglais."
+   },
+   "status_fr": "ready",
+   "de": {
+    "title": "Zug und Eisenbahn auf Englisch für Kinder | Ians Zugtag | Learn with Ian",
+    "description": "Englisch lernen und spielen mit Ian. Das Video ist auf Englisch: Dein Kind hört zu und spricht die englischen Wörter nach.\n\nKinder lernen die Wörter train, track, tunnel, ticket, whistle und engine und spielen Zug mit Armen wie Rädern und einem Pfeifen-Zug.\nFür Kinder von 2 bis 6 Jahren, zu Hause oder im Kindergarten.\n\n🎲 Kostenlose Spiele zum Ausdrucken und Unterrichtsplan auf Deutsch: https://learnwithian.com/de/ep/ian-s-train-day.html\n✏️ Kostenlose 15-Minuten-Aktivität: https://learnwithian.com/de/play/eisenbahn-spiel-fuer-kinder-auf-englisch.html\n\nLearn with Ian: kurze, ruhige Zeichentrickfilme zum Englischlernen."
+   },
+   "status_de": "ready",
+   "it": {
+    "title": "Il treno in inglese per bambini | Il giorno del treno di Ian | Learn with Ian",
+    "description": "Impara l'inglese giocando con Ian. Il video è in inglese: il tuo bambino ascolta e ripete le parole in inglese.\n\nI bambini imparano a nominare le parole del treno in inglese (train, track, tunnel, ticket, whistle, engine) e giocano al treno con le braccia che fanno ciuf ciuf e il fischio.\nPer bambini da 2 a 6 anni, a casa o all'asilo.\n\n🎲 Giochi gratis da stampare e piano della lezione in italiano: https://learnwithian.com/it/ep/ian-s-train-day.html\n✏️ Attività gratis di 15 minuti: https://learnwithian.com/it/play/gioco-binario-treno-bambini-inglese.html\n\nLearn with Ian: cartoni animati brevi e tranquilli per imparare l'inglese."
+   },
+   "status_it": "ready"
+  },
+  "AE_4je1ixwE": {
+   "slug": "ian-s-vehicle-day",
+   "added": "2026-12-14",
+   "status": "ready",
+   "es": {
+    "title": "Los vehículos en inglés para niños | El día de los vehículos de Ian | Learn with Ian",
+    "description": "Aprende inglés jugando con Ian. El video está en inglés: tu hijo escucha y repite las palabras en inglés.\n\nLos niños aprenden a decir bicycle, scooter, ambulance, tractor, helicopter y airplane, y juegan a ir en bicicleta y a volar como un avión.\nPara niños de 2 a 6 años, en casa o en clase.\n\n🎲 Juegos imprimibles gratis y plan de clase en español: https://learnwithian.com/es/ep/ian-s-vehicle-day.html\n✏️ Actividad gratis de 15 minutos: https://learnwithian.com/es/play/actividades-medios-de-transporte-preescolar-en-ingles.html\n\nLearn with Ian: dibujos animados cortos y tranquilos para aprender inglés."
+   },
+   "pt": {
+    "title": "Os veículos em inglês para crianças | O dia dos veículos do Ian | Learn with Ian",
+    "description": "Aprenda inglês brincando com o Ian. O vídeo é em inglês: seu filho escuta e repete as palavras em inglês.\n\nAs crianças aprendem a dizer bicycle, scooter, ambulance, tractor, helicopter e airplane, e brincam de andar de bicicleta e voar como um avião.\nPara crianças de 2 a 6 anos, em casa ou na escola.\n\n🎲 Jogos para imprimir grátis e plano de aula em português: https://learnwithian.com/pt/ep/ian-s-vehicle-day.html\n✏️ Atividade grátis de 15 minutos: https://learnwithian.com/pt/play/atividades-meios-de-transporte-educacao-infantil-em-ingles.html\n\nLearn with Ian: desenhos curtos e calmos para aprender inglês."
+   },
+   "fr": {
+    "title": "Les véhicules en anglais pour enfants | La journée des véhicules d'Ian | Learn with Ian",
+    "description": "Apprenez l'anglais en jouant avec Ian. La vidéo est en anglais : votre enfant écoute et répète les mots en anglais.\n\nLes enfants disent les mots bicycle, scooter, ambulance, tractor, helicopter et airplane, puis jouent à faire du vélo et à voler comme un avion.\nPour les enfants de 2 à 6 ans, à la maison ou en classe.\n\n🎲 Jeux à imprimer gratuits et plan de cours en français : https://learnwithian.com/fr/ep/ian-s-vehicle-day.html\n✏️ Activité gratuite de 15 minutes : https://learnwithian.com/fr/play/activites-transports-maternelle-anglais.html\n\nLearn with Ian : des dessins animés courts et doux pour apprendre l'anglais."
+   },
+   "status_fr": "ready",
+   "de": {
+    "title": "Fahrzeuge lernen auf Englisch für Kinder | Ians Fahrzeugtag | Learn with Ian",
+    "description": "Englisch lernen und spielen mit Ian. Das Video ist auf Englisch: Dein Kind hört zu und spricht die englischen Wörter nach.\n\nKinder lernen die Fahrzeugwörter bicycle, scooter, ambulance, tractor, helicopter und airplane und spielen Fahrzeuge, indem sie Fahrrad fahren und wie ein Flugzeug fliegen.\nFür Kinder von 2 bis 6 Jahren, zu Hause oder im Kindergarten.\n\n🎲 Kostenlose Spiele zum Ausdrucken und Unterrichtsplan auf Deutsch: https://learnwithian.com/de/ep/ian-s-vehicle-day.html\n✏️ Kostenlose 15-Minuten-Aktivität: https://learnwithian.com/de/play/verkehrsmittel-aktivitaeten-kindergarten-englisch.html\n\nLearn with Ian: kurze, ruhige Zeichentrickfilme zum Englischlernen."
+   },
+   "status_de": "ready",
+   "it": {
+    "title": "I veicoli in inglese per bambini | Il giorno dei veicoli di Ian | Learn with Ian",
+    "description": "Impara l'inglese giocando con Ian. Il video è in inglese: il tuo bambino ascolta e ripete le parole in inglese.\n\nI bambini imparano i nomi dei veicoli in inglese (bicycle, scooter, ambulance, tractor, helicopter, airplane) e giocano a fare i veicoli, andando in bicicletta e volando come un aereo.\nPer bambini da 2 a 6 anni, a casa o all'asilo.\n\n🎲 Giochi gratis da stampare e piano della lezione in italiano: https://learnwithian.com/it/ep/ian-s-vehicle-day.html\n✏️ Attività gratis di 15 minuti: https://learnwithian.com/it/play/attivita-mezzi-di-trasporto-inglese-infanzia.html\n\nLearn with Ian: cartoni animati brevi e tranquilli per imparare l'inglese."
    },
    "status_it": "ready"
   }
