@@ -3333,10 +3333,10 @@
   "ep_title": "Ian's Zoo Day",
   "en": {
    "slug": "teach-animal-names-english-small-child",
-   "title": "How do I teach animal names in English to a small child? | Learn with Ian",
+   "title": "How to Teach Animal Names in English to Kids (Ages 2 to 6) | Learn with Ian",
    "h1": "How do I teach animal names in English to a small child?",
-   "desc": "A free 15-minute activity to teach animal names in English to children aged 2 to 6, using soft toys and things you already have at home.",
-   "answer": "Start with just three or four animals and say each name clearly, many times, in a playful way. Add the animal sound and a movement so your child can copy you. For ages 2 to 6, short games like hide and find work better than lessons.",
+   "desc": "A free 15-minute activity to teach animal names in English, ages 2 to 6. Use soft toys and things you already have at home, with sounds, moves and a hide and find game.",
+   "answer": "Teach animal names by starting with just three or four animals and saying each name clearly, many times, in a playful way. Add the animal sound and a movement so your child can copy you. For ages 2 to 6, short games like hide and find work better than lessons.",
    "steps": [
     "Gather three or four soft toys or animal pictures, for example a cat, a dog and a duck.",
     "Sit on the floor, hold up one animal and say clearly, <b>&ldquo;Cat. This is a cat.&rdquo;</b>",
@@ -3367,7 +3367,16 @@
    "fact_src": {
     "name": "Harvard Center on the Developing Child: Serve and Return",
     "url": "https://developingchild.harvard.edu/science/key-concepts/serve-and-return/"
-   }
+   },
+   "boosted": "2026-12-13",
+   "title_history": [
+    {
+     "date": "2026-12-13",
+     "old": "How do I teach animal names in English to a small child? | Learn with Ian",
+     "impressions": 2,
+     "position": 8.5
+    }
+   ]
   },
   "es": {
    "slug": "ensenar-animales-ingles-nino-pequeno",
@@ -4962,10 +4971,10 @@
   "ep_title": "Ian's Red Shoes",
   "en": {
    "slug": "first-english-words-for-2-year-old",
-   "title": "First English Words to Teach a 2 Year Old | Learn with Ian",
+   "title": "First English Words to Teach a 2 Year Old: Start With Everyday Words | Learn with Ian",
    "h1": "What are the first English words to teach a 2 year old?",
-   "desc": "Free 15-minute activity for ages 2 to 6: the first English words to teach a 2 year old, using ball, milk, shoes and other things you already have at home.",
-   "answer": "Start with a few words your child meets every day, for example <b>ball</b>, <b>milk</b>, <b>shoes</b>, <b>more</b> and <b>up</b>. Say each word during real moments, not in a lesson. Five words is plenty to begin with. This works for ages 2 to 6, and older children can add more words.",
+   "desc": "Free 15-minute activity, ages 2 to 6: start with a few everyday English words like ball, milk, shoes, more and up, said in real moments at home or in class.",
+   "answer": "The first English words to teach a 2 year old are everyday ones, for example <b>ball</b>, <b>milk</b>, <b>shoes</b>, <b>more</b> and <b>up</b>. Say each word in real moments, not in a lesson. Five words is plenty to begin with, and this works for ages 2 to 6.",
    "steps": [
     "Pick just five words from your day, for example <b>ball</b>, <b>milk</b>, <b>shoes</b>, <b>more</b> and <b>up</b>.",
     "Put the real things in a basket: a soft ball, a cup and a shoe (nothing small enough to swallow for under-3s).",
@@ -4996,7 +5005,16 @@
    "fact_src": {
     "name": "Harvard Center on the Developing Child: Serve and Return",
     "url": "https://developingchild.harvard.edu/science/key-concepts/serve-and-return/"
-   }
+   },
+   "boosted": "2026-12-13",
+   "title_history": [
+    {
+     "date": "2026-12-13",
+     "old": "First English Words to Teach a 2 Year Old | Learn with Ian",
+     "impressions": 2,
+     "position": 7.5
+    }
+   ]
   },
   "es": {
    "slug": "primeras-palabras-en-ingles-nino-2-anos",
