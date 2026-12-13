@@ -2,17 +2,6 @@
  "updated": "2026-12-13",
  "ready": [
   {
-   "topic": "bath time",
-   "words": [
-    "bath",
-    "sponge",
-    "shampoo",
-    "tap",
-    "pour",
-    "hair"
-   ]
-  },
-  {
    "topic": "getting dressed",
    "words": [
     "jumper",
@@ -24,28 +13,6 @@
    ]
   },
   {
-   "topic": "the beach",
-   "words": [
-    "sea",
-    "swim",
-    "starfish",
-    "seagull",
-    "sunglasses",
-    "rock"
-   ]
-  },
-  {
-   "topic": "pets",
-   "words": [
-    "puppy",
-    "kitten",
-    "hamster",
-    "leash",
-    "bowl",
-    "pat"
-   ]
-  },
-  {
    "topic": "the doctor",
    "words": [
     "tummy",
@@ -54,17 +21,6 @@
     "sticker",
     "arm",
     "tissue"
-   ]
-  },
-  {
-   "topic": "bedtime",
-   "words": [
-    "pajamas",
-    "pillow",
-    "blanket",
-    "teddy",
-    "yawn",
-    "sleep"
    ]
   },
   {
@@ -99,6 +55,60 @@
     "flag",
     "feather"
    ]
+  }
+ ],
+ "used": [
+  {
+   "topic": "bath time",
+   "words": [
+    "bath",
+    "sponge",
+    "shampoo",
+    "tap",
+    "pour",
+    "hair"
+   ],
+   "taught": "2026-12-13",
+   "note": "never offered: dropped by the daily keeper because sponge was already taught in ep15 Clean-Up Day (Drive info.txt); kept here so the topic is not offered again"
+  },
+  {
+   "topic": "the beach",
+   "words": [
+    "sea",
+    "swim",
+    "starfish",
+    "seagull",
+    "sunglasses",
+    "rock"
+   ],
+   "taught": "2026-12-13",
+   "note": "never offered: dropped by the daily keeper because starfish was already taught in ep24 Sea Day (Drive info.txt); kept here so the topic is not offered again"
+  },
+  {
+   "topic": "pets",
+   "words": [
+    "puppy",
+    "kitten",
+    "hamster",
+    "leash",
+    "bowl",
+    "pat"
+   ],
+   "taught": "2026-12-13",
+   "note": "never offered: dropped by the daily keeper because bowl was already taught in Toast and Jam (Drive info.txt); kept here so the topic is not offered again"
+  },
+  {
+   "topic": "bedtime",
+   "words": [
+    "pajamas",
+    "pillow",
+    "blanket",
+    "teddy",
+    "yawn",
+    "sleep"
+   ],
+   "taught": "2026-12-13",
+   "note": "never offered: dropped by the daily keeper because blanket was already taught in Snowy Day (teaches line), teddy was already taught in ep13 Toy Day (Drive info.txt); kept here so the topic is not offered again"
   },
   {
    "topic": "the night sky",
@@ -109,10 +119,10 @@
     "owl",
     "bat",
     "comet"
-   ]
-  }
- ],
- "used": [
+   ],
+   "taught": "2026-12-13",
+   "note": "never offered: dropped by the daily keeper because moon was already taught in New Year Countdown, owl was already taught in ep23 Forest Day (Drive info.txt); kept here so the topic is not offered again"
+  },
   {
    "topic": "the farm",
    "words": [
