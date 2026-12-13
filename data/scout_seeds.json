@@ -285,5 +285,89 @@
    "animais da fazenda",
    "fazenda"
   ]
+ },
+ "ian-s-boat-day": {
+  "en": [
+   "boats",
+   "boat words"
+  ],
+  "es": [
+   "barcos",
+   "vocabulario de barcos"
+  ],
+  "pt": [
+   "barcos",
+   "vocabulário de barcos"
+  ]
+ },
+ "ian-s-camping-day": {
+  "en": [
+   "camping",
+   "camping words"
+  ],
+  "es": [
+   "campamento",
+   "acampar"
+  ],
+  "pt": [
+   "acampamento",
+   "acampar"
+  ]
+ },
+ "ian-s-clean-up-day": {
+  "en": [
+   "cleaning",
+   "cleaning up"
+  ],
+  "es": [
+   "limpieza",
+   "limpiar"
+  ],
+  "pt": [
+   "limpeza",
+   "limpar"
+  ]
+ },
+ "ian-s-drawing-day": {
+  "en": [
+   "drawing",
+   "art"
+  ],
+  "es": [
+   "dibujo",
+   "arte"
+  ],
+  "pt": [
+   "desenho",
+   "arte"
+  ]
+ },
+ "ian-s-feelings-day": {
+  "en": [
+   "feelings",
+   "emotions"
+  ],
+  "es": [
+   "emociones",
+   "sentimientos"
+  ],
+  "pt": [
+   "emoções",
+   "sentimentos"
+  ]
+ },
+ "ian-s-forest-day": {
+  "en": [
+   "forest animals",
+   "forest"
+  ],
+  "es": [
+   "animales del bosque",
+   "bosque"
+  ],
+  "pt": [
+   "animais da floresta",
+   "floresta"
+  ]
  }
 }

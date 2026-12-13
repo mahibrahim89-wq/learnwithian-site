@@ -753,6 +753,116 @@
    },
    "added_by": "robot",
    "added": "2026-12-13"
+  },
+  {
+   "id": "camping-words-activities",
+   "episode": "ian-s-camping-day",
+   "idea": "Children set up a pretend camp with a blanket tent, a backpack and a torch, and name each camping word. They look through binocular hands, then snuggle down in a sleeping bag made from a blanket like sleepy campers.",
+   "slugs": {
+    "en": "camping-words-activities",
+    "es": "juego-de-campamento-en-ingles",
+    "pt": "acampamento-para-criancas-em-ingles"
+   },
+   "phrases": {
+    "en": "camping words activities for preschoolers",
+    "es": "juego de campamento en inglés para niños",
+    "pt": "acampamento em inglês para crianças"
+   },
+   "added_by": "scout",
+   "added": "2026-12-14",
+   "from_suggestions": {
+    "en": "camping words activities for preschoolers",
+    "es": "juego de campamento en inglés para niños",
+    "pt": "acampamento em inglês para crianças"
+   }
+  },
+  {
+   "id": "forest-animals-activities-preschool",
+   "episode": "ian-s-forest-day",
+   "idea": "Children move like forest animals around the room: flap like an owl, nibble like a squirrel, tiptoe like a deer. The adult says the animal name in English and the children copy the move, then freeze quietly when the adult says 'shh, the forest is sleeping'.",
+   "slugs": {
+    "en": "forest-animals-activities-preschool",
+    "es": "animales-del-bosque-en-ingles",
+    "pt": "animais-da-floresta-em-ingles"
+   },
+   "phrases": {
+    "en": "forest animals activities for preschoolers",
+    "es": "actividades de animales del bosque en inglés para niños",
+    "pt": "atividades de animais da floresta em inglês"
+   },
+   "added_by": "scout",
+   "added": "2026-12-14",
+   "from_suggestions": {
+    "en": "forest animals activities for preschoolers",
+    "es": "actividades de animales del bosque en ingles para niños",
+    "pt": "atividades de animais da floresta em inglês"
+   }
+  },
+  {
+   "id": "drawing-activities-3-year-olds",
+   "episode": "ian-s-drawing-day",
+   "idea": "Children say pencil, crayon, chalk, paint and marker while drawing big circles and lines in the air with their fingers. Then they paint big strokes with a wet brush or damp cloth on a table, tray or outside wall, and the water dries away.",
+   "slugs": {
+    "en": "drawing-activities-3-year-olds",
+    "es": "juego-de-dibujo-en-ingles",
+    "pt": "atividades-de-desenho-em-ingles"
+   },
+   "phrases": {
+    "en": "drawing activities for 3 year olds",
+    "es": "juego de dibujo en inglés para niños",
+    "pt": "atividades de desenho em inglês"
+   },
+   "added_by": "scout",
+   "added": "2026-12-14",
+   "from_suggestions": {
+    "en": "drawing activities for 3 year olds",
+    "es": "juego de dibujo en inglés para niños",
+    "pt": "atividades de desenho em inglês"
+   }
+  },
+  {
+   "id": "boat-words-activities",
+   "episode": "ian-s-boat-day",
+   "idea": "Children sit in a laundry basket or on a cushion boat and row with pretend oars. They rock gently on the waves and name boat, sail, oar, anchor and lighthouse, using a torch as the lighthouse.",
+   "slugs": {
+    "en": "boat-words-activities",
+    "es": "juego-de-barcos-en-ingles",
+    "pt": "barcos-para-criancas-em-ingles"
+   },
+   "phrases": {
+    "en": "boat words activities for toddlers",
+    "es": "juego de barcos en inglés gratis",
+    "pt": "barcos em inglês para crianças"
+   },
+   "added_by": "scout",
+   "added": "2026-12-14",
+   "from_suggestions": {
+    "en": "boat words activities for toddlers",
+    "es": "juego de barcos en inglés gratis",
+    "pt": "barcos em inglês para crianças"
+   }
+  },
+  {
+   "id": "teaching-emotions-toddlers",
+   "episode": "ian-s-feelings-day",
+   "idea": "A teddy has a feelings day: children say how teddy feels (happy, sad, sleepy, scared) and then help teddy calm down with a slow breath, blowing gently on a feather or tissue. The adult models calm voices and simple English phrases.",
+   "slugs": {
+    "en": "teaching-emotions-toddlers",
+    "es": "juego-de-emociones-en-ingles",
+    "pt": "emocoes-para-criancas-em-ingles"
+   },
+   "phrases": {
+    "en": "teaching emotions to toddlers",
+    "es": "juego de emociones en inglés para niños",
+    "pt": "emoções em inglês para crianças"
+   },
+   "added_by": "scout",
+   "added": "2026-12-14",
+   "from_suggestions": {
+    "en": "teaching emotions to toddlers",
+    "es": "juego de emociones en inglés para niños",
+    "pt": "emoções em inglês para crianças"
+   }
   }
  ]
 }
