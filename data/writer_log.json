@@ -7,10 +7,10 @@
    "out": 76960
   },
   "2026-12": {
-   "usd": 62.1643,
-   "calls": 1337,
-   "in": 3496028,
-   "out": 3445080
+   "usd": 67.3447,
+   "calls": 1417,
+   "in": 3786261,
+   "out": 3732373
   }
  },
  "runs": [
@@ -357,6 +357,34 @@
   },
   {
    "date": "2026-12-13",
+   "robot": "geo",
+   "topics": 8
+  },
+  {
+   "date": "2026-12-14",
+   "written": [
+    "household-chores-vocabulary-game-for-preschoolers",
+    "music-activities-for-preschoolers",
+    "bird-nest-activity-for-preschoolers",
+    "ocean-animals-activities-for-preschoolers",
+    "toy-tidy-up-game-for-toddlers",
+    "train-track-activities-for-toddlers",
+    "transportation-activities-for-preschoolers",
+    "camping-words-activities"
+   ],
+   "skipped": [],
+   "planned": [
+    "household-chores-vocabulary-game-for-preschoolers",
+    "music-activities-for-preschoolers",
+    "bird-nest-activity-for-preschoolers",
+    "ocean-animals-activities-for-preschoolers",
+    "toy-tidy-up-game-for-toddlers",
+    "train-track-activities-for-toddlers",
+    "transportation-activities-for-preschoolers"
+   ]
+  },
+  {
+   "date": "2026-12-14",
    "robot": "geo",
    "topics": 8
   }

@@ -87,7 +87,16 @@
   "Animales de granja": "Animaux de la ferme",
   "Granja": "La ferme",
   "Cinco sentidos": "Les cinq sens",
-  "Posiciones": "Positions"
+  "Posiciones": "Positions",
+  "Nido": "Nid",
+  "Animales del mar": "Animaux de la mer",
+  "Quehaceres": "Ménage",
+  "Música": "Musique",
+  "Vías de tren": "Rails de train",
+  "Campamento": "Camping",
+  "Dibujo": "Dessin",
+  "Viajes": "Voyage",
+  "Piratas": "Pirates"
  },
  "de": {
   "Colores": "Farben",
@@ -177,7 +186,16 @@
   "Animales de granja": "Bauernhoftiere",
   "Granja": "Bauernhof",
   "Cinco sentidos": "Die fünf Sinne",
-  "Posiciones": "Positionen"
+  "Posiciones": "Positionen",
+  "Nido": "Nest",
+  "Animales del mar": "Meerestiere",
+  "Quehaceres": "Hausarbeit",
+  "Música": "Musik",
+  "Campamento": "Camping",
+  "Vías de tren": "Zugschienen",
+  "Dibujo": "Zeichnen",
+  "Piratas": "Piraten",
+  "Viajes": "Reisen"
  },
  "it": {
   "Colores": "Colori",
@@ -267,6 +285,15 @@
   "El carro": "La macchina",
   "Posiciones": "Preposizioni di luogo",
   "Granja": "Fattoria",
-  "Cinco sentidos": "I cinque sensi"
+  "Cinco sentidos": "I cinque sensi",
+  "Quehaceres": "Faccende di casa",
+  "Nido": "Nido",
+  "Animales del mar": "Animali del mare",
+  "Música": "Musica",
+  "Campamento": "Campeggio",
+  "Vías de tren": "Binario del treno",
+  "Dibujo": "Disegno",
+  "Viajes": "Viaggi",
+  "Piratas": "Pirati"
  }
 }

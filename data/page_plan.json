@@ -863,6 +863,125 @@
     "es": "juego de emociones en inglés para niños",
     "pt": "emoções em inglês para crianças"
    }
+  },
+  {
+   "id": "household-chores-vocabulary-game-for-preschoolers",
+   "episode": "ian-s-clean-up-day",
+   "idea": "Children play 'Mop, Sweep, Wipe': the adult calls a cleaning word (broom, mop, sponge, cloth, bin, dustpan) and the children do the matching pretend action, such as sweeping, mopping the floor, wiping the table or putting paper in the bin. Then they take turns being the caller and everyone ends with a high five.",
+   "slugs": {
+    "en": "household-chores-vocabulary-game-for-preschoolers",
+    "es": "juego-quehaceres-del-hogar-en-ingles-preescolar",
+    "pt": "jogo-tarefas-de-casa-em-ingles-criancas-pequenas"
+   },
+   "phrases": {
+    "en": "household chores vocabulary game for preschoolers",
+    "es": "juego de quehaceres del hogar en inglés para niños de preescolar",
+    "pt": "jogo de tarefas de casa em inglês para crianças pequenas"
+   },
+   "added_by": "robot",
+   "added": "2026-12-14"
+  },
+  {
+   "id": "music-activities-for-preschoolers",
+   "episode": "ian-s-music-day",
+   "idea": "Children form a pretend band and march around the room. They name each instrument in English (trumpet, tambourine, maracas, harp) and play it with air hands or a safe kitchen item like a wooden spoon on a cushion drum. They play loud when the adult says &ldquo;loud&rdquo; and quiet when the adult says &ldquo;quiet&rdquo;.",
+   "slugs": {
+    "en": "music-activities-for-preschoolers",
+    "es": "actividades-de-musica-para-preescolares-en-ingles",
+    "pt": "atividades-de-musica-para-pre-escola-em-ingles"
+   },
+   "phrases": {
+    "en": "music activities for preschoolers",
+    "es": "actividades de música para preescolares en inglés",
+    "pt": "atividades de música para pré-escola em inglês"
+   },
+   "added_by": "robot",
+   "added": "2026-12-14"
+  },
+  {
+   "id": "bird-nest-activity-for-preschoolers",
+   "episode": "ian-s-pond-day",
+   "idea": "Children make a cosy nest from a towel or scarves in a bowl or box, then gently place rolled-up socks as pretend eggs in it. They say the pond words nest, swan and goose as the swan or goose parent sits on the eggs and flaps its wings.",
+   "slugs": {
+    "en": "bird-nest-activity-for-preschoolers",
+    "es": "actividad-nido-de-pajaros-preescolares-en-ingles",
+    "pt": "atividade-ninho-de-passaro-pre-escola-em-ingles"
+   },
+   "phrases": {
+    "en": "bird nest activity for preschoolers",
+    "es": "actividad del nido de pájaros para preescolares en inglés",
+    "pt": "atividade ninho de pássaro para pré-escola em inglês"
+   },
+   "added_by": "robot",
+   "added": "2026-12-14"
+  },
+  {
+   "id": "ocean-animals-activities-for-preschoolers",
+   "episode": "ian-s-sea-day",
+   "idea": "Spread a blue blanket or towel on the floor as the sea. Children swim around it like little fish, then act out the sea animal you call out (whale, dolphin, octopus, starfish, seahorse, jellyfish), and sit quietly on the sea floor when you say rest.",
+   "slugs": {
+    "en": "ocean-animals-activities-for-preschoolers",
+    "es": "actividades-de-animales-del-mar-para-preescolar-en-ingles",
+    "pt": "atividades-sobre-animais-do-mar-para-pre-escola-em-ingles"
+   },
+   "phrases": {
+    "en": "ocean animals activities for preschoolers",
+    "es": "actividades de animales del mar para preescolar en inglés",
+    "pt": "atividades sobre animais do mar para pré-escola em inglês"
+   },
+   "added_by": "robot",
+   "added": "2026-12-14"
+  },
+  {
+   "id": "toy-tidy-up-game-for-toddlers",
+   "episode": "ian-s-toy-day",
+   "idea": "Children tidy a pile of toys into a box while a parent or teacher asks for each one in English: \"Can you put the teddy in the box?\" They say each toy word (doll, teddy, blocks, truck, puzzle, robot), then finish by walking slowly like a robot to the toy box and rocking the doll gently.",
+   "slugs": {
+    "en": "toy-tidy-up-game-for-toddlers",
+    "es": "juego-de-recoger-juguetes-en-ingles-para-ninos",
+    "pt": "brincadeira-de-guardar-brinquedos-em-ingles-para-criancas"
+   },
+   "phrases": {
+    "en": "toy tidy up game for toddlers",
+    "es": "juego de recoger juguetes en inglés para niños",
+    "pt": "brincadeira de guardar brinquedos em inglês para crianças"
+   },
+   "added_by": "robot",
+   "added": "2026-12-14"
+  },
+  {
+   "id": "train-track-activities-for-toddlers",
+   "episode": "ian-s-train-day",
+   "idea": "Children lay a train track on the floor with string, scarves or rolled-up socks, then walk along it like a train. They say &ldquo;track&rdquo;, pull the whistle and go through a tunnel made from a blanket over two chairs, with an adult beside them.",
+   "slugs": {
+    "en": "train-track-activities-for-toddlers",
+    "es": "juego-de-vias-de-tren-para-ninos-en-ingles",
+    "pt": "brincadeira-de-trilho-de-trem-para-criancas-em-ingles"
+   },
+   "phrases": {
+    "en": "train track activities for toddlers",
+    "es": "juego de vías de tren para niños en inglés",
+    "pt": "brincadeira de trilho de trem para crianças em inglês"
+   },
+   "added_by": "robot",
+   "added": "2026-12-14"
+  },
+  {
+   "id": "transportation-activities-for-preschoolers",
+   "episode": "ian-s-vehicle-day",
+   "idea": "Children draw simple pictures of the six vehicle words (bicycle, scooter, ambulance, tractor, helicopter, airplane) on scrap paper, then sort them onto a &ldquo;road&rdquo; towel or a &ldquo;sky&rdquo; blanket while saying each word in English and moving like that vehicle.",
+   "slugs": {
+    "en": "transportation-activities-for-preschoolers",
+    "es": "actividades-medios-de-transporte-preescolar-en-ingles",
+    "pt": "atividades-meios-de-transporte-educacao-infantil-em-ingles"
+   },
+   "phrases": {
+    "en": "transportation activities for preschoolers",
+    "es": "actividades de medios de transporte para preescolar en inglés",
+    "pt": "atividades de meios de transporte para educação infantil em inglês"
+   },
+   "added_by": "robot",
+   "added": "2026-12-14"
   }
  ]
 }
