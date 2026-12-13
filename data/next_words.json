@@ -77,7 +77,9 @@
     "sister",
     "hug"
    ]
-  },
+  }
+ ],
+ "used": [
   {
    "topic": "the bus",
    "words": [
@@ -87,7 +89,9 @@
     "stairs",
     "stop",
     "road"
-   ]
+   ],
+   "taught": "2026-12-13",
+   "note": "never offered: dropped by the daily keeper because window was already taught in New Year Countdown (Drive info.txt; the website has not caught up); kept here so the topic is not offered again"
   },
   {
    "topic": "lunch time",
@@ -98,10 +102,10 @@
     "fork",
     "cup",
     "plate"
-   ]
-  }
- ],
- "used": [
+   ],
+   "taught": "2026-12-13",
+   "note": "never offered: dropped by the daily keeper because spoon was already taught in Toast and Jam, cup was already taught in Toast and Jam (Drive info.txt; the website has not caught up); kept here so the topic is not offered again"
+  },
   {
    "topic": "the kitchen",
    "words": [
@@ -335,32 +339,6 @@
    ],
    "taught": "2026-12-12",
    "note": "dropped: clock (Episode 8 New Year Countdown), cookie (Episode 9 Supermarket Trip) already taught (Drive info.txt); kept here so the topic is not offered again"
-  },
-  {
-   "topic": "my bedroom",
-   "words": [
-    "bed",
-    "pillow",
-    "blanket",
-    "lamp",
-    "window",
-    "door"
-   ],
-   "taught": "2026-12-12",
-   "note": "never offered: bed and window were taught in Episode 8, blanket in Episode 6 (Drive info.txt) and door sits in 'the car'; the robot kept proposing it, so it is kept here so the topic is not offered again"
-  },
-  {
-   "topic": "the farm",
-   "words": [
-    "cow",
-    "pig",
-    "sheep",
-    "horse",
-    "hen",
-    "barn"
-   ],
-   "taught": "2026-12-13",
-   "note": "moved by the daily keeper: already published on YouTube as Farm Day (episode 10) (Drive info.txt), the website had not caught up yet"
   }
  ]
 }
