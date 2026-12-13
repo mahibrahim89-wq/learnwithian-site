@@ -55,6 +55,61 @@
     "flag",
     "feather"
    ]
+  },
+  {
+   "topic": "the kitchen",
+   "words": [
+    "spoon",
+    "fork",
+    "cup",
+    "plate",
+    "bowl",
+    "fridge"
+   ]
+  },
+  {
+   "topic": "a picnic",
+   "words": [
+    "blanket",
+    "basket",
+    "sandwich",
+    "grapes",
+    "cookie",
+    "cheese"
+   ]
+  },
+  {
+   "topic": "washing up",
+   "words": [
+    "sponge",
+    "dishes",
+    "apron",
+    "scrub",
+    "rinse",
+    "tap"
+   ]
+  },
+  {
+   "topic": "water play",
+   "words": [
+    "pour",
+    "float",
+    "squirt",
+    "jug",
+    "hose",
+    "pool"
+   ]
+  },
+  {
+   "topic": "my family",
+   "words": [
+    "mama",
+    "papa",
+    "baby",
+    "brother",
+    "sister",
+    "hug"
+   ]
   }
  ],
  "used": [
@@ -317,71 +372,6 @@
    ],
    "taught": "2026-12-12",
    "note": "never offered: the robot kept proposing it but wheel, seat and door already sit in 'the car' (and window was taught in Episode 8, Drive info.txt), so the stock was stuck at 9 since 10 Dec; kept here so the topic is not offered again"
-  },
-  {
-   "topic": "a picnic",
-   "words": [
-    "blanket",
-    "basket",
-    "sandwich",
-    "cake",
-    "grapes",
-    "cup"
-   ],
-   "taught": "2026-12-07",
-   "note": "dropped: cup was already taught in Episode 12 Ian's Toast and Jam and blanket in Episode 6 Ian's Snowy Day (Drive info.txt); kept here so the topic is not offered again"
-  },
-  {
-   "topic": "the kitchen",
-   "words": [
-    "spoon",
-    "cup",
-    "plate",
-    "bowl",
-    "fork",
-    "pot"
-   ],
-   "taught": "2026-12-07",
-   "note": "dropped: spoon, cup and bowl were already taught in Episode 12 Ian's Toast and Jam (Drive info.txt); kept here so the topic is not offered again"
-  },
-  {
-   "topic": "breakfast",
-   "words": [
-    "toast",
-    "cereal",
-    "spoon",
-    "bowl",
-    "cup",
-    "jam"
-   ],
-   "taught": "2026-12-06",
-   "note": "moved by the daily keeper: already published on YouTube (Drive info.txt), the website had not caught up yet"
-  },
-  {
-   "topic": "the park",
-   "words": [
-    "slide",
-    "bench",
-    "grass",
-    "kite",
-    "ball",
-    "run"
-   ],
-   "taught": "2026-12-06",
-   "note": "moved by the daily keeper: already published on YouTube (Drive info.txt), the website had not caught up yet"
-  },
-  {
-   "topic": "rain",
-   "words": [
-    "rain",
-    "umbrella",
-    "cloud",
-    "puddle",
-    "drip",
-    "mud"
-   ],
-   "taught": "2026-12-06",
-   "note": "moved by the daily keeper: already published on YouTube (Drive info.txt), the website had not caught up yet"
   }
  ]
 }
