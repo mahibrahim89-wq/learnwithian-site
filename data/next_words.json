@@ -77,7 +77,9 @@
     "sister",
     "hug"
    ]
-  },
+  }
+ ],
+ "used": [
   {
    "topic": "my bedroom",
    "words": [
@@ -87,7 +89,9 @@
     "drawer",
     "rug",
     "curtain"
-   ]
+   ],
+   "taught": "2026-12-13",
+   "note": "never offered: dropped by the daily keeper because bed was already taught in New Year Countdown, window was already taught in New Year Countdown (Drive info.txt; the website has not caught up); kept here so the topic is not offered again"
   },
   {
    "topic": "the living room",
@@ -98,7 +102,9 @@
     "phone",
     "cushion",
     "stairs"
-   ]
+   ],
+   "taught": "2026-12-13",
+   "note": "never offered: dropped by the daily keeper because clock was already taught in New Year Countdown (Drive info.txt; the website has not caught up); kept here so the topic is not offered again"
   },
   {
    "topic": "snack time",
@@ -109,10 +115,10 @@
     "carrot",
     "cracker",
     "pear"
-   ]
-  }
- ],
- "used": [
+   ],
+   "taught": "2026-12-13",
+   "note": "never offered: dropped by the daily keeper because cookie was already taught in Supermarket Trip, cheese was already taught in ep18 Market Day, carrot was already taught in ep18 Market Day, pear was already taught in ep18 Market Day (Drive info.txt; the website has not caught up); kept here so the topic is not offered again"
+  },
   {
    "topic": "the bus",
    "words": [
@@ -333,45 +339,6 @@
    ],
    "taught": "2026-12-13",
    "note": "moved by the daily keeper: already published on YouTube as Boat Day (episode 19) (Drive info.txt), the website had not caught up yet"
-  },
-  {
-   "topic": "helping Mama cook",
-   "words": [
-    "spoon",
-    "bowl",
-    "pot",
-    "stir",
-    "pour",
-    "taste"
-   ],
-   "taught": "2026-12-12",
-   "note": "dropped: bowl (Episode 12 Toast and Jam), spoon (Episode 12 Toast and Jam) already taught (Drive info.txt); kept here so the topic is not offered again"
-  },
-  {
-   "topic": "birthday",
-   "words": [
-    "cake",
-    "candle",
-    "balloon",
-    "card",
-    "gift",
-    "blow"
-   ],
-   "taught": "2026-12-12",
-   "note": "dropped: candle and card were already taught in Episode 7 Ian's Christmas Eve (Drive info.txt); kept here so the topic is not offered again"
-  },
-  {
-   "topic": "grandma's house",
-   "words": [
-    "grandma",
-    "hug",
-    "cookie",
-    "chair",
-    "sofa",
-    "clock"
-   ],
-   "taught": "2026-12-12",
-   "note": "dropped: clock (Episode 8 New Year Countdown), cookie (Episode 9 Supermarket Trip) already taught (Drive info.txt); kept here so the topic is not offered again"
   }
  ]
 }
