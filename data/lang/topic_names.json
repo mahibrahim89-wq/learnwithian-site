@@ -77,7 +77,17 @@
   "Cuentos de hadas": "Contes de fées",
   "Sonidos de animales": "Sons des animaux",
   "Pascua": "Pâques",
-  "Halloween": "Halloween"
+  "Halloween": "Halloween",
+  "Mercado": "Marché",
+  "Trenes": "Trains",
+  "Limpieza": "Ménage",
+  "Emociones": "Émotions",
+  "Auto": "Voiture",
+  "El carro": "La voiture",
+  "Animales de granja": "Animaux de la ferme",
+  "Granja": "La ferme",
+  "Cinco sentidos": "Les cinq sens",
+  "Posiciones": "Positions"
  },
  "de": {
   "Colores": "Farben",
@@ -157,7 +167,17 @@
   "Cuentos de hadas": "Märchen",
   "Sonidos de animales": "Tierlaute",
   "Halloween": "Halloween",
-  "Pascua": "Ostern"
+  "Pascua": "Ostern",
+  "Mercado": "Markt",
+  "Trenes": "Züge",
+  "Emociones": "Gefühle",
+  "Limpieza": "Putzen",
+  "Auto": "Auto",
+  "El carro": "Das Auto",
+  "Animales de granja": "Bauernhoftiere",
+  "Granja": "Bauernhof",
+  "Cinco sentidos": "Die fünf Sinne",
+  "Posiciones": "Positionen"
  },
  "it": {
   "Colores": "Colori",
@@ -237,6 +257,16 @@
   "Cuentos de hadas": "Fiabe",
   "Sonidos de animales": "Versi degli animali",
   "Halloween": "Halloween",
-  "Pascua": "Pasqua"
+  "Pascua": "Pasqua",
+  "Trenes": "Treni",
+  "Mercado": "Mercato",
+  "Emociones": "Emozioni",
+  "Limpieza": "Pulizie",
+  "Auto": "Auto",
+  "Animales de granja": "Animali della fattoria",
+  "El carro": "La macchina",
+  "Posiciones": "Preposizioni di luogo",
+  "Granja": "Fattoria",
+  "Cinco sentidos": "I cinque sensi"
  }
 }

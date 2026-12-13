@@ -685,6 +685,74 @@
     "en": "going to the doctor activities for toddlers",
     "es": "actividades de doctor en ingles para niños"
    }
+  },
+  {
+   "id": "train-activities-for-toddlers",
+   "episode": "ian-s-boat-day",
+   "idea": "Children build a chair train with chairs or cushions, then take turns being the engine. Each friend gets a paper ticket (torn or drawn by an adult), and everyone chugs their arms, pulls the whistle and says a train word like train, track, tunnel, ticket, whistle or engine.",
+   "slugs": {
+    "en": "train-activities-for-toddlers",
+    "es": "actividades-de-trenes-para-ninos-pequenos-en-ingles",
+    "pt": "atividades-com-trem-para-criancas-pequenas-em-ingles"
+   },
+   "phrases": {
+    "en": "train activities for toddlers",
+    "es": "actividades de trenes para niños pequeños en inglés",
+    "pt": "atividades com trem para crianças pequenas em inglês"
+   },
+   "added_by": "robot",
+   "added": "2026-12-13"
+  },
+  {
+   "id": "feelings-activities-for-preschoolers",
+   "episode": "ian-s-feelings-day",
+   "idea": "Children sit in a circle while an adult holds up six hand-drawn faces (happy, sad, angry, sleepy, scared, hungry). They copy each face, say the feelings word in English, and take one slow breath (smell the flower, blow out the candle) after angry or scared.",
+   "slugs": {
+    "en": "feelings-activities-for-preschoolers",
+    "es": "actividades-de-emociones-para-preescolares-en-ingles",
+    "pt": "atividades-de-emocoes-para-pre-escola-em-ingles"
+   },
+   "phrases": {
+    "en": "feelings activities for preschoolers",
+    "es": "actividades de emociones para preescolares en inglés",
+    "pt": "atividades de emoções para pré-escola em inglês"
+   },
+   "added_by": "robot",
+   "added": "2026-12-13"
+  },
+  {
+   "id": "pretend-market-game-for-toddlers",
+   "episode": "ian-s-market-day",
+   "idea": "Children set up a pretend market stall with play food or paper drawings, a basket and big paper coins. Each child takes a turn as the shopper: they name two foods in English, put them in the basket, and pay one paper coin for each, counting the coins out loud.",
+   "slugs": {
+    "en": "pretend-market-game-for-toddlers",
+    "es": "juego-de-mercado-para-ninos-pequenos-en-ingles",
+    "pt": "brincadeira-de-mercadinho-para-criancas-em-ingles"
+   },
+   "phrases": {
+    "en": "pretend market game for toddlers",
+    "es": "juego de mercado para niños pequeños en inglés",
+    "pt": "brincadeira de mercadinho para crianças em inglês"
+   },
+   "added_by": "robot",
+   "added": "2026-12-13"
+  },
+  {
+   "id": "cleaning-up-vocabulary-activity-for-toddlers",
+   "episode": "toddler-learning-with-ian-toys-drawing-c",
+   "idea": "Children play a gentle 'Clean-Up Helpers' game: they sweep with a pretend broom, wipe a table with a dry cloth, and put paper scraps in a bin, saying each cleaning word in English (broom, mop, sponge, bin, cloth, dustpan). At the end everyone counts the things put back in their place and gives a high five.",
+   "slugs": {
+    "en": "cleaning-up-vocabulary-activity-for-toddlers",
+    "es": "actividad-palabras-de-limpieza-en-ingles-para-ninos",
+    "pt": "atividade-palavras-de-limpeza-em-ingles-para-criancas"
+   },
+   "phrases": {
+    "en": "cleaning up vocabulary activity for toddlers",
+    "es": "actividad para que los niños aprendan palabras de limpieza en inglés",
+    "pt": "atividade para crianças aprenderem palavras de limpeza em inglês"
+   },
+   "added_by": "robot",
+   "added": "2026-12-13"
   }
  ]
 }

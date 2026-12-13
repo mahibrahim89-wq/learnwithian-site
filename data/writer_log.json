@@ -7,10 +7,10 @@
    "out": 76960
   },
   "2026-12": {
-   "usd": 54.667,
-   "calls": 1158,
-   "in": 3030636,
-   "out": 3038344
+   "usd": 60.3861,
+   "calls": 1252,
+   "in": 3321261,
+   "out": 3361487
   }
  },
  "runs": [
@@ -334,6 +334,31 @@
    "skipped": [],
    "planned": [],
    "reason": "no topic is waiting"
+  },
+  {
+   "date": "2026-12-13",
+   "written": [
+    "train-activities-for-toddlers",
+    "feelings-activities-for-preschoolers",
+    "pretend-market-game-for-toddlers",
+    "cleaning-up-vocabulary-activity-for-toddlers",
+    "car-parts-activities-toddlers",
+    "farm-animals-activities-toddlers",
+    "teaching-kids-match-clothes",
+    "going-to-doctor-activities-toddlers"
+   ],
+   "skipped": [],
+   "planned": [
+    "train-activities-for-toddlers",
+    "feelings-activities-for-preschoolers",
+    "pretend-market-game-for-toddlers",
+    "cleaning-up-vocabulary-activity-for-toddlers"
+   ]
+  },
+  {
+   "date": "2026-12-13",
+   "robot": "geo",
+   "topics": 8
   }
  ]
 }
