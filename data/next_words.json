@@ -77,6 +77,39 @@
     "sister",
     "hug"
    ]
+  },
+  {
+   "topic": "my bedroom",
+   "words": [
+    "bed",
+    "lamp",
+    "window",
+    "drawer",
+    "rug",
+    "curtain"
+   ]
+  },
+  {
+   "topic": "the living room",
+   "words": [
+    "sofa",
+    "clock",
+    "book",
+    "phone",
+    "cushion",
+    "stairs"
+   ]
+  },
+  {
+   "topic": "snack time",
+   "words": [
+    "grapes",
+    "cookie",
+    "cheese",
+    "carrot",
+    "cracker",
+    "pear"
+   ]
   }
  ],
  "used": [
