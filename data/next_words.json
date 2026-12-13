@@ -57,39 +57,6 @@
    ]
   },
   {
-   "topic": "the kitchen",
-   "words": [
-    "spoon",
-    "fork",
-    "cup",
-    "plate",
-    "bowl",
-    "fridge"
-   ]
-  },
-  {
-   "topic": "a picnic",
-   "words": [
-    "blanket",
-    "basket",
-    "sandwich",
-    "grapes",
-    "cookie",
-    "cheese"
-   ]
-  },
-  {
-   "topic": "washing up",
-   "words": [
-    "sponge",
-    "dishes",
-    "apron",
-    "scrub",
-    "rinse",
-    "tap"
-   ]
-  },
-  {
    "topic": "water play",
    "words": [
     "pour",
@@ -113,6 +80,45 @@
   }
  ],
  "used": [
+  {
+   "topic": "the kitchen",
+   "words": [
+    "spoon",
+    "fork",
+    "cup",
+    "plate",
+    "bowl",
+    "fridge"
+   ],
+   "taught": "2026-12-13",
+   "note": "never offered: dropped by the daily keeper because spoon was already taught in Toast and Jam, cup was already taught in Toast and Jam, bowl was already taught in Toast and Jam (Drive info.txt; the website has not caught up); kept here so the topic is not offered again"
+  },
+  {
+   "topic": "a picnic",
+   "words": [
+    "blanket",
+    "basket",
+    "sandwich",
+    "grapes",
+    "cookie",
+    "cheese"
+   ],
+   "taught": "2026-12-13",
+   "note": "never offered: dropped by the daily keeper because blanket was already taught in Snowy Day (teaches line), basket was already taught in ep18 Market Day, cookie was already taught in Supermarket Trip, cheese was already taught in ep18 Market Day (Drive info.txt; the website has not caught up); kept here so the topic is not offered again"
+  },
+  {
+   "topic": "washing up",
+   "words": [
+    "sponge",
+    "dishes",
+    "apron",
+    "scrub",
+    "rinse",
+    "tap"
+   ],
+   "taught": "2026-12-13",
+   "note": "never offered: dropped by the daily keeper because sponge was already taught in ep15 Clean-Up Day (Drive info.txt; the website has not caught up); kept here so the topic is not offered again"
+  },
   {
    "topic": "bath time",
    "words": [
@@ -179,32 +185,6 @@
    "note": "never offered: dropped by the daily keeper because moon was already taught in New Year Countdown, owl was already taught in ep23 Forest Day (Drive info.txt); kept here so the topic is not offered again"
   },
   {
-   "topic": "the farm",
-   "words": [
-    "cow",
-    "pig",
-    "sheep",
-    "horse",
-    "hen",
-    "barn"
-   ],
-   "taught": "2026-12-13",
-   "note": "moved by the daily keeper: already published on YouTube as Farm Day (episode 10) (Drive info.txt), the website had not caught up yet"
-  },
-  {
-   "topic": "the car",
-   "words": [
-    "car",
-    "wheel",
-    "door",
-    "seat",
-    "horn",
-    "key"
-   ],
-   "taught": "2026-12-13",
-   "note": "moved by the daily keeper: already published on YouTube as Car Day (episode 11) (Drive info.txt), the website had not caught up yet"
-  },
-  {
    "topic": "music",
    "words": [
     "drum",
@@ -257,19 +237,6 @@
    "note": "moved by the daily keeper: already published on YouTube as Clean-Up Day (episode 15) (Drive info.txt), the website had not caught up yet"
   },
   {
-   "topic": "a train",
-   "words": [
-    "train",
-    "track",
-    "tunnel",
-    "ticket",
-    "whistle",
-    "engine"
-   ],
-   "taught": "2026-12-13",
-   "note": "moved by the daily keeper: already published on YouTube as Train Day (episode 16) (Drive info.txt), the website had not caught up yet"
-  },
-  {
    "topic": "feelings",
    "words": [
     "happy",
@@ -309,32 +276,6 @@
    "note": "moved by the daily keeper: already published on YouTube as Boat Day (episode 19) (Drive info.txt), the website had not caught up yet"
   },
   {
-   "topic": "my bedroom",
-   "words": [
-    "bed",
-    "pillow",
-    "blanket",
-    "lamp",
-    "window",
-    "door"
-   ],
-   "taught": "2026-12-12",
-   "note": "never offered: bed and window were taught in Episode 8, blanket in Episode 6 (Drive info.txt) and door sits in 'the car'; the robot kept proposing it, so it is kept here so the topic is not offered again"
-  },
-  {
-   "topic": "grandma's house",
-   "words": [
-    "grandma",
-    "hug",
-    "cookie",
-    "chair",
-    "sofa",
-    "clock"
-   ],
-   "taught": "2026-12-12",
-   "note": "dropped: clock (Episode 8 New Year Countdown), cookie (Episode 9 Supermarket Trip) already taught (Drive info.txt); kept here so the topic is not offered again"
-  },
-  {
    "topic": "helping Mama cook",
    "words": [
     "spoon",
@@ -361,17 +302,43 @@
    "note": "dropped: candle and card were already taught in Episode 7 Ian's Christmas Eve (Drive info.txt); kept here so the topic is not offered again"
   },
   {
-   "topic": "the bus",
+   "topic": "grandma's house",
    "words": [
-    "bus",
-    "wheel",
-    "seat",
-    "window",
-    "door",
-    "driver"
+    "grandma",
+    "hug",
+    "cookie",
+    "chair",
+    "sofa",
+    "clock"
    ],
    "taught": "2026-12-12",
-   "note": "never offered: the robot kept proposing it but wheel, seat and door already sit in 'the car' (and window was taught in Episode 8, Drive info.txt), so the stock was stuck at 9 since 10 Dec; kept here so the topic is not offered again"
+   "note": "dropped: clock (Episode 8 New Year Countdown), cookie (Episode 9 Supermarket Trip) already taught (Drive info.txt); kept here so the topic is not offered again"
+  },
+  {
+   "topic": "my bedroom",
+   "words": [
+    "bed",
+    "pillow",
+    "blanket",
+    "lamp",
+    "window",
+    "door"
+   ],
+   "taught": "2026-12-12",
+   "note": "never offered: bed and window were taught in Episode 8, blanket in Episode 6 (Drive info.txt) and door sits in 'the car'; the robot kept proposing it, so it is kept here so the topic is not offered again"
+  },
+  {
+   "topic": "the farm",
+   "words": [
+    "cow",
+    "pig",
+    "sheep",
+    "horse",
+    "hen",
+    "barn"
+   ],
+   "taught": "2026-12-13",
+   "note": "moved by the daily keeper: already published on YouTube as Farm Day (episode 10) (Drive info.txt), the website had not caught up yet"
   }
  ]
 }
