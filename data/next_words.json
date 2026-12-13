@@ -1,6 +1,7 @@
 {
  "updated": "2026-12-13",
- "ready": [
+ "ready": [],
+ "used": [
   {
    "topic": "the farm",
    "words": [
@@ -10,7 +11,9 @@
     "horse",
     "hen",
     "barn"
-   ]
+   ],
+   "taught": "2026-12-13",
+   "note": "moved by the daily keeper: already published on YouTube as Farm Day (episode 10) (Drive info.txt), the website had not caught up yet"
   },
   {
    "topic": "the car",
@@ -21,7 +24,9 @@
     "seat",
     "horn",
     "key"
-   ]
+   ],
+   "taught": "2026-12-13",
+   "note": "moved by the daily keeper: already published on YouTube as Car Day (episode 11) (Drive info.txt), the website had not caught up yet"
   },
   {
    "topic": "music",
@@ -32,7 +37,9 @@
     "dance",
     "piano",
     "guitar"
-   ]
+   ],
+   "taught": "2026-12-13",
+   "note": "moved by the daily keeper: already published on YouTube as Music Day (episode 12) (Drive info.txt), the website had not caught up yet"
   },
   {
    "topic": "my toys",
@@ -43,7 +50,9 @@
     "truck",
     "puzzle",
     "robot"
-   ]
+   ],
+   "taught": "2026-12-13",
+   "note": "moved by the daily keeper: already published on YouTube as Toy Day (episode 13) (Drive info.txt), the website had not caught up yet"
   },
   {
    "topic": "drawing",
@@ -54,7 +63,9 @@
     "paint",
     "chalk",
     "marker"
-   ]
+   ],
+   "taught": "2026-12-13",
+   "note": "moved by the daily keeper: already published on YouTube as Drawing Day (episode 14) (Drive info.txt), the website had not caught up yet"
   },
   {
    "topic": "cleaning up",
@@ -65,7 +76,9 @@
     "bin",
     "cloth",
     "dustpan"
-   ]
+   ],
+   "taught": "2026-12-13",
+   "note": "moved by the daily keeper: already published on YouTube as Clean-Up Day (episode 15) (Drive info.txt), the website had not caught up yet"
   },
   {
    "topic": "a train",
@@ -76,7 +89,9 @@
     "ticket",
     "whistle",
     "engine"
-   ]
+   ],
+   "taught": "2026-12-13",
+   "note": "moved by the daily keeper: already published on YouTube as Train Day (episode 16) (Drive info.txt), the website had not caught up yet"
   },
   {
    "topic": "feelings",
@@ -87,7 +102,9 @@
     "sleepy",
     "scared",
     "hungry"
-   ]
+   ],
+   "taught": "2026-12-13",
+   "note": "moved by the daily keeper: already published on YouTube as Feelings Day (episode 17) (Drive info.txt), the website had not caught up yet"
   },
   {
    "topic": "the market",
@@ -98,7 +115,9 @@
     "cheese",
     "flower",
     "coin"
-   ]
+   ],
+   "taught": "2026-12-13",
+   "note": "moved by the daily keeper: already published on YouTube as Market Day (episode 18) (Drive info.txt), the website had not caught up yet"
   },
   {
    "topic": "boats",
@@ -109,10 +128,10 @@
     "oar",
     "rope",
     "float"
-   ]
-  }
- ],
- "used": [
+   ],
+   "taught": "2026-12-13",
+   "note": "moved by the daily keeper: already published on YouTube as Boat Day (episode 19) (Drive info.txt), the website had not caught up yet"
+  },
   {
    "topic": "my bedroom",
    "words": [
