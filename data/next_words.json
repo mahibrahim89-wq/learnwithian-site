@@ -1,6 +1,117 @@
 {
  "updated": "2026-12-13",
- "ready": [],
+ "ready": [
+  {
+   "topic": "bath time",
+   "words": [
+    "bath",
+    "sponge",
+    "shampoo",
+    "tap",
+    "pour",
+    "hair"
+   ]
+  },
+  {
+   "topic": "getting dressed",
+   "words": [
+    "jumper",
+    "jeans",
+    "zip",
+    "shorts",
+    "pocket",
+    "vest"
+   ]
+  },
+  {
+   "topic": "the beach",
+   "words": [
+    "sea",
+    "swim",
+    "starfish",
+    "seagull",
+    "sunglasses",
+    "rock"
+   ]
+  },
+  {
+   "topic": "pets",
+   "words": [
+    "puppy",
+    "kitten",
+    "hamster",
+    "leash",
+    "bowl",
+    "pat"
+   ]
+  },
+  {
+   "topic": "the doctor",
+   "words": [
+    "tummy",
+    "ear",
+    "nose",
+    "sticker",
+    "arm",
+    "tissue"
+   ]
+  },
+  {
+   "topic": "bedtime",
+   "words": [
+    "pajamas",
+    "pillow",
+    "blanket",
+    "teddy",
+    "yawn",
+    "sleep"
+   ]
+  },
+  {
+   "topic": "the playground",
+   "words": [
+    "seesaw",
+    "climb",
+    "ladder",
+    "roundabout",
+    "jump",
+    "rope"
+   ]
+  },
+  {
+   "topic": "the sandpit",
+   "words": [
+    "dig",
+    "sandcastle",
+    "sieve",
+    "rake",
+    "digger",
+    "scoop"
+   ]
+  },
+  {
+   "topic": "wind",
+   "words": [
+    "wind",
+    "leaf",
+    "blow",
+    "windmill",
+    "flag",
+    "feather"
+   ]
+  },
+  {
+   "topic": "the night sky",
+   "words": [
+    "moon",
+    "planet",
+    "rocket",
+    "owl",
+    "bat",
+    "comet"
+   ]
+  }
+ ],
  "used": [
   {
    "topic": "the farm",
@@ -261,95 +372,6 @@
    ],
    "taught": "2026-12-06",
    "note": "moved by the daily keeper: already published on YouTube (Drive info.txt), the website had not caught up yet"
-  },
-  {
-   "topic": "the beach",
-   "words": [
-    "sand",
-    "wave",
-    "shell",
-    "bucket",
-    "spade",
-    "crab"
-   ],
-   "taught": "2026-12-06",
-   "note": "moved by the daily keeper: already published on YouTube (Drive info.txt), the website had not caught up yet"
-  },
-  {
-   "topic": "pets",
-   "words": [
-    "dog",
-    "cat",
-    "fish",
-    "bunny",
-    "bird",
-    "bone"
-   ],
-   "taught": "2026-12-06",
-   "note": "moved by the daily keeper: already published on YouTube (Drive info.txt), the website had not caught up yet"
-  },
-  {
-   "topic": "the doctor",
-   "words": [
-    "doctor",
-    "nurse",
-    "bandage",
-    "medicine",
-    "cough",
-    "sneeze"
-   ],
-   "taught": "2026-12-06",
-   "note": "moved by the daily keeper: already published on YouTube (Drive info.txt), the website had not caught up yet"
-  },
-  {
-   "topic": "brushing teeth",
-   "words": [
-    "toothbrush",
-    "toothpaste",
-    "teeth",
-    "mouth",
-    "sink",
-    "smile"
-   ],
-   "taught": "2026-12-06",
-   "note": "moved by the daily keeper: already published on YouTube (Drive info.txt), the website had not caught up yet"
-  },
-  {
-   "topic": "getting dressed",
-   "words": [
-    "shirt",
-    "pants",
-    "socks",
-    "shoes",
-    "dress",
-    "button"
-   ],
-   "taught": "2026-12-06"
-  },
-  {
-   "topic": "bath time",
-   "words": [
-    "soap",
-    "duck",
-    "towel",
-    "bubbles",
-    "tub",
-    "splash"
-   ],
-   "taught": "2026-12-06"
-  },
-  {
-   "topic": "bedtime",
-   "words": [
-    "bed",
-    "pillow",
-    "blanket",
-    "teddy",
-    "yawn",
-    "sleep"
-   ],
-   "taught": "2026-12-03",
-   "note": "dropped: bed and blanket were already taught (Drive info.txt of New Year Countdown and Snowy Day)"
   }
  ]
 }
