@@ -319,6 +319,16 @@
    "activity": "Les amis de la forêt. Les enfants se promènent dans la salle comme dans une forêt pendant que vous dites le nom d'un animal : deer, fox, owl, squirrel, hedgehog ou raccoon. Ils l'imitent : ils marchent bien droits comme un cerf, avancent sur la pointe des pieds comme un renard, battent des bras comme un hibou, grignotent comme un écureuil, se mettent en boule comme un hérisson ou se lavent les mains comme un raton laveur. Quand vous dites « au dodo », tous se blottissent en silence.",
    "tips": "Allez chercher des feuilles dans un parc ou un jardin, ramassez-en quelques-unes et comptez-les ensemble. | Battez des bras comme un hibou en disant uh-uh, puis prenez une collation en croquant de toutes petites bouchées comme un écureuil. | Mettez-vous en boule comme un hérisson sous une couverture, puis sortez et dites le nom d'un animal de la forêt : cerf, renard, hibou, écureuil, hérisson ou raton laveur.",
    "words": "fox = renard | owl = hibou | squirrel = écureuil"
+  },
+  "TunSM63M-mM": {
+   "title": "La journée de Ian à la mer",
+   "goal": "Les enfants nomment des animaux de la mer (baleine, dauphin, pieuvre, étoile de mer, hippocampe, méduse) et jouent à les imiter : ils nagent comme un poisson et flottent comme une méduse.",
+   "before": "Montrez une image de la mer ou dessinez des vagues au tableau. Demandez : Qui a déjà vu la mer ? Quels animaux vivent dans la mer ?",
+   "pause": "Quel grand animal gris nage à côté du dauphin ? | Quel animal à huit longs bras est assis sur le rocher ? | Quel petit animal jaune nage à côté de la méduse rose ?",
+   "after": "Retournez à vos places en nageant comme des petits poissons, puis flottez doucement en bougeant les bras tout en douceur comme une méduse.",
+   "activity": "Nageons avec les animaux de la mer. Les enfants nagent dans la salle comme des petits poissons pendant que vous dites le nom d'un animal de la mer : whale, dolphin, octopus, starfish, seahorse ou jellyfish. Ils l'imitent : ils se gonflent comme une baleine, sautent comme un dauphin, bougent huit bras comme une pieuvre, restent immobiles, bras et jambes écartés, comme une étoile de mer, montent et descendent comme un hippocampe, ou flottent en bougeant les bras comme une méduse. Quand vous dites « au repos », tous s'assoient en silence au fond de la mer.",
+   "tips": "À l'heure du bain, ou avec un bol d'eau, soufflez des bulles avec une paille et comptez-les ensemble. | Nagez comme un poisson dans toute la maison, puis flottez doucement en bougeant les bras tout en douceur comme une méduse. | Allongez-vous par terre comme une étoile de mer, bras et jambes écartés ; puis levez-vous et dites le nom d'un animal de la mer : baleine, dauphin, pieuvre, étoile de mer, hippocampe ou méduse.",
+   "words": "whale = baleine | dolphin = dauphin | octopus = pieuvre"
   }
  },
  "de": {
@@ -641,6 +651,16 @@
    "activity": "Eingefrorene Instrumente. Die Kinder gehen durch den Raum, während du ein Instrument sagst: trumpet, flute, violin, tambourine, maracas oder harp. Sie tun so, als würden sie es spielen: Sie blasen in die Trompete, halten die Flöte seitlich, spielen die Violine, schlagen auf das Tamburin, schütteln die Maracas oder zupfen die Saiten der Harfe. Wenn du zweimal in die Hände klatschst, bleiben alle wie Statuen stehen.",
    "tips": "Gib einen Löffel rohen Reis in eine kleine Plastikflasche, schraube den Deckel fest zu und schüttle sie gemeinsam mit deinem Kind wie eine Maraca. | Schlag mit der Hand auf einen Topfdeckel oder einen Plastikteller wie auf ein Tamburin und zähl die Schläge laut mit. | Spiel mit deinem Kind Band: Einer bläst in eine Fantasietrompete, der andere spielt auf einer Fantasiegeige. Dann tauscht ihr und nennt den Namen jedes Instruments.",
    "words": "trumpet = Trompete | violin = Violine | harp = Harfe"
+  },
+  "TunSM63M-mM": {
+   "title": "Ians Tag am Meer",
+   "goal": "Die Kinder nennen Meerestiere (Wal, Delfin, Oktopus, Seestern, Seepferdchen, Qualle) und spielen Meerestiere: Sie schwimmen wie ein Fisch und schweben wie eine Qualle.",
+   "before": "Zeig ein Bild vom Meer oder zeichne ein paar Wellen an die Tafel. Frage: Wer hat schon einmal das Meer gesehen? Welche Tiere leben im Meer?",
+   "pause": "Welches große graue Tier schwimmt neben dem Delfin? | Welches Tier mit acht langen Armen sitzt auf dem Felsen? | Welches kleine gelbe Tier schwimmt neben der rosa Qualle?",
+   "after": "Lass die Kinder wie kleine Fische schwimmend zu ihren Plätzen zurückkehren. Dann schweben sie langsam und bewegen die Arme sanft wie eine Qualle.",
+   "activity": "Schwimmen mit den Meerestieren. Die Kinder schwimmen wie kleine Fische durch den Raum, während du ein Meerestier nennst: whale, dolphin, octopus, starfish, seahorse oder jellyfish. Sie machen es nach: Sie blähen sich groß auf wie ein Wal, springen wie ein Delfin, bewegen acht Arme wie ein Oktopus, bleiben ganz still mit weit ausgestreckten Armen und Beinen wie ein Seestern, steigen auf und ab wie ein Seepferdchen oder schweben und bewegen die Arme wie eine Qualle. Wenn du „Ausruhen“ sagst, setzen sich alle leise auf den Meeresboden.",
+   "tips": "Beim Baden oder mit einer Schüssel Wasser: Puste mit einem Strohhalm Blasen und zähle sie gemeinsam mit deinem Kind. | Schwimm mit deinem Kind wie ein Fisch durch die Wohnung. Dann schwebst du langsam und bewegst die Arme sanft wie eine Qualle. | Leg dich mit deinem Kind wie ein Seestern auf den Boden, Arme und Beine weit auseinander. Danach steht ihr auf und nennt den Namen eines Meerestiers: Wal, Delfin, Oktopus, Seestern, Seepferdchen oder Qualle.",
+   "words": "whale = Wal | dolphin = Delfin | octopus = Oktopus"
   }
  },
  "it": {
@@ -963,6 +983,16 @@
    "activity": "Amici del bosco. I bambini camminano per l'aula come se fossero in un bosco mentre tu dici il nome di un animale: deer, fox, owl, squirrel, hedgehog o raccoon. Loro lo imitano: camminano dritti come un cervo, avanzano in punta di piedi come una volpe, sbattono le ali come un gufo, rosicchiano come uno scoiattolo, si fanno a palla come un riccio o si lavano le mani come un procione. Quando dici «a dormire», tutti si rannicchiano in silenzio.",
    "tips": "Esci a cercare foglie in un parco o in giardino, raccogline qualcuna e contatele insieme. | Muovi le braccia come un gufo e di' uh-uh insieme al tuo bambino; poi fate merenda con piccoli morsi come uno scoiattolo. | Rannicchiati a palla come un riccio sotto una coperta insieme al tuo bambino, poi uscite e dite il nome di un animale del bosco: cervo, volpe, gufo, scoiattolo, riccio o procione.",
    "words": "fox = volpe | owl = gufo | squirrel = scoiattolo"
+  },
+  "TunSM63M-mM": {
+   "title": "Il giorno di Ian al mare",
+   "goal": "I bambini nominano gli animali del mare (balena, delfino, polpo, stella marina, cavalluccio marino, medusa) e giocano a essere animali del mare, nuotando come un pesce e galleggiando come una medusa.",
+   "before": "Mostra un disegno del mare o disegna delle onde sulla lavagna. Chiedi: chi ha visto il mare? Quali animali vivono nel mare?",
+   "pause": "Quale animale grande e grigio nuota accanto al delfino? | Quale animale con otto lunghe braccia è seduto sulla roccia? | Quale animaletto giallo nuota accanto alla medusa rosa?",
+   "after": "Tornate ai vostri posti nuotando come pesciolini, poi galleggiate lentamente muovendo le braccia piano piano come una medusa.",
+   "activity": "Nuotiamo con gli animali del mare. I bambini nuotano per l'aula come pesciolini mentre tu dici il nome di un animale del mare: whale, dolphin, octopus, starfish, seahorse o jellyfish. Lo imitano: si gonfiano come una balena, saltano come un delfino, muovono otto braccia come un polpo, restano fermi con braccia e gambe aperte come una stella marina, salgono e scendono come un cavalluccio marino o galleggiano muovendo le braccia come una medusa. Quando dici di riposare, tutti si siedono in silenzio in fondo al mare.",
+   "tips": "All'ora del bagnetto o con una ciotola d'acqua, soffiate delle bolle con una cannuccia e contatele insieme. | Nuotate come un pesce per casa e poi galleggiate lentamente muovendo le braccia piano piano come una medusa. | Sdraiatevi sul pavimento come una stella marina con braccia e gambe aperte; poi alzatevi e dite il nome di un animale del mare: balena, delfino, polpo, stella marina, cavalluccio marino o medusa.",
+   "words": "whale = balena | dolphin = delfino | octopus = polpo"
   }
  }
 }
