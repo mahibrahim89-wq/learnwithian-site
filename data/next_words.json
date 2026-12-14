@@ -88,6 +88,17 @@
     "chair",
     "cut"
    ]
+  },
+  {
+   "topic": "the bakery",
+   "words": [
+    "cake",
+    "cookie",
+    "donut",
+    "cupcake",
+    "pie",
+    "bun"
+   ]
   }
  ],
  "used": [
@@ -350,19 +361,6 @@
    ],
    "taught": "2026-12-13",
    "note": "moved by the daily keeper: already published on YouTube as Drawing Day (episode 14) (Drive info.txt), the website had not caught up yet"
-  },
-  {
-   "topic": "cleaning up",
-   "words": [
-    "broom",
-    "mop",
-    "sponge",
-    "bin",
-    "cloth",
-    "dustpan"
-   ],
-   "taught": "2026-12-13",
-   "note": "moved by the daily keeper: already published on YouTube as Clean-Up Day (episode 15) (Drive info.txt), the website had not caught up yet"
   }
  ]
 }

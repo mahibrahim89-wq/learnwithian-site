@@ -30,11 +30,11 @@ pour, float, squirt, jug, hose, pool
 READY - my family
 mama, papa, baby, brother, sister, hug
 
-READY - grandma's house
-grandma, cookie, sofa, clock, blanket, slippers
-
 READY - getting a haircut
 hair, comb, brush, mirror, chair, cut
+
+READY - the bakery
+cake, cookie, donut, cupcake, pie, bun
 
 ALREADY TAUGHT - never use any of these again
 angry, animal, apple, backpack, bag, ball, banana, bandage, barn, basket, bell, bench, big, bin, bird, black, blue, bone, boots, bow, bread, broom, brown, bubbles, bucket, bunny, button, car, carrot, cart, cat, chalk, cheese, circle, cloth, cloud, coat, coin, cold, corner, cough, count, count down, cow, crab, crayon, deer, doctor, dog, door, dress, drip, dry, duck, dustpan, egg, eight, engine, fish, five, flashlight, four, fox, gentle, gloves, grass, green, grow, happy, hat, hedgehog, hen, hop, horn, horse, hungry, juice, key, kite, lantern, lights, marker, medicine, melon, milk, mop, mouth, mud, nine, nurse, one, orange, owl, paint, pants, paper, pear, pencil, pig, pinecone, pink, plant, present, puddle, purple, quiet, raccoon, rain, red, ribbon, run, sad, sand, scared, scarf, seat, seed, seven, shape, sheep, shell, shirt, shoes, sink, six, sleeping bag, sleepy, slide, small, smile, sneeze, snow, soap, socks, soil, spade, splash, sponge, square, squirrel, star, stomp, sun, swing, teeth, ten, tent, three, ticket, toothbrush, toothpaste, towel, track, train, tree, triangle, tub, tunnel, two, umbrella, waddle, wash, water, wave, wheel, whistle, white, yellow, zoo
