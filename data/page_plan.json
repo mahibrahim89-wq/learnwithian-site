@@ -982,6 +982,72 @@
    },
    "added_by": "robot",
    "added": "2026-12-14"
+  },
+  {
+   "id": "shopping-list-game-kids",
+   "episode": "ian-s-market-day",
+   "idea": "The adult says a short shopping list in English, for example 'carrot, pear, cheese'. The child listens, walks to the pretend food, puts the items in a basket and pays with a coin. Then the roles swap.",
+   "slugs": {
+    "en": "shopping-list-game-kids",
+    "es": "actividades-de-compras-en-ingles",
+    "pt": "atividades-de-compras-em-ingles"
+   },
+   "phrases": {
+    "en": "Shopping list game for kids",
+    "es": "Actividades de compras en inglés",
+    "pt": "Atividades de compras em inglês"
+   },
+   "added_by": "scout",
+   "added": "2026-12-15",
+   "from_suggestions": {
+    "en": "shopping list game for kids",
+    "es": "actividades de compras en ingles",
+    "pt": "atividades de compras em ingles"
+   }
+  },
+  {
+   "id": "instruments-game-for-kids",
+   "episode": "ian-s-music-day",
+   "idea": "The adult mimes an instrument (trumpet, flute, violin, tambourine, maracas, harp) and the children guess it in English. Then the children take a turn. They can also shake a closed jar of rice for maracas or tap a pot for a drum.",
+   "slugs": {
+    "en": "instruments-game-for-kids",
+    "es": "instrumentos-musicales-en-ingles",
+    "pt": "atividades-de-instrumentos-em-ingles"
+   },
+   "phrases": {
+    "en": "Instruments game for kids",
+    "es": "Instrumentos musicales en inglés para niños",
+    "pt": "Atividades de instrumentos em inglês"
+   },
+   "added_by": "scout",
+   "added": "2026-12-15",
+   "from_suggestions": {
+    "en": "instruments game for kids",
+    "es": "instrumentos musicales en inglés para niños",
+    "pt": "atividades de instrumentos em inglês"
+   }
+  },
+  {
+   "id": "pond-life-activities-preschool",
+   "episode": "ian-s-pond-day",
+   "idea": "Make a pretend pond from a blue blanket and put pillows or paper plates on it as lily pads. The children hop like little frogs from pad to pad, flap swan wings and name frog, turtle, lily pad, swan, goose and nest in English.",
+   "slugs": {
+    "en": "pond-life-activities-preschool",
+    "es": "animales-del-estanque-en-ingles",
+    "pt": "animais-do-lago-em-ingles"
+   },
+   "phrases": {
+    "en": "Pond life activities for preschoolers",
+    "es": "Actividades de animales del estanque en inglés para niños",
+    "pt": "Atividades de animais do lago em inglês"
+   },
+   "added_by": "scout",
+   "added": "2026-12-15",
+   "from_suggestions": {
+    "en": "pond life activities for preschoolers",
+    "es": "actividades de animales del estanque en ingles para niños",
+    "pt": "atividades de animais do lago em inglês"
+   }
   }
  ]
 }

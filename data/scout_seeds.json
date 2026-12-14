@@ -369,5 +369,83 @@
    "animais da floresta",
    "floresta"
   ]
+ },
+ "ian-s-market-day": {
+  "en": [
+   "market",
+   "shopping"
+  ],
+  "es": [
+   "mercado",
+   "compras"
+  ],
+  "pt": [
+   "mercado",
+   "compras"
+  ]
+ },
+ "ian-s-music-day": {
+  "en": [
+   "instruments",
+   "music"
+  ],
+  "es": [
+   "instrumentos",
+   "música"
+  ],
+  "pt": [
+   "instrumentos",
+   "música"
+  ]
+ },
+ "ian-s-pond-day": {
+  "en": [
+   "pond animals",
+   "pond"
+  ],
+  "es": [
+   "animales del estanque",
+   "estanque"
+  ],
+  "pt": [
+   "animais do lago",
+   "lago"
+  ]
+ },
+ "ian-s-sea-day": {
+  "en": [
+   "sea animals",
+   "ocean"
+  ],
+  "es": [
+   "animales marinos",
+   "mar"
+  ],
+  "pt": [
+   "animais marinhos",
+   "mar"
+  ]
+ },
+ "ian-s-toy-day": {
+  "en": [
+   "toys"
+  ],
+  "es": [
+   "juguetes"
+  ],
+  "pt": [
+   "brinquedos"
+  ]
+ },
+ "ian-s-train-day": {
+  "en": [
+   "trains"
+  ],
+  "es": [
+   "trenes"
+  ],
+  "pt": [
+   "trens"
+  ]
  }
 }
