@@ -77,6 +77,39 @@
     "sister",
     "hug"
    ]
+  },
+  {
+   "topic": "breakfast",
+   "words": [
+    "toast",
+    "spoon",
+    "bowl",
+    "cereal",
+    "jam",
+    "cup"
+   ]
+  },
+  {
+   "topic": "the farm",
+   "words": [
+    "tractor",
+    "goat",
+    "chick",
+    "hay",
+    "fence",
+    "rooster"
+   ]
+  },
+  {
+   "topic": "birthday",
+   "words": [
+    "cake",
+    "candle",
+    "balloon",
+    "card",
+    "party",
+    "cupcake"
+   ]
   }
  ],
  "used": [

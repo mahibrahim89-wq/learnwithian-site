@@ -30,5 +30,14 @@ pour, float, squirt, jug, hose, pool
 READY - my family
 mama, papa, baby, brother, sister, hug
 
+READY - breakfast
+toast, spoon, bowl, cereal, jam, cup
+
+READY - the farm
+tractor, goat, chick, hay, fence, rooster
+
+READY - birthday
+cake, candle, balloon, card, party, cupcake
+
 ALREADY TAUGHT - never use any of these again
-animal, apple, bag, ball, banana, bandage, barn, bell, bench, big, bird, black, blue, bone, boots, bow, bread, brown, bubbles, bucket, bunny, button, car, cart, cat, circle, cloud, coat, cold, corner, cough, count, count down, cow, crab, doctor, dog, door, dress, drip, dry, duck, egg, eight, engine, fish, five, four, gentle, gloves, grass, green, grow, hat, hen, hop, horn, horse, juice, key, kite, lights, medicine, milk, mouth, mud, nine, nurse, one, orange, pants, pig, pink, plant, present, puddle, purple, quiet, rain, red, ribbon, run, sand, scarf, seat, seed, seven, shape, sheep, shell, shirt, shoes, sink, six, slide, small, smile, sneeze, snow, soap, socks, soil, spade, splash, square, star, stomp, sun, swing, teeth, ten, three, ticket, toothbrush, toothpaste, towel, track, train, tree, triangle, tub, tunnel, two, umbrella, waddle, wash, water, wave, wheel, whistle, white, yellow, zoo
+angry, animal, apple, backpack, bag, ball, banana, bandage, barn, basket, bell, bench, big, bin, bird, black, blue, bone, boots, bow, bread, broom, brown, bubbles, bucket, bunny, button, car, carrot, cart, cat, chalk, cheese, circle, cloth, cloud, coat, coin, cold, corner, cough, count, count down, cow, crab, crayon, deer, doctor, dog, door, dress, drip, dry, duck, dustpan, egg, eight, engine, fish, five, flashlight, four, fox, gentle, gloves, grass, green, grow, happy, hat, hedgehog, hen, hop, horn, horse, hungry, juice, key, kite, lantern, lights, marker, medicine, melon, milk, mop, mouth, mud, nine, nurse, one, orange, owl, paint, pants, paper, pear, pencil, pig, pinecone, pink, plant, present, puddle, purple, quiet, raccoon, rain, red, ribbon, run, sad, sand, scared, scarf, seat, seed, seven, shape, sheep, shell, shirt, shoes, sink, six, sleeping bag, sleepy, slide, small, smile, sneeze, snow, soap, socks, soil, spade, splash, sponge, square, squirrel, star, stomp, sun, swing, teeth, ten, tent, three, ticket, toothbrush, toothpaste, towel, track, train, tree, triangle, tub, tunnel, two, umbrella, waddle, wash, water, wave, wheel, whistle, white, yellow, zoo
