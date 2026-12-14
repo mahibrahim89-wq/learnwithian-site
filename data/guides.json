@@ -6656,10 +6656,10 @@
   },
   "es": {
    "slug": "libros-ilustrados-ensenar-ingles-nino-pequeno",
-   "title": "¿Cómo uso libros ilustrados para enseñarle inglés a un niño pequeño? | Learn with Ian",
+   "title": "Enseñar inglés a un niño pequeño con libros ilustrados | Learn with Ian",
    "h1": "¿Cómo uso libros ilustrados para enseñarle inglés a un niño pequeño?",
-   "desc": "Guía gratis de 15 minutos para niños de 2 a 6 años: cómo leer libros ilustrados en inglés señalando, nombrando y repitiendo, con lo que ya tienes.",
-   "answer": "Elige un libro con imágenes grandes y claras. Señala, di una palabra en English y haz una pausa para que tu hijo responda como pueda. Habla de las imágenes más que de leer el texto, y repite el mismo libro otros días. Sirve para niños de 2 a 6 años.",
+   "desc": "Guía gratis de 15 minutos para enseñar inglés con libros ilustrados a niños de 2 a 6 años: señala, nombra y repite con un libro que ya tengas en casa.",
+   "answer": "Para enseñar inglés con libros ilustrados, elige uno con imágenes grandes y claras, señala una imagen y di la palabra en English. Haz una pausa para que tu hijo responda como pueda y repite el mismo libro otros días. Habla de las imágenes más que de leer el texto. Sirve para niños de 2 a 6 años.",
    "steps": [
     "Elige un libro ilustrado que ya tengas, con imágenes grandes y claras de cosas cotidianas. Puede estar en cualquier idioma, porque describirás las imágenes en English.",
     "Siéntense cerca y miren la portada. Señala y di, por ejemplo, <b>&ldquo;Look, a dog!&rdquo;</b>",
@@ -6690,7 +6690,16 @@
    "fact_src": {
     "name": "Harvard Center on the Developing Child: Serve and Return",
     "url": "https://developingchild.harvard.edu/science/key-concepts/serve-and-return/"
-   }
+   },
+   "boosted": "2026-12-15",
+   "title_history": [
+    {
+     "date": "2026-12-15",
+     "old": "¿Cómo uso libros ilustrados para enseñarle inglés a un niño pequeño? | Learn with Ian",
+     "impressions": 2,
+     "position": 4.5
+    }
+   ]
   },
   "pt": {
    "slug": "livros-ilustrados-ensinar-ingles-crianca-pequena",
@@ -8927,10 +8936,10 @@
   "ep_title": "Toddler Learning with Ian - Bath, Clothes, Food, Park, Rain & Beach - Learning Videos for Toddlers",
   "en": {
    "slug": "free-english-activities-for-preschoolers",
-   "title": "Free English activities for preschoolers | Learn with Ian",
+   "title": "English Activities for Preschoolers: a Free 15-Minute Game | Learn with Ian",
    "h1": "Free English activities for preschoolers",
-   "desc": "Easy, free English activities for children aged 2 to 6. A 15-minute game with things you already have at home, plus a short cartoon.",
-   "answer": "The best free English activities for ages 2 to 6 are short, playful and use things you already have at home. Try a 15-minute game with a basket of everyday objects: say each English word, then play find-and-give. A little every day works best.",
+   "desc": "Free English activities for preschoolers, ages 2 to 6. Play a 15-minute find-and-give game with everyday things from home, then watch a short, calm cartoon.",
+   "answer": "The best English activities for preschoolers are short, playful and use things you already have at home. Try a free 15-minute game: put everyday objects in a basket, say each English word, then play find-and-give. A little every day works best for ages 2 to 6.",
    "steps": [
     "Watch the 3-minute episode &ldquo;Toddler Learning with Ian&rdquo; together, sitting close, for a calm start.",
     "Put 5 safe things in a basket, for example a cup, a sock, a spoon, a book and a soft toy.",
@@ -8961,7 +8970,16 @@
    "fact_src": {
     "name": "NAEYC: Play",
     "url": "https://www.naeyc.org/resources/topics/play"
-   }
+   },
+   "boosted": "2026-12-15",
+   "title_history": [
+    {
+     "date": "2026-12-15",
+     "old": "Free English activities for preschoolers | Learn with Ian",
+     "impressions": 6,
+     "position": 17
+    }
+   ]
   },
   "es": {
    "slug": "actividades-en-ingles-para-preescolar-gratis",
@@ -11685,10 +11703,10 @@
   "ep_title": "Ian's Number Walk",
   "en": {
    "slug": "teach-preschooler-say-name-age-english",
-   "title": "How to teach a preschooler to say their name and age in English",
+   "title": "Teach your child to say their name and age in English | Learn with Ian",
    "h1": "How do I teach my preschooler to say their name and age in English?",
-   "desc": "Free 15-minute activity for ages 2 to 6: practise My name is… and I am… with a soft toy and your fingers. Simple, playful and calm.",
-   "answer": "Keep it short and playful. Use two simple sentences, <b>My name is Ana</b> and <b>I am four</b>, and practise them with a soft toy, your fingers and lots of gentle repeating. For ages 2 to 6, a few minutes of play each day works better than one long lesson.",
+   "desc": "Free 15-minute activity for ages 2 to 6 to help your child say My name is… and I am… in English, using a soft toy and fingers. Calm, playful and easy at home.",
+   "answer": "Teach it with two short sentences: <b>My name is Ana</b> and <b>I am four</b>. Say them with a soft toy, show the age on your fingers, and repeat gently. For ages 2 to 6, a few minutes of play each day works better than one long lesson.",
    "steps": [
     "Sit with a soft toy and say, &ldquo;Hello! My name is Teddy. I am three.&rdquo; Let your child see your face and hear the words slowly.",
     "Ask the toy, &ldquo;What&rsquo;s your name?&rdquo; Then ask your child, and help them answer, &ldquo;My name is ___.&rdquo;",
@@ -11719,7 +11737,16 @@
    "fact_src": {
     "name": "Harvard Center on the Developing Child: Serve and Return",
     "url": "https://developingchild.harvard.edu/science/key-concepts/serve-and-return/"
-   }
+   },
+   "boosted": "2026-12-15",
+   "title_history": [
+    {
+     "date": "2026-12-15",
+     "old": "How to teach a preschooler to say their name and age in English",
+     "impressions": 3,
+     "position": 7.3
+    }
+   ]
   },
   "es": {
    "slug": "ensenar-hijo-decir-nombre-edad-ingles",
