@@ -88,7 +88,9 @@
     "chair",
     "cut"
    ]
-  },
+  }
+ ],
+ "used": [
   {
    "topic": "the bakery",
    "words": [
@@ -98,10 +100,10 @@
     "cupcake",
     "pie",
     "bun"
-   ]
-  }
- ],
- "used": [
+   ],
+   "taught": "2026-12-14",
+   "note": "never offered: dropped by the daily keeper because cookie was already taught in Supermarket Trip (Drive info.txt; the website has not caught up); kept here so the topic is not offered again"
+  },
   {
    "topic": "grandma's house",
    "words": [
