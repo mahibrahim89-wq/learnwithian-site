@@ -77,6 +77,28 @@
     "sister",
     "hug"
    ]
+  },
+  {
+   "topic": "grandma's house",
+   "words": [
+    "grandma",
+    "cookie",
+    "sofa",
+    "clock",
+    "blanket",
+    "slippers"
+   ]
+  },
+  {
+   "topic": "getting a haircut",
+   "words": [
+    "hair",
+    "comb",
+    "brush",
+    "mirror",
+    "chair",
+    "cut"
+   ]
   }
  ],
  "used": [
@@ -339,45 +361,6 @@
    ],
    "taught": "2026-12-13",
    "note": "moved by the daily keeper: already published on YouTube as Clean-Up Day (episode 15) (Drive info.txt), the website had not caught up yet"
-  },
-  {
-   "topic": "feelings",
-   "words": [
-    "happy",
-    "sad",
-    "angry",
-    "sleepy",
-    "scared",
-    "hungry"
-   ],
-   "taught": "2026-12-13",
-   "note": "moved by the daily keeper: already published on YouTube as Feelings Day (episode 17) (Drive info.txt), the website had not caught up yet"
-  },
-  {
-   "topic": "the market",
-   "words": [
-    "basket",
-    "carrot",
-    "pear",
-    "cheese",
-    "flower",
-    "coin"
-   ],
-   "taught": "2026-12-13",
-   "note": "moved by the daily keeper: already published on YouTube as Market Day (episode 18) (Drive info.txt), the website had not caught up yet"
-  },
-  {
-   "topic": "boats",
-   "words": [
-    "boat",
-    "ship",
-    "sail",
-    "oar",
-    "rope",
-    "float"
-   ],
-   "taught": "2026-12-13",
-   "note": "moved by the daily keeper: already published on YouTube as Boat Day (episode 19) (Drive info.txt), the website had not caught up yet"
   }
  ]
 }
