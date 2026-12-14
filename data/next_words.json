@@ -77,7 +77,9 @@
     "sister",
     "hug"
    ]
-  },
+  }
+ ],
+ "used": [
   {
    "topic": "breakfast",
    "words": [
@@ -87,7 +89,9 @@
     "cereal",
     "jam",
     "cup"
-   ]
+   ],
+   "taught": "2026-12-14",
+   "note": "moved by the daily keeper: already published on YouTube as Toast and Jam (toast, spoon, bowl, cereal, jam, cup) (Drive info.txt); kept here so the topic is not offered again"
   },
   {
    "topic": "the farm",
@@ -98,7 +102,9 @@
     "hay",
     "fence",
     "rooster"
-   ]
+   ],
+   "taught": "2026-12-14",
+   "note": "never offered: dropped by the daily keeper because tractor was already taught in ep22 Vehicle Day (Drive info.txt); kept here so the topic is not offered again"
   },
   {
    "topic": "birthday",
@@ -109,10 +115,10 @@
     "card",
     "party",
     "cupcake"
-   ]
-  }
- ],
- "used": [
+   ],
+   "taught": "2026-12-14",
+   "note": "never offered: dropped by the daily keeper because candle was already taught in Christmas Eve (teaching words), card was already taught in Christmas Eve (teaching words) (Drive info.txt); kept here so the topic is not offered again"
+  },
   {
    "topic": "my bedroom",
    "words": [
