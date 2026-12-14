@@ -79,17 +79,6 @@
    ]
   },
   {
-   "topic": "grandma's house",
-   "words": [
-    "grandma",
-    "cookie",
-    "sofa",
-    "clock",
-    "blanket",
-    "slippers"
-   ]
-  },
-  {
    "topic": "getting a haircut",
    "words": [
     "hair",
@@ -102,6 +91,19 @@
   }
  ],
  "used": [
+  {
+   "topic": "grandma's house",
+   "words": [
+    "grandma",
+    "cookie",
+    "sofa",
+    "clock",
+    "blanket",
+    "slippers"
+   ],
+   "taught": "2026-12-14",
+   "note": "never offered: dropped by the daily keeper because cookie was already taught in Supermarket Trip, clock was already taught in New Year Countdown, blanket was already taught in Snowy Day (teaches line) (Drive info.txt; the website has not caught up); kept here so the topic is not offered again"
+  },
   {
    "topic": "breakfast",
    "words": [
