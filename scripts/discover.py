@@ -10,7 +10,8 @@ For every page of the site this script:
    and the large Twitter card, when the page has none;
 3. adds "image" to the page's structured data when it has none;
 4. on Spanish and Portuguese pages, describes the free worksheet picture in that language;
-5. lists every picture hosted on the site (worksheets, games, flashcards) in sitemap.xml under its page.
+5. adds <link rel="canonical"> with the page's own address when the page has none;
+6. lists every picture hosted on the site (worksheets, games, flashcards) in sitemap.xml under its page.
 
 Runs last in every site workflow. Safe to run many times. Off switch: data/PAUSE_DISCOVER.
 Never stops the site.
@@ -97,6 +98,14 @@ def fix_page(p, default, cache):
         s = add_head(s, ROBOTS)
     elif "max-image-preview" not in rob.group(1):
         s = s.replace(rob.group(0), f'<meta name="robots" content="{rob.group(1)}, max-image-preview:large">', 1)
+
+    # every page names its own address, so Google never has to pick between copies of it
+    # (/ and /index.html, or the same page with ?pin=...). 14 Dec 2026: Search Console reported
+    # "Duplicate without user-selected canonical" for pages that had no canonical tag.
+    if 'rel="canonical"' not in s:
+        rel = p.relative_to(ROOT).as_posix()
+        rel = rel[:-len("index.html")] if rel.endswith("index.html") else rel
+        s = add_head(s, f'<link rel="canonical" href="{SITE}/{rel}">')
 
     og = re.search(r'<meta property="og:image" content="([^"]+)"', s)
     if og:
