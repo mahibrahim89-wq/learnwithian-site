@@ -7,10 +7,10 @@
    "out": 76960
   },
   "2026-12": {
-   "usd": 67.4169,
-   "calls": 1427,
-   "in": 3802283,
-   "out": 3733979
+   "usd": 70.7807,
+   "calls": 1479,
+   "in": 3984447,
+   "out": 3921786
   }
  },
  "runs": [
@@ -387,6 +387,22 @@
    "date": "2026-12-14",
    "robot": "geo",
    "topics": 8
+  },
+  {
+   "date": "2026-12-14",
+   "written": [
+    "forest-animals-activities-preschool",
+    "drawing-activities-3-year-olds",
+    "boat-words-activities",
+    "teaching-emotions-toddlers"
+   ],
+   "skipped": [],
+   "planned": []
+  },
+  {
+   "date": "2026-12-14",
+   "robot": "geo",
+   "topics": 4
   }
  ]
 }

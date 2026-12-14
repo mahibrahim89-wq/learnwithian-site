@@ -254,7 +254,19 @@
   "words:ian-s-boat-day:piratas-en-ingles": "8a293219ce5a787e",
   "guides:teach-animal-sounds-english": "e66f9b5bffea7f43",
   "guides:teach-my-your-i-you-english-kids": "d62af75c46e932e4",
-  "guides:teach-places-in-town-english": "5ec497728a9b7b1d"
+  "guides:teach-places-in-town-english": "5ec497728a9b7b1d",
+  "words:ian-s-feelings-day:emociones-en-ingles": "371f7b99ffd74191",
+  "pages:forest-animals-activities-preschool": "f2c8aca757acb8e6",
+  "pages:drawing-activities-3-year-olds": "78915a78feba4a45",
+  "pages:teaching-emotions-toddlers": "0895ec363cc05651",
+  "pages:boat-words-activities": "6ed2504e906eff2a",
+  "words:ian-s-forest-day:animales-del-bosque-en-ingles": "14026a97ed11d1fa",
+  "words:zoo-day:circo-en-ingles": "d9850c43f935a8b2",
+  "words:ian-s-market-day:mercado-en-ingles": "e3a89832815fd323",
+  "words:ian-s-beach-day:piscina-en-ingles": "8b4211150f07afac",
+  "guides:teach-morning-afternoon-night-english": "1eb5839399766df7",
+  "guides:teach-rhyming-words-english": "4aa7c4628a572134",
+  "guides:help-child-remember-english-words": "ae08909a896e3778"
  },
  "de": {
   "ui:extras_nav": "48e3c518b20b396f",
@@ -511,7 +523,19 @@
   "words:ian-s-train-day:viajes-en-ingles": "3797d52a707f397c",
   "guides:teach-my-your-i-you-english-kids": "d62af75c46e932e4",
   "guides:teach-animal-sounds-english": "e66f9b5bffea7f43",
-  "guides:teach-places-in-town-english": "5ec497728a9b7b1d"
+  "guides:teach-places-in-town-english": "5ec497728a9b7b1d",
+  "words:ian-s-feelings-day:emociones-en-ingles": "371f7b99ffd74191",
+  "pages:drawing-activities-3-year-olds": "78915a78feba4a45",
+  "pages:teaching-emotions-toddlers": "0895ec363cc05651",
+  "pages:forest-animals-activities-preschool": "f2c8aca757acb8e6",
+  "pages:boat-words-activities": "6ed2504e906eff2a",
+  "words:ian-s-forest-day:animales-del-bosque-en-ingles": "14026a97ed11d1fa",
+  "words:ian-s-market-day:mercado-en-ingles": "e3a89832815fd323",
+  "words:zoo-day:circo-en-ingles": "d9850c43f935a8b2",
+  "guides:teach-rhyming-words-english": "4aa7c4628a572134",
+  "guides:teach-morning-afternoon-night-english": "1eb5839399766df7",
+  "words:ian-s-beach-day:piscina-en-ingles": "8b4211150f07afac",
+  "guides:help-child-remember-english-words": "ae08909a896e3778"
  },
  "it": {
   "_fails": {},
@@ -768,6 +792,18 @@
   "guides:teach-animal-sounds-english": "e66f9b5bffea7f43",
   "guides:teach-my-your-i-you-english-kids": "d62af75c46e932e4",
   "words:ian-s-boat-day:piratas-en-ingles": "8a293219ce5a787e",
-  "guides:teach-places-in-town-english": "5ec497728a9b7b1d"
+  "guides:teach-places-in-town-english": "5ec497728a9b7b1d",
+  "words:ian-s-feelings-day:emociones-en-ingles": "371f7b99ffd74191",
+  "pages:drawing-activities-3-year-olds": "78915a78feba4a45",
+  "pages:forest-animals-activities-preschool": "f2c8aca757acb8e6",
+  "pages:boat-words-activities": "6ed2504e906eff2a",
+  "pages:teaching-emotions-toddlers": "0895ec363cc05651",
+  "words:ian-s-forest-day:animales-del-bosque-en-ingles": "14026a97ed11d1fa",
+  "words:ian-s-market-day:mercado-en-ingles": "e3a89832815fd323",
+  "words:zoo-day:circo-en-ingles": "d9850c43f935a8b2",
+  "words:ian-s-beach-day:piscina-en-ingles": "8b4211150f07afac",
+  "guides:teach-morning-afternoon-night-english": "1eb5839399766df7",
+  "guides:teach-rhyming-words-english": "4aa7c4628a572134",
+  "guides:help-child-remember-english-words": "ae08909a896e3778"
  }
 }

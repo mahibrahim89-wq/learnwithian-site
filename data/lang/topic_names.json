@@ -96,7 +96,11 @@
   "Campamento": "Camping",
   "Dibujo": "Dessin",
   "Viajes": "Voyage",
-  "Piratas": "Pirates"
+  "Piratas": "Pirates",
+  "Animales del bosque": "Animaux de la forêt",
+  "Barcos": "Bateaux",
+  "Circo": "Cirque",
+  "Piscina": "Piscine"
  },
  "de": {
   "Colores": "Farben",
@@ -195,7 +199,11 @@
   "Vías de tren": "Zugschienen",
   "Dibujo": "Zeichnen",
   "Piratas": "Piraten",
-  "Viajes": "Reisen"
+  "Viajes": "Reisen",
+  "Animales del bosque": "Waldtiere",
+  "Barcos": "Boote",
+  "Circo": "Zirkus",
+  "Piscina": "Schwimmbad"
  },
  "it": {
   "Colores": "Colori",
@@ -294,6 +302,10 @@
   "Vías de tren": "Binario del treno",
   "Dibujo": "Disegno",
   "Viajes": "Viaggi",
-  "Piratas": "Pirati"
+  "Piratas": "Pirati",
+  "Animales del bosque": "Animali del bosco",
+  "Barcos": "Barche",
+  "Circo": "Circo",
+  "Piscina": "Piscina"
  }
 }
