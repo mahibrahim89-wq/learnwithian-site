@@ -100,7 +100,13 @@
   "Animales del bosque": "Animaux de la forêt",
   "Barcos": "Bateaux",
   "Circo": "Cirque",
-  "Piscina": "Piscine"
+  "Piscina": "Piscine",
+  "Día de música": "Journée de la musique",
+  "Estanque": "Étang",
+  "Instrumentos": "Instruments",
+  "Lista de compras": "Liste de courses",
+  "Picnic": "Pique-nique",
+  "Panadería": "Boulangerie"
  },
  "de": {
   "Colores": "Farben",
@@ -203,7 +209,13 @@
   "Animales del bosque": "Waldtiere",
   "Barcos": "Boote",
   "Circo": "Zirkus",
-  "Piscina": "Schwimmbad"
+  "Piscina": "Schwimmbad",
+  "Estanque": "Teich",
+  "Día de música": "Musiktag",
+  "Instrumentos": "Instrumente",
+  "Lista de compras": "Einkaufsliste",
+  "Picnic": "Picknick",
+  "Panadería": "Bäckerei"
  },
  "it": {
   "Colores": "Colori",
@@ -306,6 +318,12 @@
   "Animales del bosque": "Animali del bosco",
   "Barcos": "Barche",
   "Circo": "Circo",
-  "Piscina": "Piscina"
+  "Piscina": "Piscina",
+  "Estanque": "Stagno",
+  "Día de música": "Giornata della musica",
+  "Lista de compras": "Lista della spesa",
+  "Instrumentos": "Strumenti",
+  "Picnic": "Picnic",
+  "Panadería": "Panetteria"
  }
 }

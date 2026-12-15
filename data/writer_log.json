@@ -7,10 +7,10 @@
    "out": 76960
   },
   "2026-12": {
-   "usd": 71.9294,
-   "calls": 1504,
-   "in": 4095050,
-   "out": 3976229
+   "usd": 75.2171,
+   "calls": 1556,
+   "in": 4276675,
+   "out": 4159067
   }
  },
  "runs": [
@@ -403,6 +403,21 @@
    "date": "2026-12-14",
    "robot": "geo",
    "topics": 4
+  },
+  {
+   "date": "2026-12-15",
+   "written": [
+    "shopping-list-game-kids",
+    "instruments-game-for-kids",
+    "pond-life-activities-preschool"
+   ],
+   "skipped": [],
+   "planned": []
+  },
+  {
+   "date": "2026-12-15",
+   "robot": "geo",
+   "topics": 3
   }
  ]
 }

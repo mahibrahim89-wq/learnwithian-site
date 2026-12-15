@@ -6790,39 +6790,48 @@
    "slug": "bilderbuecher-englisch-beibringen-kleinkind",
    "title": "Kleinkind Englisch beibringen mit Bilderbüchern | Learn with Ian",
    "h1": "Wie bringe ich meinem Kleinkind mit Bilderbüchern Englisch bei?",
-   "desc": "Kostenlose 15-Minuten-Anleitung für Kinder von 2 bis 6 Jahren: Mit Bilderbüchern, die du schon hast, zeigen, benennen und wiederholen.",
-   "answer": "Wähle ein Buch mit großen, klaren Bildern. Zeige auf ein Bild, sag ein Wort auf Englisch und mach eine Pause, damit dein Kind auf seine Weise antworten kann. Sprich mehr über die Bilder als über den Text und lies dasselbe Buch an anderen Tagen noch einmal. Das passt für Kinder von 2 bis 6 Jahren.",
+   "desc": "Kostenlose 15-Minuten-Anleitung für Kinder von 2 bis 6 Jahren: Mit einem Bilderbuch, das du schon hast, zeigen, benennen und wiederholen.",
+   "answer": "Such dir für Englisch mit Bilderbüchern ein Buch mit großen, klaren Bildern aus. Zeig auf ein Bild und sag das Wort auf Englisch. Mach eine Pause, damit dein Kind so antworten kann, wie es mag. Lest das Buch an anderen Tagen noch einmal. Sprecht mehr über die Bilder, als den Text vorzulesen. Das passt für Kinder von 2 bis 6 Jahren.",
    "steps": [
-    "Wähle ein Bilderbuch, das du schon hast, mit großen, klaren Bildern von Dingen aus dem Alltag. Es kann in jeder Sprache sein, denn du beschreibst die Bilder auf Englisch.",
-    "Setzt euch nah zusammen und schaut euch das Titelbild an. Zeige darauf und sag zum Beispiel <b>&ldquo;Look, a dog!&rdquo;</b>",
-    "Geht Seite für Seite weiter. Zeige auf etwas, nenne es auf Englisch und mach eine Pause, damit dein Kind zeigen, ein Wort sagen oder ein Geräusch machen kann.",
-    "Stelle einfache Fragen wie <b>&ldquo;Where is the cat?&rdquo;</b> und lass dein Kind die Antwort finden. Freu dich über jeden Versuch.",
-    "Zum Schluss sucht ihr dieselben Dinge im Zimmer, zum Beispiel eine Tasse oder einen Schuh, und du nennst sie auf Englisch."
+    "Wähl ein Bilderbuch aus, das du schon hast, mit großen, klaren Bildern von Dingen aus dem Alltag. Es kann in jeder Sprache sein, denn du beschreibst die Bilder auf Englisch.",
+    "Setzt euch nah zusammen und schaut euch das Cover an. Zeig darauf und sag zum Beispiel <b>&ldquo;Look, a dog!&rdquo;</b>",
+    "Geht Seite für Seite durch das Buch. Zeig auf etwas, nenne es auf Englisch und mach eine Pause, damit dein Kind zeigen, ein Wort sagen oder ein Geräusch machen kann.",
+    "Stell einfache Fragen wie <b>&ldquo;Where is the cat?&rdquo;</b> und lass dein Kind die Katze finden. Freu dich über jeden Versuch.",
+    "Zum Schluss sucht ihr dieselben Dinge im Zimmer, zum Beispiel eine Tasse oder einen Schuh, und nennt sie auf Englisch."
    ],
    "tips": [
-    "Leichter für 2-Jährige: Nimm nur zwei oder drei Seiten, nenne nur drei Wörter und lass dein Kind die Seiten umblättern.",
-    "Schwieriger für 5- und 6-Jährige: Frage <b>&ldquo;What happens next?&rdquo;</b> und ermuntere dein Kind zu kurzen Sätzen wie <b>&ldquo;The dog is big.&rdquo;</b>",
+    "Leichter für 2-Jährige: Nehmt nur zwei oder drei Seiten, nennt nur drei Wörter und lass dein Kind umblättern.",
+    "Schwieriger für 5- und 6-Jährige: Frag <b>&ldquo;What happens next?&rdquo;</b> und ermutige dein Kind, kurze Sätze zu sagen, zum Beispiel <b>&ldquo;The dog is big.&rdquo;</b>",
     "Häufiger Fehler: jedes Wort übersetzen oder dein Kind wie in einer Prüfung abfragen. Halte es spielerisch, nicht wie einen Test."
    ],
    "faq": [
     [
      "Brauche ich Bücher, die auf Englisch geschrieben sind?",
-     "Nein. Jedes Bilderbuch mit klaren Bildern eignet sich. Du kannst auf Englisch benennen und erzählen, was ihr seht, auch wenn der gedruckte Text in einer anderen Sprache ist."
+     "Nein. Jedes Buch mit klaren Bildern passt. Du kannst auf Englisch benennen und besprechen, was ihr seht, auch wenn der gedruckte Text in einer anderen Sprache ist."
     ],
     [
      "Muss ich alle Wörter auf der Seite vorlesen?",
-     "Das ist nicht nötig. Für die Kleinen reichen kurze Wörter und Sätze auf Englisch zu den Bildern. Deine Stimme, das Zeigen und die Pausen sind wichtiger, als den Text zu Ende zu lesen."
+     "Nein, das ist nicht nötig. Für die Kleinen reichen kurze Wörter und Sätze auf Englisch zu den Bildern. Deine Stimme, das Zeigen und die Pausen sind wichtiger, als den Text zu Ende zu lesen."
     ],
     [
-     "Was ist, wenn mein Kind nicht stillsitzen kann?",
-     "Halte es kurz und lass dein Kind sich bewegen. Hör auf, wenn das Interesse nachlässt. Fünfzehn Minuten können auch aus ein paar kleinen Momenten über den Tag verteilt bestehen."
+     "Was, wenn mein Kind nicht stillsitzt?",
+     "Halte es kurz und lass dein Kind sich bewegen. Hör auf, wenn das Interesse nachlässt. Fünfzehn Minuten können auch aus mehreren kleinen Momenten über den Tag verteilt bestehen."
     ]
    ],
    "fact": "Kleine Kinder lernen im Hin und Her mit einem liebevollen Erwachsenen, zum Beispiel beim Sprechen, Zeigen und Antworten. Genau das passiert, wenn ihr gemeinsam ein Bilderbuch anschaut.",
    "fact_src": {
     "name": "Harvard Center on the Developing Child: Serve and Return",
     "url": "https://developingchild.harvard.edu/science/key-concepts/serve-and-return/"
-   }
+   },
+   "boosted": "2026-12-15",
+   "title_history": [
+    {
+     "date": "2026-12-15",
+     "old": "Wie bringe ich meinem Kleinkind mit Bilderbüchern Englisch bei? | Learn with Ian",
+     "impressions": 2,
+     "position": 4.5
+    }
+   ]
   },
   "it": {
    "slug": "libri-illustrati-per-insegnare-inglese-ai-bambini",
@@ -11921,29 +11930,29 @@
   "it": {
    "slug": "insegnare-bambino-dire-nome-eta-inglese",
    "title": "Come insegnare a dire nome ed età in inglese | Learn with Ian",
-   "h1": "Come insegno a mio figlio in età prescolare a dire nome ed età in inglese?",
-   "desc": "Attività gratis di 15 minuti per bambini da 2 a 6 anni: giocate con My name is… e I am… usando un peluche e le dita. Semplice e serena.",
-   "answer": "Falla breve e divertente. Usa due frasi semplici, <b>My name is Ana</b> e <b>I am four</b>, e ripetile con un peluche, le dita e tanta dolce ripetizione. Per bambini da 2 a 6 anni, pochi minuti di gioco al giorno funzionano meglio di una lezione lunga.",
+   "h1": "Come insegno a mio figlio in età prescolare a dire il suo nome e la sua età in inglese?",
+   "desc": "Attività gratis di 15 minuti per bambini da 2 a 6 anni: esercitatevi con My name is… e I am… usando un peluche e le dita. Semplice e serena.",
+   "answer": "Fai in modo che sia breve e divertente. Usa due frasi semplici, <b>My name is Ana</b> e <b>I am four</b>, e ripetetele con un peluche, con le dita e con tante ripetizioni dolci. Per bambini da 2 a 6 anni, pochi minuti di gioco ogni giorno funzionano meglio di una lezione lunga.",
    "steps": [
-    "Siediti con un peluche e di': &ldquo;Hello! My name is Teddy. I am three.&rdquo; Lascia che tuo figlio guardi il tuo viso e ascolti le parole con calma.",
+    "Siediti con un peluche e di&rsquo;: &ldquo;Hello! My name is Teddy. I am three.&rdquo; Lascia che tuo figlio guardi il tuo viso e ascolti le parole lentamente.",
     "Chiedi al peluche: &ldquo;What&rsquo;s your name?&rdquo; Poi chiedilo a tuo figlio e aiutalo a rispondere: &ldquo;My name is ___.&rdquo;",
-    "Chiedi: &ldquo;How old are you?&rdquo; Alza le dita di tuo figlio e di': &ldquo;I am four.&rdquo; Conta le dita in inglese.",
-    "Costruisci una porta finta con una scatola di cartone o una sedia. Il peluche bussa e tuo figlio dice hello, il suo nome e la sua età. Poi scambiatevi i ruoli.",
-    "Guarda con tuo figlio Ian&rsquo;s Number Walk, un cartone animato per contare, per esempio, per sentire i numeri in inglese, e poi gioca di nuovo alla porta."
+    "Chiedi: &ldquo;How old are you?&rdquo; Alza insieme a lui le dita di tuo figlio e di&rsquo;: &ldquo;I am four.&rdquo; Conta le dita in inglese.",
+    "Costruisci una porta finta con una scatola di cartone o una sedia. Il peluche bussa e tuo figlio dice hello, il suo nome e la sua età. Scambiatevi i ruoli.",
+    "Guarda Ian&rsquo;s Number Walk, per esempio, un cartone animato per contare, per ascoltare i numeri in inglese, e poi gioca di nuovo alla porta."
    ],
    "tips": [
-    "Con i bambini di 2 anni, parti solo dal nome: &ldquo;I&rsquo;m Leo.&rdquo; Lascia che mostrino l'età con le dita invece di dirla.",
-    "Con i più grandi, aggiungi qualcosa: &ldquo;I am five years old. I like red.&rdquo; Lascia che intervistino te e i loro peluche.",
-    "Evita di fargli ripetere a forza o di correggerlo con durezza. Ripeti la frase completa con affetto e continua a giocare."
+    "Con i bambini di 2 anni, parti solo dal nome: &ldquo;I&rsquo;m Leo.&rdquo; Lascia che mostrino l&rsquo;età con le dita invece di dirla.",
+    "Con i bambini da 5 a 6 anni, aggiungi qualcosa: &ldquo;I am five years old. I like red.&rdquo; Lascia che intervistino te e i loro peluche.",
+    "Evita di chiedergli di ripetere per forza o di correggerlo con durezza. Ripeti tu la frase completa con affetto e continua a giocare."
    ],
    "faq": [
     [
-     "Quanto tempo ci vuole perché un bambino dica nome ed età in inglese?",
-     "Ogni bambino è diverso. Alcuni lo dicono dopo pochi giorni di gioco, altri ci mettono settimane. Esercitarsi poco e con allegria quasi ogni giorno aiuta più che mettere pressione."
+     "Quanto tempo ci mette un bambino a dire nome ed età in inglese?",
+     "Ogni bambino è diverso. Alcuni ci riescono dopo pochi giorni di gioco, altri hanno bisogno di qualche settimana. Esercitarsi poco e con allegria quasi ogni giorno aiuta più che fare pressione."
     ],
     [
-     "Devo insegnargli a dire l'età con le dita?",
-     "Sì. Le dita mostrano il numero in modo chiaro e aiutano a ricordarlo. Di' il numero in inglese ogni volta che alzi le dita."
+     "Devo insegnargli a dire l&rsquo;età con le dita?",
+     "Sì. Le dita mostrano il numero in modo chiaro e aiutano a ricordarlo. Di&rsquo; il numero in inglese ogni volta che alzi le dita."
     ],
     [
      "E se mio figlio risponde solo nella sua lingua?",
@@ -18657,6 +18666,652 @@
     "name": "Harvard Center on the Developing Child: Serve and Return",
     "url": "https://developingchild.harvard.edu/science/key-concepts/serve-and-return/"
    }
+  }
+ },
+ {
+  "id": "teach-my-turn-share-english",
+  "by": "auto-refill",
+  "written": "2026-12-15",
+  "episode": "ian-s-toy-day",
+  "ytid": "wicknOB0D8U",
+  "ep_title": "Ian's Toy Day",
+  "en": {
+   "slug": "teach-my-turn-your-turn-share-english",
+   "title": "Teach preschoolers my turn, your turn and share in English | Learn with Ian",
+   "h1": "How do I teach my preschooler play phrases like &ldquo;my turn&rdquo;, &ldquo;your turn&rdquo; and &ldquo;share&rdquo; in English?",
+   "desc": "A free 15-minute game for ages 2 to 6 to practise my turn, your turn and share in English, using a ball and toys you already have at home.",
+   "answer": "Say the phrase at the exact moment it happens, with a gesture, while you play. Use a ball or a few toys and say <b>my turn</b>, <b>your turn</b> and <b>share</b> again and again. Short, happy games work best for ages 2 to 6. Children learn the words by doing them.",
+   "steps": [
+    "Sit on the floor facing your child with one soft ball, and roll it while you say <b>&ldquo;My turn!&rdquo;</b> and tap your chest.",
+    "Roll the ball to your child, point to them and say <b>&ldquo;Your turn!&rdquo;</b>, then let them roll it back and say it with you.",
+    "Put a few big blocks or toy animals between you, hold out your hand and say <b>&ldquo;Share!&rdquo;</b> as you give one and receive one.",
+    "Let your teddy join in: the teddy says <b>&ldquo;My turn?&rdquo;</b> and your child decides whether it is the teddy&rsquo;s turn or theirs.",
+    "Watch Ian&rsquo;s Toy Day together, then play with your own toys and use the same three phrases."
+   ],
+   "tips": [
+    "For 2-year-olds, use only <b>my turn</b> and <b>your turn</b>, with large toys and plenty of pointing. Keep small pieces away from under-3s unless an adult is close.",
+    "For 5 to 6-year-olds, add <b>Can I have a turn, please?</b> and <b>Let&rsquo;s share</b>, and let them be the one who says whose turn it is.",
+    "Avoid forcing a child to hand over a toy while you say <b>share</b>. Wait for a calm moment and make the phrase part of a fun game."
+   ],
+   "faq": [
+    [
+     "Should I use these phrases in English even if we speak another language at home?",
+     "Yes. Keep the rest of your talk in your own language and drop in the English phrases during play. Short, repeated phrases are easy for children to pick up."
+    ],
+    [
+     "My child says no and won&rsquo;t share. What do I do?",
+     "Stay calm and don&rsquo;t push. Say <b>my turn, your turn</b> with a toy you both want, keep turns short and praise every handover. Sharing grows with practice."
+    ],
+    [
+     "How often should we practise?",
+     "A few minutes a day is enough. One 15-minute game, or little moments during normal play, will do more than a long lesson."
+    ]
+   ]
+  },
+  "es": {
+   "slug": "ensenar-my-turn-your-turn-share-ingles",
+   "title": "Cómo enseñar my turn, your turn y share a niños en inglés | Learn with Ian",
+   "h1": "¿Cómo le enseño a mi hijo en edad preescolar frases de juego en inglés como &ldquo;my turn&rdquo;, &ldquo;your turn&rdquo; y &ldquo;share&rdquo;?",
+   "desc": "Un juego gratis de 15 minutos para niños de 2 a 6 años: practiquen my turn, your turn y share en inglés con una pelota y juguetes que ya tienen en casa.",
+   "answer": "Di la frase justo en el momento en que ocurre, con un gesto, mientras juegan. Usa una pelota o algunos juguetes y repite <b>my turn</b>, <b>your turn</b> y <b>share</b>. Los juegos cortos y alegres funcionan mejor para niños de 2 a 6 años. Aprenden las palabras haciendo.",
+   "steps": [
+    "Siéntense en el piso frente a frente con una pelota blanda, ruédala y di <b>&ldquo;My turn!&rdquo;</b> mientras te tocas el pecho.",
+    "Rueda la pelota hacia tu hijo, señálalo y di <b>&ldquo;Your turn!&rdquo;</b>; deja que la devuelva y lo diga contigo.",
+    "Pon unos bloques grandes o animales de juguete entre ustedes, extiende la mano y di <b>&ldquo;Share!&rdquo;</b> mientras das uno y recibes otro.",
+    "Invita a un osito de peluche: el osito pregunta <b>&ldquo;My turn?&rdquo;</b> y tu hijo decide si le toca al osito o a él.",
+    "Vean juntos Ian&rsquo;s Toy Day y luego jueguen con sus propios juguetes usando las mismas tres frases."
+   ],
+   "tips": [
+    "Con niños de 2 años usa solo <b>my turn</b> y <b>your turn</b>, con juguetes grandes y mucho señalar. Aleja las piezas pequeñas de los menores de 3 años si no hay un adulto cerca.",
+    "Con niños de 5 a 6 años agrega <b>Can I have a turn, please?</b> y <b>Let&rsquo;s share</b>, y deja que ellos digan de quién es el turno.",
+    "Evita obligar al niño a soltar un juguete mientras dices <b>share</b>. Espera un momento tranquilo y haz de la frase parte de un juego divertido."
+   ],
+   "faq": [
+    [
+     "¿Debo usar estas frases en inglés aunque en casa hablemos otro idioma?",
+     "Sí. Habla el resto en tu idioma y agrega las frases en inglés durante el juego. Las frases cortas y repetidas son fáciles de aprender."
+    ],
+    [
+     "Mi hijo dice que no y no quiere compartir. ¿Qué hago?",
+     "Mantén la calma y no presiones. Di <b>my turn, your turn</b> con un juguete que ambos quieran, haz turnos cortos y celebra cada vez que lo entrega. Compartir se aprende con práctica."
+    ],
+    [
+     "¿Con qué frecuencia debemos practicar?",
+     "Bastan unos minutos al día. Un juego de 15 minutos, o pequeños momentos durante el juego normal, sirve más que una clase larga."
+    ]
+   ]
+  },
+  "pt": {
+   "slug": "ensinar-my-turn-your-turn-share-ingles",
+   "title": "Como ensinar my turn, your turn e share em inglês a crianças | Learn with Ian",
+   "h1": "Como ensino ao meu filho em idade pré-escolar frases de brincadeira em inglês como &ldquo;my turn&rdquo;, &ldquo;your turn&rdquo; e &ldquo;share&rdquo;?",
+   "desc": "Uma brincadeira grátis de 15 minutos para crianças de 2 a 6 anos: pratiquem my turn, your turn e share em inglês com uma bola e brinquedos que já tem em casa.",
+   "answer": "Diga a frase no momento exato em que ela acontece, com um gesto, enquanto brincam. Use uma bola ou alguns brinquedos e repita <b>my turn</b>, <b>your turn</b> e <b>share</b>. Brincadeiras curtas e alegres funcionam melhor para crianças de 2 a 6 anos. Elas aprendem as palavras fazendo.",
+   "steps": [
+    "Sentem no chão um de frente para o outro com uma bola macia, role a bola e diga <b>&ldquo;My turn!&rdquo;</b> enquanto toca o peito.",
+    "Role a bola até seu filho, aponte para ele e diga <b>&ldquo;Your turn!&rdquo;</b>; deixe que ele devolva e diga junto com você.",
+    "Coloque alguns blocos grandes ou bichinhos de brinquedo entre vocês, estenda a mão e diga <b>&ldquo;Share!&rdquo;</b> enquanto dá um e recebe outro.",
+    "Chame um ursinho de pelúcia: o ursinho pergunta <b>&ldquo;My turn?&rdquo;</b> e seu filho decide se é a vez do ursinho ou dele.",
+    "Assistam juntos ao Ian&rsquo;s Toy Day e depois brinquem com os brinquedos de vocês usando as mesmas três frases."
+   ],
+   "tips": [
+    "Com crianças de 2 anos use só <b>my turn</b> e <b>your turn</b>, com brinquedos grandes e muito apontar. Mantenha peças pequenas longe de menores de 3 anos sem um adulto por perto.",
+    "Com crianças de 5 a 6 anos acrescente <b>Can I have a turn, please?</b> e <b>Let&rsquo;s share</b>, e deixe que elas digam de quem é a vez.",
+    "Evite obrigar a criança a soltar um brinquedo enquanto diz <b>share</b>. Espere um momento calmo e faça da frase parte de uma brincadeira divertida."
+   ],
+   "faq": [
+    [
+     "Devo usar essas frases em inglês mesmo falando outro idioma em casa?",
+     "Sim. Fale o resto no seu idioma e inclua as frases em inglês durante a brincadeira. Frases curtas e repetidas são fáceis de aprender."
+    ],
+    [
+     "Meu filho diz não e não quer dividir. O que faço?",
+     "Mantenha a calma e não force. Diga <b>my turn, your turn</b> com um brinquedo que os dois queiram, faça vezes curtas e elogie cada entrega. Dividir se aprende com prática."
+    ],
+    [
+     "Com que frequência devemos praticar?",
+     "Alguns minutos por dia bastam. Uma brincadeira de 15 minutos, ou pequenos momentos durante a brincadeira normal, ajuda mais que uma aula longa."
+    ]
+   ]
+  },
+  "fr": {
+   "slug": "apprendre-my-turn-your-turn-share-anglais",
+   "title": "Apprendre my turn, your turn et share en anglais | Learn with Ian",
+   "h1": "Comment apprendre à mon enfant d'âge préscolaire des phrases de jeu en anglais comme &ldquo;my turn&rdquo;, &ldquo;your turn&rdquo; et &ldquo;share&rdquo; ?",
+   "desc": "Un jeu gratuit de 15 minutes pour les enfants de 2 à 6 ans : pratiquez my turn, your turn et share en anglais avec un ballon et des jouets de la maison.",
+   "answer": "Dites la phrase au moment même où l'action a lieu, avec un geste, pendant que vous jouez. Prenez un ballon ou quelques jouets et répétez <b>my turn</b>, <b>your turn</b> et <b>share</b>. Les jeux courts et joyeux fonctionnent le mieux pour les enfants de 2 à 6 ans. Ils apprennent les mots en les vivant.",
+   "steps": [
+    "Asseyez-vous par terre face à votre enfant avec un ballon mou, faites-le rouler et dites <b>&ldquo;My turn!&rdquo;</b> en vous touchant la poitrine.",
+    "Faites rouler le ballon vers votre enfant, montrez-le du doigt et dites <b>&ldquo;Your turn!&rdquo;</b> ; laissez-le vous renvoyer le ballon et le dire avec vous.",
+    "Posez quelques gros cubes ou des animaux en jouet entre vous, tendez la main et dites <b>&ldquo;Share!&rdquo;</b> en donnant un jouet et en en recevant un autre.",
+    "Invitez un ourson en peluche : l'ourson demande <b>&ldquo;My turn?&rdquo;</b> et votre enfant décide si c'est au tour de l'ourson ou au sien.",
+    "Regardez ensemble Ian&rsquo;s Toy Day, puis jouez avec vos propres jouets en utilisant les trois mêmes phrases."
+   ],
+   "tips": [
+    "Avec les enfants de 2 ans, utilisez seulement <b>my turn</b> et <b>your turn</b>, avec de gros jouets et beaucoup de gestes pour montrer. Éloignez les petites pièces des enfants de moins de 3 ans si aucun adulte n'est tout près.",
+    "Avec les enfants de 5 à 6 ans, ajoutez <b>Can I have a turn, please?</b> et <b>Let&rsquo;s share</b>, et laissez-les dire à qui c'est le tour.",
+    "Évitez de forcer l'enfant à lâcher un jouet en disant <b>share</b>. Attendez un moment calme et faites de la phrase une partie d'un jeu amusant."
+   ],
+   "faq": [
+    [
+     "Dois-je utiliser ces phrases en anglais même si nous parlons une autre langue à la maison ?",
+     "Oui. Parlez le reste du temps dans votre langue et ajoutez les phrases en anglais pendant le jeu. Les phrases courtes et répétées sont faciles à retenir."
+    ],
+    [
+     "Mon enfant dit non et ne veut pas partager. Que faire ?",
+     "Restez calme et ne le forcez pas. Dites <b>my turn, your turn</b> avec un jouet que vous voulez tous les deux, faites des tours courts et félicitez votre enfant chaque fois qu'il donne le jouet. Partager s'apprend avec la pratique."
+    ],
+    [
+     "À quelle fréquence devons-nous pratiquer ?",
+     "Quelques minutes par jour suffisent. Un jeu de 15 minutes, ou de petits moments pendant le jeu habituel, est plus utile qu'une longue leçon."
+    ]
+   ]
+  },
+  "de": {
+   "slug": "my-turn-your-turn-share-auf-englisch-beibringen",
+   "title": "my turn, your turn, share auf Englisch beibringen | Learn with Ian",
+   "h1": "Wie bringe ich meinem Kind im Vorschulalter Spielsätze wie &ldquo;my turn&rdquo;, &ldquo;your turn&rdquo; und &ldquo;share&rdquo; auf Englisch bei?",
+   "desc": "Ein kostenloses 15-Minuten-Spiel für Kinder von 2 bis 6 Jahren: my turn, your turn und share auf Englisch üben, mit Ball und Spielzeug von zu Hause.",
+   "answer": "Sag den Satz genau in dem Moment, in dem er passt, und begleite ihn mit einer Geste, während ihr spielt. Nimm einen Ball oder ein paar Spielsachen und wiederhole <b>my turn</b>, <b>your turn</b> und <b>share</b>. Kurze, fröhliche Spiele funktionieren am besten für Kinder von 2 bis 6 Jahren. Kinder lernen die Wörter, indem sie sie beim Spielen benutzen.",
+   "steps": [
+    "Setz dich mit deinem Kind auf den Boden, ihr sitzt euch gegenüber. Rolle einen weichen Ball und sag <b>&ldquo;My turn!&rdquo;</b>, während du dir an die Brust tippst.",
+    "Rolle den Ball zu deinem Kind, zeig auf das Kind und sag <b>&ldquo;Your turn!&rdquo;</b>. Dann darf es den Ball zurückrollen und den Satz mit dir sagen.",
+    "Leg ein paar große Bausteine oder Spieltiere zwischen euch, streck die Hand aus und sag <b>&ldquo;Share!&rdquo;</b>, während du eins gibst und eins nimmst.",
+    "Lass einen Teddy mitspielen: Der Teddy fragt <b>&ldquo;My turn?&rdquo;</b> und dein Kind entscheidet, ob der Teddy dran ist oder es selbst.",
+    "Schaut zusammen Ian&rsquo;s Toy Day an und spielt danach mit euren eigenen Spielsachen. Benutzt dabei dieselben drei Sätze."
+   ],
+   "tips": [
+    "Bei 2-Jährigen nimmst du nur <b>my turn</b> und <b>your turn</b>, mit großen Spielsachen und viel Zeigen. Halte kleine Teile von Kindern unter 3 Jahren fern, wenn kein Erwachsener in der Nähe ist.",
+    "Bei Kindern von 5 bis 6 Jahren kannst du <b>Can I have a turn, please?</b> und <b>Let&rsquo;s share</b> dazunehmen. Lass dein Kind auch selbst sagen, wer dran ist.",
+    "Zwing dein Kind nicht, ein Spielzeug abzugeben, während du <b>share</b> sagst. Warte auf einen ruhigen Moment und mach den Satz zu einem Teil eines lustigen Spiels."
+   ],
+   "faq": [
+    [
+     "Soll ich diese Sätze auf Englisch sagen, obwohl wir zu Hause Deutsch sprechen?",
+     "Ja. Sprich alles andere auf Deutsch und streu die englischen Sätze beim Spielen ein. Kurze Sätze, die sich oft wiederholen, lernen Kinder leicht."
+    ],
+    [
+     "Mein Kind sagt nein und will nicht teilen. Was kann ich tun?",
+     "Bleib ruhig und setz dein Kind nicht unter Druck. Sag <b>my turn, your turn</b> mit einem Spielzeug, das ihr beide gern habt. Macht kurze Runden und freu dich jedes Mal, wenn dein Kind etwas abgibt. Teilen lernt man mit Übung."
+    ],
+    [
+     "Wie oft sollen wir üben?",
+     "Ein paar Minuten am Tag reichen. Ein Spiel von 15 Minuten oder kleine Momente im ganz normalen Spiel bringen mehr als eine lange Lerneinheit."
+    ]
+   ]
+  },
+  "it": {
+   "slug": "insegnare-my-turn-your-turn-share-inglese",
+   "title": "Insegnare my turn, your turn e share in inglese | Learn with Ian",
+   "h1": "Come insegno al mio bambino in età prescolare frasi di gioco in inglese come &ldquo;my turn&rdquo;, &ldquo;your turn&rdquo; e &ldquo;share&rdquo;?",
+   "desc": "Un gioco gratis di 15 minuti per bambini da 2 a 6 anni: esercitatevi con my turn, your turn e share in inglese con una palla e giochi che avete già in casa.",
+   "answer": "Di' la frase proprio nel momento in cui succede, con un gesto, mentre giocate. Usa una palla o qualche giocattolo e ripeti <b>my turn</b>, <b>your turn</b> e <b>share</b>. I giochi brevi e allegri funzionano meglio per bambini da 2 a 6 anni. Imparano le parole facendo.",
+   "steps": [
+    "Sedetevi sul pavimento uno di fronte all'altro con una palla morbida, falla rotolare e di' <b>&ldquo;My turn!&rdquo;</b> mentre ti tocchi il petto.",
+    "Fai rotolare la palla verso il tuo bambino, indicalo e di' <b>&ldquo;Your turn!&rdquo;</b>; lascia che te la rimandi e lo dica con te.",
+    "Metti qualche blocco grande o qualche animaletto giocattolo tra voi, tendi la mano e di' <b>&ldquo;Share!&rdquo;</b> mentre ne dai uno e ne ricevi un altro.",
+    "Invita un orsacchiotto di peluche: l'orsacchiotto chiede <b>&ldquo;My turn?&rdquo;</b> e il tuo bambino decide se tocca all'orsacchiotto o a lui.",
+    "Guardate insieme Ian&rsquo;s Toy Day e poi giocate con i vostri giocattoli usando le stesse tre frasi."
+   ],
+   "tips": [
+    "Con i bambini di 2 anni usa solo <b>my turn</b> e <b>your turn</b>, con giocattoli grandi e tanti gesti per indicare. Tieni i pezzi piccoli lontano dai bambini sotto i 3 anni se non c'è un adulto vicino.",
+    "Con i bambini di 5 e 6 anni aggiungi <b>Can I have a turn, please?</b> e <b>Let&rsquo;s share</b>, e lascia che siano loro a dire di chi è il turno.",
+    "Evita di costringere il bambino a lasciare un giocattolo mentre dici <b>share</b>. Aspetta un momento tranquillo e fai della frase parte di un gioco divertente."
+   ],
+   "faq": [
+    [
+     "Devo usare queste frasi in inglese anche se a casa parliamo un'altra lingua?",
+     "Sì. Parla il resto del tempo nella tua lingua e aggiungi le frasi in inglese durante il gioco. Le frasi brevi e ripetute sono facili da imparare."
+    ],
+    [
+     "Il mio bambino dice di no e non vuole condividere. Cosa faccio?",
+     "Mantieni la calma e non insistere. Di' <b>my turn, your turn</b> con un giocattolo che volete entrambi, fai turni brevi e festeggia ogni volta che lo passa. Condividere si impara con la pratica."
+    ],
+    [
+     "Quanto spesso dobbiamo esercitarci?",
+     "Bastano pochi minuti al giorno. Un gioco di 15 minuti, o piccoli momenti durante il gioco normale, serve più di una lezione lunga."
+    ]
+   ]
+  }
+ },
+ {
+  "id": "teach-i-like-i-dont-like-english",
+  "by": "auto-refill",
+  "written": "2026-12-15",
+  "episode": "ian-s-market-day",
+  "ytid": "fZI3qGd8sCE",
+  "ep_title": "Ian's Market Day",
+  "en": {
+   "slug": "teach-child-say-i-like-english",
+   "title": "How do I teach my child to say \"I like\" and \"I don't like\" in English? | Learn with Ian",
+   "h1": "How do I teach my child to say \"I like\" and \"I don't like\" in English?",
+   "desc": "A free 15-minute activity for ages 2 to 6: teach \"I like\" and \"I don't like\" in English with things you already have at home.",
+   "answer": "Use real things your child knows, like fruit, toys and socks. Say <b>&ldquo;I like...&rdquo;</b> with a smile and a thumbs up, and <b>&ldquo;I don't like...&rdquo;</b> with a gentle thumbs down. Then let your child choose and copy you. Keep it playful and short, for ages 2 to 6.",
+   "steps": [
+    "Put four or five safe things on the table, for example an apple, a banana, a soft toy, a sock and a spoon.",
+    "Pick up each thing and say it with a big face: &ldquo;I like apples!&rdquo; (thumbs up) or &ldquo;I don't like socks!&rdquo; (thumbs down, silly voice).",
+    "Draw a smiley face on one paper plate and a flat face on another, then let your child put each thing on the plate that matches how they feel.",
+    "Watch &ldquo;Ian's Market Day&rdquo; together, then ask your child, &ldquo;What do you choose?&rdquo; and let them pick one thing, or none.",
+    "Swap roles: your child holds up a thing and says &ldquo;I like...&rdquo; or &ldquo;I don't like...&rdquo; while you copy the thumbs and the face."
+   ],
+   "tips": [
+    "For 2-year-olds: use only thumbs up and thumbs down with the one word &ldquo;like&rdquo;, and skip small objects unless an adult is holding them.",
+    "For 5-6-year-olds: add &ldquo;but&rdquo;, as in &ldquo;I like apples, but I don't like bananas&rdquo;, or ask them to tell you why.",
+    "Common mistake: don't push your child to say &ldquo;I like&rdquo; for something they dislike. An honest &ldquo;I don't like&rdquo; is exactly the goal."
+   ],
+   "faq": [
+    [
+     "At what age can a child say &ldquo;I like&rdquo; in English?",
+     "Many children can copy &ldquo;I like&rdquo; with a thumbs up around age 2 or 3. Full sentences often come later. Go at your child's pace and celebrate every try."
+    ],
+    [
+     "Why is &ldquo;I don't like&rdquo; harder than &ldquo;I like&rdquo;?",
+     "It has more words, and children often hear it as a &ldquo;no&rdquo;. Make it a game with a silly thumbs down so it feels safe and fun to say."
+    ],
+    [
+     "How often should we practise?",
+     "A few short minutes a day work better than one long session. Use snack time, toy time or getting dressed as quick moments to repeat the phrases."
+    ]
+   ],
+   "fact": "Back-and-forth conversations between a child and a caring adult help build language skills and learning in the early years.",
+   "fact_src": {
+    "name": "Harvard Center on the Developing Child: Serve and Return",
+    "url": "https://developingchild.harvard.edu/science/key-concepts/serve-and-return/"
+   }
+  },
+  "es": {
+   "slug": "ensenar-hijo-decir-i-like-ingles",
+   "title": "¿Cómo le enseño a mi hijo a decir \"I like\" y \"I don't like\" en inglés? | Learn with Ian",
+   "h1": "¿Cómo le enseño a mi hijo a decir \"I like\" y \"I don't like\" en inglés?",
+   "desc": "Una actividad gratis de 15 minutos para niños de 2 a 6 años: enseña \"I like\" y \"I don't like\" en inglés con cosas que ya tienes en casa.",
+   "answer": "Usa cosas reales que tu hijo conozca, como fruta, juguetes y calcetines. Di <b>&ldquo;I like...&rdquo;</b> con una sonrisa y el pulgar arriba, y <b>&ldquo;I don't like...&rdquo;</b> con el pulgar abajo, con suavidad. Luego deja que elija e imite. Hazlo corto y divertido, de 2 a 6 años.",
+   "steps": [
+    "Pon sobre la mesa cuatro o cinco cosas seguras, por ejemplo una manzana, un plátano, un peluche, un calcetín y una cuchara.",
+    "Toma cada cosa y dilo con mucha expresión: &ldquo;I like apples!&rdquo; (pulgar arriba) o &ldquo;I don't like socks!&rdquo; (pulgar abajo, con voz graciosa).",
+    "Dibuja una carita feliz en un plato de papel y una carita seria en otro, y deja que tu hijo ponga cada cosa en el plato que corresponda a lo que siente.",
+    "Vean juntos &ldquo;Ian's Market Day&rdquo; y pregúntale: &ldquo;What do you choose?&rdquo; Que elija una cosa, o ninguna.",
+    "Cambien de papel: tu hijo muestra una cosa y dice &ldquo;I like...&rdquo; o &ldquo;I don't like...&rdquo; y tú imitas los pulgares y la cara."
+   ],
+   "tips": [
+    "Para niños de 2 años: usa solo pulgar arriba y pulgar abajo con la palabra &ldquo;like&rdquo;, y evita objetos pequeños si no los sostiene un adulto.",
+    "Para niños de 5 y 6 años: agrega &ldquo;but&rdquo;, como en &ldquo;I like apples, but I don't like bananas&rdquo;, o pídeles que te cuenten por qué.",
+    "Error común: no obligues a tu hijo a decir &ldquo;I like&rdquo; de algo que no le gusta. Un &ldquo;I don't like&rdquo; sincero es justo la meta."
+   ],
+   "faq": [
+    [
+     "¿A qué edad puede un niño decir &ldquo;I like&rdquo; en inglés?",
+     "Muchos niños pueden imitar &ldquo;I like&rdquo; con el pulgar arriba hacia los 2 o 3 años. Las frases completas suelen llegar después. Respeta su ritmo y celebra cada intento."
+    ],
+    [
+     "¿Por qué &ldquo;I don't like&rdquo; es más difícil que &ldquo;I like&rdquo;?",
+     "Tiene más palabras y los niños lo oyen como un &ldquo;no&rdquo;. Conviértelo en juego con un pulgar abajo divertido para que se sienta seguro y fácil de decir."
+    ],
+    [
+     "¿Cada cuánto debemos practicar?",
+     "Unos minutos cortos al día funcionan mejor que una sesión larga. Usa la hora de la merienda, de los juguetes o de vestirse para repetir las frases."
+    ]
+   ],
+   "fact": "Las conversaciones de ida y vuelta entre un niño y un adulto cariñoso ayudan a desarrollar el lenguaje y el aprendizaje en la primera infancia.",
+   "fact_src": {
+    "name": "Harvard Center on the Developing Child: Serve and Return",
+    "url": "https://developingchild.harvard.edu/science/key-concepts/serve-and-return/"
+   }
+  },
+  "pt": {
+   "slug": "ensinar-filho-dizer-i-like-ingles",
+   "title": "Como ensino meu filho a dizer \"I like\" e \"I don't like\" em inglês? | Learn with Ian",
+   "h1": "Como ensino meu filho a dizer \"I like\" e \"I don't like\" em inglês?",
+   "desc": "Uma atividade grátis de 15 minutos para crianças de 2 a 6 anos: ensine \"I like\" e \"I don't like\" em inglês com coisas que você já tem em casa.",
+   "answer": "Use coisas reais que seu filho conhece, como frutas, brinquedos e meias. Diga <b>&ldquo;I like...&rdquo;</b> com um sorriso e o polegar para cima, e <b>&ldquo;I don't like...&rdquo;</b> com o polegar para baixo, com delicadeza. Depois deixe a criança escolher e imitar. Faça curto e divertido, de 2 a 6 anos.",
+   "steps": [
+    "Coloque na mesa quatro ou cinco coisas seguras, por exemplo uma maçã, uma banana, um bicho de pelúcia, uma meia e uma colher.",
+    "Pegue cada coisa e diga com muita expressão: &ldquo;I like apples!&rdquo; (polegar para cima) ou &ldquo;I don't like socks!&rdquo; (polegar para baixo, com voz engraçada).",
+    "Desenhe um rostinho feliz em um prato de papel e um rostinho sério em outro, e deixe seu filho colocar cada coisa no prato que combina com o que ele sente.",
+    "Assistam juntos a &ldquo;Ian's Market Day&rdquo; e pergunte: &ldquo;What do you choose?&rdquo; Ele pode escolher uma coisa, ou nenhuma.",
+    "Troquem de papel: seu filho mostra uma coisa e diz &ldquo;I like...&rdquo; ou &ldquo;I don't like...&rdquo; e você imita os polegares e a carinha."
+   ],
+   "tips": [
+    "Para crianças de 2 anos: use só polegar para cima e para baixo com a palavra &ldquo;like&rdquo;, e evite objetos pequenos se um adulto não estiver segurando.",
+    "Para crianças de 5 e 6 anos: acrescente &ldquo;but&rdquo;, como em &ldquo;I like apples, but I don't like bananas&rdquo;, ou peça que contem por quê.",
+    "Erro comum: não force seu filho a dizer &ldquo;I like&rdquo; para algo de que ele não gosta. Um &ldquo;I don't like&rdquo; sincero é exatamente o objetivo."
+   ],
+   "faq": [
+    [
+     "Com que idade a criança consegue dizer &ldquo;I like&rdquo; em inglês?",
+     "Muitas crianças conseguem imitar &ldquo;I like&rdquo; com o polegar para cima por volta dos 2 ou 3 anos. Frases completas costumam vir depois. Respeite o ritmo e comemore cada tentativa."
+    ],
+    [
+     "Por que &ldquo;I don't like&rdquo; é mais difícil que &ldquo;I like&rdquo;?",
+     "Tem mais palavras e as crianças ouvem como um &ldquo;não&rdquo;. Transforme em brincadeira com um polegar para baixo engraçado, para ficar seguro e fácil de dizer."
+    ],
+    [
+     "Com que frequência devemos praticar?",
+     "Poucos minutos por dia funcionam melhor do que uma sessão longa. Use a hora do lanche, dos brinquedos ou de se vestir para repetir as frases."
+    ]
+   ],
+   "fact": "Conversas de ida e volta entre a criança e um adulto atencioso ajudam a desenvolver a linguagem e o aprendizado na primeira infância.",
+   "fact_src": {
+    "name": "Harvard Center on the Developing Child: Serve and Return",
+    "url": "https://developingchild.harvard.edu/science/key-concepts/serve-and-return/"
+   }
+  },
+  "fr": {
+   "slug": "apprendre-enfant-dire-i-like-anglais",
+   "title": "Apprendre \"I like\" et \"I don't like\" en anglais | Learn with Ian",
+   "h1": "Comment apprendre à mon enfant à dire \"I like\" et \"I don't like\" en anglais ?",
+   "desc": "Une activité gratuite de 15 minutes pour les enfants de 2 à 6 ans : apprenez \"I like\" et \"I don't like\" en anglais avec des objets que vous avez déjà à la maison.",
+   "answer": "Utilisez des objets réels que votre enfant connaît, comme des fruits, des jouets et des chaussettes. Dites <b>&ldquo;I like...&rdquo;</b> avec un sourire et le pouce levé, et <b>&ldquo;I don't like...&rdquo;</b> avec le pouce vers le bas, tout en douceur. Laissez ensuite votre enfant choisir et vous imiter. Restez bref et ludique, de 2 à 6 ans.",
+   "steps": [
+    "Posez sur la table quatre ou cinq objets sans danger, par exemple une pomme, une banane, une peluche, une chaussette et une cuillère.",
+    "Prenez chaque objet et dites-le avec beaucoup d'expression : &ldquo;I like apples!&rdquo; (pouce levé) ou &ldquo;I don't like socks!&rdquo; (pouce vers le bas, avec une voix amusante).",
+    "Dessinez un visage souriant sur une assiette en carton et un visage sérieux sur une autre. Votre enfant pose chaque objet sur l'assiette qui correspond à ce qu'il ressent.",
+    "Regardez ensemble &ldquo;Ian's Market Day&rdquo;, puis demandez à votre enfant : &ldquo;What do you choose?&rdquo; Il choisit un objet, ou aucun.",
+    "Changez les rôles : votre enfant montre un objet et dit &ldquo;I like...&rdquo; ou &ldquo;I don't like...&rdquo;, et vous imitez les pouces et le visage."
+   ],
+   "tips": [
+    "Pour les enfants de 2 ans : utilisez seulement le pouce levé et le pouce vers le bas avec le mot &ldquo;like&rdquo;, et évitez les petits objets si un adulte ne les tient pas.",
+    "Pour les enfants de 5 et 6 ans : ajoutez &ldquo;but&rdquo;, comme dans &ldquo;I like apples, but I don't like bananas&rdquo;, ou demandez-leur de vous expliquer pourquoi.",
+    "Erreur fréquente : ne forcez pas votre enfant à dire &ldquo;I like&rdquo; pour quelque chose qu'il n'aime pas. Un &ldquo;I don't like&rdquo; sincère est justement le but."
+   ],
+   "faq": [
+    [
+     "À quel âge un enfant peut-il dire &ldquo;I like&rdquo; en anglais ?",
+     "Beaucoup d'enfants peuvent imiter &ldquo;I like&rdquo; avec le pouce levé vers 2 ou 3 ans. Les phrases complètes viennent souvent plus tard. Respectez son rythme et célébrez chaque essai."
+    ],
+    [
+     "Pourquoi &ldquo;I don't like&rdquo; est-il plus difficile que &ldquo;I like&rdquo; ?",
+     "Il y a plus de mots, et les enfants l'entendent comme un &ldquo;non&rdquo;. Faites-en un jeu avec un pouce vers le bas amusant, pour que ce soit rassurant et facile à dire."
+    ],
+    [
+     "À quelle fréquence devons-nous nous entraîner ?",
+     "Quelques minutes par jour valent mieux qu'une longue séance. Profitez du goûter, du moment des jouets ou de l'habillage pour répéter les phrases."
+    ]
+   ],
+   "fact": "Les échanges en va-et-vient entre un enfant et un adulte bienveillant favorisent le développement du langage et les apprentissages dans la petite enfance.",
+   "fact_src": {
+    "name": "Harvard Center on the Developing Child: Serve and Return",
+    "url": "https://developingchild.harvard.edu/science/key-concepts/serve-and-return/"
+   }
+  },
+  "de": {
+   "slug": "i-like-englisch-kind-beibringen",
+   "title": "„I like“ und „I don't like“ auf Englisch beibringen | Learn with Ian",
+   "h1": "Wie bringe ich meinem Kind „I like“ und „I don't like“ auf Englisch bei?",
+   "desc": "Eine kostenlose 15-Minuten-Aktivität für Kinder von 2 bis 6 Jahren: So lernt dein Kind „I like“ und „I don't like“ auf Englisch, mit Dingen von zu Hause.",
+   "answer": "Nimm echte Dinge, die dein Kind kennt, zum Beispiel Obst, Spielzeug und Socken. Sag <b>&ldquo;I like...&rdquo;</b> mit einem Lächeln und Daumen hoch, und <b>&ldquo;I don't like...&rdquo;</b> mit sanftem Daumen nach unten. Dann darf dein Kind auswählen und dich nachahmen. Halte es kurz und spielerisch, für Kinder von 2 bis 6 Jahren.",
+   "steps": [
+    "Lege vier oder fünf ungefährliche Dinge auf den Tisch, zum Beispiel einen Apfel, eine Banane, ein Kuscheltier, eine Socke und einen Löffel.",
+    "Nimm jedes Ding in die Hand und sag es mit viel Mimik: &ldquo;I like apples!&rdquo; (Daumen hoch) oder &ldquo;I don't like socks!&rdquo; (Daumen runter, mit lustiger Stimme).",
+    "Male auf einen Pappteller ein lachendes Gesicht und auf einen anderen ein ernstes Gesicht. Dein Kind legt jedes Ding auf den Teller, der zu seinem Gefühl passt.",
+    "Schaut zusammen &ldquo;Ian's Market Day&rdquo; an und frag dein Kind: &ldquo;What do you choose?&rdquo; Es darf sich ein Ding aussuchen, oder keins.",
+    "Tauscht die Rollen: Dein Kind zeigt ein Ding und sagt &ldquo;I like...&rdquo; oder &ldquo;I don't like...&rdquo;, und du machst die Daumen und das Gesicht nach."
+   ],
+   "tips": [
+    "Für Kinder mit 2 Jahren: Nimm nur Daumen hoch und Daumen runter mit dem einen Wort &ldquo;like&rdquo;. Lass kleine Gegenstände weg, wenn sie nicht ein Erwachsener hält.",
+    "Für Kinder mit 5 und 6 Jahren: Füge &ldquo;but&rdquo; hinzu, wie in &ldquo;I like apples, but I don't like bananas&rdquo;, oder bitte sie, dir zu erzählen, warum.",
+    "Häufiger Fehler: Dräng dein Kind nicht, &ldquo;I like&rdquo; zu sagen, wenn es etwas nicht mag. Ein ehrliches &ldquo;I don't like&rdquo; ist genau das Ziel."
+   ],
+   "faq": [
+    [
+     "Ab welchem Alter kann ein Kind &ldquo;I like&rdquo; auf Englisch sagen?",
+     "Viele Kinder können &ldquo;I like&rdquo; mit Daumen hoch schon mit 2 oder 3 Jahren nachahmen. Ganze Sätze kommen oft später. Geh in dem Tempo deines Kindes und freu dich über jeden Versuch."
+    ],
+    [
+     "Warum ist &ldquo;I don't like&rdquo; schwerer als &ldquo;I like&rdquo;?",
+     "Es hat mehr Wörter, und Kinder hören darin oft ein &ldquo;no&rdquo;. Mach ein Spiel daraus, mit einem lustigen Daumen nach unten, damit es sich sicher und leicht anfühlt."
+    ],
+    [
+     "Wie oft sollen wir üben?",
+     "Ein paar kurze Minuten am Tag helfen mehr als eine lange Einheit. Nutze die Zeit beim Snack, beim Spielen oder beim Anziehen, um die Sätze zu wiederholen."
+    ]
+   ],
+   "fact": "Wechselseitige Gespräche zwischen einem Kind und einem liebevollen Erwachsenen fördern die Sprachentwicklung und das Lernen in den ersten Lebensjahren.",
+   "fact_src": {
+    "name": "Harvard Center on the Developing Child: Serve and Return",
+    "url": "https://developingchild.harvard.edu/science/key-concepts/serve-and-return/"
+   }
+  },
+  "it": {
+   "slug": "come-insegnare-a-dire-i-like-in-inglese",
+   "title": "Come insegnare \"I like\" e \"I don't like\" in inglese | Learn with Ian",
+   "h1": "Come insegno a mio figlio a dire \"I like\" e \"I don't like\" in inglese?",
+   "desc": "Un'attività gratis di 15 minuti per bambini da 2 a 6 anni: insegna \"I like\" e \"I don't like\" in inglese con cose che hai già in casa.",
+   "answer": "Usa cose vere che tuo figlio conosce, come frutta, giochi e calzini. Di' <b>&ldquo;I like...&rdquo;</b> con un sorriso e il pollice in su, e <b>&ldquo;I don't like...&rdquo;</b> con il pollice in giù, con dolcezza. Poi lascia che sia lui a scegliere e a imitarti. Fai in modo che sia breve e divertente, per bambini da 2 a 6 anni.",
+   "steps": [
+    "Metti sul tavolo quattro o cinque cose sicure, per esempio una mela, una banana, un peluche, un calzino e un cucchiaio.",
+    "Prendi ogni cosa e dillo con tanta espressione: &ldquo;I like apples!&rdquo; (pollice in su) oppure &ldquo;I don't like socks!&rdquo; (pollice in giù, con una vocina buffa).",
+    "Disegna una faccina felice su un piatto di carta e una faccina seria su un altro, poi lascia che tuo figlio metta ogni cosa sul piatto che corrisponde a come si sente.",
+    "Guardate insieme &ldquo;Ian's Market Day&rdquo; e chiedi a tuo figlio: &ldquo;What do you choose?&rdquo; Lascia che scelga una cosa, o nessuna.",
+    "Scambiatevi i ruoli: tuo figlio mostra una cosa e dice &ldquo;I like...&rdquo; oppure &ldquo;I don't like...&rdquo; e tu imiti i pollici e la faccia."
+   ],
+   "tips": [
+    "Per i bambini di 2 anni: usa solo il pollice in su e il pollice in giù con la parola &ldquo;like&rdquo;, ed evita gli oggetti piccoli se non li tiene in mano un adulto.",
+    "Per i bambini di 5 e 6 anni: aggiungi &ldquo;but&rdquo;, come in &ldquo;I like apples, but I don't like bananas&rdquo;, oppure chiedi loro di raccontarti perché.",
+    "Errore comune: non obbligare tuo figlio a dire &ldquo;I like&rdquo; di qualcosa che non gli piace. Un &ldquo;I don't like&rdquo; sincero è proprio l'obiettivo."
+   ],
+   "faq": [
+    [
+     "A che età un bambino può dire &ldquo;I like&rdquo; in inglese?",
+     "Molti bambini riescono a imitare &ldquo;I like&rdquo; con il pollice in su verso i 2 o 3 anni. Le frasi complete di solito arrivano dopo. Rispetta i suoi tempi e festeggia ogni tentativo."
+    ],
+    [
+     "Perché &ldquo;I don't like&rdquo; è più difficile di &ldquo;I like&rdquo;?",
+     "Ha più parole e i bambini lo sentono come un &ldquo;no&rdquo;. Trasformalo in un gioco con un pollice in giù buffo, così lo sentirà sicuro e facile da dire."
+    ],
+    [
+     "Ogni quanto dobbiamo esercitarci?",
+     "Pochi minuti al giorno funzionano meglio di una sola sessione lunga. Usa l'ora della merenda, dei giochi o del vestirsi per ripetere le frasi."
+    ]
+   ],
+   "fact": "Le conversazioni a botta e risposta tra un bambino e un adulto affettuoso aiutano a sviluppare il linguaggio e l'apprendimento nella prima infanzia.",
+   "fact_src": {
+    "name": "Harvard Center on the Developing Child: Serve and Return",
+    "url": "https://developingchild.harvard.edu/science/key-concepts/serve-and-return/"
+   }
+  }
+ },
+ {
+  "id": "teach-hot-cold-soft-hard-english",
+  "by": "auto-refill",
+  "written": "2026-12-15",
+  "episode": "",
+  "en": {
+   "slug": "touch-words-hot-cold-soft-hard-toddler",
+   "title": "Teach toddlers touch words in English: hot, cold, soft, hard | Learn with Ian",
+   "h1": "How do I teach touch words like hot, cold, soft and hard in English to a toddler?",
+   "desc": "A free 15-minute touch game with things you already have at home to teach hot, cold, soft and hard in English to children aged 2 to 6.",
+   "answer": "Let your child touch real things while you say one word at a time: <b>soft</b> sock, <b>hard</b> spoon, <b>cold</b> water. Say the word, then let them feel it. Keep it short and playful. For <b>hot</b>, always pretend, never use anything really hot. This works well for ages 2 to 6.",
+   "steps": [
+    "Gather safe things from around the house: a sock, a soft toy and a towel (soft), a wooden spoon, a block and a plastic cup (hard), and a bowl of cool water (cold).",
+    "Put the things in a bag or box, let your child pull one out, and say the word as they touch it: &ldquo;Soft! The sock is soft.&rdquo;",
+    "Dip fingers in the cool water or touch a spoon from the fridge and say &ldquo;Cold!&rdquo; with a big shiver, then let your child copy you.",
+    "For <b>hot</b>, pretend only: puff steam from an imaginary soup bowl, pull your hand back and say &ldquo;Hot! Careful!&rdquo; Never let a child touch anything really hot.",
+    "Finish with a sorting game: put the soft things on a pillow and the hard things on a tray, saying the word each time something goes down."
+   ],
+   "tips": [
+    "For 2-year-olds, start with only two words, <b>soft</b> and <b>hard</b>, and repeat the same few objects until they smile and copy you.",
+    "For 5 to 6-year-olds, add opposites and short sentences, like &ldquo;The towel is soft. The block is hard,&rdquo; and let them quiz you with their eyes closed.",
+    "Common mistake: using something truly hot to show <b>hot</b>. Use pretend play, a picture or a gesture instead, and keep small ice cubes away from under-3s."
+   ],
+   "faq": [
+    [
+     "Which touch words should I start with?",
+     "Start with <b>soft</b> and <b>hard</b>, because they are safe and easy to find at home. Add <b>cold</b> next, and teach <b>hot</b> only through pretend play and a warning voice."
+    ],
+    [
+     "My child only says the word in their own language. Is that okay?",
+     "Yes. Understanding comes first. Keep saying the English word while they touch the object, and praise any try, a sound or a point. Speaking comes later."
+    ],
+    [
+     "How often should we play this?",
+     "A few minutes several times a week is plenty. Short, relaxed rounds with a new object each time work better than one long session."
+    ]
+   ]
+  },
+  "es": {
+   "slug": "palabras-del-tacto-en-ingles-ninos",
+   "title": "Palabras del tacto en inglés para niños: hot, cold, soft, hard | Learn with Ian",
+   "h1": "¿Cómo le enseño a mi niño pequeño palabras del tacto en inglés, como caliente, frío, suave y duro?",
+   "desc": "Un juego gratis de 15 minutos con cosas de casa para enseñar hot, cold, soft y hard en inglés a niños de 2 a 6 años.",
+   "answer": "Deja que tu niño toque cosas reales mientras dices una palabra a la vez: un calcetín <b>soft</b>, una cuchara <b>hard</b>, agua <b>cold</b>. Di la palabra y luego deja que lo sienta. Para <b>hot</b>, juega siempre a fingir, nunca uses nada realmente caliente. Sirve para niños de 2 a 6 años.",
+   "steps": [
+    "Reúne cosas seguras de casa: un calcetín, un peluche y una toalla (soft), una cuchara de madera, un bloque y un vaso de plástico (hard), y un recipiente con agua fresca (cold).",
+    "Mete las cosas en una bolsa o caja, deja que tu niño saque una y di la palabra mientras la toca: &ldquo;Soft! El calcetín es soft.&rdquo;",
+    "Mojen los dedos en el agua fresca o toquen una cuchara que estuvo en el refrigerador y di &ldquo;Cold!&rdquo; con un escalofrío exagerado; deja que te imite.",
+    "Para <b>hot</b>, solo finge: sopla una sopa imaginaria, retira la mano y di &ldquo;Hot! Careful!&rdquo; Nunca dejes que un niño toque algo realmente caliente.",
+    "Termina con un juego de clasificar: las cosas soft en una almohada y las hard en una bandeja, diciendo la palabra cada vez que dejan algo."
+   ],
+   "tips": [
+    "Para niños de 2 años, empieza solo con <b>soft</b> y <b>hard</b> y repite los mismos objetos hasta que sonrían y te imiten.",
+    "Para niños de 5 a 6 años, agrega opuestos y frases cortas, como &ldquo;The towel is soft. The block is hard&rdquo;, y deja que te hagan preguntas con los ojos cerrados.",
+    "Error común: usar algo realmente caliente para mostrar <b>hot</b>. Usa juego de fingir, una imagen o un gesto, y no des cubitos de hielo pequeños a menores de 3 años."
+   ],
+   "faq": [
+    [
+     "¿Con qué palabras del tacto empiezo?",
+     "Empieza con <b>soft</b> y <b>hard</b>, porque son seguras y fáciles de encontrar en casa. Luego agrega <b>cold</b> y enseña <b>hot</b> solo jugando a fingir y con voz de cuidado."
+    ],
+    [
+     "Mi niño solo dice la palabra en español. ¿Está bien?",
+     "Sí. Primero viene entender. Sigue diciendo la palabra en inglés mientras toca el objeto y celebra cualquier intento, un sonido o señalar. Hablar viene después."
+    ],
+    [
+     "¿Cada cuánto jugamos esto?",
+     "Unos minutos varias veces por semana bastan. Rondas cortas y tranquilas con un objeto nuevo cada vez funcionan mejor que una sesión larga."
+    ]
+   ]
+  },
+  "pt": {
+   "slug": "palavras-do-tato-em-ingles-criancas",
+   "title": "Palavras do tato em inglês para crianças: hot, cold, soft, hard | Learn with Ian",
+   "h1": "Como ensino ao meu filho pequeno palavras do tato em inglês, como quente, frio, macio e duro?",
+   "desc": "Uma brincadeira grátis de 15 minutos com coisas de casa para ensinar hot, cold, soft e hard em inglês a crianças de 2 a 6 anos.",
+   "answer": "Deixe seu filho tocar coisas reais enquanto você diz uma palavra de cada vez: uma meia <b>soft</b>, uma colher <b>hard</b>, água <b>cold</b>. Diga a palavra e depois deixe ele sentir. Para <b>hot</b>, brinque sempre de faz de conta, nunca use nada realmente quente. Serve para crianças de 2 a 6 anos.",
+   "steps": [
+    "Reúna coisas seguras de casa: uma meia, um bichinho de pelúcia e uma toalha (soft), uma colher de pau, um bloco e um copo de plástico (hard), e uma tigela com água fresca (cold).",
+    "Coloque as coisas numa sacola ou caixa, deixe seu filho tirar uma e diga a palavra enquanto ele toca: &ldquo;Soft! A meia é soft.&rdquo;",
+    "Molhem os dedos na água fresca ou toquem numa colher que estava na geladeira e diga &ldquo;Cold!&rdquo; com um arrepio exagerado; deixe ele imitar você.",
+    "Para <b>hot</b>, só de faz de conta: sopre uma sopa imaginária, puxe a mão e diga &ldquo;Hot! Careful!&rdquo; Nunca deixe uma criança tocar em algo realmente quente.",
+    "Termine com um jogo de separar: as coisas soft numa almofada e as hard numa bandeja, dizendo a palavra cada vez que colocarem algo."
+   ],
+   "tips": [
+    "Para crianças de 2 anos, comece só com <b>soft</b> e <b>hard</b> e repita os mesmos objetos até elas sorrirem e imitarem você.",
+    "Para crianças de 5 a 6 anos, acrescente opostos e frases curtas, como &ldquo;The towel is soft. The block is hard&rdquo;, e deixe que desafiem você de olhos fechados.",
+    "Erro comum: usar algo realmente quente para mostrar <b>hot</b>. Use faz de conta, uma figura ou um gesto, e não ofereça pedrinhas de gelo pequenas a menores de 3 anos."
+   ],
+   "faq": [
+    [
+     "Com quais palavras do tato eu começo?",
+     "Comece com <b>soft</b> e <b>hard</b>, porque são seguras e fáceis de achar em casa. Depois acrescente <b>cold</b> e ensine <b>hot</b> só no faz de conta e com voz de cuidado."
+    ],
+    [
+     "Meu filho só fala a palavra em português. Tudo bem?",
+     "Sim. Primeiro vem entender. Continue dizendo a palavra em inglês enquanto ele toca o objeto e elogie qualquer tentativa, um som ou apontar. Falar vem depois."
+    ],
+    [
+     "Com que frequência devemos brincar disso?",
+     "Alguns minutos várias vezes por semana bastam. Rodadas curtas e tranquilas com um objeto novo a cada vez funcionam melhor que uma sessão longa."
+    ]
+   ]
+  },
+  "fr": {
+   "slug": "mots-du-toucher-en-anglais-enfants",
+   "title": "Mots du toucher en anglais : hot, cold, soft, hard | Learn with Ian",
+   "h1": "Comment enseigner à mon tout-petit les mots du toucher en anglais, comme chaud, froid, doux et dur ?",
+   "desc": "Un jeu gratuit de 15 minutes avec des objets de la maison pour apprendre hot, cold, soft et hard en anglais aux enfants de 2 à 6 ans.",
+   "answer": "Laissez votre enfant toucher de vrais objets pendant que vous dites un seul mot à la fois : une chaussette <b>soft</b>, une cuillère <b>hard</b>, de l'eau <b>cold</b>. Dites le mot, puis laissez-le sentir. Pour <b>hot</b>, faites toujours semblant et n'utilisez jamais rien de vraiment chaud. Cela convient aux enfants de 2 à 6 ans.",
+   "steps": [
+    "Rassemblez des objets sans danger de la maison : une chaussette, une peluche et une serviette (soft), une cuillère en bois, un cube et un gobelet en plastique (hard), et un bol d'eau fraîche (cold).",
+    "Mettez les objets dans un sac ou une boîte, laissez votre enfant en sortir un et dites le mot pendant qu'il le touche : &ldquo;Soft! The sock is soft.&rdquo;",
+    "Trempez les doigts dans l'eau fraîche ou touchez une cuillère sortie du réfrigérateur et dites &ldquo;Cold!&rdquo; avec un grand frisson ; laissez votre enfant vous imiter.",
+    "Pour <b>hot</b>, faites seulement semblant : soufflez sur une soupe imaginaire, retirez la main et dites &ldquo;Hot! Careful!&rdquo; Ne laissez jamais un enfant toucher quelque chose de vraiment chaud.",
+    "Terminez par un jeu de tri : les objets soft sur un oreiller et les objets hard sur un plateau, en disant le mot chaque fois que votre enfant pose un objet."
+   ],
+   "tips": [
+    "Pour les enfants de 2 ans, commencez seulement par <b>soft</b> et <b>hard</b> et répétez les mêmes objets jusqu'à ce qu'ils sourient et vous imitent.",
+    "Pour les enfants de 5 à 6 ans, ajoutez des contraires et de courtes phrases, comme &ldquo;The towel is soft. The block is hard&rdquo;, et laissez-les vous poser des questions les yeux fermés.",
+    "Erreur fréquente : utiliser un objet vraiment chaud pour montrer <b>hot</b>. Préférez le jeu de faire semblant, une image ou un geste, et ne donnez pas de petits glaçons aux enfants de moins de 3 ans."
+   ],
+   "faq": [
+    [
+     "Avec quels mots du toucher commencer ?",
+     "Commencez par <b>soft</b> et <b>hard</b>, car ils sont sans danger et faciles à trouver à la maison. Ajoutez ensuite <b>cold</b>, et enseignez <b>hot</b> seulement en faisant semblant, avec une voix qui prévient du danger."
+    ],
+    [
+     "Mon enfant ne dit le mot qu'en français. Est-ce grave ?",
+     "Non. Comprendre vient d'abord. Continuez à dire le mot en anglais pendant qu'il touche l'objet et félicitez chaque essai, un son ou un doigt qui montre. Parler viendra plus tard."
+    ],
+    [
+     "À quelle fréquence jouer à ce jeu ?",
+     "Quelques minutes, plusieurs fois par semaine, suffisent. De courtes parties calmes, avec un nouvel objet à chaque fois, fonctionnent mieux qu'une longue séance."
+    ]
+   ]
+  },
+  "de": {
+   "slug": "hot-cold-soft-hard-auf-englisch-kleinkinder",
+   "title": "Fühlwörter auf Englisch: hot, cold, soft, hard | Learn with Ian",
+   "h1": "Wie bringe ich meinem Kleinkind Fühlwörter auf Englisch bei, zum Beispiel heiß, kalt, weich und hart?",
+   "desc": "Ein kostenloses 15-Minuten-Spiel mit Dingen aus dem Haushalt: hot, cold, soft und hard auf Englisch lernen, für Kinder von 2 bis 6 Jahren.",
+   "answer": "Lass dein Kind echte Dinge anfassen und sag immer nur ein Wort dazu: Eine Socke ist <b>soft</b>, ein Löffel ist <b>hard</b>, Wasser ist <b>cold</b>. Sag zuerst das Wort und lass dein Kind es dann fühlen. Bei <b>hot</b> spielst du immer nur so, als ob. Nimm niemals etwas, das wirklich heiß ist. Das funktioniert gut für Kinder von 2 bis 6 Jahren.",
+   "steps": [
+    "Sammle sichere Dinge aus dem Haushalt: eine Socke, ein Kuscheltier und ein Handtuch (soft), einen Holzlöffel, einen Bauklotz und einen Plastikbecher (hard) und eine Schüssel mit kühlem Wasser (cold).",
+    "Leg die Dinge in eine Tasche oder eine Kiste. Lass dein Kind eins herausholen und sag das Wort, während es das Ding anfasst: &ldquo;Soft! The sock is soft.&rdquo;",
+    "Taucht die Finger in das kühle Wasser oder fasst einen Löffel an, der im Kühlschrank lag. Sag &ldquo;Cold!&rdquo; und schüttle dich dabei ganz groß vor Kälte. Dann darf dein Kind dich nachmachen.",
+    "Bei <b>hot</b> tust du nur so: Puste auf eine Suppe, die es gar nicht gibt, zieh die Hand zurück und sag &ldquo;Hot! Careful!&rdquo; Lass dein Kind niemals etwas anfassen, das wirklich heiß ist.",
+    "Zum Schluss sortiert ihr: Die weichen Dinge kommen auf ein Kissen, die harten auf ein Tablett. Sag jedes Mal das Wort, wenn etwas abgelegt wird."
+   ],
+   "tips": [
+    "Fang bei Kindern mit 2 Jahren nur mit <b>soft</b> und <b>hard</b> an. Nimm immer wieder dieselben Dinge, bis dein Kind lächelt und dich nachmacht.",
+    "Für Kinder von 5 bis 6 Jahren kannst du Gegensätze und kurze Sätze dazunehmen, zum Beispiel &ldquo;The towel is soft. The block is hard&rdquo;. Dein Kind darf dir mit geschlossenen Augen Fragen stellen.",
+    "Häufiger Fehler: etwas wirklich Heißes zu nehmen, um <b>hot</b> zu zeigen. Nimm stattdessen ein Spiel zum So-tun-als-ob, ein Bild oder eine Geste. Gib Kindern unter 3 Jahren keine kleinen Eiswürfel."
+   ],
+   "faq": [
+    [
+     "Mit welchen Fühlwörtern fange ich an?",
+     "Fang mit <b>soft</b> und <b>hard</b> an, denn sie sind sicher und lassen sich zu Hause leicht finden. Danach kommt <b>cold</b> dazu. <b>Hot</b> übst du nur im Spiel, als ob, und mit einer warnenden Stimme."
+    ],
+    [
+     "Mein Kind sagt das Wort nur auf Deutsch. Ist das in Ordnung?",
+     "Ja. Zuerst kommt das Verstehen. Sag weiter das englische Wort, während dein Kind das Ding anfasst, und freu dich über jeden Versuch, auch über einen Laut oder ein Zeigen. Das Sprechen kommt später."
+    ],
+    [
+     "Wie oft spielen wir das?",
+     "Ein paar Minuten, mehrmals pro Woche, reichen völlig. Kurze, ruhige Runden mit einem neuen Ding jedes Mal funktionieren besser als eine lange Spielzeit."
+    ]
+   ]
+  },
+  "it": {
+   "slug": "parole-del-tatto-in-inglese-bambini",
+   "title": "Parole del tatto in inglese: hot, cold, soft, hard | Learn with Ian",
+   "h1": "Come insegno a un bambino piccolo le parole del tatto in inglese, come caldo, freddo, morbido e duro?",
+   "desc": "Un gioco gratis di 15 minuti con cose di casa per imparare hot, cold, soft e hard in inglese, per bambini da 2 a 6 anni.",
+   "answer": "Lascia che il tuo bambino tocchi cose vere mentre dici una parola alla volta: un calzino <b>soft</b>, un cucchiaio <b>hard</b>, acqua <b>cold</b>. Di' la parola e poi lascia che la senta. Per <b>hot</b>, gioca sempre a far finta, non usare mai niente di davvero caldo. Funziona bene con bambini da 2 a 6 anni.",
+   "steps": [
+    "Prepara cose sicure che hai in casa: un calzino, un peluche e un asciugamano (soft), un cucchiaio di legno, un blocco e un bicchiere di plastica (hard), e una ciotola con acqua fresca (cold).",
+    "Metti le cose in una borsa o in una scatola, lascia che il tuo bambino ne tiri fuori una e di' la parola mentre la tocca: &ldquo;Soft! Il calzino è soft.&rdquo;",
+    "Bagnate le dita nell'acqua fresca o toccate un cucchiaio che è stato in frigorifero e di' &ldquo;Cold!&rdquo; con un brivido esagerato; lascia che ti imiti.",
+    "Per <b>hot</b>, fai solo finta: soffia su una zuppa immaginaria, ritira la mano e di' &ldquo;Hot! Careful!&rdquo; Non lasciare mai che un bambino tocchi qualcosa di davvero caldo.",
+    "Finisci con un gioco di classificazione: le cose soft su un cuscino e quelle hard su un vassoio, dicendo la parola ogni volta che appoggiate qualcosa."
+   ],
+   "tips": [
+    "Con i bambini di 2 anni, comincia solo con <b>soft</b> e <b>hard</b> e ripeti gli stessi oggetti finché sorridono e ti imitano.",
+    "Con i bambini di 5 e 6 anni, aggiungi i contrari e frasi brevi, come &ldquo;The towel is soft. The block is hard&rdquo;, e lascia che ti facciano il quiz a occhi chiusi.",
+    "Errore comune: usare qualcosa di davvero caldo per mostrare <b>hot</b>. Usa il gioco del far finta, un'immagine o un gesto, e non dare cubetti di ghiaccio piccoli ai bambini sotto i 3 anni."
+   ],
+   "faq": [
+    [
+     "Con quali parole del tatto comincio?",
+     "Comincia con <b>soft</b> e <b>hard</b>, perché sono sicure e facili da trovare in casa. Poi aggiungi <b>cold</b> e insegna <b>hot</b> solo giocando a far finta e con la voce di chi dice di fare attenzione."
+    ],
+    [
+     "Mio figlio dice la parola solo in italiano. Va bene?",
+     "Sì. Prima viene la comprensione. Continua a dire la parola in inglese mentre tocca l'oggetto e festeggia ogni tentativo, un suono o un dito che indica. Parlare viene dopo."
+    ],
+    [
+     "Ogni quanto facciamo questo gioco?",
+     "Bastano pochi minuti, più volte a settimana. Giri brevi e tranquilli con un oggetto nuovo ogni volta funzionano meglio di una sola sessione lunga."
+    ]
+   ]
   }
  }
 ]

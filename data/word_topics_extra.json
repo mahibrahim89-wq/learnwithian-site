@@ -899,5 +899,215 @@
   "evidence": "google",
   "es": "panadería",
   "pt": "padaria"
+ },
+ {
+  "id": "baby-things",
+  "name": {
+   "en": "Baby Things"
+  },
+  "words": [
+   "bottle",
+   "diaper",
+   "stroller",
+   "pacifier",
+   "crib",
+   "rattle",
+   "blanket",
+   "bib"
+  ],
+  "by": "auto",
+  "added": "2026-12-15",
+  "evidence": "google",
+  "es": "cosas del bebé",
+  "pt": "coisas de bebê"
+ },
+ {
+  "id": "mothers-day",
+  "name": {
+   "en": "Mother's Day"
+  },
+  "words": [
+   "mom",
+   "hug",
+   "kiss",
+   "flower",
+   "card",
+   "gift",
+   "heart",
+   "love"
+  ],
+  "by": "auto",
+  "added": "2026-12-15",
+  "evidence": "google",
+  "es": "día de la madre",
+  "pt": "dia das mães"
+ },
+ {
+  "id": "table-setting",
+  "name": {
+   "en": "Table Setting"
+  },
+  "words": [
+   "plate",
+   "cup",
+   "fork",
+   "spoon",
+   "knife",
+   "bowl",
+   "napkin",
+   "glass"
+  ],
+  "by": "auto",
+  "added": "2026-12-15",
+  "evidence": "google",
+  "es": "utensilios de mesa",
+  "pt": "utensílios de mesa"
+ },
+ {
+  "id": "landscapes",
+  "name": {
+   "en": "Landscapes"
+  },
+  "words": [
+   "mountain",
+   "river",
+   "lake",
+   "hill",
+   "island",
+   "desert",
+   "volcano",
+   "valley"
+  ],
+  "by": "auto",
+  "added": "2026-12-15",
+  "evidence": "google",
+  "es": "paisajes",
+  "pt": "paisagens"
+ },
+ {
+  "id": "baby-animals",
+  "name": {
+   "en": "Baby Animals"
+  },
+  "words": [
+   "puppy",
+   "kitten",
+   "chick",
+   "calf",
+   "lamb",
+   "piglet",
+   "duckling",
+   "foal"
+  ],
+  "by": "auto",
+  "added": "2026-12-15",
+  "evidence": "google",
+  "es": "crías de animales",
+  "pt": "filhotes de animais"
+ },
+ {
+  "id": "reptiles-amphibians",
+  "name": {
+   "en": "Reptiles and Amphibians"
+  },
+  "words": [
+   "snake",
+   "lizard",
+   "turtle",
+   "crocodile",
+   "frog",
+   "toad",
+   "chameleon",
+   "gecko"
+  ],
+  "by": "auto",
+  "added": "2026-12-15",
+  "evidence": "google",
+  "es": "reptiles y anfibios",
+  "pt": "répteis e anfíbios"
+ },
+ {
+  "id": "appliances",
+  "name": {
+   "en": "Home Appliances"
+  },
+  "words": [
+   "fridge",
+   "oven",
+   "microwave",
+   "washing machine",
+   "fan",
+   "lamp",
+   "television",
+   "blender"
+  ],
+  "by": "auto",
+  "added": "2026-12-15",
+  "evidence": "google",
+  "es": "electrodomésticos",
+  "pt": "eletrodomésticos"
+ },
+ {
+  "id": "construction",
+  "name": {
+   "en": "Construction Site"
+  },
+  "words": [
+   "crane",
+   "bulldozer",
+   "helmet",
+   "brick",
+   "cement",
+   "ladder",
+   "bucket",
+   "truck"
+  ],
+  "by": "auto",
+  "added": "2026-12-15",
+  "evidence": "google",
+  "es": "obras de construcción",
+  "pt": "obras e construção"
+ },
+ {
+  "id": "shoes",
+  "name": {
+   "en": "Shoes"
+  },
+  "words": [
+   "shoes",
+   "boots",
+   "sandals",
+   "sneakers",
+   "slippers",
+   "socks",
+   "laces",
+   "flip-flops"
+  ],
+  "by": "auto",
+  "added": "2026-12-15",
+  "evidence": "google",
+  "es": "zapatos",
+  "pt": "calçados"
+ },
+ {
+  "id": "containers",
+  "name": {
+   "en": "Boxes and Containers"
+  },
+  "words": [
+   "box",
+   "bag",
+   "basket",
+   "bottle",
+   "jar",
+   "bucket",
+   "backpack",
+   "suitcase"
+  ],
+  "by": "auto",
+  "added": "2026-12-15",
+  "evidence": "google",
+  "es": "cajas y recipientes",
+  "pt": "caixas e recipientes"
  }
 ]

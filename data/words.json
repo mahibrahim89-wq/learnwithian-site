@@ -33294,5 +33294,1982 @@
     }
    ]
   }
+ },
+ {
+  "episode": "ian-s-music-day",
+  "live_from": "2026-12-15",
+  "written_by": "robot",
+  "es": {
+   "slug": "dia-de-musica-en-ingles",
+   "topic": "Día de música",
+   "title": "Día de música en inglés para niños: 6 palabras con pronunciación | Learn with Ian",
+   "h1": "Día de música en inglés para niños",
+   "desc": "Los instrumentos musicales en inglés para niños de 2 a 6 años: 6 palabras con su significado y cómo se pronuncian, y un dibujo animado gratis para escucharlas.",
+   "lead": "Seis instrumentos musicales en inglés, con lo que significan y cómo se dicen. Lee la lista con tu hijo, mira el episodio y toquen música juntos.",
+   "words": [
+    {
+     "en": "flute",
+     "tr": "flauta",
+     "say": "flut"
+    },
+    {
+     "en": "harp",
+     "tr": "arpa",
+     "say": "jarp"
+    },
+    {
+     "en": "trumpet",
+     "tr": "trompeta",
+     "say": "TRAM-pet"
+    },
+    {
+     "en": "maracas",
+     "tr": "maracas",
+     "say": "ma-RA-kas"
+    },
+    {
+     "en": "violin",
+     "tr": "violín",
+     "say": "vai-o-LIN"
+    },
+    {
+     "en": "tambourine",
+     "tr": "pandereta",
+     "say": "tam-bo-RIN"
+    }
+   ],
+   "phrases": [
+    [
+     "I blow the trumpet.",
+     "Soplo la trompeta."
+    ],
+    [
+     "I shake the maracas.",
+     "Muevo las maracas."
+    ],
+    [
+     "I play the violin.",
+     "Toco el violín."
+    ]
+   ],
+   "tips": [
+    "Di la palabra en inglés y haz como que tocas ese instrumento. Tu hijo te imita y la repite.",
+    "Sopla una trompeta imaginaria y di <b>trumpet</b>. Luego sacude las manos como <b>maracas</b>.",
+    "No corrijas la pronunciación. Repite tú la palabra con calma y sigue jugando."
+   ],
+   "answer": "Los instrumentos musicales en inglés se dicen así: <b>trumpet</b> es trompeta, <b>flute</b> es flauta, <b>violin</b> es violín y <b>harp</b> es arpa. Ian los enseña con música suave y juegos de imitación, para que tu hijo toque y repita con calma.",
+   "faq": [
+    {
+     "q": "¿A qué edad pueden aprender los instrumentos en inglés?",
+     "a": "Esta página está pensada para niños de 2 a 6 años. Los más pequeños empiezan imitando el gesto y repitiendo una palabra, y los mayores ya pueden decir frases como I play the violin."
+    },
+    {
+     "q": "¿Cuántos instrumentos conviene enseñar al principio?",
+     "a": "Empieza con dos o tres, por ejemplo <b>trumpet</b>, <b>maracas</b> y <b>flute</b>. Cuando los reconozca sin dudar, agrega otro cada pocos días, sin apuro."
+    },
+    {
+     "q": "¿Cómo practico los instrumentos en inglés en casa?",
+     "a": "Jueguen a tocar instrumentos imaginarios. Tú dices <b>maracas</b> y tu hijo las sacude; dices <b>trumpet</b> y sopla. Celebra cada intento aunque la pronunciación no sea perfecta."
+    }
+   ]
+  },
+  "pt": {
+   "slug": "dia-de-musica-em-ingles",
+   "topic": "Dia de música",
+   "title": "Dia de música em inglês para crianças: 6 palavras com pronúncia | Learn with Ian",
+   "h1": "Dia de música em inglês para crianças",
+   "desc": "Os instrumentos musicais em inglês para crianças de 2 a 6 anos: 6 palavras com o significado e como se pronunciam, e um desenho animado grátis para ouvir.",
+   "lead": "Seis instrumentos musicais em inglês, com o que significam e como se falam. Leia a lista com seu filho, assistam ao episódio e façam música juntos.",
+   "words": [
+    {
+     "en": "flute",
+     "tr": "flauta",
+     "say": "flut"
+    },
+    {
+     "en": "harp",
+     "tr": "harpa",
+     "say": "rarp"
+    },
+    {
+     "en": "trumpet",
+     "tr": "trompete",
+     "say": "TRÂM-pit"
+    },
+    {
+     "en": "maracas",
+     "tr": "maracás",
+     "say": "ma-RÁ-kas"
+    },
+    {
+     "en": "violin",
+     "tr": "violino",
+     "say": "vai-o-LIN"
+    },
+    {
+     "en": "tambourine",
+     "tr": "pandeiro",
+     "say": "tam-bo-RIN"
+    }
+   ],
+   "phrases": [
+    [
+     "I blow the trumpet.",
+     "Eu sopro o trompete."
+    ],
+    [
+     "I shake the maracas.",
+     "Eu balanço os maracás."
+    ],
+    [
+     "I play the violin.",
+     "Eu toco violino."
+    ]
+   ],
+   "tips": [
+    "Fale a palavra em inglês e faça de conta que toca esse instrumento. Seu filho imita e repete.",
+    "Sopre um trompete imaginário e diga <b>trumpet</b>. Depois balance as mãos como <b>maracas</b>.",
+    "Não corrija a pronúncia. Repita a palavra com calma e continue brincando."
+   ],
+   "answer": "Os instrumentos musicais em inglês se dizem assim: <b>trumpet</b> é trompete, <b>flute</b> é flauta, <b>violin</b> é violino e <b>harp</b> é harpa. O Ian ensina com música suave e brincadeiras de imitar, para a criança tocar e repetir com calma.",
+   "faq": [
+    {
+     "q": "Com que idade a criança pode aprender os instrumentos em inglês?",
+     "a": "Esta página foi feita para crianças de 2 a 6 anos. Os menores começam imitando o gesto e repetindo uma palavra, e os maiores já conseguem dizer frases como I play the violin."
+    },
+    {
+     "q": "Quantos instrumentos devo ensinar no começo?",
+     "a": "Comece com dois ou três, por exemplo <b>trumpet</b>, <b>maracas</b> e <b>flute</b>. Quando a criança reconhecer sem hesitar, acrescente outro a cada poucos dias, sem pressa."
+    },
+    {
+     "q": "Como praticar os instrumentos em inglês em casa?",
+     "a": "Brinquem de tocar instrumentos imaginários. Você diz <b>maracas</b> e a criança balança; você diz <b>trumpet</b> e ela sopra. Comemore cada tentativa, mesmo que a pronúncia não saia perfeita."
+    }
+   ]
+  },
+  "fr": {
+   "slug": "instruments-de-musique-en-anglais-pour-enfants",
+   "topic": "Journée de la musique",
+   "title": "Instruments de musique en anglais : 6 mots | Learn with Ian",
+   "h1": "Les instruments de musique en anglais pour enfants",
+   "desc": "Les instruments de musique en anglais pour les enfants de 2 à 6 ans : 6 mots, leur sens, leur prononciation et un dessin animé gratuit.",
+   "lead": "Six instruments de musique en anglais, avec leur sens et leur prononciation. Lisez la liste avec votre enfant, regardez l'épisode et faites de la musique ensemble.",
+   "words": [
+    {
+     "en": "flute",
+     "tr": "flûte",
+     "say": "floute"
+    },
+    {
+     "en": "harp",
+     "tr": "harpe",
+     "say": "harp"
+    },
+    {
+     "en": "trumpet",
+     "tr": "trompette",
+     "say": "TRAM-pit"
+    },
+    {
+     "en": "maracas",
+     "tr": "maracas",
+     "say": "ma-RA-kaz"
+    },
+    {
+     "en": "violin",
+     "tr": "violon",
+     "say": "vaï-eu-LINN"
+    },
+    {
+     "en": "tambourine",
+     "tr": "tambourin",
+     "say": "tam-beu-RINE"
+    }
+   ],
+   "phrases": [
+    [
+     "I blow the trumpet.",
+     "Je souffle dans la trompette."
+    ],
+    [
+     "I shake the maracas.",
+     "Je secoue les maracas."
+    ],
+    [
+     "I play the violin.",
+     "Je joue du violon."
+    ]
+   ],
+   "tips": [
+    "Dites le mot en anglais et faites semblant de jouer de cet instrument. Votre enfant vous imite et répète le mot.",
+    "Soufflez dans une trompette imaginaire et dites <b>trumpet</b>. Ensuite, secouez les mains comme des <b>maracas</b>.",
+    "Ne corrigez pas la prononciation. Répétez simplement le mot, calmement, et continuez à jouer."
+   ],
+   "answer": "Les instruments de musique en anglais se disent ainsi : <b>trumpet</b> veut dire trompette, <b>flute</b> veut dire flûte, <b>violin</b> veut dire violon et <b>harp</b> veut dire harpe. Ian les présente avec une musique douce et des jeux d'imitation, pour que votre enfant joue et répète tranquillement.",
+   "faq": [
+    {
+     "q": "À quel âge peut-on apprendre les instruments de musique en anglais ?",
+     "a": "Cette page est pensée pour les enfants de 2 à 6 ans. Les plus petits commencent par imiter le geste et répéter un mot. Les plus grands peuvent déjà dire des phrases comme I play the violin."
+    },
+    {
+     "q": "Combien d'instruments faut-il enseigner au début ?",
+     "a": "Commencez par deux ou trois, par exemple <b>trumpet</b>, <b>maracas</b> et <b>flute</b>. Quand votre enfant les reconnaît sans hésiter, ajoutez-en un nouveau tous les quelques jours, sans vous presser."
+    },
+    {
+     "q": "Comment pratiquer les instruments en anglais à la maison ?",
+     "a": "Jouez avec des instruments imaginaires. Vous dites <b>maracas</b> et votre enfant les secoue. Vous dites <b>trumpet</b> et il souffle. Encouragez chaque essai, même si la prononciation n'est pas parfaite."
+    }
+   ]
+  },
+  "de": {
+   "slug": "musikinstrumente-auf-englisch-fuer-kinder",
+   "topic": "Musiktag",
+   "title": "Musikinstrumente auf Englisch für Kinder: 6 Wörter | Learn with Ian",
+   "h1": "Musiktag auf Englisch für Kinder",
+   "desc": "Musikinstrumente auf Englisch für Kinder von 2 bis 6 Jahren: 6 Wörter mit Bedeutung und Aussprache und ein kostenloser Cartoon zum Zuhören.",
+   "lead": "Sechs Musikinstrumente auf Englisch, mit Bedeutung und Aussprache. Lies die Liste mit deinem Kind, schaut euch die Folge an und macht gemeinsam Musik.",
+   "words": [
+    {
+     "en": "flute",
+     "tr": "Flöte",
+     "say": "fluht"
+    },
+    {
+     "en": "harp",
+     "tr": "Harfe",
+     "say": "harp"
+    },
+    {
+     "en": "trumpet",
+     "tr": "Trompete",
+     "say": "TRAM-pet"
+    },
+    {
+     "en": "maracas",
+     "tr": "Maracas",
+     "say": "ma-RA-kas"
+    },
+    {
+     "en": "violin",
+     "tr": "Geige",
+     "say": "wai-o-LIN"
+    },
+    {
+     "en": "tambourine",
+     "tr": "Tamburin",
+     "say": "tam-be-RIN"
+    }
+   ],
+   "phrases": [
+    [
+     "I blow the trumpet.",
+     "Ich blase die Trompete."
+    ],
+    [
+     "I shake the maracas.",
+     "Ich schüttle die Maracas."
+    ],
+    [
+     "I play the violin.",
+     "Ich spiele die Geige."
+    ]
+   ],
+   "tips": [
+    "Sag das Wort auf Englisch und tu so, als würdest du das Instrument spielen. Dein Kind macht es nach und wiederholt das Wort.",
+    "Blase in eine ausgedachte Trompete und sag <b>trumpet</b>. Dann schüttle die Hände wie <b>maracas</b>.",
+    "Verbessere die Aussprache nicht. Sprich das Wort selbst noch einmal ruhig aus und spielt weiter."
+   ],
+   "answer": "Musikinstrumente heißen auf Englisch so: <b>trumpet</b> ist die Trompete, <b>flute</b> die Flöte, <b>violin</b> die Geige und <b>harp</b> die Harfe. Ian zeigt sie mit sanfter Musik und Nachahmspielen, damit dein Kind in Ruhe mitspielt und nachspricht.",
+   "faq": [
+    {
+     "q": "Ab welchem Alter können Kinder Instrumente auf Englisch lernen?",
+     "a": "Diese Seite ist für Kinder von 2 bis 6 Jahren gedacht. Die Kleinsten ahmen die Geste nach und wiederholen ein Wort. Die Älteren können schon Sätze sagen wie I play the violin."
+    },
+    {
+     "q": "Wie viele Instrumente sollte ich am Anfang zeigen?",
+     "a": "Fang mit zwei oder drei an, zum Beispiel <b>trumpet</b>, <b>maracas</b> und <b>flute</b>. Wenn dein Kind sie sicher erkennt, nimm alle paar Tage ein neues dazu, ganz ohne Eile."
+    },
+    {
+     "q": "Wie übe ich die Instrumente auf Englisch zu Hause?",
+     "a": "Spielt, als hättet ihr Instrumente. Du sagst <b>maracas</b> und dein Kind schüttelt sie, du sagst <b>trumpet</b> und es bläst. Freu dich über jeden Versuch, auch wenn die Aussprache nicht perfekt ist."
+    }
+   ]
+  },
+  "it": {
+   "slug": "strumenti-musicali-in-inglese-per-bambini-2",
+   "topic": "Giornata della musica",
+   "title": "Giornata della musica in inglese: 6 strumenti | Learn with Ian",
+   "h1": "Giornata della musica in inglese per bambini",
+   "desc": "Gli strumenti musicali in inglese per bambini da 2 a 6 anni: 6 parole con il significato e la pronuncia, e un cartone animato gratis per ascoltarle.",
+   "lead": "Sei strumenti musicali in inglese, con il significato e la pronuncia. Leggi la lista con il tuo bambino, guarda l'episodio e fate musica insieme.",
+   "words": [
+    {
+     "en": "flute",
+     "tr": "flauto",
+     "say": "flut"
+    },
+    {
+     "en": "harp",
+     "tr": "arpa",
+     "say": "arp"
+    },
+    {
+     "en": "trumpet",
+     "tr": "tromba",
+     "say": "TRAM-pet"
+    },
+    {
+     "en": "maracas",
+     "tr": "maracas",
+     "say": "ma-RA-kes"
+    },
+    {
+     "en": "violin",
+     "tr": "violino",
+     "say": "vai-o-LIN"
+    },
+    {
+     "en": "tambourine",
+     "tr": "tamburello",
+     "say": "tam-bo-RIN"
+    }
+   ],
+   "phrases": [
+    [
+     "I blow the trumpet.",
+     "Soffio nella tromba."
+    ],
+    [
+     "I shake the maracas.",
+     "Scuoto le maracas."
+    ],
+    [
+     "I play the violin.",
+     "Suono il violino."
+    ]
+   ],
+   "tips": [
+    "Di' la parola in inglese e fai finta di suonare quello strumento. Il tuo bambino ti imita e la ripete.",
+    "Soffia in una tromba immaginaria e di' <b>trumpet</b>. Poi scuoti le mani come <b>maracas</b>.",
+    "Non correggere la pronuncia. Ripeti tu la parola con calma e continua a giocare."
+   ],
+   "answer": "Gli strumenti musicali in inglese si dicono così: <b>trumpet</b> è tromba, <b>flute</b> è flauto, <b>violin</b> è violino e <b>harp</b> è arpa. Ian li insegna con musica dolce e giochi di imitazione, perché il tuo bambino suoni e ripeta con calma.",
+   "faq": [
+    {
+     "q": "A che età si possono imparare gli strumenti in inglese?",
+     "a": "Questa pagina è pensata per bambini da 2 a 6 anni. I più piccoli iniziano imitando il gesto e ripetendo una parola, mentre i più grandi possono già dire frasi come I play the violin."
+    },
+    {
+     "q": "Quanti strumenti conviene insegnare all'inizio?",
+     "a": "Parti da due o tre, per esempio <b>trumpet</b>, <b>maracas</b> e <b>flute</b>. Quando li riconosce senza esitare, aggiungine uno ogni pochi giorni, senza fretta."
+    },
+    {
+     "q": "Come posso fare pratica con gli strumenti in inglese a casa?",
+     "a": "Giocate a suonare strumenti immaginari. Tu dici <b>maracas</b> e il tuo bambino le scuote; dici <b>trumpet</b> e lui soffia. Festeggia ogni tentativo, anche se la pronuncia non è perfetta."
+    }
+   ]
+  }
+ },
+ {
+  "episode": "ian-s-pond-day",
+  "live_from": "2026-12-15",
+  "written_by": "robot",
+  "es": {
+   "slug": "estanque-en-ingles",
+   "topic": "Estanque",
+   "title": "El estanque en inglés para niños: 6 palabras con pronunciación | Learn with Ian",
+   "h1": "El estanque en inglés para niños",
+   "desc": "Los animales del estanque en inglés para niños de 2 a 6 años: 6 palabras con su significado y cómo se pronuncian, y un dibujo animado gratis para escucharlas.",
+   "lead": "Seis palabras del estanque en inglés, con lo que significan y cómo se dicen. Lee la lista con tu hijo, mira el episodio y repitan juntos.",
+   "words": [
+    {
+     "en": "frog",
+     "tr": "rana",
+     "say": "frog"
+    },
+    {
+     "en": "nest",
+     "tr": "nido",
+     "say": "nest"
+    },
+    {
+     "en": "goose",
+     "tr": "ganso",
+     "say": "guus"
+    },
+    {
+     "en": "swan",
+     "tr": "cisne",
+     "say": "suan"
+    },
+    {
+     "en": "turtle",
+     "tr": "tortuga",
+     "say": "TÉR-tol"
+    },
+    {
+     "en": "lily pad",
+     "tr": "hoja de nenúfar",
+     "say": "LÍ-li pad"
+    }
+   ],
+   "phrases": [
+    [
+     "I see a swan.",
+     "Veo un cisne."
+    ],
+    [
+     "Hop, little frog!",
+     "¡Salta, ranita!"
+    ],
+    [
+     "A turtle on a lily pad.",
+     "Una tortuga sobre una hoja de nenúfar."
+    ]
+   ],
+   "tips": [
+    "Salten como ranas por la sala y digan <b>frog</b> en cada salto.",
+    "Mueve los brazos despacio como alas de cisne y di <b>swan</b>. Tu hijo te imita.",
+    "No corrijas la pronunciación. Repite tú la palabra con calma y sigue jugando."
+   ],
+   "answer": "Las palabras del estanque en inglés se dicen así: <b>frog</b> es rana, <b>turtle</b> es tortuga, <b>swan</b> es cisne y <b>goose</b> es ganso. Ian las enseña con dibujos tranquilos y juegos de saltar y mover los brazos.",
+   "faq": [
+    {
+     "q": "¿A qué edad pueden aprender las palabras del estanque en inglés?",
+     "a": "Esta página está pensada para niños de 2 a 6 años. Los más pequeños empiezan señalando y repitiendo una palabra, como <b>frog</b>, y los mayores ya pueden decir frases cortas como I see a swan."
+    },
+    {
+     "q": "¿Cuántas palabras conviene enseñar al principio?",
+     "a": "Empieza con tres, por ejemplo <b>frog</b>, <b>swan</b> y <b>turtle</b>. Cuando las reconozca sin dudar, agrega una nueva cada pocos días, sin apuro."
+    },
+    {
+     "q": "¿Cómo practico estas palabras en casa?",
+     "a": "Pon hojas de papel en el piso como hojas de nenúfar y salten de una a otra como ranas. En cada hoja, tu hijo dice una palabra, como <b>nest</b> o <b>goose</b>, y celebras cada intento aunque la pronunciación no sea perfecta."
+    }
+   ]
+  },
+  "pt": {
+   "slug": "lagoa-em-ingles",
+   "topic": "Lagoa",
+   "title": "A lagoa em inglês para crianças: 6 palavras com pronúncia | Learn with Ian",
+   "h1": "A lagoa em inglês para crianças",
+   "desc": "Os animais da lagoa em inglês para crianças de 2 a 6 anos: 6 palavras com o significado e como se pronunciam, e um desenho animado grátis para ouvir.",
+   "lead": "Seis palavras da lagoa em inglês, com o que significam e como se falam. Leia a lista com seu filho, assistam ao episódio e repitam juntos.",
+   "words": [
+    {
+     "en": "frog",
+     "tr": "sapo",
+     "say": "fróg"
+    },
+    {
+     "en": "nest",
+     "tr": "ninho",
+     "say": "nést"
+    },
+    {
+     "en": "goose",
+     "tr": "ganso",
+     "say": "gus"
+    },
+    {
+     "en": "swan",
+     "tr": "cisne",
+     "say": "suón"
+    },
+    {
+     "en": "turtle",
+     "tr": "tartaruga",
+     "say": "TÂR-tou"
+    },
+    {
+     "en": "lily pad",
+     "tr": "folha de nenúfar",
+     "say": "LÍ-li péd"
+    }
+   ],
+   "phrases": [
+    [
+     "I see a swan.",
+     "Eu vejo um cisne."
+    ],
+    [
+     "Hop, little frog!",
+     "Pule, sapinho!"
+    ],
+    [
+     "A turtle on a lily pad.",
+     "Uma tartaruga em uma folha de nenúfar."
+    ]
+   ],
+   "tips": [
+    "Pulem como sapos pela sala e digam <b>frog</b> a cada pulo.",
+    "Mexa os braços devagar como asas de cisne e diga <b>swan</b>. Seu filho imita.",
+    "Não corrija a pronúncia. Repita a palavra com calma e continue brincando."
+   ],
+   "answer": "As palavras da lagoa em inglês se dizem assim: <b>frog</b> é sapo, <b>turtle</b> é tartaruga, <b>swan</b> é cisne e <b>goose</b> é ganso. O Ian ensina com desenhos tranquilos e brincadeiras de pular e mexer os braços.",
+   "faq": [
+    {
+     "q": "Com que idade a criança pode aprender as palavras da lagoa em inglês?",
+     "a": "Esta página foi feita para crianças de 2 a 6 anos. Os menores começam apontando e repetindo uma palavra, como <b>frog</b>, e os maiores já conseguem dizer frases curtas como I see a swan."
+    },
+    {
+     "q": "Quantas palavras devo ensinar no começo?",
+     "a": "Comece com três, por exemplo <b>frog</b>, <b>swan</b> e <b>turtle</b>. Quando a criança reconhecer sem hesitar, acrescente uma nova a cada poucos dias, sem pressa."
+    },
+    {
+     "q": "Como praticar essas palavras em casa?",
+     "a": "Coloque folhas de papel no chão como folhas de nenúfar e pulem de uma para outra como sapos. Em cada folha, a criança diz uma palavra, como <b>nest</b> ou <b>goose</b>, e você comemora cada tentativa, mesmo que a pronúncia não saia perfeita."
+    }
+   ]
+  },
+  "fr": {
+   "slug": "etang-en-anglais-pour-enfants",
+   "topic": "Étang",
+   "title": "L'étang en anglais : 6 mots avec prononciation | Learn with Ian",
+   "h1": "L'étang en anglais pour les enfants",
+   "desc": "Les animaux de l'étang en anglais pour les enfants de 2 à 6 ans : 6 mots avec leur sens et leur prononciation, et un dessin animé gratuit.",
+   "lead": "Six mots de l'étang en anglais, avec leur sens et leur prononciation. Lisez la liste avec votre enfant, regardez l'épisode et répétez ensemble.",
+   "words": [
+    {
+     "en": "frog",
+     "tr": "grenouille",
+     "say": "frogue"
+    },
+    {
+     "en": "nest",
+     "tr": "nid",
+     "say": "nèst"
+    },
+    {
+     "en": "goose",
+     "tr": "oie",
+     "say": "gouss"
+    },
+    {
+     "en": "swan",
+     "tr": "cygne",
+     "say": "souonn"
+    },
+    {
+     "en": "turtle",
+     "tr": "tortue",
+     "say": "TEUR-tol"
+    },
+    {
+     "en": "lily pad",
+     "tr": "feuille de nénuphar",
+     "say": "LI-li pad"
+    }
+   ],
+   "phrases": [
+    [
+     "I see a swan.",
+     "Je vois un cygne."
+    ],
+    [
+     "Hop, little frog!",
+     "Saute, petite grenouille !"
+    ],
+    [
+     "A turtle on a lily pad.",
+     "Une tortue sur une feuille de nénuphar."
+    ]
+   ],
+   "tips": [
+    "Sautez comme des grenouilles dans la pièce et dites <b>frog</b> à chaque saut.",
+    "Bougez doucement les bras comme des ailes de cygne et dites <b>swan</b>. Votre enfant vous imite.",
+    "Ne corrigez pas la prononciation. Répétez le mot calmement et continuez à jouer."
+   ],
+   "answer": "Voici les mots de l'étang en anglais : <b>frog</b> veut dire grenouille, <b>turtle</b> tortue, <b>swan</b> cygne et <b>goose</b> oie. Ian les présente avec des dessins calmes et des jeux où l'on saute et où l'on bouge les bras.",
+   "faq": [
+    {
+     "q": "À quel âge peut-on apprendre les mots de l'étang en anglais ?",
+     "a": "Cette page est pensée pour les enfants de 2 à 6 ans. Les plus petits commencent en montrant et en répétant un mot, comme <b>frog</b>, et les plus grands peuvent déjà dire des phrases courtes comme I see a swan."
+    },
+    {
+     "q": "Combien de mots faut-il enseigner au début ?",
+     "a": "Commencez par trois, par exemple <b>frog</b>, <b>swan</b> et <b>turtle</b>. Quand votre enfant les reconnaît sans hésiter, ajoutez-en un nouveau tous les quelques jours, sans vous presser."
+    },
+    {
+     "q": "Comment pratiquer ces mots à la maison ?",
+     "a": "Posez des feuilles de papier par terre comme des feuilles de nénuphar et sautez de l'une à l'autre comme des grenouilles. Sur chaque feuille, votre enfant dit un mot, comme <b>nest</b> ou <b>goose</b>, et vous fêtez chaque essai, même si la prononciation n'est pas parfaite."
+    }
+   ]
+  },
+  "de": {
+   "slug": "teich-auf-englisch-fuer-kinder",
+   "topic": "Teich",
+   "title": "Teich auf Englisch: 6 Wörter mit Aussprache | Learn with Ian",
+   "h1": "Der Teich auf Englisch für Kinder",
+   "desc": "Tiere am Teich auf Englisch für Kinder von 2 bis 6 Jahren: 6 Wörter mit Bedeutung und Aussprache, dazu ein kostenloser Cartoon zum Zuhören.",
+   "lead": "Sechs Wörter rund um den Teich auf Englisch, mit Bedeutung und Aussprache. Lies die Liste mit deinem Kind, schaut euch die Folge an und sprecht gemeinsam nach.",
+   "words": [
+    {
+     "en": "frog",
+     "tr": "Frosch",
+     "say": "frogg"
+    },
+    {
+     "en": "nest",
+     "tr": "Nest",
+     "say": "nest"
+    },
+    {
+     "en": "goose",
+     "tr": "Gans",
+     "say": "guhs"
+    },
+    {
+     "en": "swan",
+     "tr": "Schwan",
+     "say": "swonn"
+    },
+    {
+     "en": "turtle",
+     "tr": "Schildkröte",
+     "say": "TÖR-tl"
+    },
+    {
+     "en": "lily pad",
+     "tr": "Seerosenblatt",
+     "say": "LI-li päd"
+    }
+   ],
+   "phrases": [
+    [
+     "I see a swan.",
+     "Ich sehe einen Schwan."
+    ],
+    [
+     "Hop, little frog!",
+     "Hüpf, kleiner Frosch!"
+    ],
+    [
+     "A turtle on a lily pad.",
+     "Eine Schildkröte auf einem Seerosenblatt."
+    ]
+   ],
+   "tips": [
+    "Hüpft wie Frösche durchs Zimmer und sagt bei jedem Sprung <b>frog</b>.",
+    "Bewege deine Arme langsam wie Schwanenflügel und sag <b>swan</b>. Dein Kind macht es dir nach.",
+    "Verbessere die Aussprache nicht. Sprich das Wort selbst noch einmal in Ruhe und spielt weiter."
+   ],
+   "answer": "Die Wörter rund um den Teich heißen auf Englisch so: <b>frog</b> ist der Frosch, <b>turtle</b> die Schildkröte, <b>swan</b> der Schwan und <b>goose</b> die Gans. Ian zeigt sie mit ruhigen Bildern und Spielen zum Hüpfen und Armebewegen.",
+   "faq": [
+    {
+     "q": "Ab welchem Alter können Kinder die Teich-Wörter auf Englisch lernen?",
+     "a": "Diese Seite ist für Kinder von 2 bis 6 Jahren gedacht. Die Kleinsten zeigen zuerst auf etwas und sprechen ein Wort nach, zum Beispiel <b>frog</b>. Die Größeren können schon kurze Sätze sagen wie I see a swan."
+    },
+    {
+     "q": "Wie viele Wörter sollte ich am Anfang beibringen?",
+     "a": "Fang mit drei an, zum Beispiel <b>frog</b>, <b>swan</b> und <b>turtle</b>. Wenn dein Kind sie sicher erkennt, nimm alle paar Tage ein neues dazu, ganz ohne Eile."
+    },
+    {
+     "q": "Wie übe ich diese Wörter zu Hause?",
+     "a": "Lege Papierblätter als Seerosenblätter auf den Boden und hüpft wie Frösche von einem zum anderen. Auf jedem Blatt sagt dein Kind ein Wort, zum Beispiel <b>nest</b> oder <b>goose</b>. Freu dich über jeden Versuch, auch wenn die Aussprache nicht perfekt ist."
+    }
+   ]
+  },
+  "it": {
+   "slug": "stagno-in-inglese-per-bambini",
+   "topic": "Stagno",
+   "title": "Lo stagno in inglese: 6 parole con pronuncia | Learn with Ian",
+   "h1": "Lo stagno in inglese per bambini",
+   "desc": "Gli animali dello stagno in inglese per bambini da 2 a 6 anni: 6 parole con significato e pronuncia, e un cartone animato gratis per ascoltarle.",
+   "lead": "Sei parole dello stagno in inglese, con il loro significato e la pronuncia. Leggi l'elenco con il tuo bambino, guarda l'episodio e ripetete insieme.",
+   "words": [
+    {
+     "en": "frog",
+     "tr": "rana",
+     "say": "frog"
+    },
+    {
+     "en": "nest",
+     "tr": "nido",
+     "say": "nest"
+    },
+    {
+     "en": "goose",
+     "tr": "oca",
+     "say": "guus"
+    },
+    {
+     "en": "swan",
+     "tr": "cigno",
+     "say": "suon"
+    },
+    {
+     "en": "turtle",
+     "tr": "tartaruga",
+     "say": "TÈR-tol"
+    },
+    {
+     "en": "lily pad",
+     "tr": "foglia di ninfea",
+     "say": "LÌ-li pèd"
+    }
+   ],
+   "phrases": [
+    [
+     "I see a swan.",
+     "Vedo un cigno."
+    ],
+    [
+     "Hop, little frog!",
+     "Salta, ranocchietta!"
+    ],
+    [
+     "A turtle on a lily pad.",
+     "Una tartaruga su una foglia di ninfea."
+    ]
+   ],
+   "tips": [
+    "Saltate come rane per la stanza e dite <b>frog</b> a ogni salto.",
+    "Muovi le braccia piano come ali di cigno e di' <b>swan</b>. Il tuo bambino ti imita.",
+    "Non correggere la pronuncia. Ripeti tu la parola con calma e continua a giocare."
+   ],
+   "answer": "Le parole dello stagno in inglese si dicono così: <b>frog</b> è rana, <b>turtle</b> è tartaruga, <b>swan</b> è cigno e <b>goose</b> è oca. Ian le insegna con disegni tranquilli e giochi per saltare e muovere le braccia.",
+   "faq": [
+    {
+     "q": "A che età si possono imparare le parole dello stagno in inglese?",
+     "a": "Questa pagina è pensata per bambini da 2 a 6 anni. I più piccoli iniziano indicando e ripetendo una parola, come <b>frog</b>, e i più grandi possono già dire frasi brevi come I see a swan."
+    },
+    {
+     "q": "Quante parole conviene insegnare all'inizio?",
+     "a": "Inizia con tre, per esempio <b>frog</b>, <b>swan</b> e <b>turtle</b>. Quando le riconosce senza dubbi, aggiungine una nuova ogni pochi giorni, senza fretta."
+    },
+    {
+     "q": "Come posso esercitare queste parole a casa?",
+     "a": "Metti dei fogli di carta sul pavimento come foglie di ninfea e saltate da uno all'altro come rane. Su ogni foglio il tuo bambino dice una parola, come <b>nest</b> o <b>goose</b>, e tu festeggi ogni tentativo, anche se la pronuncia non è perfetta."
+    }
+   ]
+  }
+ },
+ {
+  "episode": "ian-s-sea-day",
+  "live_from": "2026-12-15",
+  "written_by": "robot",
+  "es": {
+   "slug": "animales-del-mar-en-ingles",
+   "topic": "Animales del mar",
+   "title": "Los animales del mar en inglés para niños: 6 palabras con pronunciación | Learn with Ian",
+   "h1": "Los animales del mar en inglés para niños",
+   "desc": "Los animales del mar en inglés para niños de 2 a 6 años: 6 palabras con su significado y cómo se pronuncian, frases fáciles y un dibujo animado gratis.",
+   "lead": "Seis animales del mar en inglés, con lo que significan y cómo se dicen. Lee la lista con tu hijo, mira el episodio y naden juntos como los animales.",
+   "words": [
+    {
+     "en": "whale",
+     "tr": "ballena",
+     "say": "ueil"
+    },
+    {
+     "en": "dolphin",
+     "tr": "delfín",
+     "say": "DOL-fin"
+    },
+    {
+     "en": "starfish",
+     "tr": "estrella de mar",
+     "say": "ES-tar-fish"
+    },
+    {
+     "en": "octopus",
+     "tr": "pulpo",
+     "say": "OK-to-pus"
+    },
+    {
+     "en": "seahorse",
+     "tr": "caballito de mar",
+     "say": "SI-jors"
+    },
+    {
+     "en": "jellyfish",
+     "tr": "medusa",
+     "say": "YE-li-fish"
+    }
+   ],
+   "phrases": [
+    [
+     "I see a whale.",
+     "Veo una ballena."
+    ],
+    [
+     "The dolphin jumps.",
+     "El delfín salta."
+    ],
+    [
+     "Float like a jellyfish.",
+     "Flota como una medusa."
+    ]
+   ],
+   "tips": [
+    "Di el nombre en inglés y haz el movimiento del animal. Tu hijo te imita y lo repite.",
+    "Infla las mejillas como una <b>whale</b>, salta como un <b>dolphin</b> y mueve ocho brazos como un <b>octopus</b>.",
+    "No corrijas la pronunciación. Repite tú la palabra con calma y sigue jugando."
+   ],
+   "answer": "Los animales del mar en inglés se dicen así: <b>whale</b> es ballena, <b>dolphin</b> es delfín, <b>octopus</b> es pulpo y <b>jellyfish</b> es medusa. Ian los enseña con dibujos tranquilos y juegos de imitar, para que tu hijo los repita con calma.",
+   "faq": [
+    {
+     "q": "¿A qué edad pueden aprender los animales del mar en inglés?",
+     "a": "Esta página está pensada para niños de 2 a 6 años. Los más pequeños empiezan señalando y repitiendo una o dos palabras, y los mayores ya pueden decir frases como I see a whale."
+    },
+    {
+     "q": "¿Cuántas palabras conviene enseñar al principio?",
+     "a": "Empieza con dos o tres, por ejemplo <b>whale</b>, <b>dolphin</b> y <b>starfish</b>. Cuando las reconozca sin dudar, agrega una nueva cada pocos días, sin apuro."
+    },
+    {
+     "q": "¿Cómo practico los animales del mar en inglés en casa?",
+     "a": "Jueguen a ser animales del mar. Tú dices <b>jellyfish</b> y los dos flotan con los brazos suaves; dices <b>dolphin</b> y saltan. Celebra cada intento aunque la pronunciación no sea perfecta."
+    }
+   ]
+  },
+  "pt": {
+   "slug": "animais-do-mar-em-ingles",
+   "topic": "Animais do mar",
+   "title": "Os animais do mar em inglês para crianças: 6 palavras com pronúncia | Learn with Ian",
+   "h1": "Os animais do mar em inglês para crianças",
+   "desc": "Os animais do mar em inglês para crianças de 2 a 6 anos: 6 palavras com o significado e como se pronunciam, frases fáceis e um desenho animado grátis.",
+   "lead": "Seis animais do mar em inglês, com o que significam e como se falam. Leia a lista com seu filho, assistam ao episódio e nadem juntos como os animais.",
+   "words": [
+    {
+     "en": "whale",
+     "tr": "baleia",
+     "say": "uêil"
+    },
+    {
+     "en": "dolphin",
+     "tr": "golfinho",
+     "say": "DÓL-fin"
+    },
+    {
+     "en": "starfish",
+     "tr": "estrela-do-mar",
+     "say": "ES-tar-fish"
+    },
+    {
+     "en": "octopus",
+     "tr": "polvo",
+     "say": "ÓK-to-pus"
+    },
+    {
+     "en": "seahorse",
+     "tr": "cavalo-marinho",
+     "say": "SI-rórs"
+    },
+    {
+     "en": "jellyfish",
+     "tr": "água-viva",
+     "say": "DJÉ-li-fish"
+    }
+   ],
+   "phrases": [
+    [
+     "I see a whale.",
+     "Eu vejo uma baleia."
+    ],
+    [
+     "The dolphin jumps.",
+     "O golfinho pula."
+    ],
+    [
+     "Float like a jellyfish.",
+     "Flutue como uma água-viva."
+    ]
+   ],
+   "tips": [
+    "Fale o nome em inglês e faça o movimento do animal. Seu filho imita e repete.",
+    "Encha as bochechas como uma <b>whale</b>, pule como um <b>dolphin</b> e mexa oito braços como um <b>octopus</b>.",
+    "Não corrija a pronúncia. Repita a palavra com calma e continue brincando."
+   ],
+   "answer": "Os animais do mar em inglês se dizem assim: <b>whale</b> é baleia, <b>dolphin</b> é golfinho, <b>octopus</b> é polvo e <b>jellyfish</b> é água-viva. O Ian ensina com desenhos tranquilos e brincadeiras de imitar, para a criança repetir com calma.",
+   "faq": [
+    {
+     "q": "Com que idade a criança pode aprender os animais do mar em inglês?",
+     "a": "Esta página foi feita para crianças de 2 a 6 anos. Os menores começam apontando e repetindo uma ou duas palavras, e os maiores já conseguem dizer frases como I see a whale."
+    },
+    {
+     "q": "Quantas palavras devo ensinar no começo?",
+     "a": "Comece com duas ou três, por exemplo <b>whale</b>, <b>dolphin</b> e <b>starfish</b>. Quando a criança reconhecer sem hesitar, acrescente uma nova a cada poucos dias, sem pressa."
+    },
+    {
+     "q": "Como praticar os animais do mar em inglês em casa?",
+     "a": "Brinquem de ser animais do mar. Você diz <b>jellyfish</b> e os dois flutuam com os braços moles; diz <b>dolphin</b> e pulam. Comemore cada tentativa, mesmo que a pronúncia não saia perfeita."
+    }
+   ]
+  },
+  "fr": {
+   "slug": "animaux-de-la-mer-en-anglais",
+   "topic": "Animaux de la mer",
+   "title": "Animaux de la mer en anglais : 6 mots à découvrir | Learn with Ian",
+   "h1": "Les animaux de la mer en anglais pour enfants",
+   "desc": "Les animaux de la mer en anglais pour enfants de 2 à 6 ans : 6 mots avec leur sens et leur prononciation, des phrases faciles et un dessin animé gratuit.",
+   "lead": "Six animaux de la mer en anglais, avec leur sens et leur prononciation. Lisez la liste avec votre enfant, regardez l'épisode et nagez ensemble comme les animaux.",
+   "words": [
+    {
+     "en": "whale",
+     "tr": "baleine",
+     "say": "ouéil"
+    },
+    {
+     "en": "dolphin",
+     "tr": "dauphin",
+     "say": "DOL-fine"
+    },
+    {
+     "en": "starfish",
+     "tr": "étoile de mer",
+     "say": "STAR-fiche"
+    },
+    {
+     "en": "octopus",
+     "tr": "pieuvre",
+     "say": "OK-to-pous"
+    },
+    {
+     "en": "seahorse",
+     "tr": "hippocampe",
+     "say": "SI-hors"
+    },
+    {
+     "en": "jellyfish",
+     "tr": "méduse",
+     "say": "DJÈ-li-fiche"
+    }
+   ],
+   "phrases": [
+    [
+     "I see a whale.",
+     "Je vois une baleine."
+    ],
+    [
+     "The dolphin jumps.",
+     "Le dauphin saute."
+    ],
+    [
+     "Float like a jellyfish.",
+     "Flotte comme une méduse."
+    ]
+   ],
+   "tips": [
+    "Dites le nom en anglais et faites le mouvement de l'animal. Votre enfant vous imite et répète le mot.",
+    "Gonflez les joues comme une <b>whale</b>, sautez comme un <b>dolphin</b> et bougez huit bras comme un <b>octopus</b>.",
+    "Ne corrigez pas la prononciation. Répétez le mot calmement et continuez à jouer."
+   ],
+   "answer": "Voici comment se disent les animaux de la mer en anglais : <b>whale</b> veut dire baleine, <b>dolphin</b> veut dire dauphin, <b>octopus</b> veut dire pieuvre et <b>jellyfish</b> veut dire méduse. Ian les présente avec des dessins apaisants et des jeux d'imitation, pour que votre enfant les répète tranquillement.",
+   "faq": [
+    {
+     "q": "À quel âge peut-on apprendre les animaux de la mer en anglais ?",
+     "a": "Cette page est pensée pour les enfants de 2 à 6 ans. Les plus petits commencent en montrant du doigt et en répétant un ou deux mots. Les plus grands peuvent déjà dire des phrases comme I see a whale."
+    },
+    {
+     "q": "Combien de mots faut-il enseigner au début ?",
+     "a": "Commencez par deux ou trois mots, par exemple <b>whale</b>, <b>dolphin</b> et <b>starfish</b>. Quand votre enfant les reconnaît sans hésiter, ajoutez un nouveau mot tous les quelques jours, sans vous presser."
+    },
+    {
+     "q": "Comment pratiquer les animaux de la mer en anglais à la maison ?",
+     "a": "Jouez à être des animaux de la mer. Vous dites <b>jellyfish</b> et vous flottez tous les deux avec des bras tout doux. Vous dites <b>dolphin</b> et vous sautez. Félicitez chaque essai, même si la prononciation n'est pas parfaite."
+    }
+   ]
+  },
+  "de": {
+   "slug": "meerestiere-auf-englisch-fuer-kinder-2",
+   "topic": "Meerestiere",
+   "title": "Meerestiere auf Englisch für Kinder: 6 Wörter | Learn with Ian",
+   "h1": "Meerestiere auf Englisch für Kinder",
+   "desc": "Meerestiere auf Englisch für Kinder von 2 bis 6 Jahren: 6 Wörter mit Bedeutung und Aussprache, einfache Sätze und ein kostenloser Cartoon.",
+   "lead": "Sechs Meerestiere auf Englisch, mit Bedeutung und Aussprache. Lies die Liste mit deinem Kind, schaut euch die Folge an und schwimmt zusammen wie die Tiere.",
+   "words": [
+    {
+     "en": "whale",
+     "tr": "Wal",
+     "say": "wehl"
+    },
+    {
+     "en": "dolphin",
+     "tr": "Delfin",
+     "say": "DOL-fin"
+    },
+    {
+     "en": "starfish",
+     "tr": "Seestern",
+     "say": "STAR-fisch"
+    },
+    {
+     "en": "octopus",
+     "tr": "Krake",
+     "say": "OK-to-pus"
+    },
+    {
+     "en": "seahorse",
+     "tr": "Seepferdchen",
+     "say": "SIE-hors"
+    },
+    {
+     "en": "jellyfish",
+     "tr": "Qualle",
+     "say": "DSCHE-li-fisch"
+    }
+   ],
+   "phrases": [
+    [
+     "I see a whale.",
+     "Ich sehe einen Wal."
+    ],
+    [
+     "The dolphin jumps.",
+     "Der Delfin springt."
+    ],
+    [
+     "Float like a jellyfish.",
+     "Schwebe wie eine Qualle."
+    ]
+   ],
+   "tips": [
+    "Sag den Namen auf Englisch und mach die Bewegung des Tieres. Dein Kind macht dich nach und wiederholt das Wort.",
+    "Puste die Wangen auf wie ein <b>whale</b>, spring wie ein <b>dolphin</b> und wedle mit acht Armen wie ein <b>octopus</b>.",
+    "Verbessere die Aussprache nicht. Sprich das Wort selbst noch einmal ruhig aus und spielt weiter."
+   ],
+   "answer": "Meerestiere heißen auf Englisch so: <b>whale</b> ist Wal, <b>dolphin</b> ist Delfin, <b>octopus</b> ist Krake und <b>jellyfish</b> ist Qualle. Ian zeigt sie mit ruhigen Bildern und Nachahmspielen, damit dein Kind sie in Ruhe nachspricht.",
+   "faq": [
+    {
+     "q": "In welchem Alter können Kinder Meerestiere auf Englisch lernen?",
+     "a": "Diese Seite ist für Kinder von 2 bis 6 Jahren gedacht. Die Kleinsten zeigen auf die Tiere und wiederholen ein oder zwei Wörter. Die Größeren können schon Sätze sagen wie I see a whale."
+    },
+    {
+     "q": "Wie viele Wörter sollte ich am Anfang beibringen?",
+     "a": "Fang mit zwei oder drei Wörtern an, zum Beispiel <b>whale</b>, <b>dolphin</b> und <b>starfish</b>. Wenn dein Kind sie sicher erkennt, nimm alle paar Tage ein neues dazu, ganz ohne Eile."
+    },
+    {
+     "q": "Wie übe ich Meerestiere auf Englisch zu Hause?",
+     "a": "Spielt Meerestiere. Du sagst <b>jellyfish</b> und ihr schwebt beide mit weichen Armen. Du sagst <b>dolphin</b> und ihr springt. Lobe jeden Versuch, auch wenn die Aussprache nicht perfekt ist."
+    }
+   ]
+  },
+  "it": {
+   "slug": "animali-del-mare-in-inglese",
+   "topic": "Animali del mare",
+   "title": "Animali del mare in inglese: 6 parole e pronuncia | Learn with Ian",
+   "h1": "Gli animali del mare in inglese per bambini",
+   "desc": "Gli animali del mare in inglese per bambini da 2 a 6 anni: 6 parole con significato e pronuncia, frasi facili e un cartone animato gratis.",
+   "lead": "Sei animali del mare in inglese, con il loro significato e come si dicono. Leggi la lista con il tuo bambino, guarda l'episodio e nuotate insieme come gli animali.",
+   "words": [
+    {
+     "en": "whale",
+     "tr": "balena",
+     "say": "ueil"
+    },
+    {
+     "en": "dolphin",
+     "tr": "delfino",
+     "say": "DOL-fin"
+    },
+    {
+     "en": "starfish",
+     "tr": "stella marina",
+     "say": "STAR-fisc"
+    },
+    {
+     "en": "octopus",
+     "tr": "polpo",
+     "say": "OK-to-pus"
+    },
+    {
+     "en": "seahorse",
+     "tr": "cavalluccio marino",
+     "say": "SI-ors"
+    },
+    {
+     "en": "jellyfish",
+     "tr": "medusa",
+     "say": "GE-li-fisc"
+    }
+   ],
+   "phrases": [
+    [
+     "I see a whale.",
+     "Vedo una balena."
+    ],
+    [
+     "The dolphin jumps.",
+     "Il delfino salta."
+    ],
+    [
+     "Float like a jellyfish.",
+     "Galleggia come una medusa."
+    ]
+   ],
+   "tips": [
+    "Di' il nome in inglese e fai il movimento dell'animale. Il tuo bambino ti imita e lo ripete.",
+    "Gonfia le guance come una <b>whale</b>, salta come un <b>dolphin</b> e muovi otto braccia come un <b>octopus</b>.",
+    "Non correggere la pronuncia. Ripeti tu la parola con calma e continua a giocare."
+   ],
+   "answer": "Gli animali del mare in inglese si dicono così: <b>whale</b> è balena, <b>dolphin</b> è delfino, <b>octopus</b> è polpo e <b>jellyfish</b> è medusa. Ian li insegna con disegni tranquilli e giochi di imitazione, perché il tuo bambino li ripeta con calma.",
+   "faq": [
+    {
+     "q": "A che età si possono imparare gli animali del mare in inglese?",
+     "a": "Questa pagina è pensata per bambini da 2 a 6 anni. I più piccoli iniziano indicando e ripetendo una o due parole, i più grandi sanno già dire frasi come I see a whale."
+    },
+    {
+     "q": "Quante parole conviene insegnare all'inizio?",
+     "a": "Comincia con due o tre, per esempio <b>whale</b>, <b>dolphin</b> e <b>starfish</b>. Quando le riconosce senza dubbi, aggiungine una nuova ogni pochi giorni, senza fretta."
+    },
+    {
+     "q": "Come posso praticare gli animali del mare in inglese a casa?",
+     "a": "Giocate a fare gli animali del mare. Tu dici <b>jellyfish</b> e tutti e due galleggiate con le braccia morbide; dici <b>dolphin</b> e saltate. Festeggia ogni tentativo, anche se la pronuncia non è perfetta."
+    }
+   ]
+  }
+ },
+ {
+  "episode": "ian-s-kite-day",
+  "group": "picnic",
+  "live_from": "2026-12-15",
+  "written_by": "robot",
+  "es": {
+   "slug": "picnic-en-ingles",
+   "topic": "Picnic",
+   "title": "Picnic en inglés para niños: 8 palabras con pronunciación | Learn with Ian",
+   "h1": "Picnic en inglés para niños",
+   "desc": "El picnic en inglés para niños de 2 a 6 años: 8 palabras con su significado y cómo se pronuncian, frases fáciles y un dibujo animado gratis para escucharlas.",
+   "lead": "Ocho palabras de un día de picnic en inglés, con lo que significan y cómo se dicen. Lee la lista con tu hijo, mira el episodio y repitan juntos.",
+   "words": [
+    {
+     "en": "sun",
+     "tr": "sol",
+     "say": "san"
+    },
+    {
+     "en": "apple",
+     "tr": "manzana",
+     "say": "Á-pol"
+    },
+    {
+     "en": "juice",
+     "tr": "jugo",
+     "say": "yus"
+    },
+    {
+     "en": "grass",
+     "tr": "pasto",
+     "say": "gras"
+    },
+    {
+     "en": "basket",
+     "tr": "canasta",
+     "say": "BÁS-kit"
+    },
+    {
+     "en": "blanket",
+     "tr": "manta",
+     "say": "BLÁN-kit"
+    },
+    {
+     "en": "sandwich",
+     "tr": "sándwich",
+     "say": "SÁND-uich"
+    },
+    {
+     "en": "napkin",
+     "tr": "servilleta",
+     "say": "NÁP-kin"
+    }
+   ],
+   "phrases": [
+    [
+     "I see the sun.",
+     "Veo el sol."
+    ],
+    [
+     "I eat a sandwich.",
+     "Como un sándwich."
+    ],
+    [
+     "The blanket is on the grass.",
+     "La manta está sobre el pasto."
+    ]
+   ],
+   "tips": [
+    "Cuando coman algo, di la palabra en inglés: <b>apple</b>, <b>juice</b>. Tu hijo la repite.",
+    "Si salen al parque o al patio, señala el cielo y di <b>sun</b>. Después señala el suelo y di <b>grass</b>.",
+    "Haz un picnic imaginario en casa. Tu hijo pone la <b>blanket</b> y tú dices qué hay en la <b>basket</b>."
+   ],
+   "answer": "Las palabras del picnic en inglés se dicen así: <b>blanket</b> es manta, <b>basket</b> es canasta, <b>sandwich</b> es sándwich y <b>juice</b> es jugo. Ian las enseña con dibujos y frases cortas, para que tu hijo las repita con calma.",
+   "faq": [
+    {
+     "q": "¿A qué edad pueden aprender las palabras del picnic en inglés?",
+     "a": "Esta página está pensada para niños de 2 a 6 años. Los más pequeños empiezan repitiendo una o dos palabras, como <b>sun</b> o <b>apple</b>, y los mayores ya pueden decir frases cortas."
+    },
+    {
+     "q": "¿Con qué palabras conviene empezar?",
+     "a": "Empieza con las más fáciles: <b>sun</b>, <b>apple</b> y <b>juice</b>. Cuando tu hijo las diga sin dudar, agrega <b>grass</b> o <b>basket</b>, sin apuro."
+    },
+    {
+     "q": "¿Cómo practico el vocabulario del picnic en casa?",
+     "a": "Jueguen a un picnic en la sala o en el patio. Nombra cada cosa en inglés mientras la señalan y celebra cada intento de tu hijo, aunque la pronunciación no sea perfecta."
+    }
+   ]
+  },
+  "pt": {
+   "slug": "piquenique-em-ingles",
+   "topic": "Piquenique",
+   "title": "Piquenique em inglês para crianças: 8 palavras com pronúncia | Learn with Ian",
+   "h1": "Piquenique em inglês para crianças",
+   "desc": "O piquenique em inglês para crianças de 2 a 6 anos: 8 palavras com o significado e como se pronunciam, frases fáceis e um desenho animado grátis para ouvir.",
+   "lead": "Oito palavras de um dia de piquenique em inglês, com o que significam e como se falam. Leia a lista com seu filho, assistam ao episódio e repitam juntos.",
+   "words": [
+    {
+     "en": "sun",
+     "tr": "sol",
+     "say": "sân"
+    },
+    {
+     "en": "apple",
+     "tr": "maçã",
+     "say": "Â-pou"
+    },
+    {
+     "en": "juice",
+     "tr": "suco",
+     "say": "djus"
+    },
+    {
+     "en": "grass",
+     "tr": "grama",
+     "say": "grés"
+    },
+    {
+     "en": "basket",
+     "tr": "cesta",
+     "say": "BÉS-kit"
+    },
+    {
+     "en": "blanket",
+     "tr": "manta",
+     "say": "BLÂN-kit"
+    },
+    {
+     "en": "sandwich",
+     "tr": "sanduíche",
+     "say": "SÂN-duitch"
+    },
+    {
+     "en": "napkin",
+     "tr": "guardanapo",
+     "say": "NÉP-kin"
+    }
+   ],
+   "phrases": [
+    [
+     "I see the sun.",
+     "Eu vejo o sol."
+    ],
+    [
+     "I eat a sandwich.",
+     "Eu como um sanduíche."
+    ],
+    [
+     "The blanket is on the grass.",
+     "A manta está na grama."
+    ]
+   ],
+   "tips": [
+    "Na hora do lanche, fale a palavra em inglês: <b>apple</b>, <b>juice</b>. Seu filho repete.",
+    "Se forem ao parque ou ao quintal, aponte para o céu e diga <b>sun</b>. Depois aponte para o chão e diga <b>grass</b>.",
+    "Façam um piquenique de faz de conta em casa. Seu filho estende a <b>blanket</b> e você diz o que tem na <b>basket</b>."
+   ],
+   "answer": "As palavras do piquenique em inglês se dizem assim: <b>blanket</b> é manta, <b>basket</b> é cesta, <b>sandwich</b> é sanduíche e <b>juice</b> é suco. O Ian ensina com desenhos e frases curtas, para a criança repetir com calma.",
+   "faq": [
+    {
+     "q": "Com que idade a criança pode aprender as palavras do piquenique em inglês?",
+     "a": "Esta página foi feita para crianças de 2 a 6 anos. Os menores começam repetindo uma ou duas palavras, como <b>sun</b> ou <b>apple</b>, e os maiores já conseguem dizer frases curtas."
+    },
+    {
+     "q": "Com quais palavras devo começar?",
+     "a": "Comece pelas mais fáceis: <b>sun</b>, <b>apple</b> e <b>juice</b>. Quando a criança disser sem hesitar, acrescente <b>grass</b> ou <b>basket</b>, sem pressa."
+    },
+    {
+     "q": "Como praticar o vocabulário do piquenique em casa?",
+     "a": "Brinquem de piquenique na sala ou no quintal. Diga cada coisa em inglês enquanto vocês apontam, e comemore cada tentativa da criança, mesmo que a pronúncia não saia perfeita."
+    }
+   ]
+  },
+  "fr": {
+   "slug": "pique-nique-en-anglais-pour-enfants",
+   "topic": "Pique-nique",
+   "title": "Pique-nique en anglais : 8 mots et prononciation | Learn with Ian",
+   "h1": "Le pique-nique en anglais pour enfants",
+   "desc": "Le pique-nique en anglais pour enfants de 2 à 6 ans : 8 mots avec leur sens et leur prononciation, des phrases faciles et un dessin animé gratuit.",
+   "lead": "Huit mots d'une journée de pique-nique en anglais, avec leur sens et leur prononciation. Lisez la liste avec votre enfant, regardez l'épisode et répétez ensemble.",
+   "words": [
+    {
+     "en": "sun",
+     "tr": "soleil",
+     "say": "sann"
+    },
+    {
+     "en": "apple",
+     "tr": "pomme",
+     "say": "A-peul"
+    },
+    {
+     "en": "juice",
+     "tr": "jus",
+     "say": "djouss"
+    },
+    {
+     "en": "grass",
+     "tr": "herbe",
+     "say": "grass"
+    },
+    {
+     "en": "basket",
+     "tr": "panier",
+     "say": "BASS-kit"
+    },
+    {
+     "en": "blanket",
+     "tr": "couverture",
+     "say": "BLANG-kit"
+    },
+    {
+     "en": "sandwich",
+     "tr": "sandwich",
+     "say": "SAND-ouitch"
+    },
+    {
+     "en": "napkin",
+     "tr": "serviette",
+     "say": "NAP-kine"
+    }
+   ],
+   "phrases": [
+    [
+     "I see the sun.",
+     "Je vois le soleil."
+    ],
+    [
+     "I eat a sandwich.",
+     "Je mange un sandwich."
+    ],
+    [
+     "The blanket is on the grass.",
+     "La couverture est sur l'herbe."
+    ]
+   ],
+   "tips": [
+    "Quand votre enfant mange, dites le mot en anglais : <b>apple</b>, <b>juice</b>. Il le répète.",
+    "Si vous sortez au parc ou dans le jardin, montrez le ciel et dites <b>sun</b>. Montrez ensuite le sol et dites <b>grass</b>.",
+    "Faites un pique-nique imaginaire à la maison. Votre enfant installe la <b>blanket</b> et vous dites ce qu'il y a dans le <b>basket</b>."
+   ],
+   "answer": "Les mots du pique-nique en anglais se disent ainsi : <b>blanket</b> veut dire couverture, <b>basket</b> panier, <b>sandwich</b> sandwich et <b>juice</b> jus. Ian les enseigne avec des images et des phrases courtes, pour que votre enfant les répète tranquillement.",
+   "faq": [
+    {
+     "q": "À quel âge peut-on apprendre les mots du pique-nique en anglais ?",
+     "a": "Cette page est pensée pour les enfants de 2 à 6 ans. Les plus petits commencent par répéter un ou deux mots, comme <b>sun</b> ou <b>apple</b>, et les plus grands peuvent déjà dire des phrases courtes."
+    },
+    {
+     "q": "Par quels mots faut-il commencer ?",
+     "a": "Commencez par les plus faciles : <b>sun</b>, <b>apple</b> et <b>juice</b>. Quand votre enfant les dit sans hésiter, ajoutez <b>grass</b> ou <b>basket</b>, sans vous presser."
+    },
+    {
+     "q": "Comment pratiquer le vocabulaire du pique-nique à la maison ?",
+     "a": "Jouez à un pique-nique au salon ou dans le jardin. Nommez chaque objet en anglais en le montrant, et félicitez chaque essai de votre enfant, même si la prononciation n'est pas parfaite."
+    }
+   ]
+  },
+  "de": {
+   "slug": "picknick-auf-englisch-fuer-kinder",
+   "topic": "Picknick",
+   "title": "Picknick auf Englisch: 8 Wörter mit Aussprache | Learn with Ian",
+   "h1": "Picknick auf Englisch für Kinder",
+   "desc": "Picknick auf Englisch für Kinder von 2 bis 6 Jahren: 8 Wörter mit Bedeutung und Aussprache, einfache Sätze und ein kostenloser Cartoon zum Zuhören.",
+   "lead": "Acht Wörter für einen Picknicktag auf Englisch, mit Bedeutung und Aussprache. Lies die Liste mit deinem Kind, seht euch die Folge an und sprecht gemeinsam nach.",
+   "words": [
+    {
+     "en": "sun",
+     "tr": "Sonne",
+     "say": "ßan"
+    },
+    {
+     "en": "apple",
+     "tr": "Apfel",
+     "say": "Ä-pel"
+    },
+    {
+     "en": "juice",
+     "tr": "Saft",
+     "say": "dschuhs"
+    },
+    {
+     "en": "grass",
+     "tr": "Gras",
+     "say": "gräs"
+    },
+    {
+     "en": "basket",
+     "tr": "Korb",
+     "say": "BÄS-kit"
+    },
+    {
+     "en": "blanket",
+     "tr": "Decke",
+     "say": "BLÄNG-kit"
+    },
+    {
+     "en": "sandwich",
+     "tr": "Sandwich",
+     "say": "SÄND-witsch"
+    },
+    {
+     "en": "napkin",
+     "tr": "Serviette",
+     "say": "NÄP-kin"
+    }
+   ],
+   "phrases": [
+    [
+     "I see the sun.",
+     "Ich sehe die Sonne."
+    ],
+    [
+     "I eat a sandwich.",
+     "Ich esse ein Sandwich."
+    ],
+    [
+     "The blanket is on the grass.",
+     "Die Decke liegt auf dem Gras."
+    ]
+   ],
+   "tips": [
+    "Wenn ihr etwas esst, sag das Wort auf Englisch: <b>apple</b>, <b>juice</b>. Dein Kind spricht es nach.",
+    "Wenn ihr in den Park oder in den Garten geht, zeig zum Himmel und sag <b>sun</b>. Zeig danach auf den Boden und sag <b>grass</b>.",
+    "Macht zu Hause ein Fantasie-Picknick. Dein Kind legt die <b>blanket</b> aus und du sagst, was in der <b>basket</b> ist."
+   ],
+   "answer": "Die Wörter für das Picknick auf Englisch sagt man so: <b>blanket</b> heißt Decke, <b>basket</b> heißt Korb, <b>sandwich</b> heißt Sandwich und <b>juice</b> heißt Saft. Ian zeigt sie mit Bildern und kurzen Sätzen, damit dein Kind sie in Ruhe nachspricht.",
+   "faq": [
+    {
+     "q": "Ab welchem Alter können Kinder die Wörter für das Picknick auf Englisch lernen?",
+     "a": "Diese Seite ist für Kinder von 2 bis 6 Jahren gedacht. Die Kleinsten fangen damit an, ein oder zwei Wörter nachzusprechen, zum Beispiel <b>sun</b> oder <b>apple</b>. Die Größeren können schon kurze Sätze sagen."
+    },
+    {
+     "q": "Mit welchen Wörtern fängt man am besten an?",
+     "a": "Fang mit den leichtesten an: <b>sun</b>, <b>apple</b> und <b>juice</b>. Wenn dein Kind sie ohne Zögern sagt, nimm <b>grass</b> oder <b>basket</b> dazu. Lass dir dabei Zeit."
+    },
+    {
+     "q": "Wie übe ich den Wortschatz zum Picknick zu Hause?",
+     "a": "Spielt ein Picknick im Wohnzimmer oder im Garten. Nenne jedes Ding auf Englisch, während ihr darauf zeigt, und freu dich über jeden Versuch deines Kindes, auch wenn die Aussprache nicht perfekt ist."
+    }
+   ]
+  },
+  "it": {
+   "slug": "picnic-in-inglese-per-bambini",
+   "topic": "Picnic",
+   "title": "Picnic in inglese per bambini: 8 parole e pronuncia | Learn with Ian",
+   "h1": "Picnic in inglese per bambini",
+   "desc": "Il picnic in inglese per bambini da 2 a 6 anni: 8 parole con significato e pronuncia, frasi facili e un cartone animato gratis per ascoltarle.",
+   "lead": "Otto parole di una giornata di picnic in inglese, con il loro significato e il modo di dirle. Leggi la lista con il tuo bambino, guarda l'episodio e ripetete insieme.",
+   "words": [
+    {
+     "en": "sun",
+     "tr": "sole",
+     "say": "san"
+    },
+    {
+     "en": "apple",
+     "tr": "mela",
+     "say": "ÈP-ol"
+    },
+    {
+     "en": "juice",
+     "tr": "succo",
+     "say": "giùs"
+    },
+    {
+     "en": "grass",
+     "tr": "erba",
+     "say": "gras"
+    },
+    {
+     "en": "basket",
+     "tr": "cestino",
+     "say": "BÀ-skit"
+    },
+    {
+     "en": "blanket",
+     "tr": "coperta",
+     "say": "BLÈNG-kit"
+    },
+    {
+     "en": "sandwich",
+     "tr": "panino",
+     "say": "SÈND-uich"
+    },
+    {
+     "en": "napkin",
+     "tr": "tovagliolo",
+     "say": "NÈP-kin"
+    }
+   ],
+   "phrases": [
+    [
+     "I see the sun.",
+     "Vedo il sole."
+    ],
+    [
+     "I eat a sandwich.",
+     "Mangio un panino."
+    ],
+    [
+     "The blanket is on the grass.",
+     "La coperta è sull'erba."
+    ]
+   ],
+   "tips": [
+    "Quando mangiate qualcosa, di' la parola in inglese: <b>apple</b>, <b>juice</b>. Il tuo bambino la ripete.",
+    "Se uscite al parco o in giardino, indica il cielo e di' <b>sun</b>. Poi indica per terra e di' <b>grass</b>.",
+    "Fate un picnic immaginario a casa. Il tuo bambino mette la <b>blanket</b> e tu dici cosa c'è nella <b>basket</b>."
+   ],
+   "answer": "Le parole del picnic in inglese si dicono così: <b>blanket</b> è coperta, <b>basket</b> è cestino, <b>sandwich</b> è panino e <b>juice</b> è succo. Ian le insegna con disegni e frasi brevi, perché il tuo bambino le ripeta con calma.",
+   "faq": [
+    {
+     "q": "A che età si possono imparare le parole del picnic in inglese?",
+     "a": "Questa pagina è pensata per bambini da 2 a 6 anni. I più piccoli iniziano ripetendo una o due parole, come <b>sun</b> o <b>apple</b>, e i più grandi sanno già dire frasi brevi."
+    },
+    {
+     "q": "Con quali parole conviene iniziare?",
+     "a": "Inizia dalle più facili: <b>sun</b>, <b>apple</b> e <b>juice</b>. Quando il tuo bambino le dice senza esitare, aggiungi <b>grass</b> o <b>basket</b>, senza fretta."
+    },
+    {
+     "q": "Come posso fare pratica con il vocabolario del picnic a casa?",
+     "a": "Fate un picnic in salotto o in giardino. Nomina ogni cosa in inglese mentre la indicate e festeggia ogni tentativo del tuo bambino, anche se la pronuncia non è perfetta."
+    }
+   ]
+  }
+ },
+ {
+  "episode": "ian-s-toast-and-jam",
+  "group": "bakery",
+  "live_from": "2026-12-15",
+  "written_by": "robot",
+  "es": {
+   "slug": "panaderia-en-ingles",
+   "topic": "Panadería",
+   "title": "La panadería en inglés para niños: 8 palabras con pronunciación | Learn with Ian",
+   "h1": "La panadería en inglés para niños",
+   "desc": "La panadería en inglés para niños de 2 a 6 años: 8 palabras con su significado y cómo se pronuncian, frases fáciles y un dibujo animado gratis para escucharlas.",
+   "lead": "Ocho palabras de la panadería en inglés, con lo que significan y cómo se dicen. Lee la lista con tu hijo, mira el episodio y repitan juntos.",
+   "words": [
+    {
+     "en": "cake",
+     "tr": "pastel",
+     "say": "keik"
+    },
+    {
+     "en": "bread",
+     "tr": "pan",
+     "say": "bred"
+    },
+    {
+     "en": "pie",
+     "tr": "tarta",
+     "say": "pai"
+    },
+    {
+     "en": "bun",
+     "tr": "panecillo",
+     "say": "ban"
+    },
+    {
+     "en": "cookie",
+     "tr": "galleta",
+     "say": "KU-ki"
+    },
+    {
+     "en": "oven",
+     "tr": "horno",
+     "say": "Á-ven"
+    },
+    {
+     "en": "flour",
+     "tr": "harina",
+     "say": "FLÁU-er"
+    },
+    {
+     "en": "baker",
+     "tr": "panadero",
+     "say": "BEI-ker"
+    }
+   ],
+   "phrases": [
+    [
+     "I like bread.",
+     "Me gusta el pan."
+    ],
+    [
+     "The cake is in the oven.",
+     "El pastel está en el horno."
+    ],
+    [
+     "The baker has a cookie.",
+     "El panadero tiene una galleta."
+    ]
+   ],
+   "tips": [
+    "Di la palabra en inglés y señala el pan, las galletas o el horno cuando los veas. Tu hijo la repite.",
+    "Cuando coman pan en casa, di <b>bread</b> y deja que tu hijo lo repita antes de morder.",
+    "No corrijas la pronunciación. Repite tú la palabra con calma y sigue jugando."
+   ],
+   "answer": "Las palabras de la panadería en inglés se dicen así: <b>bread</b> es pan, <b>cake</b> es pastel, <b>cookie</b> es galleta y <b>oven</b> es horno. Ian las enseña con dibujos y frases cortas, para que tu hijo las repita con calma.",
+   "faq": [
+    {
+     "q": "¿A qué edad pueden aprender las palabras de la panadería en inglés?",
+     "a": "Esta página está pensada para niños de 2 a 6 años. Los más pequeños empiezan repitiendo una o dos palabras, como <b>cake</b> o <b>bread</b>, y los mayores ya pueden decir frases como I like bread."
+    },
+    {
+     "q": "¿Cuántas palabras conviene enseñar al principio?",
+     "a": "Empieza con tres o cuatro, por ejemplo <b>bread</b>, <b>cake</b>, <b>cookie</b> y <b>oven</b>. Cuando las reconozca sin dudar, agrega una nueva cada pocos días, sin apuro."
+    },
+    {
+     "q": "¿Cómo practico estas palabras en inglés en casa?",
+     "a": "Aprovecha la hora de la merienda. Muestra un pan o una galleta y di <b>bread</b> o <b>cookie</b>. Deja que tu hijo repita y celebra cada intento aunque la pronunciación no sea perfecta."
+    }
+   ]
+  },
+  "pt": {
+   "slug": "padaria-em-ingles",
+   "topic": "Padaria",
+   "title": "A padaria em inglês para crianças: 8 palavras com pronúncia | Learn with Ian",
+   "h1": "A padaria em inglês para crianças",
+   "desc": "A padaria em inglês para crianças de 2 a 6 anos: 8 palavras com o significado e como se pronunciam, frases fáceis e um desenho animado grátis para ouvir.",
+   "lead": "Oito palavras da padaria em inglês, com o que significam e como se falam. Leia a lista com seu filho, assistam ao episódio e repitam juntos.",
+   "words": [
+    {
+     "en": "cake",
+     "tr": "bolo",
+     "say": "kêik"
+    },
+    {
+     "en": "bread",
+     "tr": "pão",
+     "say": "bréd"
+    },
+    {
+     "en": "pie",
+     "tr": "torta",
+     "say": "pái"
+    },
+    {
+     "en": "bun",
+     "tr": "pãozinho",
+     "say": "bân"
+    },
+    {
+     "en": "cookie",
+     "tr": "biscoito",
+     "say": "KÚ-ki"
+    },
+    {
+     "en": "oven",
+     "tr": "forno",
+     "say": "Â-ven"
+    },
+    {
+     "en": "flour",
+     "tr": "farinha",
+     "say": "FLÁU-er"
+    },
+    {
+     "en": "baker",
+     "tr": "padeiro",
+     "say": "BÊI-quer"
+    }
+   ],
+   "phrases": [
+    [
+     "I like bread.",
+     "Eu gosto de pão."
+    ],
+    [
+     "The cake is in the oven.",
+     "O bolo está no forno."
+    ],
+    [
+     "The baker has a cookie.",
+     "O padeiro tem um biscoito."
+    ]
+   ],
+   "tips": [
+    "Fale a palavra em inglês e aponte para o pão, os biscoitos ou o forno quando vir. Seu filho repete.",
+    "Na hora do lanche, diga <b>bread</b> e deixe seu filho repetir antes de dar a primeira mordida.",
+    "Não corrija a pronúncia. Repita a palavra com calma e continue brincando."
+   ],
+   "answer": "As palavras da padaria em inglês se dizem assim: <b>bread</b> é pão, <b>cake</b> é bolo, <b>cookie</b> é biscoito e <b>oven</b> é forno. O Ian ensina com desenhos e frases curtas, para a criança repetir com calma.",
+   "faq": [
+    {
+     "q": "Com que idade a criança pode aprender as palavras da padaria em inglês?",
+     "a": "Esta página foi feita para crianças de 2 a 6 anos. Os menores começam repetindo uma ou duas palavras, como <b>cake</b> ou <b>bread</b>, e os maiores já conseguem dizer frases como I like bread."
+    },
+    {
+     "q": "Quantas palavras devo ensinar no começo?",
+     "a": "Comece com três ou quatro, por exemplo <b>bread</b>, <b>cake</b>, <b>cookie</b> e <b>oven</b>. Quando a criança reconhecer sem hesitar, acrescente uma palavra nova a cada poucos dias, sem pressa."
+    },
+    {
+     "q": "Como praticar essas palavras em inglês em casa?",
+     "a": "Aproveite a hora do lanche. Mostre um pão ou um biscoito e diga <b>bread</b> ou <b>cookie</b>. Deixe a criança repetir e comemore cada tentativa, mesmo que a pronúncia não saia perfeita."
+    }
+   ]
+  },
+  "fr": {
+   "slug": "boulangerie-en-anglais-pour-enfants",
+   "topic": "Boulangerie",
+   "title": "La boulangerie en anglais : 8 mots et prononciation | Learn with Ian",
+   "h1": "La boulangerie en anglais pour les enfants",
+   "desc": "La boulangerie en anglais pour les enfants de 2 à 6 ans : 8 mots avec leur sens et leur prononciation, des phrases faciles et un dessin animé gratuit.",
+   "lead": "Huit mots de la boulangerie en anglais, avec leur sens et leur prononciation. Lisez la liste avec votre enfant, regardez l'épisode et répétez ensemble.",
+   "words": [
+    {
+     "en": "cake",
+     "tr": "gâteau",
+     "say": "kéïk"
+    },
+    {
+     "en": "bread",
+     "tr": "pain",
+     "say": "brèd"
+    },
+    {
+     "en": "pie",
+     "tr": "tarte",
+     "say": "paï"
+    },
+    {
+     "en": "bun",
+     "tr": "petit pain",
+     "say": "beune"
+    },
+    {
+     "en": "cookie",
+     "tr": "biscuit",
+     "say": "KOU-ki"
+    },
+    {
+     "en": "oven",
+     "tr": "four",
+     "say": "EU-vène"
+    },
+    {
+     "en": "flour",
+     "tr": "farine",
+     "say": "FLAOU-eur"
+    },
+    {
+     "en": "baker",
+     "tr": "boulanger",
+     "say": "BÉÏ-keur"
+    }
+   ],
+   "phrases": [
+    [
+     "I like bread.",
+     "J'aime le pain."
+    ],
+    [
+     "The cake is in the oven.",
+     "Le gâteau est dans le four."
+    ],
+    [
+     "The baker has a cookie.",
+     "Le boulanger a un biscuit."
+    ]
+   ],
+   "tips": [
+    "Dites le mot en anglais et montrez du doigt le pain, les biscuits ou le four quand vous les voyez. Votre enfant le répète.",
+    "Quand vous mangez du pain à la maison, dites <b>bread</b> et laissez votre enfant le répéter avant de croquer.",
+    "Ne corrigez pas la prononciation. Répétez le mot calmement et continuez à jouer."
+   ],
+   "answer": "Voici les mots de la boulangerie en anglais : <b>bread</b> veut dire pain, <b>cake</b> gâteau, <b>cookie</b> biscuit et <b>oven</b> four. Ian les enseigne avec des images et des phrases courtes, pour que votre enfant les répète sans se presser.",
+   "faq": [
+    {
+     "q": "À partir de quel âge peut-on apprendre les mots de la boulangerie en anglais ?",
+     "a": "Cette page est pensée pour les enfants de 2 à 6 ans. Les plus petits commencent par répéter un ou deux mots, comme <b>cake</b> ou <b>bread</b>, et les plus grands peuvent déjà dire des phrases comme I like bread."
+    },
+    {
+     "q": "Combien de mots faut-il enseigner au début ?",
+     "a": "Commencez par trois ou quatre, par exemple <b>bread</b>, <b>cake</b>, <b>cookie</b> et <b>oven</b>. Quand votre enfant les reconnaît sans hésiter, ajoutez-en un nouveau tous les quelques jours, sans vous presser."
+    },
+    {
+     "q": "Comment pratiquer ces mots en anglais à la maison ?",
+     "a": "Profitez du goûter. Montrez un morceau de pain ou un biscuit et dites <b>bread</b> ou <b>cookie</b>. Laissez votre enfant répéter et félicitez chaque essai, même si la prononciation n'est pas parfaite."
+    }
+   ]
+  },
+  "de": {
+   "slug": "baeckerei-auf-englisch-fuer-kinder",
+   "topic": "Bäckerei",
+   "title": "Bäckerei auf Englisch: 8 Wörter mit Aussprache | Learn with Ian",
+   "h1": "Die Bäckerei auf Englisch für Kinder",
+   "desc": "Die Bäckerei auf Englisch für Kinder von 2 bis 6 Jahren: 8 Wörter mit Bedeutung und Aussprache, einfache Sätze und ein kostenloser Cartoon.",
+   "lead": "Acht Wörter aus der Bäckerei auf Englisch, mit Bedeutung und Aussprache. Lies die Liste mit deinem Kind, schau die Folge an und sprecht gemeinsam nach.",
+   "words": [
+    {
+     "en": "cake",
+     "tr": "Kuchen",
+     "say": "keik"
+    },
+    {
+     "en": "bread",
+     "tr": "Brot",
+     "say": "bred"
+    },
+    {
+     "en": "pie",
+     "tr": "Obstkuchen",
+     "say": "pai"
+    },
+    {
+     "en": "bun",
+     "tr": "Brötchen",
+     "say": "bann"
+    },
+    {
+     "en": "cookie",
+     "tr": "Keks",
+     "say": "KU-ki"
+    },
+    {
+     "en": "oven",
+     "tr": "Backofen",
+     "say": "A-wen"
+    },
+    {
+     "en": "flour",
+     "tr": "Mehl",
+     "say": "FLAU-er"
+    },
+    {
+     "en": "baker",
+     "tr": "Bäcker",
+     "say": "BEI-ker"
+    }
+   ],
+   "phrases": [
+    [
+     "I like bread.",
+     "Ich mag Brot."
+    ],
+    [
+     "The cake is in the oven.",
+     "Der Kuchen ist im Backofen."
+    ],
+    [
+     "The baker has a cookie.",
+     "Der Bäcker hat einen Keks."
+    ]
+   ],
+   "tips": [
+    "Sag das Wort auf Englisch und zeig auf das Brot, die Kekse oder den Backofen, wenn du sie siehst. Dein Kind wiederholt es.",
+    "Wenn ihr zu Hause Brot esst, sag <b>bread</b> und lass dein Kind das Wort wiederholen, bevor es abbeißt.",
+    "Verbessere die Aussprache nicht. Sag das Wort noch einmal in Ruhe und spielt einfach weiter."
+   ],
+   "answer": "So sagt man die Wörter aus der Bäckerei auf Englisch: <b>bread</b> ist Brot, <b>cake</b> ist Kuchen, <b>cookie</b> ist Keks und <b>oven</b> ist Backofen. Ian zeigt sie mit Bildern und kurzen Sätzen, damit dein Kind sie in Ruhe nachsprechen kann.",
+   "faq": [
+    {
+     "q": "Ab welchem Alter können Kinder die Wörter aus der Bäckerei auf Englisch lernen?",
+     "a": "Diese Seite ist für Kinder von 2 bis 6 Jahren gedacht. Die Kleinsten wiederholen ein oder zwei Wörter, zum Beispiel <b>cake</b> oder <b>bread</b>. Die Größeren können schon Sätze sagen wie I like bread."
+    },
+    {
+     "q": "Wie viele Wörter sollte ich am Anfang beibringen?",
+     "a": "Fang mit drei oder vier Wörtern an, zum Beispiel <b>bread</b>, <b>cake</b>, <b>cookie</b> und <b>oven</b>. Wenn dein Kind sie sicher erkennt, nimm alle paar Tage ein neues Wort dazu, ganz ohne Eile."
+    },
+    {
+     "q": "Wie übe ich diese Wörter zu Hause auf Englisch?",
+     "a": "Nutze die Zeit für den Snack. Zeig ein Brot oder einen Keks und sag <b>bread</b> oder <b>cookie</b>. Lass dein Kind nachsprechen und freu dich über jeden Versuch, auch wenn die Aussprache nicht perfekt ist."
+    }
+   ]
+  },
+  "it": {
+   "slug": "panetteria-in-inglese-per-bambini",
+   "topic": "Panetteria",
+   "title": "La panetteria in inglese: 8 parole con pronuncia | Learn with Ian",
+   "h1": "La panetteria in inglese per bambini",
+   "desc": "La panetteria in inglese per bambini da 2 a 6 anni: 8 parole con significato e pronuncia, frasi facili e un cartone animato gratis per ascoltarle.",
+   "lead": "Otto parole della panetteria in inglese, con il loro significato e come si pronunciano. Leggi la lista con il tuo bambino, guarda l'episodio e ripetete insieme.",
+   "words": [
+    {
+     "en": "cake",
+     "tr": "torta",
+     "say": "keik"
+    },
+    {
+     "en": "bread",
+     "tr": "pane",
+     "say": "bred"
+    },
+    {
+     "en": "pie",
+     "tr": "crostata",
+     "say": "pai"
+    },
+    {
+     "en": "bun",
+     "tr": "panino dolce",
+     "say": "ban"
+    },
+    {
+     "en": "cookie",
+     "tr": "biscotto",
+     "say": "CU-ki"
+    },
+    {
+     "en": "oven",
+     "tr": "forno",
+     "say": "A-ven"
+    },
+    {
+     "en": "flour",
+     "tr": "farina",
+     "say": "FLAU-er"
+    },
+    {
+     "en": "baker",
+     "tr": "panettiere",
+     "say": "BEI-ker"
+    }
+   ],
+   "phrases": [
+    [
+     "I like bread.",
+     "Mi piace il pane."
+    ],
+    [
+     "The cake is in the oven.",
+     "La torta è nel forno."
+    ],
+    [
+     "The baker has a cookie.",
+     "Il panettiere ha un biscotto."
+    ]
+   ],
+   "tips": [
+    "Di' la parola in inglese e indica il pane, i biscotti o il forno quando li vedi. Il tuo bambino la ripete.",
+    "Quando mangiate il pane a casa, di' <b>bread</b> e lascia che il tuo bambino lo ripeta prima di dare il morso.",
+    "Non correggere la pronuncia. Ripeti tu la parola con calma e continua a giocare."
+   ],
+   "answer": "Le parole della panetteria in inglese si dicono così: <b>bread</b> è pane, <b>cake</b> è torta, <b>cookie</b> è biscotto e <b>oven</b> è forno. Ian le insegna con disegni e frasi brevi, perché il tuo bambino le ripeta con calma.",
+   "faq": [
+    {
+     "q": "A che età si possono imparare le parole della panetteria in inglese?",
+     "a": "Questa pagina è pensata per bambini da 2 a 6 anni. I più piccoli iniziano ripetendo una o due parole, come <b>cake</b> o <b>bread</b>, mentre i più grandi riescono già a dire frasi come I like bread."
+    },
+    {
+     "q": "Quante parole conviene insegnare all'inizio?",
+     "a": "Comincia con tre o quattro, per esempio <b>bread</b>, <b>cake</b>, <b>cookie</b> e <b>oven</b>. Quando le riconosce senza esitare, aggiungine una nuova ogni pochi giorni, senza fretta."
+    },
+    {
+     "q": "Come posso praticare queste parole in inglese a casa?",
+     "a": "Approfitta della merenda. Mostra un pezzo di pane o un biscotto e di' <b>bread</b> o <b>cookie</b>. Lascia che il tuo bambino ripeta e festeggia ogni tentativo, anche se la pronuncia non è perfetta."
+    }
+   ]
+  }
  }
 ]

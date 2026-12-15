@@ -266,7 +266,18 @@
   "words:ian-s-beach-day:piscina-en-ingles": "8b4211150f07afac",
   "guides:teach-morning-afternoon-night-english": "1eb5839399766df7",
   "guides:teach-rhyming-words-english": "4aa7c4628a572134",
-  "guides:help-child-remember-english-words": "ae08909a896e3778"
+  "guides:help-child-remember-english-words": "ae08909a896e3778",
+  "words:ian-s-music-day:dia-de-musica-en-ingles": "7bc9e50e0bfe554a",
+  "words:ian-s-pond-day:estanque-en-ingles": "150b44fb58452469",
+  "pages:instruments-game-for-kids": "faafe21a4aa453c4",
+  "pages:pond-life-activities-preschool": "1e756bb1a12ffcd3",
+  "pages:shopping-list-game-kids": "339b47150aed625d",
+  "words:ian-s-sea-day:animales-del-mar-en-ingles": "aa975db80340bfbe",
+  "words:ian-s-kite-day:picnic-en-ingles": "a7adc7e2ae72b4c9",
+  "words:ian-s-toast-and-jam:panaderia-en-ingles": "21f68ccf6f6887d5",
+  "guides:teach-my-turn-share-english": "3ecab1762b7c2b07",
+  "guides:teach-i-like-i-dont-like-english": "b346cb30ae6a188f",
+  "guides:teach-hot-cold-soft-hard-english": "2ac5a9abb59dce74"
  },
  "de": {
   "ui:extras_nav": "48e3c518b20b396f",
@@ -282,13 +293,7 @@
   "ui:geo_site": "cbea84b75db3b392",
   "ui:flashcards": "6d9c210ef4976005",
   "ui:discover": "6c4a8434b6932a1f",
-  "_fails": {
-   "guides:english-picture-books-toddlers": {
-    "day": "2026-12-15",
-    "n": 1,
-    "why": "ValueError('.title_history: list size differs')"
-   }
-  },
+  "_fails": {},
   "extras:baG8fJsSXFg": "0cb6f30925ca00c8",
   "extras:E2k4atUZDsg": "ff4e6fc163178dae",
   "extras:5Cwxl4TWipE": "8c0d9115658c3839",
@@ -401,7 +406,7 @@
   "words:ian-s-toast-and-jam:partes-de-la-casa-en-ingles": "cde615f26a9c7766",
   "words:ian-s-color-day:utiles-escolares-en-ingles": "269867e8e2ac4b16",
   "guides:bilingual-home-one-parent-english": "68979de9542761db",
-  "guides:english-picture-books-toddlers": "9ce90b71b57395d2",
+  "guides:english-picture-books-toddlers": "180a1e4fe4b55aee",
   "guides:teach-weather-words-english": "8e29e4952546f7ac",
   "words:ian-s-supermarket-trip:verduras-en-ingles": "83786d31c9407ad2",
   "words:toddler-learning-with-ian-bath-clothes-f:salud-en-ingles": "b2f0670417067b18",
@@ -541,16 +546,21 @@
   "guides:teach-rhyming-words-english": "4aa7c4628a572134",
   "guides:teach-morning-afternoon-night-english": "1eb5839399766df7",
   "words:ian-s-beach-day:piscina-en-ingles": "8b4211150f07afac",
-  "guides:help-child-remember-english-words": "ae08909a896e3778"
+  "guides:help-child-remember-english-words": "ae08909a896e3778",
+  "words:ian-s-pond-day:estanque-en-ingles": "150b44fb58452469",
+  "pages:pond-life-activities-preschool": "1e756bb1a12ffcd3",
+  "words:ian-s-music-day:dia-de-musica-en-ingles": "7bc9e50e0bfe554a",
+  "pages:instruments-game-for-kids": "faafe21a4aa453c4",
+  "pages:shopping-list-game-kids": "339b47150aed625d",
+  "words:ian-s-sea-day:animales-del-mar-en-ingles": "aa975db80340bfbe",
+  "words:ian-s-kite-day:picnic-en-ingles": "a7adc7e2ae72b4c9",
+  "words:ian-s-toast-and-jam:panaderia-en-ingles": "21f68ccf6f6887d5",
+  "guides:teach-my-turn-share-english": "3ecab1762b7c2b07",
+  "guides:teach-hot-cold-soft-hard-english": "2ac5a9abb59dce74",
+  "guides:teach-i-like-i-dont-like-english": "b346cb30ae6a188f"
  },
  "it": {
-  "_fails": {
-   "guides:teach-preschooler-say-name-and-age-english": {
-    "day": "2026-12-15",
-    "n": 1,
-    "why": "JSONDecodeError('Extra data: line 40 column 1 (char 2930)')"
-   }
-  },
+  "_fails": {},
   "ui:extras_nav": "48e3c518b20b396f",
   "ui:extras_signup": "661b0a6ff35f0b99",
   "ui:pages": "c28cf60fae30ba54",
@@ -719,7 +729,7 @@
   "pages:activities-about-breakfast-for-kids": "2dbdf76438764874",
   "guides:toddler-single-words-to-short-sentences-english": "5581677edce25def",
   "guides:teach-household-objects-rooms-english-toddler": "d38b477a43759feb",
-  "guides:teach-preschooler-say-name-and-age-english": "3ad0e1337bbfe234",
+  "guides:teach-preschooler-say-name-and-age-english": "88beb8b44e677657",
   "words:ian-s-toast-and-jam:muebles-en-ingles": "153de368c3a50dc2",
   "words:ian-s-sparkly-teeth:partes-del-dia-en-ingles": "5fbcb4425ef1d190",
   "guides:teach-in-on-under-english-preschooler": "2b460eb74207e465",
@@ -816,6 +826,17 @@
   "words:ian-s-beach-day:piscina-en-ingles": "8b4211150f07afac",
   "guides:teach-morning-afternoon-night-english": "1eb5839399766df7",
   "guides:teach-rhyming-words-english": "4aa7c4628a572134",
-  "guides:help-child-remember-english-words": "ae08909a896e3778"
+  "guides:help-child-remember-english-words": "ae08909a896e3778",
+  "words:ian-s-pond-day:estanque-en-ingles": "150b44fb58452469",
+  "words:ian-s-music-day:dia-de-musica-en-ingles": "7bc9e50e0bfe554a",
+  "pages:pond-life-activities-preschool": "1e756bb1a12ffcd3",
+  "pages:shopping-list-game-kids": "339b47150aed625d",
+  "pages:instruments-game-for-kids": "faafe21a4aa453c4",
+  "words:ian-s-sea-day:animales-del-mar-en-ingles": "aa975db80340bfbe",
+  "words:ian-s-kite-day:picnic-en-ingles": "a7adc7e2ae72b4c9",
+  "words:ian-s-toast-and-jam:panaderia-en-ingles": "21f68ccf6f6887d5",
+  "guides:teach-my-turn-share-english": "3ecab1762b7c2b07",
+  "guides:teach-i-like-i-dont-like-english": "b346cb30ae6a188f",
+  "guides:teach-hot-cold-soft-hard-english": "2ac5a9abb59dce74"
  }
 }
