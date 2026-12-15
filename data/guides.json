@@ -6741,41 +6741,50 @@
   },
   "fr": {
    "slug": "livres-illustres-apprendre-anglais-tout-petit",
-   "title": "Livres illustrés : l'anglais pour un petit enfant | Learn with Ian",
-   "h1": "Comment utiliser des livres illustrés pour apprendre l'anglais à un petit enfant ?",
-   "desc": "Guide gratuit de 15 minutes pour enfants de 2 à 6 ans : montrez, nommez et répétez en anglais avec les livres illustrés que vous avez déjà.",
-   "answer": "Choisissez un livre aux images grandes et claires. Montrez une image, dites un mot en anglais, puis faites une pause pour que votre enfant réponde comme il peut. Parlez des images plutôt que de lire le texte, et relisez le même livre un autre jour. Cela convient aux enfants de 2 à 6 ans.",
+   "title": "Apprendre l'anglais avec des livres d'images | Learn with Ian",
+   "h1": "Comment utiliser des livres d'images pour enseigner l'anglais à un tout-petit ?",
+   "desc": "Guide gratuit de 15 minutes pour enseigner l'anglais aux enfants de 2 à 6 ans avec un livre d'images que vous avez déjà : montrez, nommez, répétez.",
+   "answer": "Pour enseigner l'anglais avec un livre d'images, choisissez un livre aux images grandes et claires, montrez une image et dites le mot en anglais. Faites une pause pour que votre enfant réponde comme il peut, puis relisez le même livre un autre jour. Parlez des images plutôt que de lire le texte. Cela convient aux enfants de 2 à 6 ans.",
    "steps": [
-    "Choisissez un livre illustré que vous avez déjà, avec de grandes images claires d'objets du quotidien. Il peut être dans n'importe quelle langue, car vous décrirez les images en anglais.",
+    "Choisissez un livre d'images que vous avez déjà, avec de grandes images claires d'objets de tous les jours. Il peut être dans n'importe quelle langue, car vous décrirez les images en anglais.",
     "Asseyez-vous tout près et regardez la couverture. Montrez du doigt et dites, par exemple : <b>&ldquo;Look, a dog!&rdquo;</b>",
-    "Avancez page par page. Montrez, nommez une chose en anglais, puis faites une pause pour que votre enfant montre du doigt, dise un mot ou fasse un bruit.",
-    "Posez des questions simples comme <b>&ldquo;Where is the cat?&rdquo;</b> et laissez votre enfant le trouver. Encouragez chaque essai.",
-    "Terminez en cherchant les mêmes choses dans la pièce, par exemple une tasse ou une chaussure, et nommez-les en anglais."
+    "Avancez page par page. Montrez une image, nommez une chose en anglais, puis faites une pause pour que votre enfant montre du doigt, dise un mot ou fasse un bruit.",
+    "Posez des questions simples comme <b>&ldquo;Where is the cat?&rdquo;</b> et laissez votre enfant le chercher dans l'image. Félicitez chaque essai.",
+    "Terminez en cherchant les mêmes objets dans la pièce, par exemple une tasse ou une chaussure, et nommez-les en anglais."
    ],
    "tips": [
-    "Plus facile pour les enfants de 2 ans : utilisez seulement deux ou trois pages, ne nommez que trois mots et laissez votre enfant tourner les pages.",
-    "Plus difficile pour les enfants de 5 et 6 ans : demandez <b>&ldquo;What happens next?&rdquo;</b> et encouragez votre enfant à dire de courtes phrases comme <b>&ldquo;The dog is big.&rdquo;</b>",
-    "Erreur fréquente : traduire chaque mot ou poser des questions comme à un examen. Gardez une ambiance de jeu, pas de test."
+    "Plus facile pour les enfants de 2 ans : utilisez seulement deux ou trois pages, nommez seulement trois mots et laissez votre enfant tourner les pages.",
+    "Plus difficile pour les enfants de 5 et 6 ans : demandez <b>&ldquo;What happens next?&rdquo;</b> et encouragez-les à dire de courtes phrases comme <b>&ldquo;The dog is big.&rdquo;</b>",
+    "Erreur courante : traduire chaque mot ou poser des questions comme à un examen. Gardez une ambiance de jeu, pas de test."
    ],
    "faq": [
     [
      "Ai-je besoin de livres écrits en anglais ?",
-     "Non. N'importe quel livre aux images claires convient. Vous pouvez nommer et commenter ce que vous voyez en anglais, même si le texte imprimé est dans une autre langue."
+     "Non. Tout livre aux images claires convient. Vous pouvez nommer et commenter en anglais ce que vous voyez, même si le texte imprimé est dans une autre langue."
     ],
     [
      "Dois-je lire tous les mots de la page ?",
-     "Ce n'est pas nécessaire. Pour les petits, quelques mots et phrases courtes en anglais sur les images suffisent. Votre voix, votre doigt qui montre et vos pauses comptent plus que de finir le texte."
+     "Ce n'est pas nécessaire. Pour les tout-petits, quelques mots et phrases courtes en anglais sur les images suffisent. Votre voix, le geste de montrer et les pauses comptent plus que de finir le texte."
     ],
     [
-     "Et si mon enfant n'arrive pas à rester en place ?",
-     "Faites court et laissez-le bouger. Arrêtez quand son intérêt retombe. Quinze minutes peuvent être plusieurs petits moments répartis dans la journée."
+     "Et si mon enfant ne reste pas en place ?",
+     "Faites court et laissez-le bouger. Arrêtez quand l'intérêt retombe. Quinze minutes peuvent être plusieurs petits moments dans la journée."
     ]
    ],
-   "fact": "Les jeunes enfants apprennent grâce aux échanges réciproques avec un adulte bienveillant, comme parler, montrer du doigt et répondre. C'est exactement ce qui se passe quand vous partagez un livre illustré.",
+   "fact": "Les jeunes enfants apprennent grâce aux échanges avec un adulte bienveillant, comme parler, montrer du doigt et répondre. C'est exactement ce qui se passe quand vous partagez un livre d'images.",
    "fact_src": {
     "name": "Harvard Center on the Developing Child: Serve and Return",
     "url": "https://developingchild.harvard.edu/science/key-concepts/serve-and-return/"
-   }
+   },
+   "boosted": "2026-12-15",
+   "title_history": [
+    {
+     "date": "2026-12-15",
+     "old": "Comment utiliser des livres d'images pour enseigner l'anglais à un tout-petit ? | Learn with Ian",
+     "impressions": 2,
+     "position": 4.5
+    }
+   ]
   },
   "de": {
    "slug": "bilderbuecher-englisch-beibringen-kleinkind",
@@ -6817,41 +6826,50 @@
   },
   "it": {
    "slug": "libri-illustrati-per-insegnare-inglese-ai-bambini",
-   "title": "Libri illustrati per insegnare l'inglese ai piccoli | Learn with Ian",
-   "h1": "Come uso i libri illustrati per insegnare l'inglese a un bambino piccolo?",
-   "desc": "Guida gratis di 15 minuti per bambini da 2 a 6 anni: usa i libri illustrati che hai già per parlare in inglese, indicando, nominando e ripetendo.",
-   "answer": "Scegli un libro con immagini grandi e chiare. Indica un'immagine, di' una parola in inglese e fai una pausa, così il tuo bambino può rispondere come riesce. Parla delle immagini più che del testo e ripeti lo stesso libro in altri giorni. Va bene per bambini da 2 a 6 anni.",
+   "title": "Insegnare inglese ai bambini con libri illustrati | Learn with Ian",
+   "h1": "Come posso usare i libri illustrati per insegnare l'inglese a un bambino piccolo?",
+   "desc": "Guida gratis di 15 minuti per insegnare inglese con i libri illustrati a bambini da 2 a 6 anni: indica, nomina e ripeti con un libro che hai già in casa.",
+   "answer": "Per insegnare l'inglese con i libri illustrati, scegli un libro con immagini grandi e chiare, indica un'immagine e di' la parola in inglese. Fai una pausa perché il tuo bambino risponda come può e ripeti lo stesso libro in altri giorni. Parla delle immagini più che di leggere il testo. Va bene per bambini da 2 a 6 anni.",
    "steps": [
-    "Scegli un libro illustrato che hai già, con immagini grandi e chiare di cose di tutti i giorni. Può essere in qualsiasi lingua, perché descriverai le immagini in inglese.",
+    "Scegli un libro illustrato che hai già in casa, con immagini grandi e chiare di cose di ogni giorno. Può essere in qualsiasi lingua, perché descriverai le immagini in inglese.",
     "Sedetevi vicini e guardate la copertina. Indica e di', per esempio, <b>&ldquo;Look, a dog!&rdquo;</b>",
-    "Andate avanti pagina per pagina. Indica, nomina una cosa in inglese e fai una pausa, così il bambino può indicare, dire una parola o fare un suono.",
-    "Fai domande semplici come <b>&ldquo;Where is the cat?&rdquo;</b> e lascia che il bambino lo cerchi. Festeggia ogni tentativo.",
+    "Andate avanti pagina dopo pagina. Indica, nomina una cosa in inglese e fai una pausa, così il tuo bambino può indicare, dire una parola o fare un suono.",
+    "Fai domande semplici come <b>&ldquo;Where is the cat?&rdquo;</b> e lascia che lo trovi da solo. Festeggia ogni tentativo.",
     "Finisci cercando le stesse cose per la stanza, per esempio una tazza o una scarpa, e nominale in inglese."
    ],
    "tips": [
-    "Più facile per i bambini di 2 anni: usa solo due o tre pagine, nomina solo tre parole e lascia che sia il bambino a girare le pagine.",
-    "Più difficile per i bambini di 5 e 6 anni: chiedi <b>&ldquo;What happens next?&rdquo;</b> e incoraggiali a dire frasi brevi come <b>&ldquo;The dog is big.&rdquo;</b>",
+    "Più facile per i bambini di 2 anni: usa solo due o tre pagine, nomina solo tre parole e lascia che sia lui a girare le pagine.",
+    "Più difficile per i bambini di 5 e 6 anni: chiedi <b>&ldquo;What happens next?&rdquo;</b> e incoraggialo a dire frasi brevi come <b>&ldquo;The dog is big.&rdquo;</b>",
     "Errore comune: tradurre ogni parola o fare domande come in un'interrogazione. Mantieni un clima di gioco, non di verifica."
    ],
    "faq": [
     [
-     "Ho bisogno di libri scritti in inglese?",
-     "No. Va bene qualsiasi libro con immagini chiare. Puoi nominare e commentare in inglese quello che vedete, anche se il testo stampato è in un'altra lingua."
+     "Mi servono libri scritti in inglese?",
+     "No. Va bene qualsiasi libro con immagini chiare. Puoi nominare e commentare in inglese ciò che vedete, anche se il testo stampato è in un'altra lingua."
     ],
     [
      "Devo leggere tutte le parole della pagina?",
-     "Non è necessario. Per i più piccoli bastano parole e frasi brevi in inglese sulle immagini. La tua voce, il gesto di indicare e le pause contano più di finire il testo."
+     "Non è necessario. Per i più piccoli bastano parole e frasi brevi in inglese sulle immagini. La tua voce, l'indicare e le pause contano più che finire il testo."
     ],
     [
      "E se il mio bambino non sta fermo?",
-     "Fai in modo breve e lascia che si muova. Fermati quando l'interesse cala. Quindici minuti possono essere tanti piccoli momenti durante la giornata."
+     "Fai poco alla volta e lascialo muovere. Fermati quando perde interesse. Quindici minuti possono essere tanti piccoli momenti durante la giornata."
     ]
    ],
-   "fact": "I bambini piccoli imparano negli scambi di andata e ritorno con un adulto affettuoso, come parlare, indicare e rispondere, proprio quello che succede quando condividi un libro illustrato.",
+   "fact": "I bambini piccoli imparano negli scambi di andata e ritorno con un adulto affettuoso, come parlare, indicare e rispondere, proprio ciò che accade quando condividi un libro illustrato.",
    "fact_src": {
     "name": "Harvard Center on the Developing Child: Serve and Return",
     "url": "https://developingchild.harvard.edu/science/key-concepts/serve-and-return/"
-   }
+   },
+   "boosted": "2026-12-15",
+   "title_history": [
+    {
+     "date": "2026-12-15",
+     "old": "Come posso usare i libri illustrati per insegnare l'inglese a un bambino piccolo? | Learn with Ian",
+     "impressions": 2,
+     "position": 4.5
+    }
+   ]
   }
  },
  {
@@ -9059,12 +9077,12 @@
   },
   "fr": {
    "slug": "activites-en-anglais-maternelle-gratuit",
-   "title": "Activités en anglais gratuites pour la maternelle | Learn with Ian",
-   "h1": "Quelles activités en anglais gratuites pour la maternelle ?",
-   "desc": "Activités en anglais faciles et gratuites pour les enfants de 2 à 6 ans. Un jeu de 15 minutes avec des objets de la maison et un court dessin animé.",
-   "answer": "Les meilleures activités gratuites en anglais pour les enfants de 2 à 6 ans sont courtes, amusantes et utilisent des objets que vous avez déjà à la maison. Essayez un jeu de 15 minutes avec un panier d'objets : dites chaque mot en anglais, puis jouez à chercher et à donner. Un peu chaque jour, c'est ce qui marche le mieux.",
+   "title": "Activités en anglais pour la maternelle, gratuites | Learn with Ian",
+   "h1": "Quelles activités en anglais gratuites pour les enfants de maternelle ?",
+   "desc": "Des activités en anglais faciles et gratuites pour les enfants de 2 à 6 ans. Un jeu de 15 minutes avec des objets de la maison, puis un court dessin animé.",
+   "answer": "Les meilleures activités gratuites en anglais pour les enfants de 2 à 6 ans sont courtes, ludiques et utilisent des objets que vous avez déjà à la maison. Essayez un jeu de 15 minutes avec un panier d'objets : dites chaque mot en anglais, puis jouez à chercher et à donner. Un petit peu chaque jour, c'est ce qui marche le mieux.",
    "steps": [
-    "Regardez ensemble l'épisode de 3 minutes &ldquo;Toddler Learning with Ian&rdquo;, assis tout près, pour bien commencer en douceur.",
+    "Regardez ensemble l'épisode de 3 minutes &ldquo;Toddler Learning with Ian&rdquo;, assis tout près l'un de l'autre, pour commencer calmement.",
     "Mettez 5 objets sans danger dans un panier, par exemple une tasse, une chaussette, une cuillère, un livre et une peluche.",
     "Sortez-les un par un, lentement, et dites chaque mot en anglais : <b>cup</b>, <b>sock</b>, <b>spoon</b>, <b>book</b>, <b>teddy</b>.",
     "Jouez à &ldquo;Give me the&hellip;&rdquo; : demandez la <b>sock</b> et laissez votre enfant vous la donner, puis échangez les rôles.",
@@ -9072,8 +9090,8 @@
    ],
    "tips": [
     "Pour les enfants de 2 ans, utilisez seulement 2 ou 3 gros objets et laissez-les les montrer du doigt ou vous les donner sans parler.",
-    "Pour les enfants de 5 à 6 ans, demandez deux choses à la fois, comme &ldquo;Give me the <b>red</b> sock and the <b>book</b>&rdquo;, ou laissez-les jouer le rôle de l'enseignant.",
-    "Évitez de corriger la prononciation ou de faire répéter votre enfant. Gardez un jeu joyeux et arrêtez quand l'amusement s'arrête."
+    "Pour les enfants de 5 à 6 ans, demandez deux objets à la fois, par exemple &ldquo;Give me the <b>red</b> sock and the <b>book</b>&rdquo;, ou laissez-les jouer à la maîtresse.",
+    "Évitez de corriger la prononciation ou de faire répéter. Gardez un jeu joyeux et arrêtez-vous quand le plaisir s'arrête."
    ],
    "faq": [
     [
@@ -9082,14 +9100,14 @@
     ],
     [
      "À quelle fréquence faire des activités en anglais ?",
-     "Quelques fois par semaine, c'est très bien. Des moments courts et réguliers, même de 5 minutes, fonctionnent souvent mieux avec les jeunes enfants qu'une longue séance."
+     "Quelques fois par semaine, c'est très bien. De courts moments réguliers, même de 5 minutes, fonctionnent souvent mieux avec les jeunes enfants qu'une longue séance."
     ],
     [
      "Faut-il un écran ?",
      "Non. Le court épisode est facultatif. Le jeu du panier fonctionne très bien sans écran, avec des objets que vous avez déjà à la maison."
     ]
    ],
-   "fact": "Le jeu est l'un des principaux moyens par lesquels les jeunes enfants découvrent le monde et s'exercent à de nouvelles compétences.",
+   "fact": "Le jeu est l'une des principales façons dont les jeunes enfants découvrent le monde et s'exercent à de nouvelles compétences.",
    "fact_src": {
     "name": "NAEYC: Play",
     "url": "https://www.naeyc.org/resources/topics/play"
@@ -9097,37 +9115,37 @@
   },
   "de": {
    "slug": "englisch-aktivitaeten-vorschule-kostenlos",
-   "title": "Kostenlose Englisch-Aktivitäten für Vorschulkinder | Learn with Ian",
-   "h1": "Welche kostenlosen Englisch-Aktivitäten gibt es für Vorschulkinder?",
-   "desc": "Einfache, kostenlose Aktivitäten auf Englisch für Kinder von 2 bis 6 Jahren. Ein 15-Minuten-Spiel mit Dingen aus dem Haushalt und ein kurzer Cartoon.",
-   "answer": "Die besten kostenlosen Englisch-Aktivitäten für Kinder von 2 bis 6 Jahren sind kurz, spielerisch und brauchen nur Dinge, die du schon zu Hause hast. Probiere ein 15-Minuten-Spiel mit einem Korb voller Alltagsgegenstände: Sag jedes Wort auf Englisch und spielt dann Suchen und Geben. Ein bisschen jeden Tag wirkt am besten.",
+   "title": "Englisch-Aktivitäten für den Kindergarten kostenlos | Learn with Ian",
+   "h1": "Welche kostenlosen Englisch-Aktivitäten gibt es für Kindergartenkinder?",
+   "desc": "Einfache, kostenlose Englisch-Aktivitäten für Kinder von 2 bis 6 Jahren. Ein 15-Minuten-Spiel mit Dingen von zu Hause und ein kurzer Cartoon.",
+   "answer": "Die besten kostenlosen Englisch-Aktivitäten für Kinder von 2 bis 6 Jahren sind kurz, lustig und brauchen nur Dinge, die du schon zu Hause hast. Probier ein 15-Minuten-Spiel mit einem Korb voller Gegenstände: Sag jedes Wort auf Englisch und spielt Suchen und Geben. Ein bisschen jeden Tag wirkt am besten.",
    "steps": [
-    "Schaut zusammen die 3-minütige Folge &ldquo;Toddler Learning with Ian&rdquo; an. Setzt euch dicht beieinander, so startet ihr ruhig.",
-    "Leg 5 sichere Dinge in einen Korb, zum Beispiel eine Tasse, eine Socke, einen Löffel, ein Buch und ein Kuscheltier.",
+    "Schaut euch zusammen die 3-Minuten-Folge &ldquo;Toddler Learning with Ian&rdquo; an. Setzt euch dicht nebeneinander, so startet ihr ganz ruhig.",
+    "Leg 5 ungefährliche Dinge in einen Korb, zum Beispiel eine Tasse, eine Socke, einen Löffel, ein Buch und ein Kuscheltier.",
     "Nimm jedes Ding langsam heraus und sag das Wort auf Englisch: <b>cup</b>, <b>sock</b>, <b>spoon</b>, <b>book</b>, <b>teddy</b>.",
     "Spielt &ldquo;Give me the&hellip;&rdquo;: Bitte um die <b>sock</b> und lass dein Kind sie dir geben. Danach tauscht ihr die Rollen.",
-    "Versteck einen Gegenstand unter einem Tuch und frag &ldquo;What&rsquo;s missing?&rdquo;. Räumt dann gemeinsam auf und sag &ldquo;Good job!&rdquo;"
+    "Versteck einen Gegenstand unter einem Tuch und frag &ldquo;What&rsquo;s missing?&rdquo;. Dann räumt ihr zusammen auf, und du sagst &ldquo;Good job!&rdquo;"
    ],
    "tips": [
-    "Für Kinder mit 2 Jahren nimmst du nur 2 oder 3 große Gegenstände. Sie dürfen zeigen oder dir die Dinge geben, ohne zu sprechen.",
+    "Für 2-Jährige nimmst du nur 2 oder 3 große Gegenstände. Dein Kind darf zeigen oder sie dir geben, ohne zu sprechen.",
     "Für Kinder von 5 bis 6 Jahren bittest du um zwei Dinge auf einmal, zum Beispiel &ldquo;Give me the <b>red</b> sock and the <b>book</b>&rdquo;. Oder dein Kind darf die Lehrerin oder der Lehrer sein.",
-    "Verbessere die Aussprache nicht und zwing dein Kind nicht zum Nachsprechen. Halte das Spiel fröhlich und hör auf, wenn der Spaß vorbei ist."
+    "Verbessere die Aussprache nicht und lass dein Kind nichts nachsprechen. Halte das Spiel fröhlich und hör auf, wenn der Spaß vorbei ist."
    ],
    "faq": [
     [
-     "Muss ich gut Englisch sprechen, um das zu machen?",
-     "Nein. Einfache Wörter und ein Lächeln reichen völlig aus. Sag jedes Wort deutlich, wiederhole es und habt gemeinsam Spaß. Dein Kind lernt durch das Spiel und die Wiederholung."
+     "Muss ich sehr gut Englisch sprechen, um das zu machen?",
+     "Nein. Einfache Wörter und ein Lächeln reichen völlig. Sag jedes Wort deutlich, wiederhole es und habt gemeinsam Spaß. Dein Kind lernt durch das Spielen und das Wiederholen."
     ],
     [
-     "Wie oft sollen wir Englisch-Aktivitäten machen?",
-     "Ein paarmal pro Woche ist gut. Kurze, regelmäßige Momente, auch nur 5 Minuten, funktionieren bei kleinen Kindern meist besser als eine lange Einheit."
+     "Wie oft machen wir Englisch-Aktivitäten?",
+     "Ein paar Mal pro Woche ist gut. Kurze, regelmäßige Momente, auch nur 5 Minuten, funktionieren bei kleinen Kindern meist besser als eine lange Einheit."
     ],
     [
-     "Brauchen wir einen Bildschirm?",
-     "Nein. Die kurze Folge ist freiwillig. Das Korbspiel funktioniert sehr gut ganz ohne Bildschirm, mit Dingen, die du schon zu Hause hast."
+     "Brauchen wir dafür einen Bildschirm?",
+     "Nein. Die kurze Folge ist freiwillig. Das Korbspiel klappt sehr gut ohne Bildschirm, mit Dingen, die du schon zu Hause hast."
     ]
    ],
-   "fact": "Spielen ist eine der wichtigsten Arten, wie kleine Kinder die Welt kennenlernen und neue Fähigkeiten üben.",
+   "fact": "Spielen ist eine der wichtigsten Möglichkeiten, wie kleine Kinder die Welt entdecken und neue Fähigkeiten üben.",
    "fact_src": {
     "name": "NAEYC: Play",
     "url": "https://www.naeyc.org/resources/topics/play"
@@ -9136,36 +9154,36 @@
   "it": {
    "slug": "attivita-in-inglese-per-bambini-gratis",
    "title": "Attività in inglese per bambini gratis | Learn with Ian",
-   "h1": "Quali attività gratis in inglese posso fare con il mio bambino?",
+   "h1": "Quali attività in inglese gratis posso fare con mio figlio in età prescolare?",
    "desc": "Attività in inglese facili e gratis per bambini da 2 a 6 anni. Un gioco di 15 minuti con cose che hai già in casa e un breve cartone animato.",
-   "answer": "Le migliori attività gratis in inglese per bambini da 2 a 6 anni sono brevi, divertenti e usano cose che hai già in casa. Prova un gioco di 15 minuti con un cestino di oggetti: di' ogni parola in inglese e gioca a cercare e dare. Un po' ogni giorno funziona meglio.",
+   "answer": "Le migliori attività gratis in inglese per bambini da 2 a 6 anni sono brevi, divertenti e usano cose che hai già in casa. Prova un gioco di 15 minuti con un cestino di oggetti: di' ogni parola in inglese e gioca a cercare e passare. Un pochino ogni giorno funziona meglio.",
    "steps": [
     "Guardate insieme l'episodio di 3 minuti &ldquo;Toddler Learning with Ian&rdquo;, seduti vicini, per iniziare con calma.",
     "Metti 5 cose sicure in un cestino, per esempio una tazza, un calzino, un cucchiaio, un libro e un peluche.",
     "Tira fuori ogni oggetto piano piano e di' la sua parola in inglese: <b>cup</b>, <b>sock</b>, <b>spoon</b>, <b>book</b>, <b>teddy</b>.",
     "Gioca a &ldquo;Give me the&hellip;&rdquo;: chiedi la <b>sock</b> e lascia che il tuo bambino te la dia; poi scambiatevi i ruoli.",
-    "Nascondi un oggetto sotto un panno e chiedi &ldquo;What&rsquo;s missing?&rdquo;; poi riordinate insieme e di' &ldquo;Good job!&rdquo;"
+    "Nascondi un oggetto sotto un panno e chiedi &ldquo;What&rsquo;s missing?&rdquo;; poi mettete in ordine insieme e di' &ldquo;Good job!&rdquo;"
    ],
    "tips": [
     "Per i bambini di 2 anni, usa solo 2 o 3 oggetti grandi e lascia che li indichino o te li diano senza parlare.",
-    "Per i bambini da 5 a 6 anni, chiedi due cose alla volta, come &ldquo;Give me the <b>red</b> sock and the <b>book</b>&rdquo;, oppure lascia che siano loro l'insegnante.",
-    "Evita di correggere la pronuncia o di far ripetere per forza. Mantieni il gioco allegro e fermati quando finisce il divertimento."
+    "Per i bambini di 5 o 6 anni, chiedi due cose alla volta, come &ldquo;Give me the <b>red</b> sock and the <b>book</b>&rdquo;, oppure lascia che sia il bambino a fare l'insegnante.",
+    "Evita di correggere la pronuncia o di far ripetere. Mantieni il gioco allegro e fermati quando il divertimento finisce."
    ],
    "faq": [
     [
-     "Devo parlare molto bene l'inglese per farlo?",
+     "Devo parlare molto bene inglese per farlo?",
      "No. Bastano parole semplici e un sorriso. Di' ogni parola con chiarezza, ripetila e divertitevi insieme. Il tuo bambino impara con il gioco e la ripetizione."
     ],
     [
-     "Ogni quanto facciamo attività in inglese?",
-     "Qualche volta a settimana va bene. Momenti brevi e regolari, anche di 5 minuti, di solito funzionano meglio con i più piccoli rispetto a una sessione lunga."
+     "Ogni quanto facciamo le attività in inglese?",
+     "Alcune volte a settimana vanno bene. Momenti brevi e regolari, anche di 5 minuti, di solito funzionano meglio con i più piccoli rispetto a una sessione lunga."
     ],
     [
      "Ci serve lo schermo?",
-     "No. L'episodio breve è facoltativo. Il gioco del cestino funziona molto bene senza schermi, con cose che hai già in casa."
+     "No. L'episodio breve è facoltativo. Il gioco del cestino funziona benissimo anche senza schermi, con cose che hai già in casa."
     ]
    ],
-   "fact": "Il gioco è uno dei modi principali in cui i bambini piccoli scoprono il mondo e mettono in pratica nuove abilità.",
+   "fact": "Il gioco è uno dei modi principali con cui i bambini piccoli imparano a conoscere il mondo e si esercitano in nuove abilità.",
    "fact_src": {
     "name": "NAEYC: Play",
     "url": "https://www.naeyc.org/resources/topics/play"
@@ -11826,34 +11844,34 @@
   },
   "fr": {
    "slug": "apprendre-enfant-dire-prenom-age-anglais",
-   "title": "Apprendre son prénom et son âge en anglais | Learn with Ian",
+   "title": "Apprendre à dire son prénom et son âge en anglais | Learn with Ian",
    "h1": "Comment apprendre à mon enfant à dire son prénom et son âge en anglais ?",
-   "desc": "Activité gratuite de 15 minutes pour les enfants de 2 à 6 ans : pratiquez My name is… et I am… avec une peluche et les doigts. Simple et calme.",
-   "answer": "Faites court et ludique. Utilisez deux phrases simples, <b>My name is Ana</b> et <b>I am four</b>, et pratiquez-les avec une peluche, les doigts et beaucoup de répétitions douces. Pour les enfants de 2 à 6 ans, quelques minutes de jeu chaque jour valent mieux qu'une longue leçon.",
+   "desc": "Activité gratuite de 15 minutes pour les enfants de 2 à 6 ans : s'exercer à dire My name is… et I am… avec une peluche et les doigts. Simple et calme.",
+   "answer": "Faites court et amusant. Utilisez deux phrases simples, <b>My name is Ana</b> et <b>I am four</b>, et exercez-les avec une peluche, les doigts et beaucoup de répétitions douces. Pour les enfants de 2 à 6 ans, quelques minutes de jeu chaque jour valent mieux qu'une longue leçon.",
    "steps": [
-    "Asseyez-vous avec une peluche et dites : &ldquo;Hello! My name is Teddy. I am three.&rdquo; Laissez votre enfant voir votre visage et entendre les mots lentement.",
-    "Demandez à la peluche : &ldquo;What&rsquo;s your name?&rdquo; Puis demandez à votre enfant, et aidez-le à répondre : &ldquo;My name is ___.&rdquo;",
-    "Demandez : &ldquo;How old are you?&rdquo; Levez les doigts de votre enfant avec les vôtres et dites : &ldquo;I am four.&rdquo; Comptez les doigts en anglais.",
+    "Asseyez-vous avec une peluche et dites : &ldquo;Hello! My name is Teddy. I am three.&rdquo; Laissez votre enfant voir votre visage et écouter les mots lentement.",
+    "Demandez à la peluche : &ldquo;What&rsquo;s your name?&rdquo; Puis posez la question à votre enfant et aidez-le à répondre : &ldquo;My name is ___.&rdquo;",
+    "Demandez : &ldquo;How old are you?&rdquo; Levez les doigts de votre enfant et dites : &ldquo;I am four.&rdquo; Comptez les doigts en anglais.",
     "Fabriquez une fausse porte avec un carton ou une chaise. La peluche frappe, et votre enfant dit hello, son prénom et son âge. Échangez les rôles.",
-    "Regardez Ian&rsquo;s Number Walk, un dessin animé pour compter, par exemple, afin d'entendre les nombres en anglais, puis rejouez au jeu de la porte."
+    "Regardez Ian&rsquo;s Number Walk, un dessin animé pour compter, par exemple, afin d'entendre les nombres en anglais, puis rejouez à la porte."
    ],
    "tips": [
     "Avec les enfants de 2 ans, commencez seulement par le prénom : &ldquo;I&rsquo;m Leo.&rdquo; Laissez-les montrer leur âge avec les doigts au lieu de le dire.",
-    "Avec les enfants de 5 à 6 ans, ajoutez davantage : &ldquo;I am five years old. I like red.&rdquo; Laissez-les vous interviewer, vous et leurs peluches.",
-    "Évitez de demander à votre enfant de répéter à tout prix ou de le corriger sèchement. Dites la phrase complète avec douceur et continuez à jouer."
+    "Avec les enfants de 5 à 6 ans, ajoutez des phrases : &ldquo;I am five years old. I like red.&rdquo; Laissez-les vous interviewer, vous et leurs peluches.",
+    "Évitez de lui demander de répéter à tout prix ou de le corriger durement. Dites la phrase complète avec douceur et continuez à jouer."
    ],
    "faq": [
     [
      "Combien de temps faut-il à un enfant pour dire son prénom et son âge en anglais ?",
-     "Chaque enfant est différent. Certains y arrivent après quelques jours de jeu, d'autres après plusieurs semaines. Pratiquer peu, dans la bonne humeur, presque tous les jours aide plus que d'insister."
+     "Chaque enfant est différent. Certains y arrivent après quelques jours de jeu, d'autres après plusieurs semaines. S'exercer peu de temps, dans la bonne humeur, presque chaque jour aide plus que d'insister."
     ],
     [
      "Dois-je lui apprendre à montrer son âge avec les doigts ?",
-     "Oui. Les doigts montrent clairement le nombre et aident à s'en souvenir. Dites le nombre en anglais chaque fois que vous levez les doigts."
+     "Oui. Les doigts montrent le nombre clairement et aident à s'en souvenir. Dites le nombre en anglais chaque fois que vous levez les doigts."
     ],
     [
-     "Et si mon enfant répond seulement en français ?",
-     "C'est normal. Acceptez sa réponse et répétez la phrase en anglais, par exemple : &ldquo;Yes, I am four!&rdquo; Votre enfant osera la dire quand il sera prêt."
+     "Et si mon enfant répond seulement dans sa langue ?",
+     "C'est normal. Acceptez sa réponse et répétez la phrase en anglais, par exemple : &ldquo;Yes, I am four!&rdquo; Il osera la dire quand il sera prêt."
     ]
    ],
    "fact": "Les échanges de va-et-vient, où un adulte répond aux mots et aux gestes d'un jeune enfant, aident à développer le langage et la communication.",
@@ -11865,36 +11883,36 @@
   "de": {
    "slug": "kindern-name-und-alter-auf-englisch-beibringen",
    "title": "Kindern Name und Alter auf Englisch beibringen | Learn with Ian",
-   "h1": "Wie bringe ich meinem Kind im Vorschulalter bei, auf Englisch seinen Namen und sein Alter zu sagen?",
-   "desc": "Kostenlose 15-Minuten-Aktivität für Kinder von 2 bis 6 Jahren: Übe My name is… und I am… mit einem Kuscheltier und den Fingern. Einfach und ruhig.",
-   "answer": "Halte es kurz und spielerisch. Nimm zwei einfache Sätze, <b>My name is Ana</b> und <b>I am four</b>, und übe sie mit einem Kuscheltier, mit den Fingern und mit viel sanfter Wiederholung. Für Kinder von 2 bis 6 Jahren funktionieren ein paar Minuten Spiel am Tag besser als eine lange Lerneinheit.",
+   "h1": "Wie bringe ich meinem Kind bei, auf Englisch seinen Namen und sein Alter zu sagen?",
+   "desc": "Kostenlose 15-Minuten-Aktivität für Kinder von 2 bis 6 Jahren: Übe My name is… und I am… mit einem Kuscheltier und den Fingern. Einfach und entspannt.",
+   "answer": "Halte es kurz und spielerisch. Nimm zwei einfache Sätze, <b>My name is Ana</b> und <b>I am four</b>, und übe sie mit einem Kuscheltier, mit den Fingern und mit viel sanfter Wiederholung. Für Kinder von 2 bis 6 Jahren funktionieren ein paar Minuten Spiel am Tag besser als eine lange Lernstunde.",
    "steps": [
     "Setz dich mit einem Kuscheltier hin und sag: &ldquo;Hello! My name is Teddy. I am three.&rdquo; Dein Kind soll dein Gesicht sehen und die Wörter langsam hören.",
-    "Frag das Kuscheltier: &ldquo;What&rsquo;s your name?&rdquo; Frag dann dein Kind und hilf ihm bei der Antwort: &ldquo;My name is ___.&rdquo;",
+    "Frag das Kuscheltier: &ldquo;What&rsquo;s your name?&rdquo; Frag dann dein Kind und hilf ihm beim Antworten: &ldquo;My name is ___.&rdquo;",
     "Frag: &ldquo;How old are you?&rdquo; Heb die Finger deines Kindes hoch und sag: &ldquo;I am four.&rdquo; Zähl die Finger auf Englisch.",
-    "Baut eine Spieltür aus einem Karton oder einem Stuhl. Das Kuscheltier klopft, und dein Kind sagt hello, seinen Namen und sein Alter. Tauscht die Rollen.",
-    "Schau dir zum Beispiel Ian&rsquo;s Number Walk an, einen Zeichentrickfilm zum Zählen, um die Zahlen auf Englisch zu hören. Spielt danach noch einmal das Türspiel."
+    "Bau eine Spieltür aus einem Pappkarton oder einem Stuhl. Das Kuscheltier klopft, und dein Kind sagt hello, seinen Namen und sein Alter. Tauscht die Rollen.",
+    "Schau zum Beispiel Ian&rsquo;s Number Walk, einen Zeichentrickfilm zum Zählen, um die Zahlen auf Englisch zu hören. Spielt danach noch einmal das Türspiel."
    ],
    "tips": [
-    "Fang bei 2-Jährigen nur mit dem Namen an: &ldquo;I&rsquo;m Leo.&rdquo; Lass sie das Alter mit den Fingern zeigen, statt es zu sagen.",
+    "Fang bei Kindern mit 2 Jahren nur mit dem Namen an: &ldquo;I&rsquo;m Leo.&rdquo; Lass sie das Alter mit den Fingern zeigen, statt es zu sagen.",
     "Bei Kindern von 5 bis 6 Jahren kannst du mehr dazunehmen: &ldquo;I am five years old. I like red.&rdquo; Lass sie dich und ihre Kuscheltiere interviewen.",
-    "Verlange nicht, dass dein Kind auf Kommando nachspricht, und verbessere es nicht streng. Sag den ganzen Satz liebevoll zurück und spielt weiter."
+    "Verlange nicht, dass dein Kind nachspricht, und korrigiere es nicht streng. Sag den ganzen Satz liebevoll und spiel einfach weiter."
    ],
    "faq": [
     [
-     "Wie lange dauert es, bis ein Kind auf Englisch seinen Namen und sein Alter sagt?",
-     "Jedes Kind ist anders. Manche sagen es nach ein paar Tagen Spiel, andere brauchen einige Wochen. Wenig und mit Freude fast jeden Tag zu üben hilft mehr als Druck."
+     "Wie lange dauert es, bis ein Kind seinen Namen und sein Alter auf Englisch sagt?",
+     "Jedes Kind ist anders. Manche sagen es nach ein paar Tagen Spielen, andere brauchen einige Wochen. Wenig und mit Freude fast jeden Tag zu üben hilft mehr als Druck."
     ],
     [
      "Soll ich meinem Kind beibringen, sein Alter mit den Fingern zu zeigen?",
-     "Ja. Die Finger zeigen die Zahl ganz klar und helfen beim Merken. Sag die Zahl jedes Mal auf Englisch, wenn du die Finger hochhältst."
+     "Ja. Die Finger zeigen die Zahl ganz deutlich und helfen beim Merken. Sag jedes Mal die englische Zahl, wenn du die Finger hochhältst."
     ],
     [
-     "Und wenn mein Kind nur in seiner eigenen Sprache antwortet?",
-     "Das ist normal. Nimm die Antwort an und sag den Satz auf Englisch zurück, zum Beispiel: &ldquo;Yes, I am four!&rdquo; Dein Kind macht mit, sobald es bereit ist."
+     "Und wenn mein Kind nur in seiner Sprache antwortet?",
+     "Das ist normal. Nimm die Antwort an und wiederhole den Satz auf Englisch, zum Beispiel: &ldquo;Yes, I am four!&rdquo; Dein Kind macht mit, sobald es bereit ist."
     ]
    ],
-   "fact": "Wechselseitige Gespräche, in denen ein Erwachsener auf die Worte und Gesten eines kleinen Kindes antwortet, helfen beim Aufbau von Sprache und Kommunikation.",
+   "fact": "Gespräche im Hin und Her, bei denen ein Erwachsener auf die Worte und Gesten eines kleinen Kindes antwortet, fördern die Sprache und die Kommunikation.",
    "fact_src": {
     "name": "Harvard Center on the Developing Child: Serve and Return",
     "url": "https://developingchild.harvard.edu/science/key-concepts/serve-and-return/"
