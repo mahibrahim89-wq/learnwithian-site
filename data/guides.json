@@ -7834,10 +7834,10 @@
   "ep_title": "Ian's Shape Hunt",
   "en": {
    "slug": "shape-hunt-activity-for-toddlers",
-   "title": "Shape Hunt Activity for Toddlers | Learn with Ian",
+   "title": "Shape Hunt Activity for Kids (Ages 2 to 6): Free, 15 Minutes | Learn with Ian",
    "h1": "Shape Hunt Activity for Toddlers",
-   "desc": "A free 15-minute shape hunt for ages 2 to 6. Find circles, squares and triangles at home with a basket and a few simple words.",
-   "answer": "Walk around your home or classroom and look for shapes together. Name one shape, then let your child find it: a plate for a <b>circle</b>, a book for a <b>rectangle</b>. Keep it playful and short. This works well for ages 2 to 6 and is completely free.",
+   "desc": "A free 15-minute shape hunt activity for kids, ages 2 to 6. Find circles, squares and triangles around your home with a basket and a few simple words.",
+   "answer": "For a shape hunt, name one shape and let your child find it around your home or classroom. For example, a plate for a <b>circle</b> or a book for a <b>rectangle</b>. Keep it short and playful: it takes about 15 minutes, it is free, and it suits ages 2 to 6.",
    "steps": [
     "Draw a <b>circle</b>, a <b>square</b> and a <b>triangle</b> on a sheet of paper and say each name slowly.",
     "Give your child a basket or a bag to carry, and say &ldquo;Let&rsquo;s find a <b>circle</b>!&rdquo;",
@@ -7868,7 +7868,16 @@
    "fact_src": {
     "name": "NAEYC: Play",
     "url": "https://www.naeyc.org/resources/topics/play"
-   }
+   },
+   "boosted": "2026-12-16",
+   "title_history": [
+    {
+     "date": "2026-12-16",
+     "old": "Shape Hunt Activity for Toddlers | Learn with Ian",
+     "impressions": 4,
+     "position": 13.2
+    }
+   ]
   },
   "es": {
    "slug": "actividad-busqueda-de-formas-ninos-pequenos",
@@ -8727,10 +8736,10 @@
   "ep_title": "Toddler Learning with Ian - Bath, Clothes, Food, Park, Rain & Beach - Learning Videos for Toddlers",
   "en": {
    "slug": "free-cartoon-for-kids-to-learn-english",
-   "title": "Free cartoon for kids to learn English | Learn with Ian",
+   "title": "Cartoon for Learning English for Kids: Free, Calm, Ages 2 to 6 | Learn with Ian",
    "h1": "Free cartoon for kids to learn English",
-   "desc": "A free, calm cartoon and a 15-minute activity to help children aged 2 to 6 learn English at home or in class, with things you already have.",
-   "answer": "Yes. A short, calm cartoon works well for ages 2 to 6 when you watch it <b>with</b> your child and then use the words in real life. Start with Ian&rsquo;s free 3-minute cartoon, then spend about ten minutes naming things at home in English.",
+   "desc": "A free, calm cartoon for learning English, ages 2 to 6. Watch it together, then do a 15-minute activity at home or in class with things you already have.",
+   "answer": "Yes. A short, calm cartoon is a good way to learn English at ages 2 to 6 when you watch it <b>with</b> your child and then use the words in real life. Start with Ian&rsquo;s free 3-minute cartoon. Then spend about ten minutes naming things at home in English.",
    "steps": [
     "Gather three safe things from home, for example a cup, a shoe and a towel, and put them in a basket.",
     "Sit close together and watch the free 3-minute cartoon &ldquo;Toddler Learning with Ian&rdquo; once, with the sound low.",
@@ -8761,7 +8770,16 @@
    "fact_src": {
     "name": "Harvard Center on the Developing Child: Serve and Return",
     "url": "https://developingchild.harvard.edu/science/key-concepts/serve-and-return/"
-   }
+   },
+   "boosted": "2026-12-16",
+   "title_history": [
+    {
+     "date": "2026-12-16",
+     "old": "Free cartoon for kids to learn English | Learn with Ian",
+     "impressions": 7,
+     "position": 15.7
+    }
+   ]
   },
   "es": {
    "slug": "dibujos-animados-gratis-para-aprender-ingles",
@@ -10322,10 +10340,10 @@
   "ep_title": "Toddler Learning with Ian - Bath, Clothes, Food, Park, Rain & Beach - Learning Videos for Toddlers",
   "en": {
    "slug": "teach-english-bath-time-mealtime-toddlers",
-   "title": "How can I use bath time and mealtime to teach English to toddlers? | Learn with Ian",
+   "title": "Teach English to Toddlers at Bath Time and Mealtime: Free Easy Words | Learn with Ian",
    "h1": "How can I use bath time and mealtime to teach English to toddlers?",
-   "desc": "Free 15-minute guide for ages 2 to 6: simple English words and games for bath time and mealtime, using things you already have at home.",
-   "answer": "Pick a few words you already use at bath time and mealtime, and say them in English every day, such as water, wash, more and all done. Keep it short, slow and playful. Repeating the same words in the same routine helps toddlers learn them.",
+   "desc": "Free 15-minute guide for ages 2 to 6: easy English words and games for toddlers at bath time and mealtime, using only things you already have at home.",
+   "answer": "Say a few English words in your bath time and mealtime routines, such as water, wash, more and all done. Keep it short, slow and playful. Using the same words in the same routine every day helps toddlers learn them.",
    "steps": [
     "Choose five words for the day, for example <b>water</b>, <b>soap</b>, <b>bubbles</b>, <b>more</b> and <b>all done</b>.",
     "At bath time, say each word as you do it: &ldquo;Splash! Water! Wash your hands.&rdquo; Then pause so your child can copy you or point.",
@@ -10356,7 +10374,16 @@
    "fact_src": {
     "name": "Harvard Center on the Developing Child: Serve and Return",
     "url": "https://developingchild.harvard.edu/science/key-concepts/serve-and-return/"
-   }
+   },
+   "boosted": "2026-12-16",
+   "title_history": [
+    {
+     "date": "2026-12-16",
+     "old": "How can I use bath time and mealtime to teach English to toddlers? | Learn with Ian",
+     "impressions": 2,
+     "position": 5.5
+    }
+   ]
   },
   "es": {
    "slug": "ensenar-ingles-bano-comida-ninos-pequenos",
@@ -13591,10 +13618,10 @@
   "ep_title": "Ian's Shape Hunt",
   "en": {
    "slug": "teach-preschooler-ask-questions-english",
-   "title": "How to teach my preschooler to ask simple questions in English | Learn with Ian",
+   "title": "How to teach a preschooler to ask questions in English | Learn with Ian",
    "h1": "How do I teach my preschooler to ask simple questions in English like &ldquo;What is this?&rdquo; and &ldquo;Where is it?&rdquo;",
-   "desc": "Free 15-minute game for ages 2 to 6: help your preschooler ask What is this? and Where is it? in English, using things you already have at home.",
-   "answer": "Turn questions into a little game. Say the question yourself many times while you hold or look for a real object, then answer it out loud. For ages 2 to 6, children copy what they hear again and again in a fun, calm moment, and soon they ask it too.",
+   "desc": "Free 15-minute game for ages 2 to 6. Teach your child to ask What is this? and Where is it? in English, using everyday things you already have at home.",
+   "answer": "Make it a short game: say the question yourself while you hold or look for a real object, then answer it out loud. Repeat it many times in a calm, playful moment, for ages 2 to 6. Children copy what they hear again and again, and soon they ask it too.",
    "steps": [
     "Put five or six safe things (for example a cup, a sock, a spoon, a soft toy) under a blanket. Keep small parts away from children under 3 unless an adult is right there.",
     "Pull one out, hold it up and ask <b>&ldquo;What is this?&rdquo;</b> Then answer yourself: <b>&ldquo;It&rsquo;s a cup!&rdquo;</b> Do this with three or four things.",
@@ -13625,7 +13652,16 @@
    "fact_src": {
     "name": "Harvard Center on the Developing Child: Serve and Return",
     "url": "https://developingchild.harvard.edu/science/key-concepts/serve-and-return/"
-   }
+   },
+   "boosted": "2026-12-16",
+   "title_history": [
+    {
+     "date": "2026-12-16",
+     "old": "How to teach my preschooler to ask simple questions in English | Learn with Ian",
+     "impressions": 1,
+     "position": 4
+    }
+   ]
   },
   "es": {
    "slug": "ensenar-preguntas-sencillas-ingles-preescolar",
