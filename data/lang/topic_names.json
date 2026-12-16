@@ -110,7 +110,9 @@
   "Cosas de bebé": "Affaires de bébé",
   "Día de la Madre": "Fête des Mères",
   "Paisajes": "Paysages",
-  "La mesa": "La table"
+  "La mesa": "La table",
+  "Reptiles y anfibios": "Reptiles et amphibiens",
+  "Crías de animales": "Les bébés animaux"
  },
  "de": {
   "Colores": "Farben",
@@ -223,7 +225,9 @@
   "Cosas de bebé": "Babysachen",
   "Día de la Madre": "Muttertag",
   "Paisajes": "Landschaften",
-  "La mesa": "Der Tisch"
+  "La mesa": "Der Tisch",
+  "Reptiles y anfibios": "Reptilien und Amphibien",
+  "Crías de animales": "Tierbabys"
  },
  "it": {
   "Colores": "Colori",
@@ -336,6 +340,8 @@
   "Cosas de bebé": "Oggetti per neonati",
   "Día de la Madre": "Festa della Mamma",
   "La mesa": "La tavola",
-  "Paisajes": "Paesaggi"
+  "Paisajes": "Paesaggi",
+  "Reptiles y anfibios": "Rettili e anfibi",
+  "Crías de animales": "Cuccioli di animali"
  }
 }

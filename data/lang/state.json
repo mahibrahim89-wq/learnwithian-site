@@ -291,7 +291,14 @@
   "guides:teach-english-while-cooking": "baa6ea9b09b9f70a",
   "guides:are-flashcards-good-for-toddler-english": "77a52955d72c61e5",
   "words:ian-s-toast-and-jam:poner-la-mesa-en-ingles": "b0ce7e4ae6188ce2",
-  "guides:teach-season-words-english": "5857695369280dbe"
+  "guides:teach-season-words-english": "5857695369280dbe",
+  "words:ian-s-pond-day:reptiles-y-anfibios-en-ingles": "037598851c690169",
+  "words:ian-s-sing-and-dance-day:musica-en-ingles": "fb683587bbdfcd69",
+  "guides:child-repeats-english-without-understanding": "2cdbb1351b555613",
+  "words:ian-s-farm-day:crias-de-animales-en-ingles": "4f8a22d96a7e7238",
+  "pages:freeze-dance-game-for-toddlers": "375d83d37a1f3881",
+  "guides:teach-sorry-excuse-me-english": "8e3cd9af9d9342ce",
+  "guides:prepare-child-english-speaking-kindergarten": "510d430c7eeb6d56"
  },
  "de": {
   "ui:extras_nav": "48e3c518b20b396f",
@@ -585,7 +592,14 @@
   "guides:teach-english-while-cooking": "baa6ea9b09b9f70a",
   "guides:are-flashcards-good-for-toddler-english": "77a52955d72c61e5",
   "guides:teach-season-words-english": "5857695369280dbe",
-  "words:ian-s-toast-and-jam:poner-la-mesa-en-ingles": "b0ce7e4ae6188ce2"
+  "words:ian-s-toast-and-jam:poner-la-mesa-en-ingles": "b0ce7e4ae6188ce2",
+  "words:ian-s-sing-and-dance-day:musica-en-ingles": "fb683587bbdfcd69",
+  "words:ian-s-pond-day:reptiles-y-anfibios-en-ingles": "037598851c690169",
+  "words:ian-s-farm-day:crias-de-animales-en-ingles": "4f8a22d96a7e7238",
+  "guides:child-repeats-english-without-understanding": "2cdbb1351b555613",
+  "pages:freeze-dance-game-for-toddlers": "375d83d37a1f3881",
+  "guides:teach-sorry-excuse-me-english": "8e3cd9af9d9342ce",
+  "guides:prepare-child-english-speaking-kindergarten": "510d430c7eeb6d56"
  },
  "it": {
   "_fails": {},
@@ -879,6 +893,13 @@
   "words:ian-s-camping-day:paisajes-en-ingles": "36ce8484d347dace",
   "guides:teach-english-while-cooking": "baa6ea9b09b9f70a",
   "guides:teach-season-words-english": "5857695369280dbe",
-  "guides:are-flashcards-good-for-toddler-english": "77a52955d72c61e5"
+  "guides:are-flashcards-good-for-toddler-english": "77a52955d72c61e5",
+  "words:ian-s-pond-day:reptiles-y-anfibios-en-ingles": "037598851c690169",
+  "words:ian-s-sing-and-dance-day:musica-en-ingles": "fb683587bbdfcd69",
+  "words:ian-s-farm-day:crias-de-animales-en-ingles": "4f8a22d96a7e7238",
+  "guides:child-repeats-english-without-understanding": "2cdbb1351b555613",
+  "pages:freeze-dance-game-for-toddlers": "375d83d37a1f3881",
+  "guides:teach-sorry-excuse-me-english": "8e3cd9af9d9342ce",
+  "guides:prepare-child-english-speaking-kindergarten": "510d430c7eeb6d56"
  }
 }

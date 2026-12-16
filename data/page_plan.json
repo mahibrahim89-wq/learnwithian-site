@@ -1092,6 +1092,23 @@
     "es": "actividades de vehículos en inglés",
     "pt": "atividades de veículos em inglês"
    }
+  },
+  {
+   "id": "freeze-dance-game-for-toddlers",
+   "episode": "ian-s-sing-and-dance-day",
+   "idea": "Children dance or sway gently while the adult sings, hums or taps a steady beat, then freeze when it stops. Each child names one music word in English, such as drum, clap, sing, dance, piano or guitar, before the music starts again.",
+   "slugs": {
+    "en": "freeze-dance-game-for-toddlers",
+    "es": "baile-de-la-estatua-para-ninos-pequenos-en-ingles",
+    "pt": "brincadeira-de-estatua-com-musica-para-criancas-em-ingles"
+   },
+   "phrases": {
+    "en": "freeze dance game for toddlers",
+    "es": "baile de la estatua para niños pequeños en inglés",
+    "pt": "brincadeira de estátua com música para crianças em inglês"
+   },
+   "added_by": "robot",
+   "added": "2026-12-16"
   }
  ]
 }
