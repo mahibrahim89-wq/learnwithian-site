@@ -7,10 +7,10 @@
    "out": 76960
   },
   "2026-12": {
-   "usd": 76.2089,
-   "calls": 1578,
-   "in": 4358306,
-   "out": 4208863
+   "usd": 78.6071,
+   "calls": 1616,
+   "in": 4490751,
+   "out": 4342280
   }
  },
  "runs": [
@@ -418,6 +418,20 @@
    "date": "2026-12-15",
    "robot": "geo",
    "topics": 3
+  },
+  {
+   "date": "2026-12-16",
+   "written": [
+    "toys-activities-for-toddlers",
+    "vehicles-activities-for-toddlers"
+   ],
+   "skipped": [],
+   "planned": []
+  },
+  {
+   "date": "2026-12-16",
+   "robot": "geo",
+   "topics": 2
   }
  ]
 }

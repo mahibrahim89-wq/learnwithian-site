@@ -106,7 +106,9 @@
   "Instrumentos": "Instruments",
   "Lista de compras": "Liste de courses",
   "Picnic": "Pique-nique",
-  "Panadería": "Boulangerie"
+  "Panadería": "Boulangerie",
+  "Cosas de bebé": "Affaires de bébé",
+  "Día de la Madre": "Fête des Mères"
  },
  "de": {
   "Colores": "Farben",
@@ -215,7 +217,9 @@
   "Instrumentos": "Instrumente",
   "Lista de compras": "Einkaufsliste",
   "Picnic": "Picknick",
-  "Panadería": "Bäckerei"
+  "Panadería": "Bäckerei",
+  "Cosas de bebé": "Babysachen",
+  "Día de la Madre": "Muttertag"
  },
  "it": {
   "Colores": "Colori",
@@ -324,6 +328,8 @@
   "Lista de compras": "Lista della spesa",
   "Instrumentos": "Strumenti",
   "Picnic": "Picnic",
-  "Panadería": "Panetteria"
+  "Panadería": "Panetteria",
+  "Cosas de bebé": "Oggetti per neonati",
+  "Día de la Madre": "Festa della Mamma"
  }
 }

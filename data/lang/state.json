@@ -277,7 +277,16 @@
   "words:ian-s-toast-and-jam:panaderia-en-ingles": "21f68ccf6f6887d5",
   "guides:teach-my-turn-share-english": "3ecab1762b7c2b07",
   "guides:teach-i-like-i-dont-like-english": "b346cb30ae6a188f",
-  "guides:teach-hot-cold-soft-hard-english": "2ac5a9abb59dce74"
+  "guides:teach-hot-cold-soft-hard-english": "2ac5a9abb59dce74",
+  "words:ian-s-vehicle-day:dia-de-vehiculos-en-ingles": "e52ed70579bdf2f5",
+  "words:ian-s-toy-day:dia-de-juguetes-en-ingles": "7c9da165fcd73b8d",
+  "words:ian-s-toy-day:cosas-de-bebe-en-ingles": "a4d3a1b7ec499fee",
+  "pages:vehicles-activities-for-toddlers": "62a4c29784cda2ba",
+  "pages:toys-activities-for-toddlers": "b7f7279d6127fc15",
+  "words:ian-s-feelings-day:dia-de-la-madre-en-ingles": "a77ab49da9b5a67b",
+  "guides:how-long-does-it-take-child-learn-english": "0f450c35edcc52c8",
+  "guides:teach-everyday-needs-phrases-english": "6bb8cb19456d75c1",
+  "guides:watch-english-cartoon-together-or-alone": "5829151ebabe1209"
  },
  "de": {
   "ui:extras_nav": "48e3c518b20b396f",
@@ -557,7 +566,16 @@
   "words:ian-s-toast-and-jam:panaderia-en-ingles": "21f68ccf6f6887d5",
   "guides:teach-my-turn-share-english": "3ecab1762b7c2b07",
   "guides:teach-hot-cold-soft-hard-english": "2ac5a9abb59dce74",
-  "guides:teach-i-like-i-dont-like-english": "b346cb30ae6a188f"
+  "guides:teach-i-like-i-dont-like-english": "b346cb30ae6a188f",
+  "words:ian-s-vehicle-day:dia-de-vehiculos-en-ingles": "e52ed70579bdf2f5",
+  "words:ian-s-toy-day:dia-de-juguetes-en-ingles": "7c9da165fcd73b8d",
+  "words:ian-s-toy-day:cosas-de-bebe-en-ingles": "a4d3a1b7ec499fee",
+  "pages:toys-activities-for-toddlers": "b7f7279d6127fc15",
+  "pages:vehicles-activities-for-toddlers": "62a4c29784cda2ba",
+  "words:ian-s-feelings-day:dia-de-la-madre-en-ingles": "a77ab49da9b5a67b",
+  "guides:teach-everyday-needs-phrases-english": "6bb8cb19456d75c1",
+  "guides:watch-english-cartoon-together-or-alone": "5829151ebabe1209",
+  "guides:how-long-does-it-take-child-learn-english": "0f450c35edcc52c8"
  },
  "it": {
   "_fails": {},
@@ -837,6 +855,15 @@
   "words:ian-s-toast-and-jam:panaderia-en-ingles": "21f68ccf6f6887d5",
   "guides:teach-my-turn-share-english": "3ecab1762b7c2b07",
   "guides:teach-i-like-i-dont-like-english": "b346cb30ae6a188f",
-  "guides:teach-hot-cold-soft-hard-english": "2ac5a9abb59dce74"
+  "guides:teach-hot-cold-soft-hard-english": "2ac5a9abb59dce74",
+  "words:ian-s-toy-day:dia-de-juguetes-en-ingles": "7c9da165fcd73b8d",
+  "words:ian-s-toy-day:cosas-de-bebe-en-ingles": "a4d3a1b7ec499fee",
+  "words:ian-s-vehicle-day:dia-de-vehiculos-en-ingles": "e52ed70579bdf2f5",
+  "pages:toys-activities-for-toddlers": "b7f7279d6127fc15",
+  "pages:vehicles-activities-for-toddlers": "62a4c29784cda2ba",
+  "words:ian-s-feelings-day:dia-de-la-madre-en-ingles": "a77ab49da9b5a67b",
+  "guides:teach-everyday-needs-phrases-english": "6bb8cb19456d75c1",
+  "guides:how-long-does-it-take-child-learn-english": "0f450c35edcc52c8",
+  "guides:watch-english-cartoon-together-or-alone": "5829151ebabe1209"
  }
 }
