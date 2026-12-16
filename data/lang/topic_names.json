@@ -108,7 +108,9 @@
   "Picnic": "Pique-nique",
   "Panadería": "Boulangerie",
   "Cosas de bebé": "Affaires de bébé",
-  "Día de la Madre": "Fête des Mères"
+  "Día de la Madre": "Fête des Mères",
+  "Paisajes": "Paysages",
+  "La mesa": "La table"
  },
  "de": {
   "Colores": "Farben",
@@ -219,7 +221,9 @@
   "Picnic": "Picknick",
   "Panadería": "Bäckerei",
   "Cosas de bebé": "Babysachen",
-  "Día de la Madre": "Muttertag"
+  "Día de la Madre": "Muttertag",
+  "Paisajes": "Landschaften",
+  "La mesa": "Der Tisch"
  },
  "it": {
   "Colores": "Colori",
@@ -330,6 +334,8 @@
   "Picnic": "Picnic",
   "Panadería": "Panetteria",
   "Cosas de bebé": "Oggetti per neonati",
-  "Día de la Madre": "Festa della Mamma"
+  "Día de la Madre": "Festa della Mamma",
+  "La mesa": "La tavola",
+  "Paisajes": "Paesaggi"
  }
 }

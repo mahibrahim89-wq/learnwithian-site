@@ -286,7 +286,12 @@
   "words:ian-s-feelings-day:dia-de-la-madre-en-ingles": "a77ab49da9b5a67b",
   "guides:how-long-does-it-take-child-learn-english": "0f450c35edcc52c8",
   "guides:teach-everyday-needs-phrases-english": "6bb8cb19456d75c1",
-  "guides:watch-english-cartoon-together-or-alone": "5829151ebabe1209"
+  "guides:watch-english-cartoon-together-or-alone": "5829151ebabe1209",
+  "words:ian-s-camping-day:paisajes-en-ingles": "36ce8484d347dace",
+  "guides:teach-english-while-cooking": "baa6ea9b09b9f70a",
+  "guides:are-flashcards-good-for-toddler-english": "77a52955d72c61e5",
+  "words:ian-s-toast-and-jam:poner-la-mesa-en-ingles": "b0ce7e4ae6188ce2",
+  "guides:teach-season-words-english": "5857695369280dbe"
  },
  "de": {
   "ui:extras_nav": "48e3c518b20b396f",
@@ -575,7 +580,12 @@
   "words:ian-s-feelings-day:dia-de-la-madre-en-ingles": "a77ab49da9b5a67b",
   "guides:teach-everyday-needs-phrases-english": "6bb8cb19456d75c1",
   "guides:watch-english-cartoon-together-or-alone": "5829151ebabe1209",
-  "guides:how-long-does-it-take-child-learn-english": "0f450c35edcc52c8"
+  "guides:how-long-does-it-take-child-learn-english": "0f450c35edcc52c8",
+  "words:ian-s-camping-day:paisajes-en-ingles": "36ce8484d347dace",
+  "guides:teach-english-while-cooking": "baa6ea9b09b9f70a",
+  "guides:are-flashcards-good-for-toddler-english": "77a52955d72c61e5",
+  "guides:teach-season-words-english": "5857695369280dbe",
+  "words:ian-s-toast-and-jam:poner-la-mesa-en-ingles": "b0ce7e4ae6188ce2"
  },
  "it": {
   "_fails": {},
@@ -864,6 +874,11 @@
   "words:ian-s-feelings-day:dia-de-la-madre-en-ingles": "a77ab49da9b5a67b",
   "guides:teach-everyday-needs-phrases-english": "6bb8cb19456d75c1",
   "guides:how-long-does-it-take-child-learn-english": "0f450c35edcc52c8",
-  "guides:watch-english-cartoon-together-or-alone": "5829151ebabe1209"
+  "guides:watch-english-cartoon-together-or-alone": "5829151ebabe1209",
+  "words:ian-s-toast-and-jam:poner-la-mesa-en-ingles": "b0ce7e4ae6188ce2",
+  "words:ian-s-camping-day:paisajes-en-ingles": "36ce8484d347dace",
+  "guides:teach-english-while-cooking": "baa6ea9b09b9f70a",
+  "guides:teach-season-words-english": "5857695369280dbe",
+  "guides:are-flashcards-good-for-toddler-english": "77a52955d72c61e5"
  }
 }

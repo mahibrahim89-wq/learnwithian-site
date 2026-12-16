@@ -36873,5 +36873,857 @@
     }
    ]
   }
+ },
+ {
+  "episode": "ian-s-toast-and-jam",
+  "group": "table-setting",
+  "live_from": "2026-12-16",
+  "written_by": "robot",
+  "es": {
+   "slug": "poner-la-mesa-en-ingles",
+   "topic": "La mesa",
+   "title": "Poner la mesa en inglés para niños: 8 palabras con pronunciación | Learn with Ian",
+   "h1": "Poner la mesa en inglés para niños",
+   "desc": "Poner la mesa en inglés para niños de 2 a 6 años: 8 palabras con su significado y cómo se pronuncian, frases fáciles y un dibujo animado gratis para escucharlas.",
+   "lead": "Ocho palabras en inglés para la hora de comer, con lo que significan y cómo se dicen. Léanlas juntos, miren el episodio y repitan a la hora de poner la mesa.",
+   "words": [
+    {
+     "en": "cup",
+     "tr": "taza",
+     "say": "cap"
+    },
+    {
+     "en": "spoon",
+     "tr": "cuchara",
+     "say": "spuun"
+    },
+    {
+     "en": "fork",
+     "tr": "tenedor",
+     "say": "fork"
+    },
+    {
+     "en": "plate",
+     "tr": "plato",
+     "say": "pleit"
+    },
+    {
+     "en": "bowl",
+     "tr": "tazón",
+     "say": "boul"
+    },
+    {
+     "en": "glass",
+     "tr": "vaso",
+     "say": "glas"
+    },
+    {
+     "en": "knife",
+     "tr": "cuchillo",
+     "say": "naif"
+    },
+    {
+     "en": "napkin",
+     "tr": "servilleta",
+     "say": "NÁP-kin"
+    }
+   ],
+   "phrases": [
+    [
+     "I have a spoon.",
+     "Tengo una cuchara."
+    ],
+    [
+     "Where is my cup?",
+     "¿Dónde está mi taza?"
+    ],
+    [
+     "A plate and a fork.",
+     "Un plato y un tenedor."
+    ]
+   ],
+   "tips": [
+    "Mientras ponen la mesa, di cada cosa en inglés y dásela a tu hijo. Él la deja en su lugar.",
+    "Pídele una cosa por vez: <b>spoon</b>, por favor. Celebra cuando te la traiga.",
+    "No corrijas la pronunciación. Repite tú la palabra con calma y sigue con la comida."
+   ],
+   "answer": "Para poner la mesa en inglés: <b>plate</b> es plato, <b>cup</b> es taza, <b>fork</b> es tenedor y <b>spoon</b> es cuchara. Ian muestra cada cosa con dibujos y frases cortas, para que tu hijo las repita con calma.",
+   "faq": [
+    {
+     "q": "¿A qué edad pueden aprender estas palabras en inglés?",
+     "a": "Esta página está pensada para niños de 2 a 6 años. Los más pequeños señalan y repiten una o dos palabras, y los mayores ya pueden decir frases como I have a spoon."
+    },
+    {
+     "q": "¿Cuántas palabras conviene enseñar al principio?",
+     "a": "Empieza con tres o cuatro, por ejemplo <b>cup</b>, <b>spoon</b>, <b>fork</b> y <b>plate</b>. Cuando las reconozca sin dudar, agrega una nueva cada pocos días, sin apuro."
+    },
+    {
+     "q": "¿Cómo practico estas palabras en inglés en casa?",
+     "a": "Aprovecha cada comida. Al poner la mesa, nombra cada cosa en inglés y deja que tu hijo repita una sola palabra, como <b>plate</b>. Celebra cada intento aunque la pronunciación no sea perfecta."
+    }
+   ]
+  },
+  "pt": {
+   "slug": "arrumar-a-mesa-em-ingles",
+   "topic": "A mesa",
+   "title": "Arrumar a mesa em inglês para crianças: 8 palavras com pronúncia | Learn with Ian",
+   "h1": "Arrumar a mesa em inglês para crianças",
+   "desc": "Arrumar a mesa em inglês para crianças de 2 a 6 anos: 8 palavras com o significado e como se pronunciam, frases fáceis e um desenho animado grátis para ouvir.",
+   "lead": "Oito palavras em inglês para a hora de comer, com o que significam e como se falam. Leiam juntos, assistam ao episódio e repitam na hora de arrumar a mesa.",
+   "words": [
+    {
+     "en": "cup",
+     "tr": "xícara",
+     "say": "kâp"
+    },
+    {
+     "en": "spoon",
+     "tr": "colher",
+     "say": "spun"
+    },
+    {
+     "en": "fork",
+     "tr": "garfo",
+     "say": "fórk"
+    },
+    {
+     "en": "plate",
+     "tr": "prato",
+     "say": "pleit"
+    },
+    {
+     "en": "bowl",
+     "tr": "tigela",
+     "say": "bôul"
+    },
+    {
+     "en": "glass",
+     "tr": "copo",
+     "say": "glés"
+    },
+    {
+     "en": "knife",
+     "tr": "faca",
+     "say": "náif"
+    },
+    {
+     "en": "napkin",
+     "tr": "guardanapo",
+     "say": "NÉP-kin"
+    }
+   ],
+   "phrases": [
+    [
+     "I have a spoon.",
+     "Eu tenho uma colher."
+    ],
+    [
+     "Where is my cup?",
+     "Onde está minha xícara?"
+    ],
+    [
+     "A plate and a fork.",
+     "Um prato e um garfo."
+    ]
+   ],
+   "tips": [
+    "Enquanto arrumam a mesa, fale cada coisa em inglês e entregue para seu filho. Ele coloca no lugar.",
+    "Peça uma coisa por vez: <b>spoon</b>, por favor. Comemore quando ele trouxer.",
+    "Não corrija a pronúncia. Repita a palavra com calma e continue com a refeição."
+   ],
+   "answer": "Para arrumar a mesa em inglês: <b>plate</b> é prato, <b>cup</b> é xícara, <b>fork</b> é garfo e <b>spoon</b> é colher. O Ian mostra cada coisa com desenhos e frases curtas, para a criança repetir com calma.",
+   "faq": [
+    {
+     "q": "Com que idade a criança pode aprender essas palavras em inglês?",
+     "a": "Esta página foi feita para crianças de 2 a 6 anos. Os menores apontam e repetem uma ou duas palavras, e os maiores já conseguem dizer frases como I have a spoon."
+    },
+    {
+     "q": "Quantas palavras devo ensinar no começo?",
+     "a": "Comece com três ou quatro, por exemplo <b>cup</b>, <b>spoon</b>, <b>fork</b> e <b>plate</b>. Quando a criança reconhecer sem hesitar, acrescente uma nova a cada poucos dias, sem pressa."
+    },
+    {
+     "q": "Como praticar essas palavras em inglês em casa?",
+     "a": "Aproveite cada refeição. Ao arrumar a mesa, fale cada coisa em inglês e deixe a criança repetir uma palavra só, como <b>plate</b>. Comemore cada tentativa, mesmo que a pronúncia não saia perfeita."
+    }
+   ]
+  },
+  "fr": {
+   "slug": "mettre-la-table-en-anglais",
+   "topic": "La table",
+   "title": "Mettre la table en anglais : 8 mots et prononciation | Learn with Ian",
+   "h1": "Mettre la table en anglais pour les enfants",
+   "desc": "Mettre la table en anglais pour les enfants de 2 à 6 ans : 8 mots avec leur sens et leur prononciation, des phrases simples et un dessin animé gratuit.",
+   "lead": "Huit mots en anglais pour l'heure du repas, avec leur sens et leur prononciation. Lisez-les ensemble, regardez l'épisode et répétez-les au moment de mettre la table.",
+   "words": [
+    {
+     "en": "cup",
+     "tr": "tasse",
+     "say": "keup"
+    },
+    {
+     "en": "spoon",
+     "tr": "cuillère",
+     "say": "spoun"
+    },
+    {
+     "en": "fork",
+     "tr": "fourchette",
+     "say": "fork"
+    },
+    {
+     "en": "plate",
+     "tr": "assiette",
+     "say": "pleït"
+    },
+    {
+     "en": "bowl",
+     "tr": "bol",
+     "say": "bôl"
+    },
+    {
+     "en": "glass",
+     "tr": "verre",
+     "say": "glass"
+    },
+    {
+     "en": "knife",
+     "tr": "couteau",
+     "say": "naïf"
+    },
+    {
+     "en": "napkin",
+     "tr": "serviette",
+     "say": "NAP-kine"
+    }
+   ],
+   "phrases": [
+    [
+     "I have a spoon.",
+     "J'ai une cuillère."
+    ],
+    [
+     "Where is my cup?",
+     "Où est ma tasse ?"
+    ],
+    [
+     "A plate and a fork.",
+     "Une assiette et une fourchette."
+    ]
+   ],
+   "tips": [
+    "Pendant que vous mettez la table, dites chaque objet en anglais et donnez-le à votre enfant. Il le pose à sa place.",
+    "Demandez un objet à la fois : <b>spoon</b>, s'il te plaît. Félicitez votre enfant quand il vous l'apporte.",
+    "Ne corrigez pas la prononciation. Répétez le mot calmement vous-même et poursuivez le repas."
+   ],
+   "answer": "Pour mettre la table en anglais : <b>plate</b> veut dire assiette, <b>cup</b> tasse, <b>fork</b> fourchette et <b>spoon</b> cuillère. Ian montre chaque objet avec des dessins et des phrases courtes, pour que votre enfant les répète tranquillement.",
+   "faq": [
+    {
+     "q": "À partir de quel âge peut-on apprendre ces mots en anglais ?",
+     "a": "Cette page est pensée pour les enfants de 2 à 6 ans. Les plus petits montrent et répètent un ou deux mots, et les plus grands peuvent déjà dire des phrases comme I have a spoon."
+    },
+    {
+     "q": "Combien de mots faut-il enseigner au début ?",
+     "a": "Commencez par trois ou quatre, par exemple <b>cup</b>, <b>spoon</b>, <b>fork</b> et <b>plate</b>. Quand votre enfant les reconnaît sans hésiter, ajoutez-en un nouveau tous les quelques jours, sans vous presser."
+    },
+    {
+     "q": "Comment pratiquer ces mots en anglais à la maison ?",
+     "a": "Profitez de chaque repas. En mettant la table, nommez chaque objet en anglais et laissez votre enfant répéter un seul mot, comme <b>plate</b>. Félicitez chaque essai, même si la prononciation n'est pas parfaite."
+    }
+   ]
+  },
+  "de": {
+   "slug": "tisch-decken-auf-englisch-fuer-kinder",
+   "topic": "Der Tisch",
+   "title": "Tisch decken auf Englisch: 8 Wörter mit Aussprache | Learn with Ian",
+   "h1": "Tisch decken auf Englisch für Kinder",
+   "desc": "Tisch decken auf Englisch für Kinder von 2 bis 6 Jahren: 8 Wörter mit Bedeutung und Aussprache, einfache Sätze und ein kostenloser Cartoon zum Zuhören.",
+   "lead": "Acht englische Wörter für die Essenszeit, mit Bedeutung und Aussprache. Lies sie zusammen mit deinem Kind, schau die Folge an und sprecht die Wörter beim Tischdecken nach.",
+   "words": [
+    {
+     "en": "cup",
+     "tr": "Tasse",
+     "say": "kapp"
+    },
+    {
+     "en": "spoon",
+     "tr": "Löffel",
+     "say": "spuhn"
+    },
+    {
+     "en": "fork",
+     "tr": "Gabel",
+     "say": "fohrk"
+    },
+    {
+     "en": "plate",
+     "tr": "Teller",
+     "say": "pleit"
+    },
+    {
+     "en": "bowl",
+     "tr": "Schüssel",
+     "say": "boul"
+    },
+    {
+     "en": "glass",
+     "tr": "Glas",
+     "say": "glaas"
+    },
+    {
+     "en": "knife",
+     "tr": "Messer",
+     "say": "naif"
+    },
+    {
+     "en": "napkin",
+     "tr": "Serviette",
+     "say": "NÄP-kin"
+    }
+   ],
+   "phrases": [
+    [
+     "I have a spoon.",
+     "Ich habe einen Löffel."
+    ],
+    [
+     "Where is my cup?",
+     "Wo ist meine Tasse?"
+    ],
+    [
+     "A plate and a fork.",
+     "Ein Teller und eine Gabel."
+    ]
+   ],
+   "tips": [
+    "Sag beim Tischdecken jedes Teil auf Englisch und gib es deinem Kind. Es stellt es an seinen Platz.",
+    "Bitte um eine Sache nach der anderen: <b>spoon</b>, bitte. Freu dich, wenn dein Kind sie dir bringt.",
+    "Verbessere die Aussprache nicht. Sprich das Wort selbst noch einmal ruhig aus und mach mit dem Essen weiter."
+   ],
+   "answer": "Tisch decken auf Englisch: <b>plate</b> heißt Teller, <b>cup</b> heißt Tasse, <b>fork</b> heißt Gabel und <b>spoon</b> heißt Löffel. Ian zeigt jedes Teil mit Bildern und kurzen Sätzen, damit dein Kind die Wörter in Ruhe nachsprechen kann.",
+   "faq": [
+    {
+     "q": "Ab welchem Alter können Kinder diese englischen Wörter lernen?",
+     "a": "Diese Seite ist für Kinder von 2 bis 6 Jahren gedacht. Die Kleinsten zeigen und sprechen ein oder zwei Wörter nach, die Größeren können schon Sätze sagen wie I have a spoon."
+    },
+    {
+     "q": "Wie viele Wörter sollte ich am Anfang beibringen?",
+     "a": "Fang mit drei oder vier an, zum Beispiel <b>cup</b>, <b>spoon</b>, <b>fork</b> und <b>plate</b>. Wenn dein Kind sie ohne Zögern erkennt, nimm alle paar Tage ein neues dazu, ganz ohne Eile."
+    },
+    {
+     "q": "Wie übe ich diese englischen Wörter zu Hause?",
+     "a": "Nutze jede Mahlzeit. Beim Tischdecken nennst du jedes Teil auf Englisch, und dein Kind wiederholt nur ein Wort, zum Beispiel <b>plate</b>. Freu dich über jeden Versuch, auch wenn die Aussprache nicht perfekt ist."
+    }
+   ]
+  },
+  "it": {
+   "slug": "apparecchiare-la-tavola-in-inglese",
+   "topic": "La tavola",
+   "title": "Apparecchiare in inglese: 8 parole con pronuncia | Learn with Ian",
+   "h1": "Apparecchiare la tavola in inglese per bambini",
+   "desc": "Apparecchiare la tavola in inglese per bambini da 2 a 6 anni: 8 parole con significato e pronuncia, frasi facili e un cartone animato gratis.",
+   "lead": "Otto parole in inglese per l'ora dei pasti, con il loro significato e come si pronunciano. Leggile insieme al tuo bambino, guarda l'episodio e ripetile mentre apparecchiate la tavola.",
+   "words": [
+    {
+     "en": "cup",
+     "tr": "tazza",
+     "say": "cap"
+    },
+    {
+     "en": "spoon",
+     "tr": "cucchiaio",
+     "say": "spuun"
+    },
+    {
+     "en": "fork",
+     "tr": "forchetta",
+     "say": "fork"
+    },
+    {
+     "en": "plate",
+     "tr": "piatto",
+     "say": "pleit"
+    },
+    {
+     "en": "bowl",
+     "tr": "ciotola",
+     "say": "boul"
+    },
+    {
+     "en": "glass",
+     "tr": "bicchiere",
+     "say": "glas"
+    },
+    {
+     "en": "knife",
+     "tr": "coltello",
+     "say": "naif"
+    },
+    {
+     "en": "napkin",
+     "tr": "tovagliolo",
+     "say": "NÀP-kin"
+    }
+   ],
+   "phrases": [
+    [
+     "I have a spoon.",
+     "Ho un cucchiaio."
+    ],
+    [
+     "Where is my cup?",
+     "Dov'è la mia tazza?"
+    ],
+    [
+     "A plate and a fork.",
+     "Un piatto e una forchetta."
+    ]
+   ],
+   "tips": [
+    "Mentre apparecchiate la tavola, di' ogni cosa in inglese e passala al tuo bambino. Lui la mette al suo posto.",
+    "Chiedigli una cosa per volta: <b>spoon</b>, per favore. Fai festa quando te lo porta.",
+    "Non correggere la pronuncia. Ripeti tu la parola con calma e continua con il pasto."
+   ],
+   "answer": "Per apparecchiare la tavola in inglese: <b>plate</b> è piatto, <b>cup</b> è tazza, <b>fork</b> è forchetta e <b>spoon</b> è cucchiaio. Ian mostra ogni cosa con disegni e frasi brevi, perché il tuo bambino le ripeta con calma.",
+   "faq": [
+    {
+     "q": "A che età si possono imparare queste parole in inglese?",
+     "a": "Questa pagina è pensata per bambini da 2 a 6 anni. I più piccoli indicano e ripetono una o due parole, mentre i più grandi possono già dire frasi come I have a spoon."
+    },
+    {
+     "q": "Quante parole conviene insegnare all'inizio?",
+     "a": "Comincia con tre o quattro, per esempio <b>cup</b>, <b>spoon</b>, <b>fork</b> e <b>plate</b>. Quando le riconosce senza dubbi, aggiungine una nuova ogni pochi giorni, senza fretta."
+    },
+    {
+     "q": "Come posso praticare queste parole in inglese a casa?",
+     "a": "Approfitta di ogni pasto. Mentre apparecchi la tavola, nomina ogni cosa in inglese e lascia che il tuo bambino ripeta una sola parola, come <b>plate</b>. Festeggia ogni tentativo, anche se la pronuncia non è perfetta."
+    }
+   ]
+  }
+ },
+ {
+  "episode": "ian-s-camping-day",
+  "group": "landscapes",
+  "live_from": "2026-12-16",
+  "written_by": "robot",
+  "es": {
+   "slug": "paisajes-en-ingles",
+   "topic": "Paisajes",
+   "title": "Paisajes en inglés para niños: 8 palabras con pronunciación | Learn with Ian",
+   "h1": "Paisajes en inglés para niños",
+   "desc": "Los paisajes en inglés para niños de 2 a 6 años: 8 palabras con su significado y cómo se pronuncian, frases fáciles y un dibujo animado gratis para escucharlas.",
+   "lead": "Ocho palabras de la naturaleza en inglés, con lo que significan y cómo se dicen. Lee la lista con tu hijo, mira el episodio y repitan juntos.",
+   "words": [
+    {
+     "en": "lake",
+     "tr": "lago",
+     "say": "leik"
+    },
+    {
+     "en": "river",
+     "tr": "río",
+     "say": "RÍ-ver"
+    },
+    {
+     "en": "hill",
+     "tr": "colina",
+     "say": "jil"
+    },
+    {
+     "en": "island",
+     "tr": "isla",
+     "say": "ÁI-lend"
+    },
+    {
+     "en": "mountain",
+     "tr": "montaña",
+     "say": "MÁUN-ten"
+    },
+    {
+     "en": "desert",
+     "tr": "desierto",
+     "say": "DÉ-sert"
+    },
+    {
+     "en": "valley",
+     "tr": "valle",
+     "say": "VÁ-li"
+    },
+    {
+     "en": "volcano",
+     "tr": "volcán",
+     "say": "vol-KÉI-no"
+    }
+   ],
+   "phrases": [
+    [
+     "I see a mountain.",
+     "Veo una montaña."
+    ],
+    [
+     "The lake is big.",
+     "El lago es grande."
+    ],
+    [
+     "The river is blue.",
+     "El río es azul."
+    ]
+   ],
+   "tips": [
+    "Mira una foto o una ventana y di la palabra en inglés. Tu hijo la repite.",
+    "Haz una montaña con tus manos y di <b>mountain</b>. Luego haz una ola con el brazo y di <b>river</b>.",
+    "No corrijas la pronunciación. Repite tú la palabra con calma y sigue jugando."
+   ],
+   "answer": "Los paisajes en inglés se dicen así: <b>mountain</b> es montaña, <b>river</b> es río, <b>lake</b> es lago e <b>island</b> es isla. Ian los muestra con dibujos y frases cortas, para que tu hijo los repita con calma.",
+   "faq": [
+    {
+     "q": "¿A qué edad pueden aprender los paisajes en inglés?",
+     "a": "Esta página está pensada para niños de 2 a 6 años. Los más pequeños empiezan repitiendo una o dos palabras, y los mayores ya pueden decir frases como I see a mountain."
+    },
+    {
+     "q": "¿Cuántas palabras conviene enseñar al principio?",
+     "a": "Empieza con tres o cuatro, por ejemplo <b>lake</b>, <b>river</b>, <b>hill</b> y <b>mountain</b>. Cuando las reconozca sin dudar, agrega una nueva cada pocos días, sin apuro."
+    },
+    {
+     "q": "¿Cómo practico los paisajes en inglés en casa?",
+     "a": "Salgan a pasear o miren fotos y juega a decir I see a river. Deja que tu hijo responda con una sola palabra, como <b>hill</b>, y celebra cada intento aunque la pronunciación no sea perfecta."
+    }
+   ]
+  },
+  "pt": {
+   "slug": "paisagens-em-ingles",
+   "topic": "Paisagens",
+   "title": "Paisagens em inglês para crianças: 8 palavras com pronúncia | Learn with Ian",
+   "h1": "Paisagens em inglês para crianças",
+   "desc": "As paisagens em inglês para crianças de 2 a 6 anos: 8 palavras com o significado e como se pronunciam, frases fáceis e um desenho animado grátis para ouvir.",
+   "lead": "Oito palavras da natureza em inglês, com o que significam e como se falam. Leia a lista com seu filho, assistam ao episódio e repitam juntos.",
+   "words": [
+    {
+     "en": "lake",
+     "tr": "lago",
+     "say": "lêik"
+    },
+    {
+     "en": "river",
+     "tr": "rio",
+     "say": "RÍ-ver"
+    },
+    {
+     "en": "hill",
+     "tr": "colina",
+     "say": "ríu"
+    },
+    {
+     "en": "island",
+     "tr": "ilha",
+     "say": "ÁI-lend"
+    },
+    {
+     "en": "mountain",
+     "tr": "montanha",
+     "say": "MÁUN-ten"
+    },
+    {
+     "en": "desert",
+     "tr": "deserto",
+     "say": "DÉ-zert"
+    },
+    {
+     "en": "valley",
+     "tr": "vale",
+     "say": "VÉ-li"
+    },
+    {
+     "en": "volcano",
+     "tr": "vulcão",
+     "say": "vol-KÊI-nou"
+    }
+   ],
+   "phrases": [
+    [
+     "I see a mountain.",
+     "Eu vejo uma montanha."
+    ],
+    [
+     "The lake is big.",
+     "O lago é grande."
+    ],
+    [
+     "The river is blue.",
+     "O rio é azul."
+    ]
+   ],
+   "tips": [
+    "Olhe uma foto ou a janela e fale a palavra em inglês. Seu filho repete.",
+    "Faça uma montanha com as mãos e diga <b>mountain</b>. Depois faça uma onda com o braço e diga <b>river</b>.",
+    "Não corrija a pronúncia. Repita a palavra com calma e continue brincando."
+   ],
+   "answer": "As paisagens em inglês se dizem assim: <b>mountain</b> é montanha, <b>river</b> é rio, <b>lake</b> é lago e <b>island</b> é ilha. O Ian mostra com desenhos e frases curtas, para a criança repetir com calma.",
+   "faq": [
+    {
+     "q": "Com que idade a criança pode aprender as paisagens em inglês?",
+     "a": "Esta página foi feita para crianças de 2 a 6 anos. Os menores começam repetindo uma ou duas palavras, e os maiores já conseguem dizer frases como I see a mountain."
+    },
+    {
+     "q": "Quantas palavras devo ensinar no começo?",
+     "a": "Comece com três ou quatro, por exemplo <b>lake</b>, <b>river</b>, <b>hill</b> e <b>mountain</b>. Quando a criança reconhecer sem hesitar, acrescente uma nova a cada poucos dias, sem pressa."
+    },
+    {
+     "q": "Como praticar as paisagens em inglês em casa?",
+     "a": "Saiam para passear ou olhem fotos e brinque de dizer I see a river. Deixe a criança responder com uma palavra só, como <b>hill</b>, e comemore cada tentativa, mesmo que a pronúncia não saia perfeita."
+    }
+   ]
+  },
+  "fr": {
+   "slug": "paysages-en-anglais-pour-enfants",
+   "topic": "Paysages",
+   "title": "Paysages en anglais : 8 mots et prononciation | Learn with Ian",
+   "h1": "Paysages en anglais pour enfants",
+   "desc": "Les paysages en anglais pour enfants de 2 à 6 ans : 8 mots avec leur sens et leur prononciation, des phrases simples et un dessin animé gratuit.",
+   "lead": "Huit mots de la nature en anglais, avec leur sens et leur prononciation. Lisez la liste avec votre enfant, regardez l'épisode et répétez ensemble.",
+   "words": [
+    {
+     "en": "lake",
+     "tr": "lac",
+     "say": "leïk"
+    },
+    {
+     "en": "river",
+     "tr": "rivière",
+     "say": "RI-veur"
+    },
+    {
+     "en": "hill",
+     "tr": "colline",
+     "say": "hil"
+    },
+    {
+     "en": "island",
+     "tr": "île",
+     "say": "AÏ-leund"
+    },
+    {
+     "en": "mountain",
+     "tr": "montagne",
+     "say": "MAOUN-teun"
+    },
+    {
+     "en": "desert",
+     "tr": "désert",
+     "say": "DÈ-zeurt"
+    },
+    {
+     "en": "valley",
+     "tr": "vallée",
+     "say": "VA-li"
+    },
+    {
+     "en": "volcano",
+     "tr": "volcan",
+     "say": "vol-KEÏ-nô"
+    }
+   ],
+   "phrases": [
+    [
+     "I see a mountain.",
+     "Je vois une montagne."
+    ],
+    [
+     "The lake is big.",
+     "Le lac est grand."
+    ],
+    [
+     "The river is blue.",
+     "La rivière est bleue."
+    ]
+   ],
+   "tips": [
+    "Regardez une photo ou une fenêtre et dites le mot en anglais. Votre enfant le répète.",
+    "Faites une montagne avec vos mains et dites <b>mountain</b>. Puis faites une vague avec le bras et dites <b>river</b>.",
+    "Ne corrigez pas la prononciation. Répétez le mot calmement et continuez à jouer."
+   ],
+   "answer": "Les paysages en anglais se disent ainsi : <b>mountain</b> veut dire montagne, <b>river</b> rivière, <b>lake</b> lac et <b>island</b> île. Ian les montre avec des dessins et des phrases courtes, pour que votre enfant les répète tranquillement.",
+   "faq": [
+    {
+     "q": "À quel âge peut-on apprendre les paysages en anglais ?",
+     "a": "Cette page est pensée pour les enfants de 2 à 6 ans. Les plus petits commencent par répéter un ou deux mots, et les plus grands peuvent déjà dire des phrases comme I see a mountain."
+    },
+    {
+     "q": "Combien de mots faut-il enseigner au début ?",
+     "a": "Commencez par trois ou quatre, par exemple <b>lake</b>, <b>river</b>, <b>hill</b> et <b>mountain</b>. Quand votre enfant les reconnaît sans hésiter, ajoutez un nouveau mot tous les quelques jours, sans vous presser."
+    },
+    {
+     "q": "Comment pratiquer les paysages en anglais à la maison ?",
+     "a": "Sortez vous promener ou regardez des photos, et jouez à dire I see a river. Laissez votre enfant répondre avec un seul mot, comme <b>hill</b>, et félicitez chaque essai, même si la prononciation n'est pas parfaite."
+    }
+   ]
+  },
+  "de": {
+   "slug": "landschaften-auf-englisch-fuer-kinder",
+   "topic": "Landschaften",
+   "title": "Landschaften auf Englisch: 8 Wörter mit Aussprache | Learn with Ian",
+   "h1": "Landschaften auf Englisch für Kinder",
+   "desc": "Landschaften auf Englisch für Kinder von 2 bis 6 Jahren: 8 Wörter mit Bedeutung und Aussprache, einfache Sätze und ein kostenloser Cartoon zum Zuhören.",
+   "lead": "Acht Wörter aus der Natur auf Englisch, mit Bedeutung und Aussprache. Lies die Liste mit deinem Kind, schaut euch die Folge an und sprecht gemeinsam nach.",
+   "words": [
+    {
+     "en": "lake",
+     "tr": "See",
+     "say": "leik"
+    },
+    {
+     "en": "river",
+     "tr": "Fluss",
+     "say": "RIW-er"
+    },
+    {
+     "en": "hill",
+     "tr": "Hügel",
+     "say": "hil"
+    },
+    {
+     "en": "island",
+     "tr": "Insel",
+     "say": "AI-lend"
+    },
+    {
+     "en": "mountain",
+     "tr": "Berg",
+     "say": "MAUN-tin"
+    },
+    {
+     "en": "desert",
+     "tr": "Wüste",
+     "say": "DÄ-sert"
+    },
+    {
+     "en": "valley",
+     "tr": "Tal",
+     "say": "WÄ-li"
+    },
+    {
+     "en": "volcano",
+     "tr": "Vulkan",
+     "say": "wol-KEI-no"
+    }
+   ],
+   "phrases": [
+    [
+     "I see a mountain.",
+     "Ich sehe einen Berg."
+    ],
+    [
+     "The lake is big.",
+     "Der See ist groß."
+    ],
+    [
+     "The river is blue.",
+     "Der Fluss ist blau."
+    ]
+   ],
+   "tips": [
+    "Schau dir ein Foto an oder sieh aus dem Fenster und sag das Wort auf Englisch. Dein Kind spricht es nach.",
+    "Forme mit deinen Händen einen Berg und sag <b>mountain</b>. Mach dann mit dem Arm eine Welle und sag <b>river</b>.",
+    "Korrigiere die Aussprache nicht. Sag das Wort noch einmal in Ruhe und spielt einfach weiter."
+   ],
+   "answer": "Landschaften auf Englisch sagt man so: <b>mountain</b> heißt Berg, <b>river</b> heißt Fluss, <b>lake</b> heißt See und <b>island</b> heißt Insel. Ian zeigt sie mit Bildern und kurzen Sätzen, damit dein Kind sie in Ruhe nachsprechen kann.",
+   "faq": [
+    {
+     "q": "Ab welchem Alter können Kinder Landschaften auf Englisch lernen?",
+     "a": "Diese Seite ist für Kinder von 2 bis 6 Jahren gedacht. Die Kleinsten sprechen zuerst ein oder zwei Wörter nach, die Älteren können schon Sätze sagen wie I see a mountain."
+    },
+    {
+     "q": "Wie viele Wörter sollte ich am Anfang beibringen?",
+     "a": "Fang mit drei oder vier Wörtern an, zum Beispiel <b>lake</b>, <b>river</b>, <b>hill</b> und <b>mountain</b>. Wenn dein Kind sie sicher erkennt, nimm alle paar Tage ein neues dazu, ganz ohne Eile."
+    },
+    {
+     "q": "Wie übe ich Landschaften auf Englisch zu Hause?",
+     "a": "Geht spazieren oder schaut Fotos an und spielt dabei: Sag I see a river. Lass dein Kind mit nur einem Wort antworten, zum Beispiel <b>hill</b>, und freu dich über jeden Versuch, auch wenn die Aussprache nicht perfekt ist."
+    }
+   ]
+  },
+  "it": {
+   "slug": "paesaggi-in-inglese-per-bambini",
+   "topic": "Paesaggi",
+   "title": "Paesaggi in inglese per bambini: 8 parole | Learn with Ian",
+   "h1": "Paesaggi in inglese per bambini",
+   "desc": "I paesaggi in inglese per bambini da 2 a 6 anni: 8 parole con significato e pronuncia, frasi facili e un cartone animato gratis per ascoltarle.",
+   "lead": "Otto parole della natura in inglese, con il loro significato e la pronuncia. Leggi la lista con il tuo bambino, guarda l'episodio e ripetete insieme.",
+   "words": [
+    {
+     "en": "lake",
+     "tr": "lago",
+     "say": "leik"
+    },
+    {
+     "en": "river",
+     "tr": "fiume",
+     "say": "RIV-er"
+    },
+    {
+     "en": "hill",
+     "tr": "collina",
+     "say": "hil"
+    },
+    {
+     "en": "island",
+     "tr": "isola",
+     "say": "AI-lend"
+    },
+    {
+     "en": "mountain",
+     "tr": "montagna",
+     "say": "MAUN-ten"
+    },
+    {
+     "en": "desert",
+     "tr": "deserto",
+     "say": "DÈ-zert"
+    },
+    {
+     "en": "valley",
+     "tr": "valle",
+     "say": "VÀ-li"
+    },
+    {
+     "en": "volcano",
+     "tr": "vulcano",
+     "say": "vol-KEI-no"
+    }
+   ],
+   "phrases": [
+    [
+     "I see a mountain.",
+     "Vedo una montagna."
+    ],
+    [
+     "The lake is big.",
+     "Il lago è grande."
+    ],
+    [
+     "The river is blue.",
+     "Il fiume è blu."
+    ]
+   ],
+   "tips": [
+    "Guarda una foto o una finestra e di' la parola in inglese. Il tuo bambino la ripete.",
+    "Fai una montagna con le mani e di' <b>mountain</b>. Poi fai un'onda con il braccio e di' <b>river</b>.",
+    "Non correggere la pronuncia. Ripeti tu la parola con calma e continua a giocare."
+   ],
+   "answer": "I paesaggi in inglese si dicono così: <b>mountain</b> è montagna, <b>river</b> è fiume, <b>lake</b> è lago e <b>island</b> è isola. Ian li mostra con disegni e frasi corte, perché il tuo bambino li ripeta con calma.",
+   "faq": [
+    {
+     "q": "A che età si possono imparare i paesaggi in inglese?",
+     "a": "Questa pagina è pensata per bambini da 2 a 6 anni. I più piccoli iniziano ripetendo una o due parole, i più grandi sanno già dire frasi come I see a mountain."
+    },
+    {
+     "q": "Quante parole conviene insegnare all'inizio?",
+     "a": "Comincia con tre o quattro, per esempio <b>lake</b>, <b>river</b>, <b>hill</b> e <b>mountain</b>. Quando le riconosce senza esitare, aggiungine una nuova ogni pochi giorni, senza fretta."
+    },
+    {
+     "q": "Come pratico i paesaggi in inglese a casa?",
+     "a": "Uscite a fare una passeggiata o guardate delle foto e giocate a dire I see a river. Lascia che il tuo bambino risponda con una sola parola, come <b>hill</b>, e festeggia ogni tentativo, anche se la pronuncia non è perfetta."
+    }
+   ]
+  }
  }
 ]
