@@ -112,7 +112,9 @@
   "Paisajes": "Paysages",
   "La mesa": "La table",
   "Reptiles y anfibios": "Reptiles et amphibiens",
-  "Crías de animales": "Les bébés animaux"
+  "Crías de animales": "Les bébés animaux",
+  "Construcción": "Chantier",
+  "Electrodomésticos": "Électroménager"
  },
  "de": {
   "Colores": "Farben",
@@ -227,7 +229,9 @@
   "Paisajes": "Landschaften",
   "La mesa": "Der Tisch",
   "Reptiles y anfibios": "Reptilien und Amphibien",
-  "Crías de animales": "Tierbabys"
+  "Crías de animales": "Tierbabys",
+  "Construcción": "Baustelle",
+  "Electrodomésticos": "Haushaltsgeräte"
  },
  "it": {
   "Colores": "Colori",
@@ -342,6 +346,8 @@
   "La mesa": "La tavola",
   "Paisajes": "Paesaggi",
   "Reptiles y anfibios": "Rettili e anfibi",
-  "Crías de animales": "Cuccioli di animali"
+  "Crías de animales": "Cuccioli di animali",
+  "Construcción": "Cantiere",
+  "Electrodomésticos": "Elettrodomestici"
  }
 }

@@ -298,7 +298,12 @@
   "words:ian-s-farm-day:crias-de-animales-en-ingles": "4f8a22d96a7e7238",
   "pages:freeze-dance-game-for-toddlers": "375d83d37a1f3881",
   "guides:teach-sorry-excuse-me-english": "8e3cd9af9d9342ce",
-  "guides:prepare-child-english-speaking-kindergarten": "510d430c7eeb6d56"
+  "guides:prepare-child-english-speaking-kindergarten": "510d430c7eeb6d56",
+  "words:ian-s-vehicle-day:construccion-en-ingles": "d340c05e8120b853",
+  "guides:teach-months-of-the-year-english-preschooler": "6ad098ec1373c1e1",
+  "words:ian-s-clean-up-day:electrodomesticos-en-ingles": "bb8cf457aaf776d0",
+  "guides:teach-first-next-then-last-english": "b2db47c15b665a42",
+  "guides:teach-nature-sky-words-english": "550410b4f3bb580b"
  },
  "de": {
   "ui:extras_nav": "48e3c518b20b396f",
@@ -599,7 +604,12 @@
   "guides:child-repeats-english-without-understanding": "2cdbb1351b555613",
   "pages:freeze-dance-game-for-toddlers": "375d83d37a1f3881",
   "guides:teach-sorry-excuse-me-english": "8e3cd9af9d9342ce",
-  "guides:prepare-child-english-speaking-kindergarten": "510d430c7eeb6d56"
+  "guides:prepare-child-english-speaking-kindergarten": "510d430c7eeb6d56",
+  "words:ian-s-vehicle-day:construccion-en-ingles": "d340c05e8120b853",
+  "words:ian-s-clean-up-day:electrodomesticos-en-ingles": "bb8cf457aaf776d0",
+  "guides:teach-months-of-the-year-english-preschooler": "6ad098ec1373c1e1",
+  "guides:teach-first-next-then-last-english": "b2db47c15b665a42",
+  "guides:teach-nature-sky-words-english": "550410b4f3bb580b"
  },
  "it": {
   "_fails": {},
@@ -900,6 +910,11 @@
   "guides:child-repeats-english-without-understanding": "2cdbb1351b555613",
   "pages:freeze-dance-game-for-toddlers": "375d83d37a1f3881",
   "guides:teach-sorry-excuse-me-english": "8e3cd9af9d9342ce",
-  "guides:prepare-child-english-speaking-kindergarten": "510d430c7eeb6d56"
+  "guides:prepare-child-english-speaking-kindergarten": "510d430c7eeb6d56",
+  "words:ian-s-vehicle-day:construccion-en-ingles": "d340c05e8120b853",
+  "words:ian-s-clean-up-day:electrodomesticos-en-ingles": "bb8cf457aaf776d0",
+  "guides:teach-months-of-the-year-english-preschooler": "6ad098ec1373c1e1",
+  "guides:teach-first-next-then-last-english": "b2db47c15b665a42",
+  "guides:teach-nature-sky-words-english": "550410b4f3bb580b"
  }
 }
