@@ -447,5 +447,19 @@
   "pt": [
    "trens"
   ]
+ },
+ "ian-s-vehicle-day": {
+  "en": [
+   "vehicles",
+   "transportation"
+  ],
+  "es": [
+   "vehículos",
+   "transporte"
+  ],
+  "pt": [
+   "veículos",
+   "transporte"
+  ]
  }
 }

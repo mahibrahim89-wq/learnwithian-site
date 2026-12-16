@@ -1048,6 +1048,50 @@
     "es": "actividades de animales del estanque en ingles para niños",
     "pt": "atividades de animais do lago em inglês"
    }
+  },
+  {
+   "id": "toys-activities-for-toddlers",
+   "episode": "ian-s-toy-day",
+   "idea": "Children gather a few soft toys, a ball and some blocks, and the adult says 'doll', 'teddy', 'blocks' and so on. Each child picks a toy, names it in English, rocks the dolly gently and moves like a robot.",
+   "slugs": {
+    "en": "toys-activities-for-toddlers",
+    "es": "juego-de-juguetes-en-ingles",
+    "pt": "jogo-de-brinquedos-em-ingles"
+   },
+   "phrases": {
+    "en": "toys activities for toddlers",
+    "es": "juego de juguetes en inglés para niños",
+    "pt": "jogo de brinquedos em inglês para crianças"
+   },
+   "added_by": "scout",
+   "added": "2026-12-16",
+   "from_suggestions": {
+    "en": "toys activities for toddlers",
+    "es": "juego de juguetes en inglés para niños",
+    "pt": "jogo de brinquedos em inglês para crianças"
+   }
+  },
+  {
+   "id": "vehicles-activities-for-toddlers",
+   "episode": "ian-s-vehicle-day",
+   "idea": "Children move around the room like vehicles, using cushions as stations. The adult calls 'bicycle', 'scooter', 'airplane' or 'tractor' and the children pedal, steer or fly with their arms. They say the word in English as they go, then stop gently at the cushion stop.",
+   "slugs": {
+    "en": "vehicles-activities-for-toddlers",
+    "es": "actividades-de-vehiculos-en-ingles",
+    "pt": "atividades-de-veiculos-em-ingles"
+   },
+   "phrases": {
+    "en": "vehicles activities for toddlers",
+    "es": "actividades de vehículos en inglés",
+    "pt": "atividades de veículos em inglês"
+   },
+   "added_by": "scout",
+   "added": "2026-12-16",
+   "from_suggestions": {
+    "en": "vehicles activities for toddlers",
+    "es": "actividades de vehículos en inglés",
+    "pt": "atividades de veículos em inglês"
+   }
   }
  ]
 }
