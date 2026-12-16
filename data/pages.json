@@ -10294,9 +10294,9 @@
   "en": {
    "slug": "be-nice-to-animals-game",
    "topic": "Pets",
-   "title": "Teaching Kids to Be Nice to Animals: Free 15-Minute Gentle Pets Game | Learn with Ian",
+   "title": "Teaching Kids to Be Nice to Animals: Free 15-Minute Gentle Hands Game | Learn with Ian",
    "h1": "Teaching Kids to Be Nice to Animals: a 15-Minute Gentle Hands Game",
-   "desc": "A free game for teaching kids to be nice to animals, ages 2 to 6. Pet soft toys with gentle hands and name dog, cat, fish, bunny and bird in English.",
+   "desc": "A free 15-minute game for teaching kids to be nice to animals, ages 2 to 6. Pet soft toys with gentle hands and learn dog, cat, fish, bunny and bird in English.",
    "learns": "Children name five pets (dog, cat, fish, bunny and bird), show gentle hands with soft toys and say the words gentle and kind.",
    "words": [
     "dog",
@@ -10323,7 +10323,7 @@
     "<b>Older children:</b> ask for a full sentence: &ldquo;The bunny is hungry. Here is food.&rdquo; They can also say &ldquo;Be gentle&rdquo; to a friend.",
     "<b>Mixed group:</b> make the older child the &ldquo;pet helper&rdquo; who shows gentle hands first, then the younger child copies."
    ],
-   "answer": "\"Teaching Kids to Be Nice to Animals: a 15-Minute Gentle Hands Game\" is a free activity for ages 2 to 6, about 15 minutes long. Children name five pets in English and practice the words gentle and kind.",
+   "answer": "You can teach kids to be nice to animals by letting them pet soft toys with gentle hands. This free 15-minute game for ages 2 to 6 uses five pets: dog, cat, fish, bunny and bird. Children say each name in English and practice the words <b>gentle</b> and <b>kind</b>.",
    "faq": [
     [
      "Can a 2-year-old do this gentle hands game?",
@@ -10342,7 +10342,16 @@
    "fact_src": {
     "name": "NAEYC: Play",
     "url": "https://www.naeyc.org/resources/topics/play"
-   }
+   },
+   "boosted": "2026-12-16",
+   "title_history": [
+    {
+     "date": "2026-12-16",
+     "old": "Teaching Kids to Be Nice to Animals: Free 15-Minute Gentle Pets Game | Learn with Ian",
+     "impressions": 1,
+     "position": 4
+    }
+   ]
   },
   "es": {
    "slug": "mascotas-en-ingles-ninos",

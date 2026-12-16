@@ -5056,10 +5056,10 @@
   },
   "pt": {
    "slug": "primeiras-palavras-em-ingles-crianca-2-anos",
-   "title": "Primeiras palavras em inglês para criança de 2 anos | Learn with Ian",
+   "title": "Primeiras palavras em inglês para criança de 2 anos: comece com 5 | Learn with Ian",
    "h1": "Quais são as primeiras palavras em inglês para ensinar a uma criança de 2 anos?",
-   "desc": "Atividade grátis de 15 minutos para crianças de 2 a 6 anos: as primeiras palavras em inglês para uma criança de 2 anos, com coisas que você já tem em casa.",
-   "answer": "Comece com poucas palavras que seu filho vê todo dia, por exemplo <b>ball</b>, <b>milk</b>, <b>shoes</b>, <b>more</b> e <b>up</b>. Diga as palavras em momentos reais, não como aula. Cinco palavras já bastam para começar. Serve para crianças de 2 a 6 anos, e as maiores podem somar mais palavras.",
+   "desc": "Atividade grátis de 15 minutos, para crianças de 2 a 6 anos: ensine as primeiras palavras em inglês ao seu filho de 2 anos com coisas que você já tem em casa.",
+   "answer": "Para uma criança de 2 anos, comece com cinco palavras do dia a dia, por exemplo <b>ball</b>, <b>milk</b>, <b>shoes</b>, <b>more</b> e <b>up</b>. Diga cada palavra em momentos reais, não como aula. Serve para crianças de 2 a 6 anos, e as maiores podem somar mais palavras.",
    "steps": [
     "Escolha só cinco palavras do seu dia, por exemplo <b>ball</b>, <b>milk</b>, <b>shoes</b>, <b>more</b> e <b>up</b>.",
     "Coloque as coisas de verdade numa cesta: uma bola macia, um copo e um sapato (nada pequeno que menores de 3 anos possam engolir).",
@@ -5090,7 +5090,16 @@
    "fact_src": {
     "name": "Harvard Center on the Developing Child: Serve and Return",
     "url": "https://developingchild.harvard.edu/science/key-concepts/serve-and-return/"
-   }
+   },
+   "boosted": "2026-12-16",
+   "title_history": [
+    {
+     "date": "2026-12-16",
+     "old": "Primeiras palavras em inglês para criança de 2 anos | Learn with Ian",
+     "impressions": 2,
+     "position": 8
+    }
+   ]
   },
   "fr": {
    "slug": "premiers-mots-anglais-enfant-2-ans",
@@ -7126,10 +7135,10 @@
   "ep_title": "Ian's Color Day",
   "en": {
    "slug": "free-printable-activities-teach-3-year-old-colors-english",
-   "title": "Free printable activities to teach a 3 year old colors in English | Learn with Ian",
+   "title": "Colour Activities for 3 Year Olds: Free 15-Minute English Colors Game | Learn with Ian",
    "h1": "Free printable activities to teach a 3 year old colors in English",
-   "desc": "A free 15-minute color game for ages 2 to 6. Teach a 3 year old colors in English with a printable PDF or paper and things you already have at home.",
-   "answer": "Teach one or two colors at a time with real objects, not worksheets. Make simple color mats on paper, or use the free printable, and sort things at home onto them while you say each color in English. Fifteen relaxed minutes is plenty for ages 2 to 6.",
+   "desc": "Free colour activities for 3 year olds, ages 2 to 6. Teach colours in English with a 15-minute sorting game, a printable PDF or paper, and things you have at home.",
+   "answer": "For colours for 3 year olds, teach one or two at a time with real objects, not worksheets. Make simple colour mats on paper, or use the free printable, and sort things from home onto them while you say each colour in English. Fifteen relaxed minutes is plenty for ages 2 to 6.",
    "steps": [
     "Pick two colors, for example <b>red</b> and <b>blue</b>, and gather three big safe things in each color, such as a sock, a cup or a toy car.",
     "Make two color mats: draw a big circle in each color on plain paper, or print the free PDF from the Ian&rsquo;s Color Day page.",
@@ -7160,7 +7169,16 @@
    "fact_src": {
     "name": "NAEYC: Play",
     "url": "https://www.naeyc.org/resources/topics/play"
-   }
+   },
+   "boosted": "2026-12-16",
+   "title_history": [
+    {
+     "date": "2026-12-16",
+     "old": "Free printable activities to teach a 3 year old colors in English | Learn with Ian",
+     "impressions": 6,
+     "position": 22
+    }
+   ]
   },
   "es": {
    "slug": "actividades-gratis-imprimir-colores-ingles-3-anos",
@@ -12942,10 +12960,10 @@
   "ep_title": "Ian's Color Day",
   "en": {
    "slug": "how-to-tell-preschooler-progress-english",
-   "title": "How can I tell if my preschooler is making progress in English? | Learn with Ian",
+   "title": "Is My Preschooler Making Progress in English? Simple Signs | Learn with Ian",
    "h1": "How can I tell if my preschooler is making progress in English?",
-   "desc": "Simple ways to see your child's English grow, ages 2 to 6. A free 15-minute check-in with things you have at home, with no pressure and no tests.",
-   "answer": "Look for small signs, not perfect sentences. For ages 2 to 6, progress means your child understands more, tries new words, joins in songs and uses English in play. Understanding usually comes first, and speaking follows later. A short, playful check-in every few weeks is enough.",
+   "desc": "Is your child learning English? See the small signs of progress, ages 2 to 6. A free 15-minute check-in with things you have at home, no pressure, no tests.",
+   "answer": "You can tell your preschooler is making progress when they understand more, try new words, join in songs and use English in play. Small signs count more than perfect sentences, and understanding usually comes before speaking. A short, playful check-in every few weeks is enough.",
    "steps": [
     "Pick a calm moment and put 4 safe things from home on the floor, for example a cup, a ball, a shoe and a teddy.",
     "Say a word and ask your child to point: <b>&ldquo;Show me the ball.&rdquo;</b> Pointing shows they understand.",
@@ -12976,7 +12994,16 @@
    "fact_src": {
     "name": "Harvard Center on the Developing Child: Serve and Return",
     "url": "https://developingchild.harvard.edu/science/key-concepts/serve-and-return/"
-   }
+   },
+   "boosted": "2026-12-16",
+   "title_history": [
+    {
+     "date": "2026-12-16",
+     "old": "How can I tell if my preschooler is making progress in English? | Learn with Ian",
+     "impressions": 2,
+     "position": 6.5
+    }
+   ]
   },
   "es": {
    "slug": "como-saber-si-mi-hijo-avanza-en-ingles",
