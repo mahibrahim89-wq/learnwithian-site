@@ -1109,5 +1109,215 @@
   "evidence": "google",
   "es": "cajas y recipientes",
   "pt": "caixas e recipientes"
+ },
+ {
+  "id": "flowers",
+  "name": {
+   "en": "Flowers"
+  },
+  "words": [
+   "flower",
+   "rose",
+   "daisy",
+   "tulip",
+   "sunflower",
+   "petal",
+   "stem",
+   "bouquet"
+  ],
+  "by": "auto",
+  "added": "2026-12-17",
+  "evidence": "google",
+  "es": "flores",
+  "pt": "flores"
+ },
+ {
+  "id": "trees-and-plants",
+  "name": {
+   "en": "Trees and Plants"
+  },
+  "words": [
+   "tree",
+   "leaf",
+   "seed",
+   "root",
+   "branch",
+   "grass",
+   "bush",
+   "plant"
+  ],
+  "by": "auto",
+  "added": "2026-12-17",
+  "evidence": "google",
+  "es": "plantas y árboles",
+  "pt": "plantas e árvores"
+ },
+ {
+  "id": "books",
+  "name": {
+   "en": "Books and Reading"
+  },
+  "words": [
+   "book",
+   "page",
+   "cover",
+   "story",
+   "picture",
+   "library",
+   "shelf",
+   "read"
+  ],
+  "by": "auto",
+  "added": "2026-12-17",
+  "evidence": "google",
+  "es": "libros",
+  "pt": "livros"
+ },
+ {
+  "id": "recycling",
+  "name": {
+   "en": "Recycling"
+  },
+  "words": [
+   "recycle",
+   "trash",
+   "bin",
+   "paper",
+   "plastic",
+   "glass",
+   "bottle",
+   "can"
+  ],
+  "by": "auto",
+  "added": "2026-12-17",
+  "evidence": "google",
+  "es": "reciclaje",
+  "pt": "reciclagem"
+ },
+ {
+  "id": "hair-salon",
+  "name": {
+   "en": "Hair and Hair Salon"
+  },
+  "words": [
+   "hair",
+   "comb",
+   "brush",
+   "scissors",
+   "shampoo",
+   "mirror",
+   "ponytail",
+   "braid"
+  ],
+  "by": "auto",
+  "added": "2026-12-17",
+  "evidence": "google",
+  "es": "peluquería",
+  "pt": "cabeleireiro"
+ },
+ {
+  "id": "traffic",
+  "name": {
+   "en": "Traffic and Road Signs"
+  },
+  "words": [
+   "road",
+   "traffic light",
+   "stop",
+   "go",
+   "crosswalk",
+   "bridge",
+   "sign",
+   "bus stop"
+  ],
+  "by": "auto",
+  "added": "2026-12-17",
+  "evidence": "google",
+  "es": "el tráfico",
+  "pt": "o trânsito"
+ },
+ {
+  "id": "carnival",
+  "name": {
+   "en": "Carnival"
+  },
+  "words": [
+   "mask",
+   "costume",
+   "confetti",
+   "parade",
+   "drum",
+   "dance",
+   "balloon",
+   "music"
+  ],
+  "by": "auto",
+  "added": "2026-12-17",
+  "evidence": "google",
+  "es": "carnaval",
+  "pt": "carnaval"
+ },
+ {
+  "id": "fathers-day",
+  "name": {
+   "en": "Father's Day"
+  },
+  "words": [
+   "dad",
+   "daddy",
+   "hug",
+   "kiss",
+   "gift",
+   "card",
+   "love",
+   "together"
+  ],
+  "by": "auto",
+  "added": "2026-12-17",
+  "evidence": "google",
+  "es": "día del padre",
+  "pt": "dia dos pais"
+ },
+ {
+  "id": "new-year",
+  "name": {
+   "en": "New Year"
+  },
+  "words": [
+   "fireworks",
+   "clock",
+   "midnight",
+   "party",
+   "confetti",
+   "wish",
+   "hat",
+   "cheers"
+  ],
+  "by": "auto",
+  "added": "2026-12-17",
+  "evidence": "google",
+  "es": "año nuevo",
+  "pt": "ano novo"
+ },
+ {
+  "id": "restaurant",
+  "name": {
+   "en": "Restaurant"
+  },
+  "words": [
+   "menu",
+   "waiter",
+   "chef",
+   "pizza",
+   "soup",
+   "napkin",
+   "order",
+   "bill"
+  ],
+  "by": "auto",
+  "added": "2026-12-17",
+  "evidence": "google",
+  "es": "restaurante",
+  "pt": "restaurante"
  }
 ]

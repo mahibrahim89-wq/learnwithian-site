@@ -39804,5 +39804,857 @@
     }
    ]
   }
+ },
+ {
+  "episode": "ian-s-red-shoes",
+  "group": "shoes",
+  "live_from": "2026-12-17",
+  "written_by": "robot",
+  "es": {
+   "slug": "zapatos-en-ingles",
+   "topic": "Zapatos",
+   "title": "Los zapatos en inglés para niños: 8 palabras con pronunciación | Learn with Ian",
+   "h1": "Los zapatos en inglés para niños",
+   "desc": "Los zapatos en inglés para niños de 2 a 6 años: 8 palabras con su significado y cómo se pronuncian, frases fáciles y un dibujo animado gratis para escucharlas.",
+   "lead": "Ocho palabras en inglés para zapatos y calzado, con lo que significan y cómo se dicen. Lee la lista con tu hijo, mira el episodio y repitan juntos.",
+   "words": [
+    {
+     "en": "shoes",
+     "tr": "zapatos",
+     "say": "shus"
+    },
+    {
+     "en": "socks",
+     "tr": "calcetines",
+     "say": "soks"
+    },
+    {
+     "en": "boots",
+     "tr": "botas",
+     "say": "buuts"
+    },
+    {
+     "en": "sandals",
+     "tr": "sandalias",
+     "say": "SÁN-dols"
+    },
+    {
+     "en": "laces",
+     "tr": "cordones",
+     "say": "LÉI-sis"
+    },
+    {
+     "en": "slippers",
+     "tr": "pantuflas",
+     "say": "SLÍ-pers"
+    },
+    {
+     "en": "sneakers",
+     "tr": "tenis",
+     "say": "SNÍ-kers"
+    },
+    {
+     "en": "flip-flops",
+     "tr": "chancletas",
+     "say": "FLÍP-flaps"
+    }
+   ],
+   "phrases": [
+    [
+     "These are my shoes.",
+     "Estos son mis zapatos."
+    ],
+    [
+     "Put on your socks.",
+     "Ponte los calcetines."
+    ],
+    [
+     "I like my boots.",
+     "Me gustan mis botas."
+    ]
+   ],
+   "tips": [
+    "Mientras se ponen los zapatos, di la palabra en inglés. Tu hijo la repite.",
+    "Un par por día: hoy los zapatos son <b>shoes</b> y mañana las botas son <b>boots</b>.",
+    "No corrijas la pronunciación. Repite tú la palabra con calma y sigue jugando."
+   ],
+   "answer": "Los zapatos en inglés se dicen así: <b>shoes</b> son los zapatos, <b>socks</b> son los calcetines, <b>boots</b> son las botas y <b>sandals</b> son las sandalias. Ian los enseña con dibujos y frases cortas, para que tu hijo los repita con calma.",
+   "faq": [
+    {
+     "q": "¿A qué edad pueden aprender los zapatos en inglés?",
+     "a": "Esta página está pensada para niños de 2 a 6 años. Los más pequeños empiezan señalando y repitiendo una o dos palabras, y los mayores ya pueden decir frases como These are my shoes."
+    },
+    {
+     "q": "¿Cuántas palabras conviene enseñar al principio?",
+     "a": "Empieza con tres o cuatro, por ejemplo <b>shoes</b>, <b>socks</b>, <b>boots</b> y <b>sandals</b>. Cuando las reconozca sin dudar, agrega una nueva cada pocos días, sin apuro."
+    },
+    {
+     "q": "¿Cómo practico los zapatos en inglés en casa?",
+     "a": "Aprovecha la hora de vestirse o de salir. Pregunta Where are your shoes? y deja que tu hijo responda con una sola palabra, como <b>shoes</b>. Celebra cada intento aunque la pronunciación no sea perfecta."
+    }
+   ]
+  },
+  "pt": {
+   "slug": "sapatos-em-ingles",
+   "topic": "Sapatos",
+   "title": "Os sapatos em inglês para crianças: 8 palavras com pronúncia | Learn with Ian",
+   "h1": "Os sapatos em inglês para crianças",
+   "desc": "Os sapatos em inglês para crianças de 2 a 6 anos: 8 palavras com o significado e como se pronunciam, frases fáceis e um desenho animado grátis para ouvir.",
+   "lead": "Oito palavras em inglês para sapatos e calçados, com o que significam e como se falam. Leia a lista com seu filho, assistam ao episódio e repitam juntos.",
+   "words": [
+    {
+     "en": "shoes",
+     "tr": "sapatos",
+     "say": "chus"
+    },
+    {
+     "en": "socks",
+     "tr": "meias",
+     "say": "sóks"
+    },
+    {
+     "en": "boots",
+     "tr": "botas",
+     "say": "buts"
+    },
+    {
+     "en": "sandals",
+     "tr": "sandálias",
+     "say": "SÉN-dols"
+    },
+    {
+     "en": "laces",
+     "tr": "cadarços",
+     "say": "LÊI-ses"
+    },
+    {
+     "en": "slippers",
+     "tr": "pantufas",
+     "say": "SLÍ-pers"
+    },
+    {
+     "en": "sneakers",
+     "tr": "tênis",
+     "say": "SNÍ-kers"
+    },
+    {
+     "en": "flip-flops",
+     "tr": "chinelos",
+     "say": "FLÍP-flaps"
+    }
+   ],
+   "phrases": [
+    [
+     "These are my shoes.",
+     "Estes são meus sapatos."
+    ],
+    [
+     "Put on your socks.",
+     "Calce suas meias."
+    ],
+    [
+     "I like my boots.",
+     "Eu gosto das minhas botas."
+    ]
+   ],
+   "tips": [
+    "Na hora de calçar os sapatos, fale a palavra em inglês. Seu filho repete.",
+    "Um par por dia: hoje os sapatos são <b>shoes</b> e amanhã as botas são <b>boots</b>.",
+    "Não corrija a pronúncia. Repita a palavra com calma e continue brincando."
+   ],
+   "answer": "Os sapatos em inglês se dizem assim: <b>shoes</b> são os sapatos, <b>socks</b> são as meias, <b>boots</b> são as botas e <b>sandals</b> são as sandálias. O Ian ensina com desenhos e frases curtas, para a criança repetir com calma.",
+   "faq": [
+    {
+     "q": "Com que idade a criança pode aprender os sapatos em inglês?",
+     "a": "Esta página foi feita para crianças de 2 a 6 anos. Os menores começam apontando e repetindo uma ou duas palavras, e os maiores já conseguem dizer frases como These are my shoes."
+    },
+    {
+     "q": "Quantas palavras devo ensinar no começo?",
+     "a": "Comece com três ou quatro, por exemplo <b>shoes</b>, <b>socks</b>, <b>boots</b> e <b>sandals</b>. Quando a criança reconhecer sem hesitar, acrescente uma nova a cada poucos dias, sem pressa."
+    },
+    {
+     "q": "Como praticar os sapatos em inglês em casa?",
+     "a": "Aproveite a hora de se vestir ou de sair. Pergunte Where are your shoes? e deixe a criança responder com uma palavra só, como <b>shoes</b>. Comemore cada tentativa, mesmo que a pronúncia não saia perfeita."
+    }
+   ]
+  },
+  "fr": {
+   "slug": "chaussures-en-anglais-pour-enfants",
+   "topic": "Chaussures",
+   "title": "Chaussures en anglais : 8 mots et prononciation | Learn with Ian",
+   "h1": "Les chaussures en anglais pour enfants",
+   "desc": "Les chaussures en anglais pour enfants de 2 à 6 ans : 8 mots avec leur sens et leur prononciation, des phrases faciles et un dessin animé gratuit.",
+   "lead": "Huit mots en anglais pour les chaussures, avec leur sens et leur prononciation. Lisez la liste avec votre enfant, regardez l'épisode et répétez ensemble.",
+   "words": [
+    {
+     "en": "shoes",
+     "tr": "chaussures",
+     "say": "chouz"
+    },
+    {
+     "en": "socks",
+     "tr": "chaussettes",
+     "say": "soks"
+    },
+    {
+     "en": "boots",
+     "tr": "bottes",
+     "say": "bouts"
+    },
+    {
+     "en": "sandals",
+     "tr": "sandales",
+     "say": "SANN-dolz"
+    },
+    {
+     "en": "laces",
+     "tr": "lacets",
+     "say": "LÈ-ssiz"
+    },
+    {
+     "en": "slippers",
+     "tr": "chaussons, pantoufles",
+     "say": "SLI-peurz"
+    },
+    {
+     "en": "sneakers",
+     "tr": "baskets",
+     "say": "SNI-keurz"
+    },
+    {
+     "en": "flip-flops",
+     "tr": "tongs",
+     "say": "FLIP-flops"
+    }
+   ],
+   "phrases": [
+    [
+     "These are my shoes.",
+     "Ce sont mes chaussures."
+    ],
+    [
+     "Put on your socks.",
+     "Mets tes chaussettes."
+    ],
+    [
+     "I like my boots.",
+     "J'aime mes bottes."
+    ]
+   ],
+   "tips": [
+    "Pendant que votre enfant met ses chaussures, dites le mot en anglais. Il le répète.",
+    "Un mot par jour : aujourd'hui, les chaussures, c'est <b>shoes</b>, et demain, les bottes, c'est <b>boots</b>.",
+    "Ne corrigez pas la prononciation. Répétez simplement le mot calmement et continuez à jouer."
+   ],
+   "answer": "Les chaussures en anglais se disent ainsi : <b>shoes</b> veut dire chaussures, <b>socks</b> chaussettes, <b>boots</b> bottes et <b>sandals</b> sandales. Ian les présente avec des images et des phrases courtes, pour que votre enfant les répète tranquillement.",
+   "faq": [
+    {
+     "q": "À partir de quel âge peut-on apprendre les chaussures en anglais ?",
+     "a": "Cette page est pensée pour les enfants de 2 à 6 ans. Les plus petits commencent par montrer et répéter un ou deux mots, et les plus grands peuvent déjà dire des phrases comme These are my shoes."
+    },
+    {
+     "q": "Combien de mots faut-il enseigner au début ?",
+     "a": "Commencez par trois ou quatre, par exemple <b>shoes</b>, <b>socks</b>, <b>boots</b> et <b>sandals</b>. Quand votre enfant les reconnaît sans hésiter, ajoutez-en un nouveau tous les quelques jours, sans vous presser."
+    },
+    {
+     "q": "Comment pratiquer les chaussures en anglais à la maison ?",
+     "a": "Profitez du moment de l'habillage ou du départ. Demandez Where are your shoes? et laissez votre enfant répondre avec un seul mot, comme <b>shoes</b>. Félicitez chaque essai, même si la prononciation n'est pas parfaite."
+    }
+   ]
+  },
+  "de": {
+   "slug": "schuhe-auf-englisch-kinder",
+   "topic": "Schuhe",
+   "title": "Schuhe auf Englisch: 8 Wörter mit Aussprache | Learn with Ian",
+   "h1": "Schuhe auf Englisch für Kinder",
+   "desc": "Schuhe auf Englisch für Kinder von 2 bis 6 Jahren: 8 Wörter mit Bedeutung und Aussprache, einfache Sätze und ein kostenloser Cartoon zum Zuhören.",
+   "lead": "Acht englische Wörter für Schuhe und Schuhwerk, mit Bedeutung und Aussprache. Lies die Liste gemeinsam mit deinem Kind, schaut euch die Folge an und sprecht die Wörter zusammen nach.",
+   "words": [
+    {
+     "en": "shoes",
+     "tr": "Schuhe",
+     "say": "schuhs"
+    },
+    {
+     "en": "socks",
+     "tr": "Socken",
+     "say": "ßoks"
+    },
+    {
+     "en": "boots",
+     "tr": "Stiefel",
+     "say": "buhts"
+    },
+    {
+     "en": "sandals",
+     "tr": "Sandalen",
+     "say": "SÄN-dels"
+    },
+    {
+     "en": "laces",
+     "tr": "Schnürsenkel",
+     "say": "LEI-ßis"
+    },
+    {
+     "en": "slippers",
+     "tr": "Hausschuhe",
+     "say": "SLI-pers"
+    },
+    {
+     "en": "sneakers",
+     "tr": "Turnschuhe",
+     "say": "SNI-kers"
+    },
+    {
+     "en": "flip-flops",
+     "tr": "Flip-Flops",
+     "say": "FLIP-flops"
+    }
+   ],
+   "phrases": [
+    [
+     "These are my shoes.",
+     "Das sind meine Schuhe."
+    ],
+    [
+     "Put on your socks.",
+     "Zieh deine Socken an."
+    ],
+    [
+     "I like my boots.",
+     "Ich mag meine Stiefel."
+    ]
+   ],
+   "tips": [
+    "Sag das englische Wort, während ihr die Schuhe anzieht. Dein Kind spricht es nach.",
+    "Ein Paar pro Tag: Heute sind die Schuhe <b>shoes</b> und morgen sind die Stiefel <b>boots</b>.",
+    "Verbessere die Aussprache nicht. Sag das Wort selbst noch einmal in Ruhe und spielt weiter."
+   ],
+   "answer": "Schuhe heißen auf Englisch so: <b>shoes</b> sind die Schuhe, <b>socks</b> sind die Socken, <b>boots</b> sind die Stiefel und <b>sandals</b> sind die Sandalen. Ian zeigt sie mit Bildern und kurzen Sätzen, damit dein Kind sie in Ruhe nachsprechen kann.",
+   "faq": [
+    {
+     "q": "Ab welchem Alter können Kinder Schuhe auf Englisch lernen?",
+     "a": "Diese Seite ist für Kinder von 2 bis 6 Jahren gedacht. Die Kleinsten zeigen auf die Dinge und sprechen ein oder zwei Wörter nach. Die Größeren können schon Sätze sagen wie These are my shoes."
+    },
+    {
+     "q": "Wie viele Wörter sollte ich am Anfang zeigen?",
+     "a": "Fang mit drei oder vier Wörtern an, zum Beispiel <b>shoes</b>, <b>socks</b>, <b>boots</b> und <b>sandals</b>. Wenn dein Kind sie ohne Zögern erkennt, nimm alle paar Tage ein neues dazu, ganz ohne Eile."
+    },
+    {
+     "q": "Wie übe ich Schuhe auf Englisch zu Hause?",
+     "a": "Nutze die Zeit beim Anziehen oder vor dem Rausgehen. Frag Where are your shoes? und lass dein Kind mit einem einzigen Wort antworten, zum Beispiel <b>shoes</b>. Freu dich über jeden Versuch, auch wenn die Aussprache nicht perfekt ist."
+    }
+   ]
+  },
+  "it": {
+   "slug": "scarpe-in-inglese-per-bambini",
+   "topic": "Scarpe",
+   "title": "Scarpe in inglese per bambini: 8 parole e pronuncia | Learn with Ian",
+   "h1": "Le scarpe in inglese per bambini",
+   "desc": "Le scarpe in inglese per bambini da 2 a 6 anni: 8 parole con significato e pronuncia, frasi facili e un cartone animato gratis da ascoltare.",
+   "lead": "Otto parole in inglese per scarpe e calzature, con il significato e la pronuncia. Leggi la lista con il tuo bambino, guarda l'episodio e ripetete insieme.",
+   "words": [
+    {
+     "en": "shoes",
+     "tr": "scarpe",
+     "say": "sciuz"
+    },
+    {
+     "en": "socks",
+     "tr": "calzini",
+     "say": "soks"
+    },
+    {
+     "en": "boots",
+     "tr": "stivali",
+     "say": "buts"
+    },
+    {
+     "en": "sandals",
+     "tr": "sandali",
+     "say": "SÈN-dolz"
+    },
+    {
+     "en": "laces",
+     "tr": "lacci",
+     "say": "LÈI-siz"
+    },
+    {
+     "en": "slippers",
+     "tr": "pantofole",
+     "say": "SLÌ-perz"
+    },
+    {
+     "en": "sneakers",
+     "tr": "scarpe da ginnastica",
+     "say": "SNÌ-kerz"
+    },
+    {
+     "en": "flip-flops",
+     "tr": "infradito",
+     "say": "FLÌP-flops"
+    }
+   ],
+   "phrases": [
+    [
+     "These are my shoes.",
+     "Queste sono le mie scarpe."
+    ],
+    [
+     "Put on your socks.",
+     "Mettiti i calzini."
+    ],
+    [
+     "I like my boots.",
+     "Mi piacciono i miei stivali."
+    ]
+   ],
+   "tips": [
+    "Mentre vi mettete le scarpe, di' la parola in inglese. Il tuo bambino la ripete.",
+    "Un paio al giorno: oggi le scarpe sono <b>shoes</b> e domani gli stivali sono <b>boots</b>.",
+    "Non correggere la pronuncia. Ripeti tu la parola con calma e continua a giocare."
+   ],
+   "answer": "Le scarpe in inglese si dicono così: <b>shoes</b> sono le scarpe, <b>socks</b> sono i calzini, <b>boots</b> sono gli stivali e <b>sandals</b> sono i sandali. Ian le insegna con disegni e frasi brevi, perché il tuo bambino le ripeta con calma.",
+   "faq": [
+    {
+     "q": "A che età si possono imparare le scarpe in inglese?",
+     "a": "Questa pagina è pensata per bambini da 2 a 6 anni. I più piccoli iniziano indicando e ripetendo una o due parole, mentre i più grandi possono già dire frasi come These are my shoes."
+    },
+    {
+     "q": "Quante parole conviene insegnare all'inizio?",
+     "a": "Inizia con tre o quattro, per esempio <b>shoes</b>, <b>socks</b>, <b>boots</b> e <b>sandals</b>. Quando le riconosce senza esitare, aggiungine una nuova ogni pochi giorni, senza fretta."
+    },
+    {
+     "q": "Come faccio a praticare le scarpe in inglese a casa?",
+     "a": "Approfitta del momento in cui vi vestite o uscite. Chiedi Where are your shoes? e lascia che il tuo bambino risponda con una sola parola, come <b>shoes</b>. Festeggia ogni tentativo, anche se la pronuncia non è perfetta."
+    }
+   ]
+  }
+ },
+ {
+  "episode": "ian-s-supermarket-trip",
+  "group": "containers",
+  "live_from": "2026-12-17",
+  "written_by": "robot",
+  "es": {
+   "slug": "cajas-y-recipientes-en-ingles",
+   "topic": "Cajas y recipientes",
+   "title": "Cajas y recipientes en inglés para niños: 8 palabras con pronunciación | Learn with Ian",
+   "h1": "Cajas y recipientes en inglés para niños",
+   "desc": "Cajas y recipientes en inglés para niños de 2 a 6 años: 8 palabras con su significado y pronunciación, frases fáciles y un dibujo animado gratis para escucharlas.",
+   "lead": "Ocho palabras en inglés para cajas, bolsas y otros recipientes, con lo que significan y cómo se dicen. Lee la lista con tu hijo, mira el episodio y repitan juntos.",
+   "words": [
+    {
+     "en": "box",
+     "tr": "caja",
+     "say": "boks"
+    },
+    {
+     "en": "bag",
+     "tr": "bolsa",
+     "say": "bag"
+    },
+    {
+     "en": "jar",
+     "tr": "frasco",
+     "say": "yar"
+    },
+    {
+     "en": "bottle",
+     "tr": "botella",
+     "say": "BÓ-tol"
+    },
+    {
+     "en": "basket",
+     "tr": "canasta",
+     "say": "BÁS-ket"
+    },
+    {
+     "en": "bucket",
+     "tr": "balde",
+     "say": "BÁ-ket"
+    },
+    {
+     "en": "backpack",
+     "tr": "mochila",
+     "say": "BAK-pak"
+    },
+    {
+     "en": "suitcase",
+     "tr": "maleta",
+     "say": "SUT-keis"
+    }
+   ],
+   "phrases": [
+    [
+     "I have a box.",
+     "Tengo una caja."
+    ],
+    [
+     "It is in the bag.",
+     "Está en la bolsa."
+    ],
+    [
+     "I see a bottle.",
+     "Veo una botella."
+    ]
+   ],
+   "tips": [
+    "Toma una caja o una bolsa de la casa, di la palabra en inglés y tu hijo la repite.",
+    "Un recipiente por día: hoy todo lo que tiene tapa es un <b>jar</b> o una <b>box</b>.",
+    "No corrijas la pronunciación. Repite tú la palabra con calma y sigue jugando."
+   ],
+   "answer": "Los recipientes en inglés se dicen así: <b>box</b> es caja, <b>bag</b> es bolsa, <b>bottle</b> es botella y <b>backpack</b> es mochila. Ian los enseña con dibujos y frases cortas, para que tu hijo los repita con calma.",
+   "faq": [
+    {
+     "q": "¿A qué edad pueden aprender estas palabras en inglés?",
+     "a": "Esta página está pensada para niños de 2 a 6 años. Los más pequeños empiezan señalando y repitiendo una o dos palabras, y los mayores ya pueden decir frases como I have a box."
+    },
+    {
+     "q": "¿Con cuáles palabras conviene empezar?",
+     "a": "Empieza con tres o cuatro objetos que tu hijo ve cada día, por ejemplo <b>box</b>, <b>bag</b>, <b>bottle</b> y <b>backpack</b>. Cuando las reconozca sin dudar, agrega una nueva cada pocos días, sin apuro."
+    },
+    {
+     "q": "¿Cómo practico estas palabras en inglés en casa?",
+     "a": "Juega a esconder un juguete dentro de una <b>box</b> o una <b>bag</b> y pregunta What is in the bag? Deja que tu hijo responda con una sola palabra y celebra cada intento aunque la pronunciación no sea perfecta."
+    }
+   ]
+  },
+  "pt": {
+   "slug": "caixas-e-recipientes-em-ingles",
+   "topic": "Caixas e recipientes",
+   "title": "Caixas e recipientes em inglês para crianças: 8 palavras com pronúncia | Learn with Ian",
+   "h1": "Caixas e recipientes em inglês para crianças",
+   "desc": "Caixas e recipientes em inglês para crianças de 2 a 6 anos: 8 palavras com significado e pronúncia, frases fáceis e um desenho animado grátis para ouvir.",
+   "lead": "Oito palavras em inglês para caixas, sacolas e outros recipientes, com o que significam e como se falam. Leia a lista com seu filho, assistam ao episódio e repitam juntos.",
+   "words": [
+    {
+     "en": "box",
+     "tr": "caixa",
+     "say": "bóks"
+    },
+    {
+     "en": "bag",
+     "tr": "sacola",
+     "say": "bég"
+    },
+    {
+     "en": "jar",
+     "tr": "pote",
+     "say": "djár"
+    },
+    {
+     "en": "bottle",
+     "tr": "garrafa",
+     "say": "BÓ-tou"
+    },
+    {
+     "en": "basket",
+     "tr": "cesta",
+     "say": "BÉS-kit"
+    },
+    {
+     "en": "bucket",
+     "tr": "balde",
+     "say": "BÂ-kit"
+    },
+    {
+     "en": "backpack",
+     "tr": "mochila",
+     "say": "BÉK-pék"
+    },
+    {
+     "en": "suitcase",
+     "tr": "mala",
+     "say": "SUT-kêis"
+    }
+   ],
+   "phrases": [
+    [
+     "I have a box.",
+     "Eu tenho uma caixa."
+    ],
+    [
+     "It is in the bag.",
+     "Está na sacola."
+    ],
+    [
+     "I see a bottle.",
+     "Eu vejo uma garrafa."
+    ]
+   ],
+   "tips": [
+    "Pegue uma caixa ou uma sacola da casa, fale a palavra em inglês e seu filho repete.",
+    "Um recipiente por dia: hoje tudo o que tem tampa é um <b>jar</b> ou uma <b>box</b>.",
+    "Não corrija a pronúncia. Repita a palavra com calma e continue brincando."
+   ],
+   "answer": "Os recipientes em inglês se dizem assim: <b>box</b> é caixa, <b>bag</b> é sacola, <b>bottle</b> é garrafa e <b>backpack</b> é mochila. O Ian ensina com desenhos e frases curtas, para a criança repetir com calma.",
+   "faq": [
+    {
+     "q": "Com que idade a criança pode aprender essas palavras em inglês?",
+     "a": "Esta página foi feita para crianças de 2 a 6 anos. Os menores começam apontando e repetindo uma ou duas palavras, e os maiores já conseguem dizer frases como I have a box."
+    },
+    {
+     "q": "Com quais palavras devo começar?",
+     "a": "Comece com três ou quatro objetos que a criança vê todo dia, por exemplo <b>box</b>, <b>bag</b>, <b>bottle</b> e <b>backpack</b>. Quando ela reconhecer sem hesitar, acrescente uma palavra nova a cada poucos dias, sem pressa."
+    },
+    {
+     "q": "Como praticar essas palavras em inglês em casa?",
+     "a": "Brinque de esconder um brinquedo dentro de uma <b>box</b> ou de uma <b>bag</b> e pergunte What is in the bag? Deixe a criança responder com uma palavra só e comemore cada tentativa, mesmo que a pronúncia não saia perfeita."
+    }
+   ]
+  },
+  "fr": {
+   "slug": "boites-et-contenants-en-anglais",
+   "topic": "Boîtes et contenants",
+   "title": "Boîtes et contenants en anglais : 8 mots | Learn with Ian",
+   "h1": "Boîtes et contenants en anglais pour enfants",
+   "desc": "Boîtes et contenants en anglais pour les enfants de 2 à 6 ans : 8 mots avec sens et prononciation, phrases faciles et dessin animé gratuit.",
+   "lead": "Huit mots en anglais pour les boîtes, les sacs et d'autres contenants, avec leur sens et leur prononciation. Lisez la liste avec votre enfant, regardez l'épisode et répétez ensemble.",
+   "words": [
+    {
+     "en": "box",
+     "tr": "boîte",
+     "say": "boxe"
+    },
+    {
+     "en": "bag",
+     "tr": "sac",
+     "say": "bague"
+    },
+    {
+     "en": "jar",
+     "tr": "bocal",
+     "say": "djar"
+    },
+    {
+     "en": "bottle",
+     "tr": "bouteille",
+     "say": "BO-teul"
+    },
+    {
+     "en": "basket",
+     "tr": "panier",
+     "say": "BAS-kit"
+    },
+    {
+     "en": "bucket",
+     "tr": "seau",
+     "say": "BEU-kit"
+    },
+    {
+     "en": "backpack",
+     "tr": "sac à dos",
+     "say": "BAK-pak"
+    },
+    {
+     "en": "suitcase",
+     "tr": "valise",
+     "say": "SOUT-kéïs"
+    }
+   ],
+   "phrases": [
+    [
+     "I have a box.",
+     "J'ai une boîte."
+    ],
+    [
+     "It is in the bag.",
+     "C'est dans le sac."
+    ],
+    [
+     "I see a bottle.",
+     "Je vois une bouteille."
+    ]
+   ],
+   "tips": [
+    "Prenez une boîte ou un sac de la maison, dites le mot en anglais et votre enfant le répète.",
+    "Un contenant par jour : aujourd'hui, tout ce qui a un couvercle est un <b>jar</b> ou une <b>box</b>.",
+    "Ne corrigez pas la prononciation. Répétez le mot calmement et continuez à jouer."
+   ],
+   "answer": "Voici les contenants en anglais : <b>box</b> veut dire boîte, <b>bag</b> sac, <b>bottle</b> bouteille et <b>backpack</b> sac à dos. Ian les présente avec des images et des phrases courtes, pour que votre enfant les répète tranquillement.",
+   "faq": [
+    {
+     "q": "À quel âge les enfants peuvent-ils apprendre ces mots en anglais ?",
+     "a": "Cette page est pensée pour les enfants de 2 à 6 ans. Les plus petits commencent en montrant et en répétant un ou deux mots, et les plus grands peuvent déjà dire des phrases comme I have a box."
+    },
+    {
+     "q": "Par quels mots faut-il commencer ?",
+     "a": "Commencez par trois ou quatre objets que votre enfant voit tous les jours, par exemple <b>box</b>, <b>bag</b>, <b>bottle</b> et <b>backpack</b>. Quand il les reconnaît sans hésiter, ajoutez un mot nouveau tous les quelques jours, sans vous presser."
+    },
+    {
+     "q": "Comment pratiquer ces mots en anglais à la maison ?",
+     "a": "Jouez à cacher un jouet dans une <b>box</b> ou un <b>bag</b> et demandez : What is in the bag? Laissez votre enfant répondre en un seul mot et félicitez chaque essai, même si la prononciation n'est pas parfaite."
+    }
+   ]
+  },
+  "de": {
+   "slug": "kisten-und-behaelter-auf-englisch",
+   "topic": "Kisten und Behälter",
+   "title": "Kisten und Behälter auf Englisch: 8 Wörter | Learn with Ian",
+   "h1": "Kisten und Behälter auf Englisch für Kinder",
+   "desc": "Kisten und Behälter auf Englisch für Kinder von 2 bis 6 Jahren: 8 Wörter mit Bedeutung und Aussprache, einfache Sätze und ein kostenloser Cartoon.",
+   "lead": "Acht englische Wörter für Kisten, Taschen und andere Behälter, mit Bedeutung und Aussprache. Lies die Liste gemeinsam mit deinem Kind, schaut euch die Folge an und sprecht die Wörter zusammen nach.",
+   "words": [
+    {
+     "en": "box",
+     "tr": "Kiste",
+     "say": "boks"
+    },
+    {
+     "en": "bag",
+     "tr": "Tasche",
+     "say": "bäg"
+    },
+    {
+     "en": "jar",
+     "tr": "Glas",
+     "say": "dschaar"
+    },
+    {
+     "en": "bottle",
+     "tr": "Flasche",
+     "say": "BOT-l"
+    },
+    {
+     "en": "basket",
+     "tr": "Korb",
+     "say": "BÄS-kit"
+    },
+    {
+     "en": "bucket",
+     "tr": "Eimer",
+     "say": "BAK-it"
+    },
+    {
+     "en": "backpack",
+     "tr": "Rucksack",
+     "say": "BÄK-päk"
+    },
+    {
+     "en": "suitcase",
+     "tr": "Koffer",
+     "say": "SUHT-kehs"
+    }
+   ],
+   "phrases": [
+    [
+     "I have a box.",
+     "Ich habe eine Kiste."
+    ],
+    [
+     "It is in the bag.",
+     "Es ist in der Tasche."
+    ],
+    [
+     "I see a bottle.",
+     "Ich sehe eine Flasche."
+    ]
+   ],
+   "tips": [
+    "Nimm eine Kiste oder eine Tasche aus dem Haushalt, sag das Wort auf Englisch, und dein Kind spricht es nach.",
+    "Ein Behälter pro Tag: Heute ist alles mit Deckel ein <b>jar</b> oder eine <b>box</b>.",
+    "Verbessere die Aussprache nicht. Sprich das Wort selbst noch einmal ruhig vor und spielt einfach weiter."
+   ],
+   "answer": "Behälter heißen auf Englisch so: <b>box</b> ist Kiste, <b>bag</b> ist Tasche, <b>bottle</b> ist Flasche und <b>backpack</b> ist Rucksack. Ian zeigt sie mit Bildern und kurzen Sätzen, damit dein Kind sie in Ruhe nachsprechen kann.",
+   "faq": [
+    {
+     "q": "Ab welchem Alter können Kinder diese englischen Wörter lernen?",
+     "a": "Diese Seite ist für Kinder von 2 bis 6 Jahren gedacht. Die Kleinsten zeigen auf die Dinge und sprechen ein oder zwei Wörter nach. Die Größeren können schon Sätze sagen wie I have a box."
+    },
+    {
+     "q": "Mit welchen Wörtern fange ich am besten an?",
+     "a": "Fang mit drei oder vier Dingen an, die dein Kind jeden Tag sieht, zum Beispiel <b>box</b>, <b>bag</b>, <b>bottle</b> und <b>backpack</b>. Wenn dein Kind sie sicher erkennt, nimm alle paar Tage ein neues Wort dazu, ganz ohne Eile."
+    },
+    {
+     "q": "Wie übe ich diese englischen Wörter zu Hause?",
+     "a": "Versteckt ein Spielzeug in einer <b>box</b> oder einer <b>bag</b> und frag: What is in the bag? Lass dein Kind mit nur einem Wort antworten und freu dich über jeden Versuch, auch wenn die Aussprache nicht perfekt ist."
+    }
+   ]
+  },
+  "it": {
+   "slug": "scatole-e-contenitori-in-inglese-per-bambini",
+   "topic": "Scatole e contenitori",
+   "title": "Scatole e contenitori in inglese per bambini | Learn with Ian",
+   "h1": "Scatole e contenitori in inglese per bambini",
+   "desc": "Scatole e contenitori in inglese per bambini da 2 a 6 anni: 8 parole con significato e pronuncia, frasi facili e un cartone animato gratis per ascoltarle.",
+   "lead": "Otto parole in inglese per scatole, borse e altri contenitori, con il loro significato e il modo di dirle. Leggi la lista con il tuo bambino, guarda l'episodio e ripetete insieme.",
+   "words": [
+    {
+     "en": "box",
+     "tr": "scatola",
+     "say": "boks"
+    },
+    {
+     "en": "bag",
+     "tr": "borsa, sacchetto",
+     "say": "bèg"
+    },
+    {
+     "en": "jar",
+     "tr": "vasetto, barattolo",
+     "say": "giàr"
+    },
+    {
+     "en": "bottle",
+     "tr": "bottiglia",
+     "say": "BÒ-tol"
+    },
+    {
+     "en": "basket",
+     "tr": "cestino",
+     "say": "BÀ-sket"
+    },
+    {
+     "en": "bucket",
+     "tr": "secchio",
+     "say": "BÀ-ket"
+    },
+    {
+     "en": "backpack",
+     "tr": "zaino",
+     "say": "BÈK-pèk"
+    },
+    {
+     "en": "suitcase",
+     "tr": "valigia",
+     "say": "SUT-keis"
+    }
+   ],
+   "phrases": [
+    [
+     "I have a box.",
+     "Ho una scatola."
+    ],
+    [
+     "It is in the bag.",
+     "È nella borsa."
+    ],
+    [
+     "I see a bottle.",
+     "Vedo una bottiglia."
+    ]
+   ],
+   "tips": [
+    "Prendi una scatola o una borsa che hai in casa, di' la parola in inglese e il tuo bambino la ripete.",
+    "Un contenitore al giorno: oggi tutto ciò che ha il coperchio è un <b>jar</b> o una <b>box</b>.",
+    "Non correggere la pronuncia. Ripeti tu la parola con calma e continua a giocare."
+   ],
+   "answer": "I contenitori in inglese si dicono così: <b>box</b> è scatola, <b>bag</b> è borsa, <b>bottle</b> è bottiglia e <b>backpack</b> è zaino. Ian li insegna con disegni e frasi brevi, così il tuo bambino li ripete con calma.",
+   "faq": [
+    {
+     "q": "A che età i bambini possono imparare queste parole in inglese?",
+     "a": "Questa pagina è pensata per bambini da 2 a 6 anni. I più piccoli iniziano indicando e ripetendo una o due parole, mentre i più grandi riescono già a dire frasi come I have a box."
+    },
+    {
+     "q": "Con quali parole conviene iniziare?",
+     "a": "Inizia con tre o quattro oggetti che il tuo bambino vede ogni giorno, per esempio <b>box</b>, <b>bag</b>, <b>bottle</b> e <b>backpack</b>. Quando le riconosce senza esitare, aggiungine una nuova ogni qualche giorno, senza fretta."
+    },
+    {
+     "q": "Come posso far esercitare queste parole in inglese a casa?",
+     "a": "Gioca a nascondere un giocattolo dentro una <b>box</b> o una <b>bag</b> e chiedi What is in the bag? Lascia che il tuo bambino risponda con una sola parola e festeggia ogni tentativo, anche se la pronuncia non è perfetta."
+    }
+   ]
+  }
  }
 ]

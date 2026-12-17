@@ -303,7 +303,12 @@
   "guides:teach-months-of-the-year-english-preschooler": "6ad098ec1373c1e1",
   "words:ian-s-clean-up-day:electrodomesticos-en-ingles": "bb8cf457aaf776d0",
   "guides:teach-first-next-then-last-english": "b2db47c15b665a42",
-  "guides:teach-nature-sky-words-english": "550410b4f3bb580b"
+  "guides:teach-nature-sky-words-english": "550410b4f3bb580b",
+  "words:ian-s-red-shoes:zapatos-en-ingles": "c57f0f0e9bd2a4f2",
+  "guides:teach-halloween-words-english-preschoolers": "8962fc7449abc1a1",
+  "guides:teach-describing-words-english-toddler": "894e57d2daa0cca1",
+  "guides:teach-sports-and-ball-words-english": "a2530076433d9015",
+  "words:ian-s-supermarket-trip:cajas-y-recipientes-en-ingles": "a3f194b0e719ba32"
  },
  "de": {
   "ui:extras_nav": "48e3c518b20b396f",
@@ -609,7 +614,12 @@
   "words:ian-s-clean-up-day:electrodomesticos-en-ingles": "bb8cf457aaf776d0",
   "guides:teach-months-of-the-year-english-preschooler": "6ad098ec1373c1e1",
   "guides:teach-first-next-then-last-english": "b2db47c15b665a42",
-  "guides:teach-nature-sky-words-english": "550410b4f3bb580b"
+  "guides:teach-nature-sky-words-english": "550410b4f3bb580b",
+  "words:ian-s-red-shoes:zapatos-en-ingles": "c57f0f0e9bd2a4f2",
+  "words:ian-s-supermarket-trip:cajas-y-recipientes-en-ingles": "a3f194b0e719ba32",
+  "guides:teach-halloween-words-english-preschoolers": "8962fc7449abc1a1",
+  "guides:teach-sports-and-ball-words-english": "a2530076433d9015",
+  "guides:teach-describing-words-english-toddler": "894e57d2daa0cca1"
  },
  "it": {
   "_fails": {},
@@ -915,6 +925,11 @@
   "words:ian-s-clean-up-day:electrodomesticos-en-ingles": "bb8cf457aaf776d0",
   "guides:teach-months-of-the-year-english-preschooler": "6ad098ec1373c1e1",
   "guides:teach-first-next-then-last-english": "b2db47c15b665a42",
-  "guides:teach-nature-sky-words-english": "550410b4f3bb580b"
+  "guides:teach-nature-sky-words-english": "550410b4f3bb580b",
+  "words:ian-s-supermarket-trip:cajas-y-recipientes-en-ingles": "a3f194b0e719ba32",
+  "words:ian-s-red-shoes:zapatos-en-ingles": "c57f0f0e9bd2a4f2",
+  "guides:teach-halloween-words-english-preschoolers": "8962fc7449abc1a1",
+  "guides:teach-sports-and-ball-words-english": "a2530076433d9015",
+  "guides:teach-describing-words-english-toddler": "894e57d2daa0cca1"
  }
 }

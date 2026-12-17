@@ -114,7 +114,9 @@
   "Reptiles y anfibios": "Reptiles et amphibiens",
   "Crías de animales": "Les bébés animaux",
   "Construcción": "Chantier",
-  "Electrodomésticos": "Électroménager"
+  "Electrodomésticos": "Électroménager",
+  "Zapatos": "Chaussures",
+  "Cajas y recipientes": "Boîtes et contenants"
  },
  "de": {
   "Colores": "Farben",
@@ -231,7 +233,9 @@
   "Reptiles y anfibios": "Reptilien und Amphibien",
   "Crías de animales": "Tierbabys",
   "Construcción": "Baustelle",
-  "Electrodomésticos": "Haushaltsgeräte"
+  "Electrodomésticos": "Haushaltsgeräte",
+  "Zapatos": "Schuhe",
+  "Cajas y recipientes": "Kisten und Behälter"
  },
  "it": {
   "Colores": "Colori",
@@ -348,6 +352,8 @@
   "Reptiles y anfibios": "Rettili e anfibi",
   "Crías de animales": "Cuccioli di animali",
   "Construcción": "Cantiere",
-  "Electrodomésticos": "Elettrodomestici"
+  "Electrodomésticos": "Elettrodomestici",
+  "Cajas y recipientes": "Scatole e contenitori",
+  "Zapatos": "Scarpe"
  }
 }
