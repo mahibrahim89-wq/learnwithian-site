@@ -118,7 +118,10 @@
   "Zapatos": "Chaussures",
   "Cajas y recipientes": "Boîtes et contenants",
   "Flores": "Fleurs",
-  "Árboles y plantas": "Arbres et plantes"
+  "Árboles y plantas": "Arbres et plantes",
+  "Libros y lectura": "Livres et lecture",
+  "Reciclaje": "Recyclage",
+  "Autos": "Voiture"
  },
  "de": {
   "Colores": "Farben",
@@ -239,7 +242,10 @@
   "Zapatos": "Schuhe",
   "Cajas y recipientes": "Kisten und Behälter",
   "Árboles y plantas": "Bäume und Pflanzen",
-  "Flores": "Blumen"
+  "Flores": "Blumen",
+  "Reciclaje": "Recycling",
+  "Libros y lectura": "Bücher und Lesen",
+  "Autos": "Autos"
  },
  "it": {
   "Colores": "Colori",
@@ -360,6 +366,9 @@
   "Cajas y recipientes": "Scatole e contenitori",
   "Zapatos": "Scarpe",
   "Árboles y plantas": "Alberi e piante",
-  "Flores": "Fiori"
+  "Flores": "Fiori",
+  "Libros y lectura": "Libri e lettura",
+  "Reciclaje": "Riciclo",
+  "Autos": "Macchine"
  }
 }

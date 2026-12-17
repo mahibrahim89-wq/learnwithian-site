@@ -7,10 +7,10 @@
    "out": 76960
   },
   "2026-12": {
-   "usd": 87.0146,
-   "calls": 1767,
-   "in": 5013379,
-   "out": 4798292
+   "usd": 89.3059,
+   "calls": 1804,
+   "in": 5143795,
+   "out": 4924970
   }
  },
  "runs": [
@@ -475,6 +475,19 @@
    "skipped": [],
    "planned": [],
    "reason": "no topic is waiting"
+  },
+  {
+   "date": "2026-12-17",
+   "written": [
+    "cars-game-for-kids"
+   ],
+   "skipped": [],
+   "planned": []
+  },
+  {
+   "date": "2026-12-17",
+   "robot": "geo",
+   "topics": 1
   }
  ]
 }

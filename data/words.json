@@ -41483,5 +41483,857 @@
     }
    ]
   }
+ },
+ {
+  "episode": "ian-s-drawing-day",
+  "group": "books",
+  "live_from": "2026-12-17",
+  "written_by": "robot",
+  "es": {
+   "slug": "libros-y-lectura-en-ingles",
+   "topic": "Libros y lectura",
+   "title": "Libros y lectura en inglés para niños: 8 palabras con pronunciación | Learn with Ian",
+   "h1": "Libros y lectura en inglés para niños",
+   "desc": "Libros y lectura en inglés para niños de 2 a 6 años: 8 palabras con su significado y cómo se pronuncian, frases fáciles y un dibujo animado gratis para escucharlas.",
+   "lead": "Ocho palabras en inglés para hablar de libros y lectura, con lo que significan y cómo se dicen. Léelas con tu hijo, mira el episodio y repitan juntos.",
+   "words": [
+    {
+     "en": "book",
+     "tr": "libro",
+     "say": "buk"
+    },
+    {
+     "en": "page",
+     "tr": "página",
+     "say": "peich"
+    },
+    {
+     "en": "read",
+     "tr": "leer",
+     "say": "riid"
+    },
+    {
+     "en": "story",
+     "tr": "cuento, historia",
+     "say": "STÓ-ri"
+    },
+    {
+     "en": "picture",
+     "tr": "dibujo, imagen",
+     "say": "PIK-cher"
+    },
+    {
+     "en": "cover",
+     "tr": "tapa, portada",
+     "say": "KA-ver"
+    },
+    {
+     "en": "shelf",
+     "tr": "estante",
+     "say": "shelf"
+    },
+    {
+     "en": "library",
+     "tr": "biblioteca",
+     "say": "LÁI-bre-ri"
+    }
+   ],
+   "phrases": [
+    [
+     "I read a book.",
+     "Leo un libro."
+    ],
+    [
+     "Look at the picture.",
+     "Mira el dibujo."
+    ],
+    [
+     "The book is on the shelf.",
+     "El libro está en el estante."
+    ]
+   ],
+   "tips": [
+    "Al leer un cuento en voz alta, toca la tapa y di <b>cover</b>. Después pasa la hoja y di <b>page</b>.",
+    "Señala un dibujo y di <b>picture</b>. Tu hijo la repite y te cuenta qué ve.",
+    "No corrijas la pronunciación. Repite tú la palabra con calma y sigue leyendo."
+   ],
+   "answer": "Libros y lectura en inglés se dicen así: <b>book</b> es libro, <b>page</b> es página, <b>story</b> es cuento y <b>read</b> es leer. Ian usa dibujos y frases cortas para que tu hijo repita estas palabras con calma.",
+   "faq": [
+    {
+     "q": "¿A qué edad pueden aprender estas palabras en inglés?",
+     "a": "Esta página está pensada para niños de 2 a 6 años. Los más pequeños empiezan señalando y repitiendo una palabra como <b>book</b>, y los mayores ya pueden decir frases como I read a book."
+    },
+    {
+     "q": "¿Con qué palabras conviene empezar?",
+     "a": "Empieza con <b>book</b>, <b>page</b> y <b>read</b>, que se usan cada vez que abren un libro. Cuando las diga sin dudar, agrega <b>story</b> y <b>picture</b>, sin apuro."
+    },
+    {
+     "q": "¿Cómo practico estas palabras en inglés en casa?",
+     "a": "A la hora del cuento, usa las palabras mientras miran el libro: <b>cover</b>, <b>page</b>, <b>picture</b>. Deja que tu hijo responda con una sola palabra y celebra cada intento, aunque la pronunciación no sea perfecta."
+    }
+   ]
+  },
+  "pt": {
+   "slug": "livros-e-leitura-em-ingles",
+   "topic": "Livros e leitura",
+   "title": "Livros e leitura em inglês para crianças: 8 palavras com pronúncia | Learn with Ian",
+   "h1": "Livros e leitura em inglês para crianças",
+   "desc": "Livros e leitura em inglês para crianças de 2 a 6 anos: 8 palavras com o significado e como se pronunciam, frases fáceis e um desenho animado grátis para ouvir.",
+   "lead": "Oito palavras em inglês para falar de livros e leitura, com o que significam e como se falam. Leia com seu filho, assistam ao episódio e repitam juntos.",
+   "words": [
+    {
+     "en": "book",
+     "tr": "livro",
+     "say": "buk"
+    },
+    {
+     "en": "page",
+     "tr": "página",
+     "say": "peidj"
+    },
+    {
+     "en": "read",
+     "tr": "ler",
+     "say": "rid"
+    },
+    {
+     "en": "story",
+     "tr": "história",
+     "say": "STÓ-ri"
+    },
+    {
+     "en": "picture",
+     "tr": "desenho, imagem",
+     "say": "PIK-tchâr"
+    },
+    {
+     "en": "cover",
+     "tr": "capa",
+     "say": "KÂ-vâr"
+    },
+    {
+     "en": "shelf",
+     "tr": "prateleira",
+     "say": "chélf"
+    },
+    {
+     "en": "library",
+     "tr": "biblioteca",
+     "say": "LÁI-brê-ri"
+    }
+   ],
+   "phrases": [
+    [
+     "I read a book.",
+     "Eu leio um livro."
+    ],
+    [
+     "Look at the picture.",
+     "Olhe o desenho."
+    ],
+    [
+     "The book is on the shelf.",
+     "O livro está na prateleira."
+    ]
+   ],
+   "tips": [
+    "Ao ler uma história em voz alta, toque na capa e diga <b>cover</b>. Depois vire a folha e diga <b>page</b>.",
+    "Aponte um desenho e diga <b>picture</b>. Seu filho repete e conta o que está vendo.",
+    "Não corrija a pronúncia. Repita a palavra com calma e continue lendo."
+   ],
+   "answer": "Livros e leitura em inglês se dizem assim: <b>book</b> é livro, <b>page</b> é página, <b>story</b> é história e <b>read</b> é ler. O Ian usa desenhos e frases curtas para a criança repetir essas palavras com calma.",
+   "faq": [
+    {
+     "q": "Com que idade a criança pode aprender essas palavras em inglês?",
+     "a": "Esta página foi feita para crianças de 2 a 6 anos. Os menores começam apontando e repetindo uma palavra como <b>book</b>, e os maiores já conseguem dizer frases como I read a book."
+    },
+    {
+     "q": "Com quais palavras devo começar?",
+     "a": "Comece com <b>book</b>, <b>page</b> e <b>read</b>, que aparecem toda vez que vocês abrem um livro. Quando a criança disser sem hesitar, acrescente <b>story</b> e <b>picture</b>, sem pressa."
+    },
+    {
+     "q": "Como praticar essas palavras em inglês em casa?",
+     "a": "Na hora da história, use as palavras enquanto olham o livro: <b>cover</b>, <b>page</b>, <b>picture</b>. Deixe a criança responder com uma palavra só e comemore cada tentativa, mesmo que a pronúncia não saia perfeita."
+    }
+   ]
+  },
+  "fr": {
+   "slug": "livres-et-lecture-en-anglais-pour-enfants",
+   "topic": "Livres et lecture",
+   "title": "Livres et lecture en anglais pour enfants : 8 mots | Learn with Ian",
+   "h1": "Livres et lecture en anglais pour enfants",
+   "desc": "Livres et lecture en anglais pour enfants de 2 à 6 ans : 8 mots avec leur sens et leur prononciation, des phrases simples et un dessin animé gratuit.",
+   "lead": "Huit mots en anglais pour parler des livres et de la lecture, avec leur sens et leur prononciation. Lisez-les avec votre enfant, regardez l'épisode et répétez ensemble.",
+   "words": [
+    {
+     "en": "book",
+     "tr": "livre",
+     "say": "bouk"
+    },
+    {
+     "en": "page",
+     "tr": "page",
+     "say": "péïdj"
+    },
+    {
+     "en": "read",
+     "tr": "lire",
+     "say": "rid"
+    },
+    {
+     "en": "story",
+     "tr": "histoire, conte",
+     "say": "STO-ri"
+    },
+    {
+     "en": "picture",
+     "tr": "dessin, image",
+     "say": "PIK-tcheur"
+    },
+    {
+     "en": "cover",
+     "tr": "couverture",
+     "say": "KEU-veur"
+    },
+    {
+     "en": "shelf",
+     "tr": "étagère",
+     "say": "chelf"
+    },
+    {
+     "en": "library",
+     "tr": "bibliothèque",
+     "say": "LAÏ-brè-ri"
+    }
+   ],
+   "phrases": [
+    [
+     "I read a book.",
+     "Je lis un livre."
+    ],
+    [
+     "Look at the picture.",
+     "Regarde le dessin."
+    ],
+    [
+     "The book is on the shelf.",
+     "Le livre est sur l'étagère."
+    ]
+   ],
+   "tips": [
+    "Quand vous lisez une histoire à voix haute, touchez la couverture et dites <b>cover</b>. Ensuite, tournez la page et dites <b>page</b>.",
+    "Montrez un dessin et dites <b>picture</b>. Votre enfant répète le mot et vous dit ce qu'il voit.",
+    "Ne corrigez pas la prononciation. Répétez simplement le mot avec calme et continuez la lecture."
+   ],
+   "answer": "Livres et lecture en anglais, cela se dit ainsi : <b>book</b>, c'est livre, <b>page</b>, c'est page, <b>story</b>, c'est histoire et <b>read</b>, c'est lire. Ian utilise des dessins et des phrases courtes pour que votre enfant répète ces mots tranquillement.",
+   "faq": [
+    {
+     "q": "À quel âge les enfants peuvent-ils apprendre ces mots en anglais ?",
+     "a": "Cette page est pensée pour les enfants de 2 à 6 ans. Les plus petits commencent en montrant et en répétant un mot comme <b>book</b>, et les plus grands peuvent déjà dire des phrases comme I read a book."
+    },
+    {
+     "q": "Par quels mots faut-il commencer ?",
+     "a": "Commencez par <b>book</b>, <b>page</b> et <b>read</b>, que l'on utilise chaque fois que l'on ouvre un livre. Quand votre enfant les dit sans hésiter, ajoutez <b>story</b> et <b>picture</b>, sans vous presser."
+    },
+    {
+     "q": "Comment pratiquer ces mots en anglais à la maison ?",
+     "a": "Au moment de l'histoire, utilisez les mots pendant que vous regardez le livre : <b>cover</b>, <b>page</b>, <b>picture</b>. Laissez votre enfant répondre avec un seul mot et félicitez chaque essai, même si la prononciation n'est pas parfaite."
+    }
+   ]
+  },
+  "de": {
+   "slug": "buecher-und-lesen-auf-englisch-fuer-kinder",
+   "topic": "Bücher und Lesen",
+   "title": "Bücher und Lesen auf Englisch: Wörter mit Aussprache | Learn with Ian",
+   "h1": "Bücher und Lesen auf Englisch für Kinder",
+   "desc": "Bücher und Lesen auf Englisch für Kinder von 2 bis 6 Jahren: 8 Wörter mit Bedeutung und Aussprache, einfache Sätze und ein kostenloser Cartoon zum Anhören.",
+   "lead": "Acht englische Wörter rund um Bücher und Lesen, mit Bedeutung und Aussprache. Lies sie mit deinem Kind, seht euch die Folge an und sprecht gemeinsam nach.",
+   "words": [
+    {
+     "en": "book",
+     "tr": "Buch",
+     "say": "buk"
+    },
+    {
+     "en": "page",
+     "tr": "Seite",
+     "say": "pejdsch"
+    },
+    {
+     "en": "read",
+     "tr": "lesen",
+     "say": "ried"
+    },
+    {
+     "en": "story",
+     "tr": "Geschichte",
+     "say": "STOH-ri"
+    },
+    {
+     "en": "picture",
+     "tr": "Bild",
+     "say": "PIK-tscha"
+    },
+    {
+     "en": "cover",
+     "tr": "Buchdeckel, Umschlag",
+     "say": "KA-wa"
+    },
+    {
+     "en": "shelf",
+     "tr": "Regal",
+     "say": "schelf"
+    },
+    {
+     "en": "library",
+     "tr": "Bücherei, Bibliothek",
+     "say": "LAI-bre-ri"
+    }
+   ],
+   "phrases": [
+    [
+     "I read a book.",
+     "Ich lese ein Buch."
+    ],
+    [
+     "Look at the picture.",
+     "Schau dir das Bild an."
+    ],
+    [
+     "The book is on the shelf.",
+     "Das Buch steht im Regal."
+    ]
+   ],
+   "tips": [
+    "Wenn du eine Geschichte vorliest, tippe auf den Buchdeckel und sag <b>cover</b>. Dann blätterst du um und sagst <b>page</b>.",
+    "Zeig auf ein Bild und sag <b>picture</b>. Dein Kind wiederholt das Wort und erzählt dir, was es sieht.",
+    "Verbessere die Aussprache nicht. Sag das Wort noch einmal in Ruhe selbst und lies weiter."
+   ],
+   "answer": "Rund um Bücher und Lesen sagst du auf Englisch so: <b>book</b> ist Buch, <b>page</b> ist Seite, <b>story</b> ist Geschichte und <b>read</b> ist lesen. Ian zeigt Bilder und kurze Sätze, damit dein Kind diese Wörter in Ruhe nachsprechen kann.",
+   "faq": [
+    {
+     "q": "Ab welchem Alter können Kinder diese englischen Wörter lernen?",
+     "a": "Diese Seite ist für Kinder von 2 bis 6 Jahren gedacht. Die Kleinsten zeigen auf etwas und wiederholen ein Wort wie <b>book</b>. Die Größeren können schon Sätze sagen wie I read a book."
+    },
+    {
+     "q": "Mit welchen Wörtern fängt man am besten an?",
+     "a": "Fang mit <b>book</b>, <b>page</b> und <b>read</b> an. Du brauchst sie jedes Mal, wenn ihr ein Buch aufschlagt. Wenn dein Kind sie sicher sagt, nimm <b>story</b> und <b>picture</b> dazu, ganz ohne Eile."
+    },
+    {
+     "q": "Wie übe ich diese englischen Wörter zu Hause?",
+     "a": "Nutze die Wörter bei der Vorlesezeit, während ihr das Buch anschaut: <b>cover</b>, <b>page</b>, <b>picture</b>. Lass dein Kind mit einem einzigen Wort antworten und freu dich über jeden Versuch, auch wenn die Aussprache nicht perfekt ist."
+    }
+   ]
+  },
+  "it": {
+   "slug": "libri-e-lettura-in-inglese-per-bambini",
+   "topic": "Libri e lettura",
+   "title": "Libri e lettura in inglese: 8 parole con pronuncia | Learn with Ian",
+   "h1": "Libri e lettura in inglese per bambini",
+   "desc": "Libri e lettura in inglese per bambini da 2 a 6 anni: 8 parole con significato e pronuncia, frasi facili e un cartone animato gratis.",
+   "lead": "Otto parole in inglese per parlare di libri e lettura, con il loro significato e come si dicono. Leggile con il tuo bambino, guarda l'episodio e ripetete insieme.",
+   "words": [
+    {
+     "en": "book",
+     "tr": "libro",
+     "say": "buk"
+    },
+    {
+     "en": "page",
+     "tr": "pagina",
+     "say": "peig"
+    },
+    {
+     "en": "read",
+     "tr": "leggere",
+     "say": "riid"
+    },
+    {
+     "en": "story",
+     "tr": "storia, racconto",
+     "say": "STO-ri"
+    },
+    {
+     "en": "picture",
+     "tr": "disegno, immagine",
+     "say": "PIK-cia"
+    },
+    {
+     "en": "cover",
+     "tr": "copertina",
+     "say": "KA-va"
+    },
+    {
+     "en": "shelf",
+     "tr": "scaffale, mensola",
+     "say": "scelf"
+    },
+    {
+     "en": "library",
+     "tr": "biblioteca",
+     "say": "LAI-bre-ri"
+    }
+   ],
+   "phrases": [
+    [
+     "I read a book.",
+     "Leggo un libro."
+    ],
+    [
+     "Look at the picture.",
+     "Guarda il disegno."
+    ],
+    [
+     "The book is on the shelf.",
+     "Il libro è sullo scaffale."
+    ]
+   ],
+   "tips": [
+    "Quando leggi una storia ad alta voce, tocca la copertina e di' <b>cover</b>. Poi gira la pagina e di' <b>page</b>.",
+    "Indica un disegno e di' <b>picture</b>. Il tuo bambino la ripete e ti racconta cosa vede.",
+    "Non correggere la pronuncia. Ripeti tu la parola con calma e continua a leggere."
+   ],
+   "answer": "Libri e lettura in inglese si dicono così: <b>book</b> è libro, <b>page</b> è pagina, <b>story</b> è storia e <b>read</b> è leggere. Ian usa disegni e frasi brevi, così il tuo bambino ripete queste parole con calma.",
+   "faq": [
+    {
+     "q": "A che età si possono imparare queste parole in inglese?",
+     "a": "Questa pagina è pensata per bambini da 2 a 6 anni. I più piccoli iniziano indicando e ripetendo una parola come <b>book</b>, i più grandi sanno già dire frasi come I read a book."
+    },
+    {
+     "q": "Con quali parole conviene iniziare?",
+     "a": "Inizia con <b>book</b>, <b>page</b> e <b>read</b>, che si usano ogni volta che si apre un libro. Quando le dice senza esitare, aggiungi <b>story</b> e <b>picture</b>, senza fretta."
+    },
+    {
+     "q": "Come posso praticare queste parole in inglese a casa?",
+     "a": "All'ora della storia, usa le parole mentre guardate il libro: <b>cover</b>, <b>page</b>, <b>picture</b>. Lascia che il tuo bambino risponda con una sola parola e festeggia ogni tentativo, anche se la pronuncia non è perfetta."
+    }
+   ]
+  }
+ },
+ {
+  "episode": "ian-s-clean-up-day",
+  "group": "recycling",
+  "live_from": "2026-12-17",
+  "written_by": "robot",
+  "es": {
+   "slug": "reciclaje-en-ingles",
+   "topic": "Reciclaje",
+   "title": "Reciclaje en inglés para niños: 8 palabras con pronunciación | Learn with Ian",
+   "h1": "Reciclaje en inglés para niños",
+   "desc": "El reciclaje en inglés para niños de 2 a 6 años: 8 palabras con su significado y cómo se pronuncian, frases fáciles y un dibujo animado gratis para escucharlas.",
+   "lead": "Ocho palabras de reciclaje en inglés, con lo que significan y cómo se dicen. Lee la lista con tu hijo, mira el episodio y repitan juntos.",
+   "words": [
+    {
+     "en": "bin",
+     "tr": "bote de basura",
+     "say": "bin"
+    },
+    {
+     "en": "can",
+     "tr": "lata",
+     "say": "kan"
+    },
+    {
+     "en": "glass",
+     "tr": "vidrio",
+     "say": "glas"
+    },
+    {
+     "en": "paper",
+     "tr": "papel",
+     "say": "PÉI-per"
+    },
+    {
+     "en": "trash",
+     "tr": "basura",
+     "say": "trash"
+    },
+    {
+     "en": "bottle",
+     "tr": "botella",
+     "say": "BÓ-tol"
+    },
+    {
+     "en": "plastic",
+     "tr": "plástico",
+     "say": "PLÁS-tik"
+    },
+    {
+     "en": "recycle",
+     "tr": "reciclar",
+     "say": "ri-SÁI-kol"
+    }
+   ],
+   "phrases": [
+    [
+     "Put the paper in the bin.",
+     "Pon el papel en el bote."
+    ],
+    [
+     "Recycle the bottle.",
+     "Recicla la botella."
+    ],
+    [
+     "It is glass.",
+     "Es de vidrio."
+    ]
+   ],
+   "tips": [
+    "Toma un objeto de casa, por ejemplo una botella, y di su nombre en inglés. Tu hijo lo repite.",
+    "Al tirar algo, di la palabra: <b>paper</b>, <b>plastic</b> o <b>can</b>. Así aprende mientras ayuda.",
+    "No corrijas la pronunciación. Repite tú la palabra con calma y sigue jugando."
+   ],
+   "answer": "El reciclaje en inglés se dice así: <b>recycle</b> es reciclar, <b>trash</b> es basura, <b>bin</b> es bote de basura y <b>paper</b> es papel. Ian las enseña con dibujos y frases cortas, para que tu hijo las repita con calma.",
+   "faq": [
+    {
+     "q": "¿A qué edad pueden aprender palabras de reciclaje en inglés?",
+     "a": "Esta página está pensada para niños de 2 a 6 años. Los más pequeños empiezan señalando y repitiendo una o dos palabras, y los mayores ya pueden decir frases como Recycle the bottle."
+    },
+    {
+     "q": "¿Cuántas palabras conviene enseñar al principio?",
+     "a": "Empieza con tres o cuatro, por ejemplo <b>bin</b>, <b>paper</b>, <b>bottle</b> y <b>recycle</b>. Cuando las reconozca sin dudar, agrega una nueva cada pocos días, sin apuro."
+    },
+    {
+     "q": "¿Cómo practico el reciclaje en inglés en casa?",
+     "a": "Aprovecha el momento de separar la basura. Muestra un papel o una lata y di <b>paper</b> o <b>can</b>. Deja que tu hijo responda con una sola palabra y celebra cada intento aunque la pronunciación no sea perfecta."
+    }
+   ]
+  },
+  "pt": {
+   "slug": "reciclagem-em-ingles",
+   "topic": "Reciclagem",
+   "title": "Reciclagem em inglês para crianças: 8 palavras com pronúncia | Learn with Ian",
+   "h1": "Reciclagem em inglês para crianças",
+   "desc": "A reciclagem em inglês para crianças de 2 a 6 anos: 8 palavras com o significado e como se pronunciam, frases fáceis e um desenho animado grátis para ouvir.",
+   "lead": "Oito palavras de reciclagem em inglês, com o que significam e como se falam. Leia a lista com seu filho, assistam ao episódio e repitam juntos.",
+   "words": [
+    {
+     "en": "bin",
+     "tr": "lixeira",
+     "say": "bin"
+    },
+    {
+     "en": "can",
+     "tr": "lata",
+     "say": "kén"
+    },
+    {
+     "en": "glass",
+     "tr": "vidro",
+     "say": "glés"
+    },
+    {
+     "en": "paper",
+     "tr": "papel",
+     "say": "PÊI-per"
+    },
+    {
+     "en": "trash",
+     "tr": "lixo",
+     "say": "tréch"
+    },
+    {
+     "en": "bottle",
+     "tr": "garrafa",
+     "say": "BÓ-tou"
+    },
+    {
+     "en": "plastic",
+     "tr": "plástico",
+     "say": "PLÉS-tik"
+    },
+    {
+     "en": "recycle",
+     "tr": "reciclar",
+     "say": "ri-SÁI-kou"
+    }
+   ],
+   "phrases": [
+    [
+     "Put the paper in the bin.",
+     "Ponha o papel na lixeira."
+    ],
+    [
+     "Recycle the bottle.",
+     "Recicle a garrafa."
+    ],
+    [
+     "It is glass.",
+     "É de vidro."
+    ]
+   ],
+   "tips": [
+    "Pegue um objeto da casa, por exemplo uma garrafa, e fale o nome em inglês. Seu filho repete.",
+    "Ao jogar algo fora, diga a palavra: <b>paper</b>, <b>plastic</b> ou <b>can</b>. Assim ele aprende enquanto ajuda.",
+    "Não corrija a pronúncia. Repita a palavra com calma e continue brincando."
+   ],
+   "answer": "A reciclagem em inglês se diz assim: <b>recycle</b> é reciclar, <b>trash</b> é lixo, <b>bin</b> é lixeira e <b>paper</b> é papel. O Ian ensina com desenhos e frases curtas, para a criança repetir com calma.",
+   "faq": [
+    {
+     "q": "Com que idade a criança pode aprender palavras de reciclagem em inglês?",
+     "a": "Esta página foi feita para crianças de 2 a 6 anos. Os menores começam apontando e repetindo uma ou duas palavras, e os maiores já conseguem dizer frases como Recycle the bottle."
+    },
+    {
+     "q": "Quantas palavras devo ensinar no começo?",
+     "a": "Comece com três ou quatro, por exemplo <b>bin</b>, <b>paper</b>, <b>bottle</b> e <b>recycle</b>. Quando a criança reconhecer sem hesitar, acrescente uma nova a cada poucos dias, sem pressa."
+    },
+    {
+     "q": "Como praticar a reciclagem em inglês em casa?",
+     "a": "Aproveite a hora de separar o lixo. Mostre um papel ou uma lata e diga <b>paper</b> ou <b>can</b>. Deixe a criança responder com uma palavra só e comemore cada tentativa, mesmo que a pronúncia não saia perfeita."
+    }
+   ]
+  },
+  "fr": {
+   "slug": "recyclage-en-anglais-pour-enfants",
+   "topic": "Recyclage",
+   "title": "Recyclage en anglais : 8 mots avec prononciation | Learn with Ian",
+   "h1": "Le recyclage en anglais pour enfants",
+   "desc": "Le recyclage en anglais pour les enfants de 2 à 6 ans : 8 mots avec leur sens et leur prononciation, des phrases faciles et un dessin animé gratuit.",
+   "lead": "Huit mots du recyclage en anglais, avec leur sens et la façon de les dire. Lisez la liste avec votre enfant, regardez l'épisode et répétez ensemble.",
+   "words": [
+    {
+     "en": "bin",
+     "tr": "poubelle",
+     "say": "bine"
+    },
+    {
+     "en": "can",
+     "tr": "boîte de conserve",
+     "say": "kane"
+    },
+    {
+     "en": "glass",
+     "tr": "verre",
+     "say": "glas"
+    },
+    {
+     "en": "paper",
+     "tr": "papier",
+     "say": "PEÏ-peur"
+    },
+    {
+     "en": "trash",
+     "tr": "déchets",
+     "say": "trache"
+    },
+    {
+     "en": "bottle",
+     "tr": "bouteille",
+     "say": "BO-teul"
+    },
+    {
+     "en": "plastic",
+     "tr": "plastique",
+     "say": "PLAS-tik"
+    },
+    {
+     "en": "recycle",
+     "tr": "recycler",
+     "say": "ri-SAÏ-keul"
+    }
+   ],
+   "phrases": [
+    [
+     "Put the paper in the bin.",
+     "Mets le papier dans la poubelle."
+    ],
+    [
+     "Recycle the bottle.",
+     "Recycle la bouteille."
+    ],
+    [
+     "It is glass.",
+     "C'est en verre."
+    ]
+   ],
+   "tips": [
+    "Prenez un objet de la maison, par exemple une bouteille, et dites son nom en anglais. Votre enfant le répète.",
+    "Quand vous jetez quelque chose, dites le mot : <b>paper</b>, <b>plastic</b> ou <b>can</b>. Votre enfant apprend en vous aidant.",
+    "Ne corrigez pas la prononciation. Répétez le mot calmement et continuez à jouer."
+   ],
+   "answer": "Le recyclage en anglais se dit ainsi : <b>recycle</b> veut dire recycler, <b>trash</b> veut dire déchets, <b>bin</b> veut dire poubelle et <b>paper</b> veut dire papier. Ian les enseigne avec des images et des phrases courtes, pour que votre enfant les répète tranquillement.",
+   "faq": [
+    {
+     "q": "À partir de quel âge peut-on apprendre les mots du recyclage en anglais ?",
+     "a": "Cette page est pensée pour les enfants de 2 à 6 ans. Les plus petits commencent en montrant et en répétant un ou deux mots. Les plus grands peuvent déjà dire des phrases comme Recycle the bottle."
+    },
+    {
+     "q": "Combien de mots faut-il enseigner au début ?",
+     "a": "Commencez par trois ou quatre mots, par exemple <b>bin</b>, <b>paper</b>, <b>bottle</b> et <b>recycle</b>. Quand votre enfant les reconnaît sans hésiter, ajoutez-en un nouveau tous les quelques jours, sans vous presser."
+    },
+    {
+     "q": "Comment pratiquer le recyclage en anglais à la maison ?",
+     "a": "Profitez du moment du tri des déchets. Montrez un papier ou une boîte de conserve et dites <b>paper</b> ou <b>can</b>. Laissez votre enfant répondre avec un seul mot et félicitez chaque essai, même si la prononciation n'est pas parfaite."
+    }
+   ]
+  },
+  "de": {
+   "slug": "recycling-auf-englisch-fuer-kinder",
+   "topic": "Recycling",
+   "title": "Recycling auf Englisch: 8 Wörter mit Aussprache | Learn with Ian",
+   "h1": "Recycling auf Englisch für Kinder",
+   "desc": "Recycling auf Englisch für Kinder von 2 bis 6 Jahren: 8 Wörter mit Bedeutung und Aussprache, einfache Sätze und ein kostenloser Cartoon zum Zuhören.",
+   "lead": "Acht Wörter zum Thema Recycling auf Englisch, mit Bedeutung und Aussprache. Lies die Liste gemeinsam mit deinem Kind, schaut die Folge an und sprecht die Wörter zusammen nach.",
+   "words": [
+    {
+     "en": "bin",
+     "tr": "Mülleimer",
+     "say": "bin"
+    },
+    {
+     "en": "can",
+     "tr": "Dose",
+     "say": "kän"
+    },
+    {
+     "en": "glass",
+     "tr": "Glas",
+     "say": "glaas"
+    },
+    {
+     "en": "paper",
+     "tr": "Papier",
+     "say": "PEI-per"
+    },
+    {
+     "en": "trash",
+     "tr": "Müll",
+     "say": "träsch"
+    },
+    {
+     "en": "bottle",
+     "tr": "Flasche",
+     "say": "BOT-tel"
+    },
+    {
+     "en": "plastic",
+     "tr": "Plastik",
+     "say": "PLÄS-tik"
+    },
+    {
+     "en": "recycle",
+     "tr": "recyceln",
+     "say": "ri-SEI-kel"
+    }
+   ],
+   "phrases": [
+    [
+     "Put the paper in the bin.",
+     "Wirf das Papier in den Mülleimer."
+    ],
+    [
+     "Recycle the bottle.",
+     "Recycle die Flasche."
+    ],
+    [
+     "It is glass.",
+     "Es ist aus Glas."
+    ]
+   ],
+   "tips": [
+    "Nimm einen Gegenstand von zu Hause, zum Beispiel eine Flasche, und sag den Namen auf Englisch. Dein Kind wiederholt ihn.",
+    "Wenn du etwas wegwirfst, sag das Wort dazu: <b>paper</b>, <b>plastic</b> oder <b>can</b>. So lernt dein Kind beim Helfen.",
+    "Verbessere die Aussprache nicht. Sag das Wort einfach noch einmal in Ruhe und spielt weiter."
+   ],
+   "answer": "Recycling auf Englisch geht so: <b>recycle</b> heißt recyceln, <b>trash</b> heißt Müll, <b>bin</b> heißt Mülleimer und <b>paper</b> heißt Papier. Ian zeigt die Wörter mit Bildern und kurzen Sätzen, damit dein Kind sie in Ruhe nachsprechen kann.",
+   "faq": [
+    {
+     "q": "Ab welchem Alter können Kinder Wörter zum Thema Recycling auf Englisch lernen?",
+     "a": "Diese Seite ist für Kinder von 2 bis 6 Jahren gedacht. Die Kleinsten zeigen auf Dinge und sprechen ein oder zwei Wörter nach. Die Größeren können schon Sätze sagen wie Recycle the bottle."
+    },
+    {
+     "q": "Wie viele Wörter sollte ich am Anfang beibringen?",
+     "a": "Fang mit drei oder vier Wörtern an, zum Beispiel <b>bin</b>, <b>paper</b>, <b>bottle</b> und <b>recycle</b>. Wenn dein Kind sie sicher erkennt, nimm alle paar Tage ein neues dazu, ganz ohne Eile."
+    },
+    {
+     "q": "Wie übe ich Recycling auf Englisch zu Hause?",
+     "a": "Nutze den Moment, in dem ihr den Müll trennt. Zeig ein Stück Papier oder eine Dose und sag <b>paper</b> oder <b>can</b>. Lass dein Kind mit einem einzigen Wort antworten und freu dich über jeden Versuch, auch wenn die Aussprache nicht perfekt ist."
+    }
+   ]
+  },
+  "it": {
+   "slug": "riciclo-in-inglese-per-bambini",
+   "topic": "Riciclo",
+   "title": "Riciclo in inglese per bambini: parole e pronuncia | Learn with Ian",
+   "h1": "Riciclo in inglese per bambini",
+   "desc": "Il riciclo in inglese per bambini da 2 a 6 anni: 8 parole con significato e pronuncia, frasi facili e un cartone animato gratis da ascoltare.",
+   "lead": "Otto parole sul riciclo in inglese, con il loro significato e come si dicono. Leggi l'elenco con il tuo bambino, guarda l'episodio e ripetete insieme.",
+   "words": [
+    {
+     "en": "bin",
+     "tr": "pattumiera",
+     "say": "bin"
+    },
+    {
+     "en": "can",
+     "tr": "lattina",
+     "say": "chen"
+    },
+    {
+     "en": "glass",
+     "tr": "vetro",
+     "say": "glas"
+    },
+    {
+     "en": "paper",
+     "tr": "carta",
+     "say": "PÈI-per"
+    },
+    {
+     "en": "trash",
+     "tr": "spazzatura",
+     "say": "tresh"
+    },
+    {
+     "en": "bottle",
+     "tr": "bottiglia",
+     "say": "BÒ-tol"
+    },
+    {
+     "en": "plastic",
+     "tr": "plastica",
+     "say": "PLÀS-tik"
+    },
+    {
+     "en": "recycle",
+     "tr": "riciclare",
+     "say": "ri-SÀI-kol"
+    }
+   ],
+   "phrases": [
+    [
+     "Put the paper in the bin.",
+     "Metti la carta nella pattumiera."
+    ],
+    [
+     "Recycle the bottle.",
+     "Ricicla la bottiglia."
+    ],
+    [
+     "It is glass.",
+     "È di vetro."
+    ]
+   ],
+   "tips": [
+    "Prendi un oggetto di casa, per esempio una bottiglia, e di' il suo nome in inglese. Il tuo bambino lo ripete.",
+    "Quando butti qualcosa, di' la parola: <b>paper</b>, <b>plastic</b> o <b>can</b>. Così impara mentre ti aiuta.",
+    "Non correggere la pronuncia. Ripeti tu la parola con calma e continua a giocare."
+   ],
+   "answer": "Il riciclo in inglese si dice così: <b>recycle</b> significa riciclare, <b>trash</b> spazzatura, <b>bin</b> pattumiera e <b>paper</b> carta. Ian le insegna con disegni e frasi brevi, perché il tuo bambino le ripeta con calma.",
+   "faq": [
+    {
+     "q": "A che età si possono imparare le parole del riciclo in inglese?",
+     "a": "Questa pagina è pensata per bambini da 2 a 6 anni. I più piccoli iniziano indicando e ripetendo una o due parole, i più grandi possono già dire frasi come Recycle the bottle."
+    },
+    {
+     "q": "Quante parole conviene insegnare all'inizio?",
+     "a": "Comincia con tre o quattro, per esempio <b>bin</b>, <b>paper</b>, <b>bottle</b> e <b>recycle</b>. Quando le riconosce senza dubbi, aggiungine una nuova ogni pochi giorni, senza fretta."
+    },
+    {
+     "q": "Come faccio pratica con il riciclo in inglese a casa?",
+     "a": "Approfitta del momento in cui separate i rifiuti. Mostra un foglio di carta o una lattina e di' <b>paper</b> o <b>can</b>. Lascia che il tuo bambino risponda con una sola parola e festeggia ogni tentativo, anche se la pronuncia non è perfetta."
+    }
+   ]
+  }
  }
 ]
