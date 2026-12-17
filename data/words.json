@@ -40656,5 +40656,832 @@
     }
    ]
   }
+ },
+ {
+  "episode": "little-garden",
+  "group": "flowers",
+  "live_from": "2026-12-17",
+  "written_by": "robot",
+  "es": {
+   "slug": "flores-en-ingles",
+   "topic": "Flores",
+   "title": "Las flores en inglés para niños: 7 palabras con pronunciación | Learn with Ian",
+   "h1": "Las flores en inglés para niños",
+   "desc": "Las flores en inglés para niños de 2 a 6 años: 7 palabras con su significado y cómo se pronuncian, frases fáciles y un dibujo animado gratis para escucharlas.",
+   "lead": "Siete palabras de flores en inglés, con lo que significan y cómo se dicen. Lee la lista con tu hijo, mira el episodio del jardín y repitan juntos.",
+   "words": [
+    {
+     "en": "flower",
+     "tr": "flor",
+     "say": "FLA-uer"
+    },
+    {
+     "en": "rose",
+     "tr": "rosa",
+     "say": "rous"
+    },
+    {
+     "en": "daisy",
+     "tr": "margarita",
+     "say": "DEI-si"
+    },
+    {
+     "en": "tulip",
+     "tr": "tulipán",
+     "say": "TIU-lip"
+    },
+    {
+     "en": "sunflower",
+     "tr": "girasol",
+     "say": "SAN-fla-uer"
+    },
+    {
+     "en": "petal",
+     "tr": "pétalo",
+     "say": "PE-tol"
+    },
+    {
+     "en": "stem",
+     "tr": "tallo",
+     "say": "stem"
+    }
+   ],
+   "phrases": [
+    [
+     "I see a flower.",
+     "Veo una flor."
+    ],
+    [
+     "The rose is red.",
+     "La rosa es roja."
+    ],
+    [
+     "The sunflower is big.",
+     "El girasol es grande."
+    ]
+   ],
+   "tips": [
+    "Salgan al jardín o al parque, señala una flor y di <b>flower</b>. Tu hijo la repite.",
+    "Si tienes una flor cerca, toca sus partes con suavidad: <b>petal</b>, <b>stem</b>.",
+    "No corrijas la pronunciación. Repite tú la palabra con calma y sigue jugando."
+   ],
+   "answer": "Las flores en inglés se dicen así: <b>flower</b> es flor, <b>rose</b> es rosa, <b>daisy</b> es margarita y <b>sunflower</b> es girasol. Ian las enseña en su jardín con frases cortas, para que tu hijo las repita con calma.",
+   "faq": [
+    {
+     "q": "¿A qué edad pueden aprender las flores en inglés?",
+     "a": "Esta página está pensada para niños de 2 a 6 años. Los más pequeños empiezan señalando y repitiendo una palabra, y los mayores ya pueden decir frases como The rose is red."
+    },
+    {
+     "q": "¿Qué palabras conviene enseñar primero?",
+     "a": "Empieza con <b>flower</b>, <b>rose</b> y <b>daisy</b>, que son cortas y fáciles de repetir. Cuando las diga sin dudar, agrega <b>sunflower</b>, <b>petal</b> y <b>stem</b>, sin apuro."
+    },
+    {
+     "q": "¿Cómo practico las flores en inglés en casa?",
+     "a": "Cuando vean flores en la calle, en un parque o en un dibujo, di What flower is it? y deja que tu hijo responda con una palabra, como <b>rose</b>. Celebra cada intento aunque la pronunciación no sea perfecta."
+    }
+   ]
+  },
+  "pt": {
+   "slug": "flores-em-ingles",
+   "topic": "Flores",
+   "title": "As flores em inglês para crianças: 7 palavras com pronúncia | Learn with Ian",
+   "h1": "As flores em inglês para crianças",
+   "desc": "As flores em inglês para crianças de 2 a 6 anos: 7 palavras com o significado e como se pronunciam, frases fáceis e um desenho animado grátis para ouvir.",
+   "lead": "Sete palavras de flores em inglês, com o que significam e como se falam. Leia a lista com seu filho, assistam ao episódio do jardim e repitam juntos.",
+   "words": [
+    {
+     "en": "flower",
+     "tr": "flor",
+     "say": "FLÁ-uer"
+    },
+    {
+     "en": "rose",
+     "tr": "rosa",
+     "say": "rôuz"
+    },
+    {
+     "en": "daisy",
+     "tr": "margarida",
+     "say": "DÊI-zi"
+    },
+    {
+     "en": "tulip",
+     "tr": "tulipa",
+     "say": "TIÚ-lip"
+    },
+    {
+     "en": "sunflower",
+     "tr": "girassol",
+     "say": "SÂN-flá-uer"
+    },
+    {
+     "en": "petal",
+     "tr": "pétala",
+     "say": "PÉ-dou"
+    },
+    {
+     "en": "stem",
+     "tr": "caule",
+     "say": "stém"
+    }
+   ],
+   "phrases": [
+    [
+     "I see a flower.",
+     "Eu vejo uma flor."
+    ],
+    [
+     "The rose is red.",
+     "A rosa é vermelha."
+    ],
+    [
+     "The sunflower is big.",
+     "O girassol é grande."
+    ]
+   ],
+   "tips": [
+    "Vão ao jardim ou ao parque, aponte para uma flor e diga <b>flower</b>. Seu filho repete.",
+    "Se tiver uma flor por perto, toque nas partes com cuidado: <b>petal</b>, <b>stem</b>.",
+    "Não corrija a pronúncia. Repita a palavra com calma e continue brincando."
+   ],
+   "answer": "As flores em inglês se dizem assim: <b>flower</b> é flor, <b>rose</b> é rosa, <b>daisy</b> é margarida e <b>sunflower</b> é girassol. O Ian ensina no jardim dele, com frases curtas, para a criança repetir com calma.",
+   "faq": [
+    {
+     "q": "Com que idade a criança pode aprender as flores em inglês?",
+     "a": "Esta página foi feita para crianças de 2 a 6 anos. Os menores começam apontando e repetindo uma palavra, e os maiores já conseguem dizer frases como The rose is red."
+    },
+    {
+     "q": "Quais palavras devo ensinar primeiro?",
+     "a": "Comece com <b>flower</b>, <b>rose</b> e <b>daisy</b>, que são curtas e fáceis de repetir. Quando a criança disser sem hesitar, acrescente <b>sunflower</b>, <b>petal</b> e <b>stem</b>, sem pressa."
+    },
+    {
+     "q": "Como praticar as flores em inglês em casa?",
+     "a": "Quando vocês virem flores na rua, no parque ou num desenho, pergunte What flower is it? e deixe a criança responder com uma palavra, como <b>rose</b>. Comemore cada tentativa, mesmo que a pronúncia não saia perfeita."
+    }
+   ]
+  },
+  "fr": {
+   "slug": "fleurs-en-anglais-pour-enfants",
+   "topic": "Fleurs",
+   "title": "Les fleurs en anglais : 7 mots avec prononciation | Learn with Ian",
+   "h1": "Les fleurs en anglais pour enfants",
+   "desc": "Les fleurs en anglais pour enfants de 2 à 6 ans : 7 mots avec leur sens et leur prononciation, des phrases simples et un dessin animé gratuit.",
+   "lead": "Sept mots de fleurs en anglais, avec leur sens et leur prononciation. Lisez la liste avec votre enfant, regardez l'épisode du jardin et répétez ensemble.",
+   "words": [
+    {
+     "en": "flower",
+     "tr": "fleur",
+     "say": "FLAOU-eur"
+    },
+    {
+     "en": "rose",
+     "tr": "rose",
+     "say": "rôouz"
+    },
+    {
+     "en": "daisy",
+     "tr": "marguerite",
+     "say": "DÉ-zi"
+    },
+    {
+     "en": "tulip",
+     "tr": "tulipe",
+     "say": "TOU-lip"
+    },
+    {
+     "en": "sunflower",
+     "tr": "tournesol",
+     "say": "SEUN-flaou-eur"
+    },
+    {
+     "en": "petal",
+     "tr": "pétale",
+     "say": "PÈ-tel"
+    },
+    {
+     "en": "stem",
+     "tr": "tige",
+     "say": "stèm"
+    }
+   ],
+   "phrases": [
+    [
+     "I see a flower.",
+     "Je vois une fleur."
+    ],
+    [
+     "The rose is red.",
+     "La rose est rouge."
+    ],
+    [
+     "The sunflower is big.",
+     "Le tournesol est grand."
+    ]
+   ],
+   "tips": [
+    "Sortez au jardin ou au parc, montrez une fleur et dites <b>flower</b>. Votre enfant la répète.",
+    "Si vous avez une fleur près de vous, touchez doucement ses parties : <b>petal</b>, <b>stem</b>.",
+    "Ne corrigez pas la prononciation. Répétez le mot calmement et continuez à jouer."
+   ],
+   "answer": "Les fleurs en anglais se disent ainsi : <b>flower</b> veut dire fleur, <b>rose</b> veut dire rose, <b>daisy</b> veut dire marguerite et <b>sunflower</b> veut dire tournesol. Ian les présente dans son jardin avec des phrases courtes, pour que votre enfant les répète tranquillement.",
+   "faq": [
+    {
+     "q": "À quel âge peut-on apprendre les fleurs en anglais ?",
+     "a": "Cette page est pensée pour les enfants de 2 à 6 ans. Les plus petits commencent en montrant et en répétant un mot, et les plus grands peuvent déjà dire des phrases comme The rose is red."
+    },
+    {
+     "q": "Quels mots faut-il enseigner en premier ?",
+     "a": "Commencez par <b>flower</b>, <b>rose</b> et <b>daisy</b>, qui sont courts et faciles à répéter. Quand votre enfant les dit sans hésiter, ajoutez <b>sunflower</b>, <b>petal</b> et <b>stem</b>, sans vous presser."
+    },
+    {
+     "q": "Comment pratiquer les fleurs en anglais à la maison ?",
+     "a": "Quand vous voyez des fleurs dans la rue, dans un parc ou sur un dessin, dites What flower is it? et laissez votre enfant répondre avec un seul mot, comme <b>rose</b>. Félicitez chaque essai, même si la prononciation n'est pas parfaite."
+    }
+   ]
+  },
+  "de": {
+   "slug": "blumen-auf-englisch-fuer-kinder",
+   "topic": "Blumen",
+   "title": "Blumen auf Englisch: 7 Wörter mit Aussprache | Learn with Ian",
+   "h1": "Blumen auf Englisch für Kinder",
+   "desc": "Blumen auf Englisch für Kinder von 2 bis 6 Jahren: 7 Wörter mit Bedeutung und Aussprache, einfache Sätze und ein kostenloser Cartoon zum Zuhören.",
+   "lead": "Sieben Wörter für Blumen auf Englisch, mit Bedeutung und Aussprache. Lies die Liste gemeinsam mit deinem Kind, seht euch die Folge im Garten an und sprecht die Wörter zusammen nach.",
+   "words": [
+    {
+     "en": "flower",
+     "tr": "Blume",
+     "say": "FLAU-er"
+    },
+    {
+     "en": "rose",
+     "tr": "Rose",
+     "say": "rous"
+    },
+    {
+     "en": "daisy",
+     "tr": "Gänseblümchen",
+     "say": "DEJ-si"
+    },
+    {
+     "en": "tulip",
+     "tr": "Tulpe",
+     "say": "TJU-lip"
+    },
+    {
+     "en": "sunflower",
+     "tr": "Sonnenblume",
+     "say": "SANN-flau-er"
+    },
+    {
+     "en": "petal",
+     "tr": "Blütenblatt",
+     "say": "PE-tel"
+    },
+    {
+     "en": "stem",
+     "tr": "Stiel",
+     "say": "stem"
+    }
+   ],
+   "phrases": [
+    [
+     "I see a flower.",
+     "Ich sehe eine Blume."
+    ],
+    [
+     "The rose is red.",
+     "Die Rose ist rot."
+    ],
+    [
+     "The sunflower is big.",
+     "Die Sonnenblume ist groß."
+    ]
+   ],
+   "tips": [
+    "Geht in den Garten oder in den Park, zeig auf eine Blume und sag <b>flower</b>. Dein Kind spricht es nach.",
+    "Wenn du eine Blume in der Nähe hast, berühre vorsichtig ihre Teile: <b>petal</b>, <b>stem</b>.",
+    "Verbessere die Aussprache nicht. Sprich das Wort selbst noch einmal in Ruhe und spielt weiter."
+   ],
+   "answer": "Blumen heißen auf Englisch so: <b>flower</b> ist Blume, <b>rose</b> ist Rose, <b>daisy</b> ist Gänseblümchen und <b>sunflower</b> ist Sonnenblume. Ian zeigt sie in seinem Garten mit kurzen Sätzen, damit dein Kind sie in Ruhe nachsprechen kann.",
+   "faq": [
+    {
+     "q": "Ab welchem Alter können Kinder Blumen auf Englisch lernen?",
+     "a": "Diese Seite ist für Kinder von 2 bis 6 Jahren gedacht. Die Kleinsten zeigen zuerst auf etwas und sprechen ein Wort nach. Größere Kinder können schon Sätze sagen wie The rose is red."
+    },
+    {
+     "q": "Welche Wörter bringe ich zuerst bei?",
+     "a": "Fang mit <b>flower</b>, <b>rose</b> und <b>daisy</b> an. Sie sind kurz und leicht nachzusprechen. Wenn dein Kind sie sicher sagt, nimm <b>sunflower</b>, <b>petal</b> und <b>stem</b> dazu, ganz ohne Eile."
+    },
+    {
+     "q": "Wie übe ich Blumen auf Englisch zu Hause?",
+     "a": "Wenn ihr Blumen auf der Straße, im Park oder auf einem Bild seht, frag What flower is it? und lass dein Kind mit einem Wort antworten, zum Beispiel <b>rose</b>. Freu dich über jeden Versuch, auch wenn die Aussprache nicht perfekt ist."
+    }
+   ]
+  },
+  "it": {
+   "slug": "fiori-in-inglese-per-bambini",
+   "topic": "Fiori",
+   "title": "Fiori in inglese per bambini: 7 parole e pronuncia | Learn with Ian",
+   "h1": "I fiori in inglese per bambini",
+   "desc": "I fiori in inglese per bambini da 2 a 6 anni: 7 parole con significato e pronuncia, frasi facili e un cartone animato gratis per ascoltarle.",
+   "lead": "Sette parole sui fiori in inglese, con il loro significato e come si pronunciano. Leggi la lista con il tuo bambino, guarda l'episodio del giardino e ripetete insieme.",
+   "words": [
+    {
+     "en": "flower",
+     "tr": "fiore",
+     "say": "FLAU-er"
+    },
+    {
+     "en": "rose",
+     "tr": "rosa",
+     "say": "rouz"
+    },
+    {
+     "en": "daisy",
+     "tr": "margherita",
+     "say": "DEI-zi"
+    },
+    {
+     "en": "tulip",
+     "tr": "tulipano",
+     "say": "TIU-lip"
+    },
+    {
+     "en": "sunflower",
+     "tr": "girasole",
+     "say": "SAN-flau-er"
+    },
+    {
+     "en": "petal",
+     "tr": "petalo",
+     "say": "PE-tol"
+    },
+    {
+     "en": "stem",
+     "tr": "gambo",
+     "say": "stem"
+    }
+   ],
+   "phrases": [
+    [
+     "I see a flower.",
+     "Vedo un fiore."
+    ],
+    [
+     "The rose is red.",
+     "La rosa è rossa."
+    ],
+    [
+     "The sunflower is big.",
+     "Il girasole è grande."
+    ]
+   ],
+   "tips": [
+    "Uscite in giardino o al parco, indica un fiore e di' <b>flower</b>. Il tuo bambino lo ripete.",
+    "Se hai un fiore vicino, tocca con delicatezza le sue parti: <b>petal</b>, <b>stem</b>.",
+    "Non correggere la pronuncia. Ripeti tu la parola con calma e continua a giocare."
+   ],
+   "answer": "I fiori in inglese si dicono così: <b>flower</b> è fiore, <b>rose</b> è rosa, <b>daisy</b> è margherita e <b>sunflower</b> è girasole. Ian li insegna nel suo giardino con frasi brevi, perché il tuo bambino li ripeta con calma.",
+   "faq": [
+    {
+     "q": "A che età si possono imparare i fiori in inglese?",
+     "a": "Questa pagina è pensata per bambini da 2 a 6 anni. I più piccoli iniziano indicando e ripetendo una parola, i più grandi possono già dire frasi come The rose is red."
+    },
+    {
+     "q": "Quali parole conviene insegnare per prime?",
+     "a": "Parti da <b>flower</b>, <b>rose</b> e <b>daisy</b>, che sono corte e facili da ripetere. Quando le dice senza esitare, aggiungi <b>sunflower</b>, <b>petal</b> e <b>stem</b>, senza fretta."
+    },
+    {
+     "q": "Come faccio a praticare i fiori in inglese a casa?",
+     "a": "Quando vedete dei fiori per strada, al parco o in un disegno, di' What flower is it? e lascia che il tuo bambino risponda con una parola, come <b>rose</b>. Festeggia ogni tentativo, anche se la pronuncia non è perfetta."
+    }
+   ]
+  }
+ },
+ {
+  "episode": "little-garden",
+  "group": "trees-and-plants",
+  "live_from": "2026-12-17",
+  "written_by": "robot",
+  "es": {
+   "slug": "arboles-y-plantas-en-ingles",
+   "topic": "Árboles y plantas",
+   "title": "Árboles y plantas en inglés para niños: 8 palabras con pronunciación | Learn with Ian",
+   "h1": "Árboles y plantas en inglés para niños",
+   "desc": "Árboles y plantas en inglés para niños de 2 a 6 años: 8 palabras con su significado y cómo se pronuncian, frases fáciles y un dibujo animado gratis para escucharlas.",
+   "lead": "Ocho palabras en inglés para hablar de árboles y plantas, con lo que significan y cómo se dicen. Lee la lista con tu hijo, mira el episodio y repitan juntos.",
+   "words": [
+    {
+     "en": "tree",
+     "tr": "árbol",
+     "say": "tri"
+    },
+    {
+     "en": "leaf",
+     "tr": "hoja",
+     "say": "liif"
+    },
+    {
+     "en": "plant",
+     "tr": "planta",
+     "say": "plant"
+    },
+    {
+     "en": "seed",
+     "tr": "semilla",
+     "say": "siid"
+    },
+    {
+     "en": "grass",
+     "tr": "pasto",
+     "say": "gras"
+    },
+    {
+     "en": "root",
+     "tr": "raíz",
+     "say": "rut"
+    },
+    {
+     "en": "branch",
+     "tr": "rama",
+     "say": "branch"
+    },
+    {
+     "en": "bush",
+     "tr": "arbusto",
+     "say": "bush"
+    }
+   ],
+   "phrases": [
+    [
+     "I see a tree.",
+     "Veo un árbol."
+    ],
+    [
+     "The leaf is green.",
+     "La hoja es verde."
+    ],
+    [
+     "Water the plant.",
+     "Riega la planta."
+    ]
+   ],
+   "tips": [
+    "Salgan al patio o al parque. Señala un árbol y di <b>tree</b>. Tu hijo lo repite.",
+    "Junta una hoja del suelo y di <b>leaf</b>. Luego busquen otra hoja más grande.",
+    "No corrijas la pronunciación. Repite tú la palabra con calma y sigue jugando."
+   ],
+   "answer": "Los árboles y las plantas en inglés se dicen así: <b>tree</b> es árbol, <b>leaf</b> es hoja, <b>seed</b> es semilla y <b>root</b> es raíz. Ian los enseña con dibujos y frases cortas, para que tu hijo los repita con calma.",
+   "faq": [
+    {
+     "q": "¿A qué edad pueden aprender estas palabras en inglés?",
+     "a": "Esta página está pensada para niños de 2 a 6 años. Los más pequeños empiezan señalando y repitiendo una o dos palabras, y los mayores ya pueden decir frases como I see a tree."
+    },
+    {
+     "q": "¿Con qué palabras conviene empezar?",
+     "a": "Empieza con tres o cuatro, por ejemplo <b>tree</b>, <b>leaf</b>, <b>plant</b> y <b>seed</b>. Cuando tu hijo las reconozca sin dudar, agrega una nueva cada pocos días, sin apuro."
+    },
+    {
+     "q": "¿Cómo practico estas palabras en inglés en casa?",
+     "a": "Mira por la ventana o salgan a caminar y señala lo que ven. Di <b>tree</b> o <b>grass</b> y deja que tu hijo responda con una sola palabra. Celebra cada intento aunque la pronunciación no sea perfecta."
+    }
+   ]
+  },
+  "pt": {
+   "slug": "arvores-e-plantas-em-ingles",
+   "topic": "Árvores e plantas",
+   "title": "Árvores e plantas em inglês para crianças: 8 palavras com pronúncia | Learn with Ian",
+   "h1": "Árvores e plantas em inglês para crianças",
+   "desc": "Árvores e plantas em inglês para crianças de 2 a 6 anos: 8 palavras com o significado e como se pronunciam, frases fáceis e um desenho animado grátis para ouvir.",
+   "lead": "Oito palavras em inglês para falar de árvores e plantas, com o que significam e como se falam. Leia a lista com seu filho, assistam ao episódio e repitam juntos.",
+   "words": [
+    {
+     "en": "tree",
+     "tr": "árvore",
+     "say": "tri"
+    },
+    {
+     "en": "leaf",
+     "tr": "folha",
+     "say": "lif"
+    },
+    {
+     "en": "plant",
+     "tr": "planta",
+     "say": "plént"
+    },
+    {
+     "en": "seed",
+     "tr": "semente",
+     "say": "sid"
+    },
+    {
+     "en": "grass",
+     "tr": "grama",
+     "say": "grés"
+    },
+    {
+     "en": "root",
+     "tr": "raiz",
+     "say": "rut"
+    },
+    {
+     "en": "branch",
+     "tr": "galho",
+     "say": "bréntch"
+    },
+    {
+     "en": "bush",
+     "tr": "arbusto",
+     "say": "bux"
+    }
+   ],
+   "phrases": [
+    [
+     "I see a tree.",
+     "Eu vejo uma árvore."
+    ],
+    [
+     "The leaf is green.",
+     "A folha é verde."
+    ],
+    [
+     "Water the plant.",
+     "Regue a planta."
+    ]
+   ],
+   "tips": [
+    "Vão ao quintal ou à praça. Aponte para uma árvore e fale <b>tree</b>. Seu filho repete.",
+    "Pegue uma folha do chão e fale <b>leaf</b>. Depois procurem outra folha maior.",
+    "Não corrija a pronúncia. Repita a palavra com calma e continue brincando."
+   ],
+   "answer": "Árvores e plantas em inglês se dizem assim: <b>tree</b> é árvore, <b>leaf</b> é folha, <b>seed</b> é semente e <b>root</b> é raiz. O Ian ensina com desenhos e frases curtas, para a criança repetir com calma.",
+   "faq": [
+    {
+     "q": "Com que idade a criança pode aprender essas palavras em inglês?",
+     "a": "Esta página foi feita para crianças de 2 a 6 anos. Os menores começam apontando e repetindo uma ou duas palavras, e os maiores já conseguem dizer frases como I see a tree."
+    },
+    {
+     "q": "Com quais palavras devo começar?",
+     "a": "Comece com três ou quatro, por exemplo <b>tree</b>, <b>leaf</b>, <b>plant</b> e <b>seed</b>. Quando a criança reconhecer sem hesitar, acrescente uma nova a cada poucos dias, sem pressa."
+    },
+    {
+     "q": "Como praticar essas palavras em inglês em casa?",
+     "a": "Olhem pela janela ou saiam para passear e aponte o que vocês veem. Fale <b>tree</b> ou <b>grass</b> e deixe a criança responder com uma palavra só. Comemore cada tentativa, mesmo que a pronúncia não saia perfeita."
+    }
+   ]
+  },
+  "fr": {
+   "slug": "arbres-et-plantes-en-anglais-pour-enfants",
+   "topic": "Arbres et plantes",
+   "title": "Arbres et plantes en anglais pour enfants : 8 mots | Learn with Ian",
+   "h1": "Arbres et plantes en anglais pour enfants",
+   "desc": "Arbres et plantes en anglais pour enfants de 2 à 6 ans : 8 mots avec leur sens et leur prononciation, des phrases simples et un dessin animé gratuit.",
+   "lead": "Huit mots en anglais pour parler des arbres et des plantes, avec leur sens et leur prononciation. Lisez la liste avec votre enfant, regardez l'épisode et répétez ensemble.",
+   "words": [
+    {
+     "en": "tree",
+     "tr": "arbre",
+     "say": "tri"
+    },
+    {
+     "en": "leaf",
+     "tr": "feuille",
+     "say": "lif"
+    },
+    {
+     "en": "plant",
+     "tr": "plante",
+     "say": "plannt"
+    },
+    {
+     "en": "seed",
+     "tr": "graine",
+     "say": "sid"
+    },
+    {
+     "en": "grass",
+     "tr": "herbe",
+     "say": "grass"
+    },
+    {
+     "en": "root",
+     "tr": "racine",
+     "say": "rout"
+    },
+    {
+     "en": "branch",
+     "tr": "branche",
+     "say": "brantch"
+    },
+    {
+     "en": "bush",
+     "tr": "buisson",
+     "say": "bouch"
+    }
+   ],
+   "phrases": [
+    [
+     "I see a tree.",
+     "Je vois un arbre."
+    ],
+    [
+     "The leaf is green.",
+     "La feuille est verte."
+    ],
+    [
+     "Water the plant.",
+     "Arrose la plante."
+    ]
+   ],
+   "tips": [
+    "Sortez dans le jardin ou au parc. Montrez un arbre et dites <b>tree</b>. Votre enfant le répète.",
+    "Ramassez une feuille par terre et dites <b>leaf</b>. Ensuite, cherchez une feuille plus grande.",
+    "Ne corrigez pas la prononciation. Répétez le mot calmement et continuez à jouer."
+   ],
+   "answer": "En anglais, les arbres et les plantes se disent ainsi : <b>tree</b> veut dire arbre, <b>leaf</b> feuille, <b>seed</b> graine et <b>root</b> racine. Ian les présente avec des images et des phrases courtes, pour que votre enfant les répète tranquillement.",
+   "faq": [
+    {
+     "q": "À quel âge peut-on apprendre ces mots en anglais ?",
+     "a": "Cette page est pensée pour les enfants de 2 à 6 ans. Les plus petits commencent en montrant et en répétant un ou deux mots, et les plus grands peuvent déjà dire des phrases comme I see a tree."
+    },
+    {
+     "q": "Par quels mots faut-il commencer ?",
+     "a": "Commencez par trois ou quatre mots, par exemple <b>tree</b>, <b>leaf</b>, <b>plant</b> et <b>seed</b>. Quand votre enfant les reconnaît sans hésiter, ajoutez un nouveau mot tous les quelques jours, sans vous presser."
+    },
+    {
+     "q": "Comment pratiquer ces mots en anglais à la maison ?",
+     "a": "Regardez par la fenêtre ou allez vous promener, et montrez ce que vous voyez. Dites <b>tree</b> ou <b>grass</b> et laissez votre enfant répondre avec un seul mot. Félicitez chaque essai, même si la prononciation n'est pas parfaite."
+    }
+   ]
+  },
+  "de": {
+   "slug": "baeume-und-pflanzen-auf-englisch-fuer-kinder",
+   "topic": "Bäume und Pflanzen",
+   "title": "Bäume und Pflanzen auf Englisch für Kinder: 8 Wörter | Learn with Ian",
+   "h1": "Bäume und Pflanzen auf Englisch für Kinder",
+   "desc": "Bäume und Pflanzen auf Englisch für Kinder von 2 bis 6 Jahren: 8 Wörter mit Bedeutung und Aussprache, einfache Sätze und ein kostenloser Cartoon.",
+   "lead": "Acht englische Wörter für Bäume und Pflanzen, mit Bedeutung und Aussprache. Lies die Liste mit deinem Kind, schaut euch die Folge an und sprecht zusammen nach.",
+   "words": [
+    {
+     "en": "tree",
+     "tr": "Baum",
+     "say": "trii"
+    },
+    {
+     "en": "leaf",
+     "tr": "Blatt",
+     "say": "liif"
+    },
+    {
+     "en": "plant",
+     "tr": "Pflanze",
+     "say": "plänt"
+    },
+    {
+     "en": "seed",
+     "tr": "Samen",
+     "say": "siid"
+    },
+    {
+     "en": "grass",
+     "tr": "Gras",
+     "say": "gräs"
+    },
+    {
+     "en": "root",
+     "tr": "Wurzel",
+     "say": "ruut"
+    },
+    {
+     "en": "branch",
+     "tr": "Ast",
+     "say": "bräntsch"
+    },
+    {
+     "en": "bush",
+     "tr": "Busch",
+     "say": "busch"
+    }
+   ],
+   "phrases": [
+    [
+     "I see a tree.",
+     "Ich sehe einen Baum."
+    ],
+    [
+     "The leaf is green.",
+     "Das Blatt ist grün."
+    ],
+    [
+     "Water the plant.",
+     "Gieß die Pflanze."
+    ]
+   ],
+   "tips": [
+    "Geht in den Garten oder in den Park. Zeig auf einen Baum und sag <b>tree</b>. Dein Kind wiederholt es.",
+    "Heb ein Blatt vom Boden auf und sag <b>leaf</b>. Danach sucht ihr ein größeres Blatt.",
+    "Verbessere die Aussprache nicht. Sag das Wort noch einmal in Ruhe und spielt weiter."
+   ],
+   "answer": "Bäume und Pflanzen heißen auf Englisch so: <b>tree</b> ist der Baum, <b>leaf</b> ist das Blatt, <b>seed</b> ist der Samen und <b>root</b> ist die Wurzel. Ian zeigt sie mit Bildern und kurzen Sätzen, damit dein Kind sie in Ruhe nachsprechen kann.",
+   "faq": [
+    {
+     "q": "Ab welchem Alter können Kinder diese englischen Wörter lernen?",
+     "a": "Diese Seite ist für Kinder von 2 bis 6 Jahren gedacht. Die Kleinsten zeigen auf etwas und sprechen ein oder zwei Wörter nach. Die Größeren können schon Sätze sagen wie I see a tree."
+    },
+    {
+     "q": "Mit welchen Wörtern fängt man am besten an?",
+     "a": "Fang mit drei oder vier Wörtern an, zum Beispiel <b>tree</b>, <b>leaf</b>, <b>plant</b> und <b>seed</b>. Wenn dein Kind sie sicher erkennt, nimm alle paar Tage ein neues dazu, ganz ohne Eile."
+    },
+    {
+     "q": "Wie übe ich diese englischen Wörter zu Hause?",
+     "a": "Schau aus dem Fenster oder geht spazieren und zeig auf das, was ihr seht. Sag <b>tree</b> oder <b>grass</b> und lass dein Kind mit einem einzigen Wort antworten. Freu dich über jeden Versuch, auch wenn die Aussprache nicht perfekt ist."
+    }
+   ]
+  },
+  "it": {
+   "slug": "alberi-e-piante-in-inglese",
+   "topic": "Alberi e piante",
+   "title": "Alberi e piante in inglese: 8 parole con pronuncia | Learn with Ian",
+   "h1": "Alberi e piante in inglese per bambini",
+   "desc": "Alberi e piante in inglese per bambini da 2 a 6 anni: 8 parole con significato e pronuncia, frasi facili e un cartone animato gratis.",
+   "lead": "Otto parole in inglese per parlare di alberi e piante, con il loro significato e la pronuncia. Leggi la lista con il tuo bambino, guarda l'episodio e ripetete insieme.",
+   "words": [
+    {
+     "en": "tree",
+     "tr": "albero",
+     "say": "tri"
+    },
+    {
+     "en": "leaf",
+     "tr": "foglia",
+     "say": "lif"
+    },
+    {
+     "en": "plant",
+     "tr": "pianta",
+     "say": "plent"
+    },
+    {
+     "en": "seed",
+     "tr": "seme",
+     "say": "sid"
+    },
+    {
+     "en": "grass",
+     "tr": "erba",
+     "say": "gras"
+    },
+    {
+     "en": "root",
+     "tr": "radice",
+     "say": "rut"
+    },
+    {
+     "en": "branch",
+     "tr": "ramo",
+     "say": "brench"
+    },
+    {
+     "en": "bush",
+     "tr": "cespuglio",
+     "say": "bush"
+    }
+   ],
+   "phrases": [
+    [
+     "I see a tree.",
+     "Vedo un albero."
+    ],
+    [
+     "The leaf is green.",
+     "La foglia è verde."
+    ],
+    [
+     "Water the plant.",
+     "Annaffia la pianta."
+    ]
+   ],
+   "tips": [
+    "Uscite in giardino o al parco. Indica un albero e di' <b>tree</b>. Il tuo bambino lo ripete.",
+    "Raccogli una foglia da terra e di' <b>leaf</b>. Poi cercate un'altra foglia più grande.",
+    "Non correggere la pronuncia. Ripeti tu la parola con calma e continua a giocare."
+   ],
+   "answer": "Alberi e piante in inglese si dicono così: <b>tree</b> è albero, <b>leaf</b> è foglia, <b>seed</b> è seme e <b>root</b> è radice. Ian li insegna con disegni e frasi brevi, perché il tuo bambino li ripeta con calma.",
+   "faq": [
+    {
+     "q": "A che età si possono imparare queste parole in inglese?",
+     "a": "Questa pagina è pensata per bambini da 2 a 6 anni. I più piccoli iniziano indicando e ripetendo una o due parole, mentre i più grandi possono già dire frasi come I see a tree."
+    },
+    {
+     "q": "Con quali parole conviene iniziare?",
+     "a": "Inizia con tre o quattro parole, per esempio <b>tree</b>, <b>leaf</b>, <b>plant</b> e <b>seed</b>. Quando il tuo bambino le riconosce senza esitare, aggiungine una nuova ogni pochi giorni, senza fretta."
+    },
+    {
+     "q": "Come faccio a praticare queste parole in inglese a casa?",
+     "a": "Guarda dalla finestra o fate una passeggiata e indica quello che vedete. Di' <b>tree</b> o <b>grass</b> e lascia che il tuo bambino risponda con una sola parola. Festeggia ogni tentativo, anche se la pronuncia non è perfetta."
+    }
+   ]
+  }
  }
 ]

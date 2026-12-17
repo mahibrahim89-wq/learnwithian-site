@@ -116,7 +116,9 @@
   "Construcción": "Chantier",
   "Electrodomésticos": "Électroménager",
   "Zapatos": "Chaussures",
-  "Cajas y recipientes": "Boîtes et contenants"
+  "Cajas y recipientes": "Boîtes et contenants",
+  "Flores": "Fleurs",
+  "Árboles y plantas": "Arbres et plantes"
  },
  "de": {
   "Colores": "Farben",
@@ -235,7 +237,9 @@
   "Construcción": "Baustelle",
   "Electrodomésticos": "Haushaltsgeräte",
   "Zapatos": "Schuhe",
-  "Cajas y recipientes": "Kisten und Behälter"
+  "Cajas y recipientes": "Kisten und Behälter",
+  "Árboles y plantas": "Bäume und Pflanzen",
+  "Flores": "Blumen"
  },
  "it": {
   "Colores": "Colori",
@@ -354,6 +358,8 @@
   "Construcción": "Cantiere",
   "Electrodomésticos": "Elettrodomestici",
   "Cajas y recipientes": "Scatole e contenitori",
-  "Zapatos": "Scarpe"
+  "Zapatos": "Scarpe",
+  "Árboles y plantas": "Alberi e piante",
+  "Flores": "Fiori"
  }
 }

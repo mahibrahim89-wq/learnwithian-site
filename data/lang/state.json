@@ -308,7 +308,12 @@
   "guides:teach-halloween-words-english-preschoolers": "8962fc7449abc1a1",
   "guides:teach-describing-words-english-toddler": "894e57d2daa0cca1",
   "guides:teach-sports-and-ball-words-english": "a2530076433d9015",
-  "words:ian-s-supermarket-trip:cajas-y-recipientes-en-ingles": "a3f194b0e719ba32"
+  "words:ian-s-supermarket-trip:cajas-y-recipientes-en-ingles": "a3f194b0e719ba32",
+  "words:little-garden:flores-en-ingles": "1c861d035d0ebe92",
+  "words:little-garden:arboles-y-plantas-en-ingles": "01e2aa856889f047",
+  "guides:teach-first-sight-words-english--year-old": "efc2140906d33512",
+  "guides:teach-clean-up-words-english-toddler": "a3a8c82cf8568ed5",
+  "guides:teach-hand-washing-and-teeth-brushing-words-english": "5e12cc09b2411708"
  },
  "de": {
   "ui:extras_nav": "48e3c518b20b396f",
@@ -619,7 +624,12 @@
   "words:ian-s-supermarket-trip:cajas-y-recipientes-en-ingles": "a3f194b0e719ba32",
   "guides:teach-halloween-words-english-preschoolers": "8962fc7449abc1a1",
   "guides:teach-sports-and-ball-words-english": "a2530076433d9015",
-  "guides:teach-describing-words-english-toddler": "894e57d2daa0cca1"
+  "guides:teach-describing-words-english-toddler": "894e57d2daa0cca1",
+  "guides:teach-first-sight-words-english--year-old": "efc2140906d33512",
+  "words:little-garden:arboles-y-plantas-en-ingles": "01e2aa856889f047",
+  "words:little-garden:flores-en-ingles": "1c861d035d0ebe92",
+  "guides:teach-clean-up-words-english-toddler": "a3a8c82cf8568ed5",
+  "guides:teach-hand-washing-and-teeth-brushing-words-english": "5e12cc09b2411708"
  },
  "it": {
   "_fails": {},
@@ -930,6 +940,11 @@
   "words:ian-s-red-shoes:zapatos-en-ingles": "c57f0f0e9bd2a4f2",
   "guides:teach-halloween-words-english-preschoolers": "8962fc7449abc1a1",
   "guides:teach-sports-and-ball-words-english": "a2530076433d9015",
-  "guides:teach-describing-words-english-toddler": "894e57d2daa0cca1"
+  "guides:teach-describing-words-english-toddler": "894e57d2daa0cca1",
+  "words:little-garden:arboles-y-plantas-en-ingles": "01e2aa856889f047",
+  "guides:teach-first-sight-words-english--year-old": "efc2140906d33512",
+  "words:little-garden:flores-en-ingles": "1c861d035d0ebe92",
+  "guides:teach-hand-washing-and-teeth-brushing-words-english": "5e12cc09b2411708",
+  "guides:teach-clean-up-words-english-toddler": "a3a8c82cf8568ed5"
  }
 }
