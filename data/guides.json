@@ -9682,10 +9682,10 @@
   "episode": "",
   "en": {
    "slug": "teach-action-words-run-jump-clap-english",
-   "title": "How to teach action words like run, jump and clap in English | Learn with Ian",
+   "title": "Action Words: Teach Jump, Run and Clap in English | Learn with Ian",
    "h1": "How do I teach action words like run, jump and clap in English to young kids?",
-   "desc": "A free 15-minute game to teach run, jump and clap in English to children aged 2 to 6. Just your body and a little space. No materials needed.",
-   "answer": "Use your whole body. Say the word, do the action, and let your child copy you. Then swap roles. Short, playful rounds of <b>run</b>, <b>jump</b> and <b>clap</b> work best for ages 2 to 6, because children learn the word by feeling it in their body.",
+   "desc": "A free 15-minute game to teach action words like jump, run and clap in English to children ages 2 to 6. Just your body and a little space, no materials needed.",
+   "answer": "To teach the action word <b>jump</b>, say it, jump, and let your child copy you. Add <b>run</b> and <b>clap</b> the same way, then swap roles. Short, playful rounds work best for ages 2 to 6, because children learn the word by feeling it in their body.",
    "steps": [
     "Clear a safe space on the floor and move anything hard or sharp out of the way.",
     "Show three actions one at a time: say &ldquo;clap&rdquo; and clap, say &ldquo;jump&rdquo; and jump, say &ldquo;run&rdquo; and run on the spot.",
@@ -9711,6 +9711,15 @@
      "Can I use this game in a preschool class?",
      "Yes. Do the same game with a group in a clear space. Let different children take turns as the leader, and keep each round short so everyone stays calm and included."
     ]
+   ],
+   "boosted": "2026-12-17",
+   "title_history": [
+    {
+     "date": "2026-12-17",
+     "old": "How to teach action words like run, jump and clap in English | Learn with Ian",
+     "impressions": 4,
+     "position": 9.2
+    }
    ]
   },
   "es": {
@@ -12724,10 +12733,10 @@
   "ep_title": "Ian's Toast and Jam",
   "en": {
    "slug": "should-i-correct-my-child-mistakes-english",
-   "title": "Should I correct my child's mistakes when they speak English? | Learn with Ian",
+   "title": "Should I correct my child's English mistakes? A gentle way | Learn with Ian",
    "h1": "Should I correct my child's mistakes when they speak English?",
-   "desc": "Free 15-minute guide for ages 2 to 6: should you correct your child's English mistakes? A gentle way to help, using things you already have at home.",
-   "answer": "Usually not directly. At ages 2 to 6, mistakes are a normal sign that a child is learning. Instead of saying &ldquo;wrong&rdquo;, say the sentence back correctly and keep chatting. Praise the try first, and the right English will grow with time.",
+   "desc": "Free 15-minute guide for ages 2 to 6: should you correct your child's English mistakes? Learn a gentle way to repeat it back, using things you already have at home.",
+   "answer": "Usually not directly. At ages 2 to 6, mistakes are a normal sign that a child is learning. Instead of saying &ldquo;wrong&rdquo;, say the sentence back correctly, keep chatting, and praise the try first.",
    "steps": [
     "Put a few things on the table, for example a cup, a spoon and a banana, and chat about them for 15 minutes.",
     "If your child says &ldquo;I eated banana&rdquo;, smile and say, &ldquo;Yes, you <b>ate</b> the banana! Yum.&rdquo;",
@@ -12758,7 +12767,16 @@
    "fact_src": {
     "name": "Harvard Center on the Developing Child: Serve and Return",
     "url": "https://developingchild.harvard.edu/science/key-concepts/serve-and-return/"
-   }
+   },
+   "boosted": "2026-12-17",
+   "title_history": [
+    {
+     "date": "2026-12-17",
+     "old": "Should I correct my child's mistakes when they speak English? | Learn with Ian",
+     "impressions": 5,
+     "position": 10.8
+    }
+   ]
   },
   "es": {
    "slug": "debo-corregir-errores-hijo-hablar-ingles",
@@ -17594,10 +17612,10 @@
   "ep_title": "Ian's Farm Day",
   "en": {
    "slug": "teach-toddler-animal-sounds-english",
-   "title": "Teach animal sounds in English to a toddler: moo, woof, meow | Learn with Ian",
+   "title": "Animal sounds in English for toddlers: moo, woof, meow | Learn with Ian",
    "h1": "How do I teach animal sounds like moo, woof and meow in English to a toddler?",
-   "desc": "A free 15-minute game to teach animal sounds like moo, woof and meow in English. Simple steps for children aged 2 to 6, with things you have at home.",
-   "answer": "Say the animal and its sound together, in short and playful words: &ldquo;The cow says moo!&rdquo; Let your child copy you, and keep it light and silly. Use soft toys or simple drawings, repeat the same three animals a few times, and enjoy 15 minutes of play. It works well for ages 2 to 6.",
+   "desc": "A free 15-minute game to teach animal sounds in English, like moo, woof and meow. Simple steps for ages 2 to 6, using soft toys or drawings you have at home.",
+   "answer": "To teach animal sounds in English, say the animal and its sound together: &ldquo;The cow says moo!&rdquo; Let your child copy you, and keep it short, playful and silly. Use soft toys or simple drawings and repeat the same three animals for 15 minutes. It works well for ages 2 to 6.",
    "steps": [
     "Choose three animals your child already knows, for example a cow, a dog and a cat, and find a soft toy or draw each one on a piece of paper.",
     "Hold up one animal at a time and say clearly, &ldquo;The cow says <b>moo</b>!&rdquo; Then pause and let your child try the sound.",
@@ -17628,7 +17646,16 @@
    "fact_src": {
     "name": "Harvard Center on the Developing Child: Serve and Return",
     "url": "https://developingchild.harvard.edu/science/key-concepts/serve-and-return/"
-   }
+   },
+   "boosted": "2026-12-17",
+   "title_history": [
+    {
+     "date": "2026-12-17",
+     "old": "Teach animal sounds in English to a toddler: moo, woof, meow | Learn with Ian",
+     "impressions": 2,
+     "position": 4.5
+    }
+   ]
   },
   "es": {
    "slug": "ensenar-sonidos-animales-ingles-ninos",
@@ -18946,10 +18973,10 @@
   "ep_title": "Ian's Market Day",
   "en": {
    "slug": "teach-child-say-i-like-english",
-   "title": "How do I teach my child to say \"I like\" and \"I don't like\" in English? | Learn with Ian",
+   "title": "How to teach a child I like and I don't like in English | Learn with Ian",
    "h1": "How do I teach my child to say \"I like\" and \"I don't like\" in English?",
-   "desc": "A free 15-minute activity for ages 2 to 6: teach \"I like\" and \"I don't like\" in English with things you already have at home.",
-   "answer": "Use real things your child knows, like fruit, toys and socks. Say <b>&ldquo;I like...&rdquo;</b> with a smile and a thumbs up, and <b>&ldquo;I don't like...&rdquo;</b> with a gentle thumbs down. Then let your child choose and copy you. Keep it playful and short, for ages 2 to 6.",
+   "desc": "Free, simple 15-minute activity for ages 2 to 6. Teach \"I like\" and \"I don't like\" in English with fruit, toys and socks you already have at home.",
+   "answer": "Teach it with real things your child knows, like fruit, toys and socks. Say <b>&ldquo;I like...&rdquo;</b> with a smile and a thumbs up, and <b>&ldquo;I don't like...&rdquo;</b> with a gentle thumbs down. Then let your child choose and copy you, keeping it playful and short, for ages 2 to 6.",
    "steps": [
     "Put four or five safe things on the table, for example an apple, a banana, a soft toy, a sock and a spoon.",
     "Pick up each thing and say it with a big face: &ldquo;I like apples!&rdquo; (thumbs up) or &ldquo;I don't like socks!&rdquo; (thumbs down, silly voice).",
@@ -18980,7 +19007,16 @@
    "fact_src": {
     "name": "Harvard Center on the Developing Child: Serve and Return",
     "url": "https://developingchild.harvard.edu/science/key-concepts/serve-and-return/"
-   }
+   },
+   "boosted": "2026-12-17",
+   "title_history": [
+    {
+     "date": "2026-12-17",
+     "old": "How do I teach my child to say \"I like\" and \"I don't like\" in English? | Learn with Ian",
+     "impressions": 2,
+     "position": 4
+    }
+   ]
   },
   "es": {
    "slug": "ensenar-hijo-decir-i-like-ingles",
