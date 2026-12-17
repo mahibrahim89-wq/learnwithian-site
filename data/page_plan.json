@@ -1109,6 +1109,28 @@
    },
    "added_by": "robot",
    "added": "2026-12-16"
+  },
+  {
+   "id": "cars-game-for-kids",
+   "episode": "ian-s-car-day",
+   "idea": "Two chairs make a pretend car. The child names the wheel, door, seat, horn and key while the adult plays 'stay close': at the car we always hold a grown-up's hand.",
+   "slugs": {
+    "en": "cars-game-for-kids",
+    "es": "juego-de-autos-en-ingles",
+    "pt": "jogo-de-carro-em-ingles"
+   },
+   "phrases": {
+    "en": "cars game for kids",
+    "es": "juego de autos en inglés para niños",
+    "pt": "jogo de carro em inglês"
+   },
+   "added_by": "scout",
+   "added": "2026-12-17",
+   "from_suggestions": {
+    "en": "cars game for kids",
+    "es": "juego de autos en inglés para niños",
+    "pt": "jogo de carro em inglês"
+   }
   }
  ]
 }
