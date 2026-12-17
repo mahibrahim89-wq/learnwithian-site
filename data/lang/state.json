@@ -324,7 +324,12 @@
   "words:ian-s-car-day:senales-de-transito-en-ingles": "3c8f7665f4ba0f16",
   "guides:use-favorite-things-to-teach-english": "1ec3491343fe67ac",
   "guides:help-child-say-th-sound-english": "d6484bbe9e3846ed",
-  "guides:teach-bug-garden-words-english": "5ab1f090d50b2650"
+  "guides:teach-bug-garden-words-english": "5ab1f090d50b2650",
+  "guides:pretend-play-store-restaurant-english": "bd772f8c720e3811",
+  "words:ian-s-sing-and-dance-day:carnaval-en-ingles": "f79373de5bde2656",
+  "guides:keep-english-going-holidays-trips": "6c9efcbe04d0af35",
+  "words:ian-s-feelings-day:dia-del-padre-en-ingles": "db11ff5048b04bc8",
+  "guides:use-puppets-stuffed-animals-english": "182493160b7f1fd3"
  },
  "de": {
   "ui:extras_nav": "48e3c518b20b396f",
@@ -651,7 +656,12 @@
   "guides:use-favorite-things-to-teach-english": "1ec3491343fe67ac",
   "guides:teach-bug-garden-words-english": "5ab1f090d50b2650",
   "words:ian-s-bubble-bath:peluqueria-en-ingles": "5f49dcf4f1afe72a",
-  "guides:help-child-say-th-sound-english": "d6484bbe9e3846ed"
+  "guides:help-child-say-th-sound-english": "d6484bbe9e3846ed",
+  "words:ian-s-sing-and-dance-day:carnaval-en-ingles": "f79373de5bde2656",
+  "guides:pretend-play-store-restaurant-english": "bd772f8c720e3811",
+  "words:ian-s-feelings-day:dia-del-padre-en-ingles": "db11ff5048b04bc8",
+  "guides:keep-english-going-holidays-trips": "6c9efcbe04d0af35",
+  "guides:use-puppets-stuffed-animals-english": "182493160b7f1fd3"
  },
  "it": {
   "_fails": {},
@@ -978,6 +988,11 @@
   "words:ian-s-car-day:senales-de-transito-en-ingles": "3c8f7665f4ba0f16",
   "guides:teach-bug-garden-words-english": "5ab1f090d50b2650",
   "words:ian-s-bubble-bath:peluqueria-en-ingles": "5f49dcf4f1afe72a",
-  "guides:help-child-say-th-sound-english": "d6484bbe9e3846ed"
+  "guides:help-child-say-th-sound-english": "d6484bbe9e3846ed",
+  "guides:pretend-play-store-restaurant-english": "bd772f8c720e3811",
+  "words:ian-s-feelings-day:dia-del-padre-en-ingles": "db11ff5048b04bc8",
+  "guides:keep-english-going-holidays-trips": "6c9efcbe04d0af35",
+  "words:ian-s-sing-and-dance-day:carnaval-en-ingles": "f79373de5bde2656",
+  "guides:use-puppets-stuffed-animals-english": "182493160b7f1fd3"
  }
 }

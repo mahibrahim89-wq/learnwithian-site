@@ -7,21 +7,13 @@
    "out": 76960
   },
   "2026-12": {
-   "usd": 90.639,
-   "calls": 1826,
-   "in": 5220139,
-   "out": 4998564
+   "usd": 91.9819,
+   "calls": 1847,
+   "in": 5292000,
+   "out": 5073727
   }
  },
  "runs": [
-  {
-   "date": "2026-11-28",
-   "written": [
-    "counting-walk-activity"
-   ],
-   "skipped": [],
-   "planned": []
-  },
   {
    "date": "2026-11-29",
    "written": [],
@@ -473,6 +465,13 @@
   },
   {
    "date": "2026-12-17",
+   "written": [],
+   "skipped": [],
+   "planned": [],
+   "reason": "no topic is waiting"
+  },
+  {
+   "date": "2026-12-18",
    "written": [],
    "skipped": [],
    "planned": [],

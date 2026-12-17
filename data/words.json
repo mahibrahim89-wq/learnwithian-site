@@ -43187,5 +43187,857 @@
     }
    ]
   }
+ },
+ {
+  "episode": "ian-s-sing-and-dance-day",
+  "group": "carnival",
+  "live_from": "2026-12-18",
+  "written_by": "robot",
+  "es": {
+   "slug": "carnaval-en-ingles",
+   "topic": "Carnaval",
+   "title": "Carnaval en inglés para niños: 8 palabras con pronunciación | Learn with Ian",
+   "h1": "Carnaval en inglés para niños",
+   "desc": "El carnaval en inglés para niños de 2 a 6 años: 8 palabras con su significado y cómo se pronuncian, frases fáciles y un dibujo animado gratis para escucharlas.",
+   "lead": "Ocho palabras del carnaval en inglés, con lo que significan y cómo se dicen. Lee la lista con tu hijo, mira el episodio y bailen juntos.",
+   "words": [
+    {
+     "en": "mask",
+     "tr": "máscara",
+     "say": "mask"
+    },
+    {
+     "en": "drum",
+     "tr": "tambor",
+     "say": "drom"
+    },
+    {
+     "en": "dance",
+     "tr": "baile, bailar",
+     "say": "dans"
+    },
+    {
+     "en": "music",
+     "tr": "música",
+     "say": "MIÚ-sik"
+    },
+    {
+     "en": "balloon",
+     "tr": "globo",
+     "say": "ba-LÚN"
+    },
+    {
+     "en": "costume",
+     "tr": "disfraz",
+     "say": "KÓS-tium"
+    },
+    {
+     "en": "parade",
+     "tr": "desfile",
+     "say": "pa-RÉID"
+    },
+    {
+     "en": "confetti",
+     "tr": "confeti",
+     "say": "kon-FÉ-ti"
+    }
+   ],
+   "phrases": [
+    [
+     "I have a mask.",
+     "Tengo una máscara."
+    ],
+    [
+     "Look at the parade!",
+     "¡Mira el desfile!"
+    ],
+    [
+     "Let us dance!",
+     "¡Vamos a bailar!"
+    ]
+   ],
+   "tips": [
+    "Pónganse una máscara imaginaria con las manos y digan <b>mask</b>. Tu hijo hace lo mismo.",
+    "Canten una canción que conozcan, golpeen la mesa suave como un tambor y digan <b>drum</b>.",
+    "No corrijas la pronunciación. Repite tú la palabra con calma y sigue bailando."
+   ],
+   "answer": "Las palabras del carnaval en inglés se dicen así: <b>mask</b> es máscara, <b>drum</b> es tambor, <b>dance</b> es baile y <b>music</b> es música. Ian las enseña con dibujos y frases cortas, para que tu hijo las repita con calma.",
+   "faq": [
+    {
+     "q": "¿A qué edad pueden aprender las palabras del carnaval en inglés?",
+     "a": "Esta página está pensada para niños de 2 a 6 años. Los más pequeños empiezan repitiendo una o dos palabras, como <b>drum</b> o <b>mask</b>, y los mayores ya pueden decir frases como Let us dance!"
+    },
+    {
+     "q": "¿Cuántas palabras conviene enseñar al principio?",
+     "a": "Empieza con tres o cuatro, por ejemplo <b>mask</b>, <b>drum</b>, <b>dance</b> y <b>music</b>. Cuando las reconozca sin dudar, agrega una nueva cada pocos días, sin apuro."
+    },
+    {
+     "q": "¿Cómo practico estas palabras en inglés en casa?",
+     "a": "Pongan música y bailen. Cuando suene la música, di <b>dance</b>, y cuando pare, di <b>stop</b>. Celebra cada intento de tu hijo aunque la pronunciación no sea perfecta."
+    }
+   ]
+  },
+  "pt": {
+   "slug": "carnaval-em-ingles",
+   "topic": "Carnaval",
+   "title": "Carnaval em inglês para crianças: 8 palavras com pronúncia | Learn with Ian",
+   "h1": "Carnaval em inglês para crianças",
+   "desc": "O carnaval em inglês para crianças de 2 a 6 anos: 8 palavras com o significado e como se pronunciam, frases fáceis e um desenho animado grátis para ouvir.",
+   "lead": "Oito palavras do carnaval em inglês, com o que significam e como se falam. Leia a lista com seu filho, assistam ao episódio e dancem juntos.",
+   "words": [
+    {
+     "en": "mask",
+     "tr": "máscara",
+     "say": "mésk"
+    },
+    {
+     "en": "drum",
+     "tr": "tambor",
+     "say": "drâm"
+    },
+    {
+     "en": "dance",
+     "tr": "dança, dançar",
+     "say": "dénss"
+    },
+    {
+     "en": "music",
+     "tr": "música",
+     "say": "MIÚ-zik"
+    },
+    {
+     "en": "balloon",
+     "tr": "balão",
+     "say": "ba-LÚN"
+    },
+    {
+     "en": "costume",
+     "tr": "fantasia",
+     "say": "KÓS-tum"
+    },
+    {
+     "en": "parade",
+     "tr": "desfile",
+     "say": "pa-RÊID"
+    },
+    {
+     "en": "confetti",
+     "tr": "confete",
+     "say": "kon-FÉ-ti"
+    }
+   ],
+   "phrases": [
+    [
+     "I have a mask.",
+     "Eu tenho uma máscara."
+    ],
+    [
+     "Look at the parade!",
+     "Olhe o desfile!"
+    ],
+    [
+     "Let us dance!",
+     "Vamos dançar!"
+    ]
+   ],
+   "tips": [
+    "Coloque uma máscara imaginária com as mãos e diga <b>mask</b>. Seu filho faz igual.",
+    "Cantem uma música que vocês conhecem, batam de leve na mesa como um tambor e digam <b>drum</b>.",
+    "Não corrija a pronúncia. Repita a palavra com calma e continue dançando."
+   ],
+   "answer": "As palavras do carnaval em inglês se dizem assim: <b>mask</b> é máscara, <b>drum</b> é tambor, <b>dance</b> é dança e <b>music</b> é música. O Ian ensina com desenhos e frases curtas, para a criança repetir com calma.",
+   "faq": [
+    {
+     "q": "Com que idade a criança pode aprender as palavras do carnaval em inglês?",
+     "a": "Esta página foi feita para crianças de 2 a 6 anos. Os menores começam repetindo uma ou duas palavras, como <b>drum</b> ou <b>mask</b>, e os maiores já conseguem dizer frases como Let us dance!"
+    },
+    {
+     "q": "Quantas palavras devo ensinar no começo?",
+     "a": "Comece com três ou quatro, por exemplo <b>mask</b>, <b>drum</b>, <b>dance</b> e <b>music</b>. Quando a criança reconhecer sem hesitar, acrescente uma nova a cada poucos dias, sem pressa."
+    },
+    {
+     "q": "Como praticar essas palavras em inglês em casa?",
+     "a": "Coloquem uma música e dancem. Quando a música tocar, diga <b>dance</b>, e quando parar, diga <b>stop</b>. Comemore cada tentativa, mesmo que a pronúncia não saia perfeita."
+    }
+   ]
+  },
+  "fr": {
+   "slug": "carnaval-en-anglais-pour-enfants",
+   "topic": "Carnaval",
+   "title": "Carnaval en anglais : 8 mots avec prononciation | Learn with Ian",
+   "h1": "Carnaval en anglais pour enfants",
+   "desc": "Le carnaval en anglais pour les enfants de 2 à 6 ans : 8 mots avec leur sens et leur prononciation, des phrases faciles et un dessin animé gratuit.",
+   "lead": "Huit mots du carnaval en anglais, avec leur sens et la façon de les dire. Lisez la liste avec votre enfant, regardez l'épisode et dansez ensemble.",
+   "words": [
+    {
+     "en": "mask",
+     "tr": "masque",
+     "say": "mask"
+    },
+    {
+     "en": "drum",
+     "tr": "tambour",
+     "say": "drom"
+    },
+    {
+     "en": "dance",
+     "tr": "danse, danser",
+     "say": "dans"
+    },
+    {
+     "en": "music",
+     "tr": "musique",
+     "say": "MIOU-zik"
+    },
+    {
+     "en": "balloon",
+     "tr": "ballon",
+     "say": "ba-LOUNE"
+    },
+    {
+     "en": "costume",
+     "tr": "déguisement",
+     "say": "KOS-tioum"
+    },
+    {
+     "en": "parade",
+     "tr": "défilé",
+     "say": "pa-RÉYD"
+    },
+    {
+     "en": "confetti",
+     "tr": "confettis",
+     "say": "kon-FÈ-ti"
+    }
+   ],
+   "phrases": [
+    [
+     "I have a mask.",
+     "J'ai un masque."
+    ],
+    [
+     "Look at the parade!",
+     "Regarde le défilé !"
+    ],
+    [
+     "Let us dance!",
+     "Dansons !"
+    ]
+   ],
+   "tips": [
+    "Mettez un masque imaginaire avec vos mains et dites <b>mask</b>. Votre enfant fait pareil.",
+    "Chantez une chanson que vous connaissez, tapez doucement sur la table comme sur un tambour et dites <b>drum</b>.",
+    "Ne corrigez pas la prononciation. Répétez le mot calmement et continuez à danser."
+   ],
+   "answer": "Voici comment on dit les mots du carnaval en anglais : <b>mask</b> veut dire masque, <b>drum</b> tambour, <b>dance</b> danse et <b>music</b> musique. Ian les enseigne avec des images et des phrases courtes, pour que votre enfant les répète tranquillement.",
+   "faq": [
+    {
+     "q": "À partir de quel âge peut-on apprendre les mots du carnaval en anglais ?",
+     "a": "Cette page est pensée pour les enfants de 2 à 6 ans. Les plus petits commencent par répéter un ou deux mots, comme <b>drum</b> ou <b>mask</b>, et les plus grands peuvent déjà dire des phrases comme Let us dance!"
+    },
+    {
+     "q": "Combien de mots faut-il enseigner au début ?",
+     "a": "Commencez par trois ou quatre, par exemple <b>mask</b>, <b>drum</b>, <b>dance</b> et <b>music</b>. Quand votre enfant les reconnaît sans hésiter, ajoutez un nouveau mot tous les quelques jours, sans vous presser."
+    },
+    {
+     "q": "Comment pratiquer ces mots en anglais à la maison ?",
+     "a": "Mettez de la musique et dansez. Quand la musique joue, dites <b>dance</b>, et quand elle s'arrête, dites <b>stop</b>. Félicitez chaque essai de votre enfant, même si la prononciation n'est pas parfaite."
+    }
+   ]
+  },
+  "de": {
+   "slug": "karneval-auf-englisch-fuer-kinder",
+   "topic": "Karneval",
+   "title": "Karneval auf Englisch: 8 Wörter mit Aussprache | Learn with Ian",
+   "h1": "Karneval auf Englisch für Kinder",
+   "desc": "Karneval auf Englisch für Kinder von 2 bis 6 Jahren: 8 Wörter mit Bedeutung und Aussprache, einfache Sätze und ein kostenloser Cartoon zum Zuhören.",
+   "lead": "Acht Wörter zum Karneval auf Englisch, mit Bedeutung und Aussprache. Lies die Liste gemeinsam mit deinem Kind, seht euch die Folge an und tanzt zusammen.",
+   "words": [
+    {
+     "en": "mask",
+     "tr": "Maske",
+     "say": "maask"
+    },
+    {
+     "en": "drum",
+     "tr": "Trommel",
+     "say": "dram"
+    },
+    {
+     "en": "dance",
+     "tr": "Tanz, tanzen",
+     "say": "daans"
+    },
+    {
+     "en": "music",
+     "tr": "Musik",
+     "say": "MJUU-sik"
+    },
+    {
+     "en": "balloon",
+     "tr": "Luftballon",
+     "say": "be-LUUN"
+    },
+    {
+     "en": "costume",
+     "tr": "Kostüm",
+     "say": "KOS-tjuum"
+    },
+    {
+     "en": "parade",
+     "tr": "Umzug",
+     "say": "pe-REID"
+    },
+    {
+     "en": "confetti",
+     "tr": "Konfetti",
+     "say": "kon-FE-ti"
+    }
+   ],
+   "phrases": [
+    [
+     "I have a mask.",
+     "Ich habe eine Maske."
+    ],
+    [
+     "Look at the parade!",
+     "Schau dir den Umzug an!"
+    ],
+    [
+     "Let us dance!",
+     "Lass uns tanzen!"
+    ]
+   ],
+   "tips": [
+    "Setzt euch mit den Händen eine unsichtbare Maske auf und sagt <b>mask</b>. Dein Kind macht es nach.",
+    "Singt ein Lied, das ihr kennt, klopft sanft wie auf eine Trommel auf den Tisch und sagt <b>drum</b>.",
+    "Verbessere die Aussprache nicht. Sag das Wort selbst noch einmal in Ruhe und tanzt weiter."
+   ],
+   "answer": "Die Wörter zum Karneval auf Englisch sagt man so: <b>mask</b> heißt Maske, <b>drum</b> heißt Trommel, <b>dance</b> heißt Tanz oder tanzen und <b>music</b> heißt Musik. Ian zeigt sie mit Bildern und kurzen Sätzen, damit dein Kind sie in Ruhe nachsprechen kann.",
+   "faq": [
+    {
+     "q": "Ab welchem Alter können Kinder die Wörter zum Karneval auf Englisch lernen?",
+     "a": "Diese Seite ist für Kinder von 2 bis 6 Jahren gedacht. Die Kleinsten sprechen zuerst ein oder zwei Wörter nach, zum Beispiel <b>drum</b> oder <b>mask</b>. Die Größeren können schon Sätze sagen wie Let us dance!"
+    },
+    {
+     "q": "Wie viele Wörter sollte ich am Anfang üben?",
+     "a": "Fang mit drei oder vier Wörtern an, zum Beispiel <b>mask</b>, <b>drum</b>, <b>dance</b> und <b>music</b>. Wenn dein Kind sie sicher erkennt, nimm alle paar Tage ein neues dazu, ganz ohne Eile."
+    },
+    {
+     "q": "Wie übe ich diese Wörter zu Hause auf Englisch?",
+     "a": "Macht Musik an und tanzt. Wenn die Musik läuft, sag <b>dance</b>, und wenn sie aufhört, sag <b>stop</b>. Freu dich über jeden Versuch deines Kindes, auch wenn die Aussprache nicht perfekt ist."
+    }
+   ]
+  },
+  "it": {
+   "slug": "carnevale-in-inglese-per-bambini",
+   "topic": "Carnevale",
+   "title": "Carnevale in inglese per bambini: 8 parole | Learn with Ian",
+   "h1": "Carnevale in inglese per bambini",
+   "desc": "Il carnevale in inglese per bambini da 2 a 6 anni: 8 parole con significato e pronuncia, frasi facili e un cartone animato gratis per ascoltarle.",
+   "lead": "Otto parole del carnevale in inglese, con il loro significato e come si dicono. Leggi la lista con il tuo bambino, guarda l'episodio e ballate insieme.",
+   "words": [
+    {
+     "en": "mask",
+     "tr": "maschera",
+     "say": "mask"
+    },
+    {
+     "en": "drum",
+     "tr": "tamburo",
+     "say": "dram"
+    },
+    {
+     "en": "dance",
+     "tr": "ballo, ballare",
+     "say": "dans"
+    },
+    {
+     "en": "music",
+     "tr": "musica",
+     "say": "MIÙ-zik"
+    },
+    {
+     "en": "balloon",
+     "tr": "palloncino",
+     "say": "be-LUN"
+    },
+    {
+     "en": "costume",
+     "tr": "costume, vestito di carnevale",
+     "say": "KÒS-tium"
+    },
+    {
+     "en": "parade",
+     "tr": "sfilata",
+     "say": "pa-RÈID"
+    },
+    {
+     "en": "confetti",
+     "tr": "coriandoli",
+     "say": "kon-FÈ-ti"
+    }
+   ],
+   "phrases": [
+    [
+     "I have a mask.",
+     "Ho una maschera."
+    ],
+    [
+     "Look at the parade!",
+     "Guarda la sfilata!"
+    ],
+    [
+     "Let us dance!",
+     "Balliamo!"
+    ]
+   ],
+   "tips": [
+    "Mettiti una maschera immaginaria con le mani e dì <b>mask</b>. Il tuo bambino fa lo stesso.",
+    "Canta una canzone che conosci, batti piano sul tavolo come su un tamburo e dì <b>drum</b>.",
+    "Non correggere la pronuncia. Ripeti tu la parola con calma e continua a ballare."
+   ],
+   "answer": "Le parole del carnevale in inglese si dicono così: <b>mask</b> è maschera, <b>drum</b> è tamburo, <b>dance</b> è ballo e <b>music</b> è musica. Ian le insegna con disegni e frasi brevi, perché il tuo bambino le ripeta con calma.",
+   "faq": [
+    {
+     "q": "A che età si possono imparare le parole del carnevale in inglese?",
+     "a": "Questa pagina è pensata per bambini da 2 a 6 anni. I più piccoli iniziano ripetendo una o due parole, come <b>drum</b> o <b>mask</b>, e i più grandi possono già dire frasi come Let us dance!"
+    },
+    {
+     "q": "Quante parole conviene insegnare all'inizio?",
+     "a": "Comincia con tre o quattro, per esempio <b>mask</b>, <b>drum</b>, <b>dance</b> e <b>music</b>. Quando le riconosce senza esitare, aggiungine una nuova ogni pochi giorni, senza fretta."
+    },
+    {
+     "q": "Come posso praticare queste parole in inglese a casa?",
+     "a": "Metti la musica e balla insieme al tuo bambino. Quando la musica suona, dì <b>dance</b>, e quando si ferma, dì <b>stop</b>. Festeggia ogni tentativo del tuo bambino, anche se la pronuncia non è perfetta."
+    }
+   ]
+  }
+ },
+ {
+  "episode": "ian-s-feelings-day",
+  "group": "fathers-day",
+  "live_from": "2026-12-18",
+  "written_by": "robot",
+  "es": {
+   "slug": "dia-del-padre-en-ingles",
+   "topic": "Día del Padre",
+   "title": "El Día del Padre en inglés para niños: 8 palabras con pronunciación | Learn with Ian",
+   "h1": "El Día del Padre en inglés para niños",
+   "desc": "El Día del Padre en inglés para niños de 2 a 6 años: 8 palabras con su significado y cómo se pronuncian, frases fáciles y un dibujo animado gratis para escucharlas.",
+   "lead": "Ocho palabras en inglés para el Día del Padre, con lo que significan y cómo se dicen. Léelas con tu hijo, miren el episodio y repitan juntos.",
+   "words": [
+    {
+     "en": "dad",
+     "tr": "papá",
+     "say": "dad"
+    },
+    {
+     "en": "hug",
+     "tr": "abrazo",
+     "say": "jag"
+    },
+    {
+     "en": "kiss",
+     "tr": "beso",
+     "say": "kis"
+    },
+    {
+     "en": "love",
+     "tr": "amor, querer",
+     "say": "lav"
+    },
+    {
+     "en": "gift",
+     "tr": "regalo",
+     "say": "guift"
+    },
+    {
+     "en": "card",
+     "tr": "tarjeta",
+     "say": "kard"
+    },
+    {
+     "en": "daddy",
+     "tr": "papi",
+     "say": "DA-di"
+    },
+    {
+     "en": "together",
+     "tr": "juntos",
+     "say": "tu-GUE-der"
+    }
+   ],
+   "phrases": [
+    [
+     "I love you, dad.",
+     "Te quiero, papá."
+    ],
+    [
+     "A hug and a kiss!",
+     "¡Un abrazo y un beso!"
+    ],
+    [
+     "A gift and a card for daddy.",
+     "Un regalo y una tarjeta para papi."
+    ]
+   ],
+   "tips": [
+    "Di <b>hug</b> y da un abrazo. Luego di <b>kiss</b> y manda un beso. Tu hijo lo repite.",
+    "Practiquen juntos <b>I love you, dad</b> para decírselo a papá en su día.",
+    "No corrijas la pronunciación. Repite la palabra con calma y sigan jugando <b>together</b>."
+   ],
+   "answer": "Para el Día del Padre en inglés se dice así: <b>dad</b> es papá, <b>hug</b> es abrazo, <b>kiss</b> es beso y <b>love</b> es amor. Ian las enseña con dibujos y frases cortas, para que tu hijo las repita con calma.",
+   "faq": [
+    {
+     "q": "¿Cómo se dice papá en inglés?",
+     "a": "Se dice <b>dad</b>. Los niños más pequeños también dicen <b>daddy</b>, que es como papi. Las dos palabras son cariñosas y se usan todos los días."
+    },
+    {
+     "q": "¿Qué palabras en inglés sirven para una tarjeta del Día del Padre?",
+     "a": "Puedes usar <b>dad</b>, <b>love</b> y <b>together</b>. Una frase fácil es I love you, dad. Tu hijo puede decirla en voz alta mientras te muestra su dibujo o su sorpresa."
+    },
+    {
+     "q": "¿A qué edad pueden aprender estas palabras?",
+     "a": "Esta página está pensada para niños de 2 a 6 años. Los más pequeños empiezan con <b>hug</b> y <b>kiss</b>, y los mayores ya pueden decir frases cortas como A gift for daddy."
+    }
+   ]
+  },
+  "pt": {
+   "slug": "dia-dos-pais-em-ingles",
+   "topic": "Dia dos Pais",
+   "title": "O Dia dos Pais em inglês para crianças: 8 palavras com pronúncia | Learn with Ian",
+   "h1": "O Dia dos Pais em inglês para crianças",
+   "desc": "O Dia dos Pais em inglês para crianças de 2 a 6 anos: 8 palavras com o significado e como se pronunciam, frases fáceis e um desenho animado grátis para ouvir.",
+   "lead": "Oito palavras em inglês para o Dia dos Pais, com o que significam e como se falam. Leia a lista com seu filho, assistam ao episódio e repitam juntos.",
+   "words": [
+    {
+     "en": "dad",
+     "tr": "pai",
+     "say": "déd"
+    },
+    {
+     "en": "hug",
+     "tr": "abraço",
+     "say": "râg"
+    },
+    {
+     "en": "kiss",
+     "tr": "beijo",
+     "say": "kis"
+    },
+    {
+     "en": "love",
+     "tr": "amor, amar",
+     "say": "lâv"
+    },
+    {
+     "en": "gift",
+     "tr": "presente",
+     "say": "guift"
+    },
+    {
+     "en": "card",
+     "tr": "cartão",
+     "say": "kárd"
+    },
+    {
+     "en": "daddy",
+     "tr": "papai",
+     "say": "DÉ-di"
+    },
+    {
+     "en": "together",
+     "tr": "juntos",
+     "say": "tu-GUÉ-dâr"
+    }
+   ],
+   "phrases": [
+    [
+     "I love you, dad.",
+     "Eu amo você, pai."
+    ],
+    [
+     "A hug and a kiss!",
+     "Um abraço e um beijo!"
+    ],
+    [
+     "A gift and a card for daddy.",
+     "Um presente e um cartão para o papai."
+    ]
+   ],
+   "tips": [
+    "Fale <b>hug</b> e dê um abraço. Depois fale <b>kiss</b> e mande um beijo. Seu filho repete.",
+    "Pratiquem juntos <b>I love you, dad</b> para dizer ao pai no dia dele.",
+    "Não corrija a pronúncia. Repita a palavra com calma e continuem brincando <b>together</b>."
+   ],
+   "answer": "Para o Dia dos Pais em inglês se diz assim: <b>dad</b> é pai, <b>hug</b> é abraço, <b>kiss</b> é beijo e <b>love</b> é amor. O Ian ensina com desenhos e frases curtas, para a criança repetir com calma.",
+   "faq": [
+    {
+     "q": "Como se diz pai em inglês?",
+     "a": "Se diz <b>dad</b>. As crianças menores também falam <b>daddy</b>, que é como papai. As duas palavras são carinhosas e usadas todos os dias."
+    },
+    {
+     "q": "Quais palavras em inglês servem para um cartão do Dia dos Pais?",
+     "a": "Você pode usar <b>dad</b>, <b>love</b> e <b>together</b>. Uma frase fácil é I love you, dad. Seu filho pode dizê-la em voz alta enquanto mostra o desenho ou a surpresa."
+    },
+    {
+     "q": "Com que idade a criança pode aprender essas palavras?",
+     "a": "Esta página foi feita para crianças de 2 a 6 anos. Os menores começam com <b>hug</b> e <b>kiss</b>, e os maiores já conseguem dizer frases curtas como A gift for daddy."
+    }
+   ]
+  },
+  "fr": {
+   "slug": "fete-des-peres-en-anglais-pour-enfants",
+   "topic": "Fête des pères",
+   "title": "Fête des pères en anglais : 8 mots et prononciation | Learn with Ian",
+   "h1": "La fête des pères en anglais pour les enfants",
+   "desc": "La fête des pères en anglais pour les enfants de 2 à 6 ans : 8 mots avec leur sens et leur prononciation, des phrases faciles et un dessin animé gratuit.",
+   "lead": "Huit mots en anglais pour la fête des pères, avec leur sens et leur prononciation. Lisez-les avec votre enfant, regardez l'épisode et répétez ensemble.",
+   "words": [
+    {
+     "en": "dad",
+     "tr": "papa",
+     "say": "dad"
+    },
+    {
+     "en": "hug",
+     "tr": "câlin",
+     "say": "heug"
+    },
+    {
+     "en": "kiss",
+     "tr": "bisou",
+     "say": "kiss"
+    },
+    {
+     "en": "love",
+     "tr": "amour, aimer",
+     "say": "leuv"
+    },
+    {
+     "en": "gift",
+     "tr": "cadeau",
+     "say": "guift"
+    },
+    {
+     "en": "card",
+     "tr": "carte",
+     "say": "kârd"
+    },
+    {
+     "en": "daddy",
+     "tr": "papa (mot tendre)",
+     "say": "DA-di"
+    },
+    {
+     "en": "together",
+     "tr": "ensemble",
+     "say": "teu-GUÈ-zeur"
+    }
+   ],
+   "phrases": [
+    [
+     "I love you, dad.",
+     "Je t'aime, papa."
+    ],
+    [
+     "A hug and a kiss!",
+     "Un câlin et un bisou !"
+    ],
+    [
+     "A gift and a card for daddy.",
+     "Un cadeau et une carte pour papa."
+    ]
+   ],
+   "tips": [
+    "Dites <b>hug</b> et faites un câlin. Puis dites <b>kiss</b> et envoyez un bisou. Votre enfant répète.",
+    "Entraînez-vous ensemble à dire <b>I love you, dad</b> pour le dire à papa le jour de sa fête.",
+    "Ne corrigez pas la prononciation. Répétez le mot calmement et continuez à jouer <b>together</b>."
+   ],
+   "answer": "Pour la fête des pères en anglais, on dit : <b>dad</b> veut dire papa, <b>hug</b> veut dire câlin, <b>kiss</b> veut dire bisou et <b>love</b> veut dire amour. Ian les enseigne avec des images et des phrases courtes, pour que votre enfant les répète calmement.",
+   "faq": [
+    {
+     "q": "Comment dit-on papa en anglais ?",
+     "a": "On dit <b>dad</b>. Les plus petits disent aussi <b>daddy</b>, un mot plus tendre pour papa. Les deux mots sont affectueux et s'utilisent tous les jours."
+    },
+    {
+     "q": "Quels mots anglais peut-on utiliser pour une carte de fête des pères ?",
+     "a": "Vous pouvez utiliser <b>dad</b>, <b>love</b> et <b>together</b>. Une phrase facile est I love you, dad. Votre enfant peut la dire à voix haute en vous montrant son dessin ou sa surprise."
+    },
+    {
+     "q": "À partir de quel âge peut-on apprendre ces mots ?",
+     "a": "Cette page est pensée pour les enfants de 2 à 6 ans. Les plus petits commencent avec <b>hug</b> et <b>kiss</b>, et les plus grands peuvent déjà dire des phrases courtes comme A gift for daddy."
+    }
+   ]
+  },
+  "de": {
+   "slug": "vatertag-auf-englisch-fuer-kinder",
+   "topic": "Vatertag",
+   "title": "Vatertag auf Englisch: 8 Wörter mit Aussprache | Learn with Ian",
+   "h1": "Vatertag auf Englisch für Kinder",
+   "desc": "Vatertag auf Englisch für Kinder von 2 bis 6 Jahren: 8 Wörter mit Bedeutung und Aussprache, einfache Sätze und ein kostenloser Cartoon zum Zuhören.",
+   "lead": "Acht englische Wörter zum Vatertag, mit Bedeutung und Aussprache. Lies sie gemeinsam mit deinem Kind, seht euch die Folge an und sprecht zusammen nach.",
+   "words": [
+    {
+     "en": "dad",
+     "tr": "Papa",
+     "say": "däd"
+    },
+    {
+     "en": "hug",
+     "tr": "Umarmung",
+     "say": "hag"
+    },
+    {
+     "en": "kiss",
+     "tr": "Kuss",
+     "say": "kis"
+    },
+    {
+     "en": "love",
+     "tr": "Liebe, lieben",
+     "say": "lav"
+    },
+    {
+     "en": "gift",
+     "tr": "Geschenk",
+     "say": "gift"
+    },
+    {
+     "en": "card",
+     "tr": "Karte",
+     "say": "kard"
+    },
+    {
+     "en": "daddy",
+     "tr": "Papi",
+     "say": "DÄ-di"
+    },
+    {
+     "en": "together",
+     "tr": "zusammen",
+     "say": "tu-GE-der"
+    }
+   ],
+   "phrases": [
+    [
+     "I love you, dad.",
+     "Ich hab dich lieb, Papa."
+    ],
+    [
+     "A hug and a kiss!",
+     "Eine Umarmung und ein Kuss!"
+    ],
+    [
+     "A gift and a card for daddy.",
+     "Ein Geschenk und eine Karte für Papi."
+    ]
+   ],
+   "tips": [
+    "Sag <b>hug</b> und gib eine Umarmung. Sag dann <b>kiss</b> und schick einen Kuss. Dein Kind spricht nach.",
+    "Übt zusammen <b>I love you, dad</b>, damit dein Kind es Papa am Vatertag sagen kann.",
+    "Korrigiere die Aussprache nicht. Wiederhole das Wort in Ruhe und spielt weiter <b>together</b>."
+   ],
+   "answer": "Auf Englisch sagt man zum Vatertag: <b>dad</b> heißt Papa, <b>hug</b> heißt Umarmung, <b>kiss</b> heißt Kuss und <b>love</b> heißt Liebe. Ian zeigt sie mit Bildern und kurzen Sätzen, damit dein Kind sie in Ruhe nachsprechen kann.",
+   "faq": [
+    {
+     "q": "Wie sagt man Papa auf Englisch?",
+     "a": "Man sagt <b>dad</b>. Kleinere Kinder sagen auch <b>daddy</b>, das heißt Papi. Beide Wörter sind liebevoll und werden jeden Tag benutzt."
+    },
+    {
+     "q": "Welche englischen Wörter passen auf eine Vatertagskarte?",
+     "a": "Du kannst <b>dad</b>, <b>love</b> und <b>together</b> nehmen. Ein einfacher Satz ist I love you, dad. Dein Kind kann ihn laut sagen, während es sein Bild oder seine Überraschung zeigt."
+    },
+    {
+     "q": "Ab welchem Alter können Kinder diese Wörter lernen?",
+     "a": "Diese Seite ist für Kinder von 2 bis 6 Jahren gedacht. Die Kleinsten fangen mit <b>hug</b> und <b>kiss</b> an, die Größeren können schon kurze Sätze sagen wie A gift for daddy."
+    }
+   ]
+  },
+  "it": {
+   "slug": "festa-del-papa-in-inglese-per-bambini",
+   "topic": "Festa del papà",
+   "title": "Festa del papà in inglese: 8 parole con pronuncia | Learn with Ian",
+   "h1": "La Festa del papà in inglese per bambini",
+   "desc": "La Festa del papà in inglese per bambini da 2 a 6 anni: 8 parole con significato e pronuncia, frasi facili e un cartone animato gratis per ascoltarle.",
+   "lead": "Otto parole in inglese per la Festa del papà, con il loro significato e come si pronunciano. Leggile con il tuo bambino, guardate l'episodio e ripetete insieme.",
+   "words": [
+    {
+     "en": "dad",
+     "tr": "papà",
+     "say": "dèd"
+    },
+    {
+     "en": "hug",
+     "tr": "abbraccio",
+     "say": "hag"
+    },
+    {
+     "en": "kiss",
+     "tr": "bacio",
+     "say": "chis"
+    },
+    {
+     "en": "love",
+     "tr": "amore, voler bene",
+     "say": "lav"
+    },
+    {
+     "en": "gift",
+     "tr": "regalo",
+     "say": "ghift"
+    },
+    {
+     "en": "card",
+     "tr": "biglietto",
+     "say": "càrd"
+    },
+    {
+     "en": "daddy",
+     "tr": "papino",
+     "say": "DÈ-di"
+    },
+    {
+     "en": "together",
+     "tr": "insieme",
+     "say": "tu-GHÈ-der"
+    }
+   ],
+   "phrases": [
+    [
+     "I love you, dad.",
+     "Ti voglio bene, papà."
+    ],
+    [
+     "A hug and a kiss!",
+     "Un abbraccio e un bacio!"
+    ],
+    [
+     "A gift and a card for daddy.",
+     "Un regalo e un biglietto per papino."
+    ]
+   ],
+   "tips": [
+    "Di' <b>hug</b> e fai un abbraccio. Poi di' <b>kiss</b> e manda un bacio. Il tuo bambino ripete.",
+    "Esercitatevi insieme con <b>I love you, dad</b> per dirlo a papà nel suo giorno.",
+    "Non correggere la pronuncia. Ripeti la parola con calma e continuate a giocare <b>together</b>."
+   ],
+   "answer": "Per la Festa del papà in inglese si dice così: <b>dad</b> è papà, <b>hug</b> è abbraccio, <b>kiss</b> è bacio e <b>love</b> è amore. Ian le insegna con disegni e frasi brevi, perché il tuo bambino le ripeta con calma.",
+   "faq": [
+    {
+     "q": "Come si dice papà in inglese?",
+     "a": "Si dice <b>dad</b>. I bambini più piccoli dicono anche <b>daddy</b>, che è come papino. Sono due parole affettuose e si usano ogni giorno."
+    },
+    {
+     "q": "Quali parole in inglese vanno bene per un biglietto della Festa del papà?",
+     "a": "Puoi usare <b>dad</b>, <b>love</b> e <b>together</b>. Una frase facile è I love you, dad. Il tuo bambino può dirla ad alta voce mentre ti mostra il suo disegno o la sua sorpresa."
+    },
+    {
+     "q": "A che età si possono imparare queste parole?",
+     "a": "Questa pagina è pensata per bambini da 2 a 6 anni. I più piccoli iniziano con <b>hug</b> e <b>kiss</b>, i più grandi possono già dire frasi brevi come A gift for daddy."
+    }
+   ]
+  }
  }
 ]

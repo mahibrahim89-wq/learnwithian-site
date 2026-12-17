@@ -123,7 +123,9 @@
   "Reciclaje": "Recyclage",
   "Autos": "Voiture",
   "Pelo y peluquería": "Cheveux et coiffure",
-  "Tránsito y señales": "Circulation et panneaux"
+  "Tránsito y señales": "Circulation et panneaux",
+  "Carnaval": "Carnaval",
+  "Día del Padre": "Fête des pères"
  },
  "de": {
   "Colores": "Farben",
@@ -249,7 +251,9 @@
   "Libros y lectura": "Bücher und Lesen",
   "Autos": "Autos",
   "Tránsito y señales": "Verkehr und Schilder",
-  "Pelo y peluquería": "Haare und Friseur"
+  "Pelo y peluquería": "Haare und Friseur",
+  "Carnaval": "Karneval",
+  "Día del Padre": "Vatertag"
  },
  "it": {
   "Colores": "Colori",
@@ -375,6 +379,8 @@
   "Reciclaje": "Riciclo",
   "Autos": "Macchine",
   "Tránsito y señales": "Strada e segnali",
-  "Pelo y peluquería": "Capelli e parrucchiere"
+  "Pelo y peluquería": "Capelli e parrucchiere",
+  "Día del Padre": "Festa del papà",
+  "Carnaval": "Carnevale"
  }
 }
