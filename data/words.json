@@ -42335,5 +42335,857 @@
     }
    ]
   }
+ },
+ {
+  "episode": "ian-s-bubble-bath",
+  "group": "hair-salon",
+  "live_from": "2026-12-17",
+  "written_by": "robot",
+  "es": {
+   "slug": "peluqueria-en-ingles",
+   "topic": "Pelo y peluquería",
+   "title": "Pelo y peluquería en inglés para niños: 8 palabras con pronunciación | Learn with Ian",
+   "h1": "Pelo y peluquería en inglés para niños",
+   "desc": "El pelo y la peluquería en inglés para niños de 2 a 6 años: 8 palabras con su significado y cómo se pronuncian, frases fáciles y un dibujo animado gratis.",
+   "lead": "Ocho palabras en inglés para hablar del pelo y de la peluquería, con lo que significan y cómo se dicen. Léelas con tu hijo, mira el episodio y repitan juntos.",
+   "words": [
+    {
+     "en": "hair",
+     "tr": "pelo",
+     "say": "jer"
+    },
+    {
+     "en": "comb",
+     "tr": "peine",
+     "say": "koum"
+    },
+    {
+     "en": "brush",
+     "tr": "cepillo",
+     "say": "brash"
+    },
+    {
+     "en": "mirror",
+     "tr": "espejo",
+     "say": "MÍ-rer"
+    },
+    {
+     "en": "shampoo",
+     "tr": "champú",
+     "say": "cham-PÚ"
+    },
+    {
+     "en": "scissors",
+     "tr": "tijeras",
+     "say": "SÍ-sers"
+    },
+    {
+     "en": "braid",
+     "tr": "trenza",
+     "say": "breid"
+    },
+    {
+     "en": "ponytail",
+     "tr": "cola de caballo",
+     "say": "PÓ-ni-teil"
+    }
+   ],
+   "phrases": [
+    [
+     "I brush my hair.",
+     "Me cepillo el pelo."
+    ],
+    [
+     "Look in the mirror.",
+     "Mira en el espejo."
+    ],
+    [
+     "I like my braid.",
+     "Me gusta mi trenza."
+    ]
+   ],
+   "tips": [
+    "Mientras lo peinas, di <b>comb</b> o <b>brush</b>. Tu hijo repite la palabra.",
+    "Frente al espejo, señala el pelo y di <b>hair</b>. Después deja que él lo diga.",
+    "No corrijas la pronunciación. Repite tú la palabra con calma y sigue jugando."
+   ],
+   "answer": "Estas palabras sirven para hablar del pelo en inglés: <b>hair</b> es pelo, <b>comb</b> es peine, <b>brush</b> es cepillo y <b>mirror</b> es espejo. Ian las enseña con dibujos y frases cortas, para que tu hijo las repita con calma.",
+   "faq": [
+    {
+     "q": "¿A qué edad pueden aprender estas palabras en inglés?",
+     "a": "Esta página está pensada para niños de 2 a 6 años. Los más pequeños empiezan señalando y repitiendo una o dos palabras, y los mayores ya pueden decir frases como I brush my hair."
+    },
+    {
+     "q": "¿Cuántas palabras conviene enseñar al principio?",
+     "a": "Empieza con tres o cuatro, por ejemplo <b>hair</b>, <b>comb</b>, <b>brush</b> y <b>mirror</b>. Cuando las reconozca sin dudar, agrega una nueva cada pocos días, sin apuro."
+    },
+    {
+     "q": "¿Cómo practico estas palabras en inglés en casa?",
+     "a": "Aprovecha la hora de peinarse o de lavarse el pelo. Di <b>brush</b> mientras lo cepillas o <b>shampoo</b> a la hora del baño, y celebra cada intento aunque la pronunciación no sea perfecta."
+    }
+   ]
+  },
+  "pt": {
+   "slug": "cabelo-em-ingles",
+   "topic": "Cabelo e salão",
+   "title": "Cabelo e salão de beleza em inglês para crianças: 8 palavras com pronúncia | Learn with Ian",
+   "h1": "Cabelo e salão de beleza em inglês para crianças",
+   "desc": "Cabelo e salão de beleza em inglês para crianças de 2 a 6 anos: 8 palavras com o significado e a pronúncia, frases fáceis e um desenho animado grátis.",
+   "lead": "Oito palavras em inglês para falar do cabelo e do salão de beleza, com o que significam e como se falam. Leia com seu filho, assistam ao episódio e repitam juntos.",
+   "words": [
+    {
+     "en": "hair",
+     "tr": "cabelo",
+     "say": "rér"
+    },
+    {
+     "en": "comb",
+     "tr": "pente",
+     "say": "kôum"
+    },
+    {
+     "en": "brush",
+     "tr": "escova",
+     "say": "brách"
+    },
+    {
+     "en": "mirror",
+     "tr": "espelho",
+     "say": "MÍ-rer"
+    },
+    {
+     "en": "shampoo",
+     "tr": "xampu",
+     "say": "chem-PÚ"
+    },
+    {
+     "en": "scissors",
+     "tr": "tesoura",
+     "say": "SÍ-zers"
+    },
+    {
+     "en": "braid",
+     "tr": "trança",
+     "say": "bréid"
+    },
+    {
+     "en": "ponytail",
+     "tr": "rabo de cavalo",
+     "say": "PÓ-ni-téil"
+    }
+   ],
+   "phrases": [
+    [
+     "I brush my hair.",
+     "Eu escovo o cabelo."
+    ],
+    [
+     "Look in the mirror.",
+     "Olhe no espelho."
+    ],
+    [
+     "I like my braid.",
+     "Eu gosto da minha trança."
+    ]
+   ],
+   "tips": [
+    "Enquanto penteia, diga <b>comb</b> ou <b>brush</b>. Seu filho repete a palavra.",
+    "Em frente ao espelho, aponte para o cabelo e diga <b>hair</b>. Depois deixe que ele fale.",
+    "Não corrija a pronúncia. Repita a palavra com calma e continue brincando."
+   ],
+   "answer": "Estas palavras servem para falar do cabelo em inglês: <b>hair</b> é cabelo, <b>comb</b> é pente, <b>brush</b> é escova e <b>mirror</b> é espelho. O Ian ensina com desenhos e frases curtas, para a criança repetir com calma.",
+   "faq": [
+    {
+     "q": "Com que idade a criança pode aprender estas palavras em inglês?",
+     "a": "Esta página foi feita para crianças de 2 a 6 anos. Os menores começam apontando e repetindo uma ou duas palavras, e os maiores já conseguem dizer frases como I brush my hair."
+    },
+    {
+     "q": "Quantas palavras devo ensinar no começo?",
+     "a": "Comece com três ou quatro, por exemplo <b>hair</b>, <b>comb</b>, <b>brush</b> e <b>mirror</b>. Quando a criança reconhecer sem hesitar, acrescente uma palavra nova a cada poucos dias, sem pressa."
+    },
+    {
+     "q": "Como praticar estas palavras em inglês em casa?",
+     "a": "Aproveite a hora de pentear o cabelo ou de lavar a cabeça. Diga <b>brush</b> enquanto escova ou <b>shampoo</b> na hora do banho, e comemore cada tentativa, mesmo que a pronúncia não saia perfeita."
+    }
+   ]
+  },
+  "fr": {
+   "slug": "cheveux-et-coiffure-en-anglais",
+   "topic": "Cheveux et coiffure",
+   "title": "Coiffure en anglais : 8 mots avec prononciation | Learn with Ian",
+   "h1": "Cheveux et coiffure en anglais pour les enfants",
+   "desc": "Cheveux et coiffure en anglais pour les enfants de 2 à 6 ans : 8 mots, prononciation, phrases faciles et un dessin animé gratuit.",
+   "lead": "Huit mots en anglais pour parler des cheveux et de la coiffure, avec leur sens et leur prononciation. Lisez-les avec votre enfant, regardez l'épisode et répétez ensemble.",
+   "words": [
+    {
+     "en": "hair",
+     "tr": "cheveux",
+     "say": "hère"
+    },
+    {
+     "en": "comb",
+     "tr": "peigne",
+     "say": "kôme"
+    },
+    {
+     "en": "brush",
+     "tr": "brosse",
+     "say": "brâch"
+    },
+    {
+     "en": "mirror",
+     "tr": "miroir",
+     "say": "MI-reur"
+    },
+    {
+     "en": "shampoo",
+     "tr": "shampooing",
+     "say": "chame-POU"
+    },
+    {
+     "en": "scissors",
+     "tr": "ciseaux",
+     "say": "SI-zeurz"
+    },
+    {
+     "en": "braid",
+     "tr": "tresse",
+     "say": "brède"
+    },
+    {
+     "en": "ponytail",
+     "tr": "queue de cheval",
+     "say": "PO-ni-tèl"
+    }
+   ],
+   "phrases": [
+    [
+     "I brush my hair.",
+     "Je me brosse les cheveux."
+    ],
+    [
+     "Look in the mirror.",
+     "Regarde dans le miroir."
+    ],
+    [
+     "I like my braid.",
+     "J'aime ma tresse."
+    ]
+   ],
+   "tips": [
+    "Pendant que vous le coiffez, dites <b>comb</b> ou <b>brush</b>. Votre enfant répète le mot.",
+    "Devant le miroir, montrez les cheveux et dites <b>hair</b>. Laissez ensuite votre enfant le dire.",
+    "Ne corrigez pas la prononciation. Répétez le mot calmement et continuez à jouer."
+   ],
+   "answer": "Ces mots servent à parler des cheveux en anglais : <b>hair</b> veut dire cheveux, <b>comb</b> peigne, <b>brush</b> brosse et <b>mirror</b> miroir. Ian les présente avec des images et des phrases courtes, pour que votre enfant les répète à son rythme.",
+   "faq": [
+    {
+     "q": "À quel âge les enfants peuvent-ils apprendre ces mots en anglais ?",
+     "a": "Cette page est pensée pour les enfants de 2 à 6 ans. Les plus petits commencent en montrant et en répétant un ou deux mots. Les plus grands peuvent déjà dire des phrases comme I brush my hair."
+    },
+    {
+     "q": "Combien de mots faut-il enseigner au début ?",
+     "a": "Commencez par trois ou quatre mots, par exemple <b>hair</b>, <b>comb</b>, <b>brush</b> et <b>mirror</b>. Quand votre enfant les reconnaît sans hésiter, ajoutez un mot nouveau tous les quelques jours, sans vous presser."
+    },
+    {
+     "q": "Comment pratiquer ces mots en anglais à la maison ?",
+     "a": "Profitez du moment du coiffage ou du lavage des cheveux. Dites <b>brush</b> pendant que vous le brossez, ou <b>shampoo</b> à l'heure du bain, et félicitez chaque essai, même si la prononciation n'est pas parfaite."
+    }
+   ]
+  },
+  "de": {
+   "slug": "haare-und-friseur-auf-englisch",
+   "topic": "Haare und Friseur",
+   "title": "Haare und Friseur auf Englisch: 8 Wörter | Learn with Ian",
+   "h1": "Haare und Friseur auf Englisch für Kinder",
+   "desc": "Haare und Friseur auf Englisch für Kinder von 2 bis 6 Jahren: 8 Wörter mit Bedeutung und Aussprache, einfache Sätze und ein kostenloser Cartoon.",
+   "lead": "Acht englische Wörter rund um Haare und Friseur, mit Bedeutung und Aussprache. Lies sie mit deinem Kind, schaut euch die Folge an und sprecht gemeinsam nach.",
+   "words": [
+    {
+     "en": "hair",
+     "tr": "Haare",
+     "say": "hähr"
+    },
+    {
+     "en": "comb",
+     "tr": "Kamm",
+     "say": "kohm"
+    },
+    {
+     "en": "brush",
+     "tr": "Bürste",
+     "say": "brasch"
+    },
+    {
+     "en": "mirror",
+     "tr": "Spiegel",
+     "say": "MI-rer"
+    },
+    {
+     "en": "shampoo",
+     "tr": "Shampoo",
+     "say": "schäm-PUH"
+    },
+    {
+     "en": "scissors",
+     "tr": "Schere",
+     "say": "SI-serz"
+    },
+    {
+     "en": "braid",
+     "tr": "Zopf",
+     "say": "brejd"
+    },
+    {
+     "en": "ponytail",
+     "tr": "Pferdeschwanz",
+     "say": "PO-ni-tejl"
+    }
+   ],
+   "phrases": [
+    [
+     "I brush my hair.",
+     "Ich bürste mir die Haare."
+    ],
+    [
+     "Look in the mirror.",
+     "Schau in den Spiegel."
+    ],
+    [
+     "I like my braid.",
+     "Ich mag meinen Zopf."
+    ]
+   ],
+   "tips": [
+    "Während du dein Kind kämmst, sag <b>comb</b> oder <b>brush</b>. Dein Kind spricht das Wort nach.",
+    "Zeig vor dem Spiegel auf die Haare und sag <b>hair</b>. Danach darf dein Kind es sagen.",
+    "Verbessere die Aussprache nicht. Sag das Wort noch einmal in Ruhe und spielt weiter."
+   ],
+   "answer": "Mit diesen Wörtern sprichst du auf Englisch über Haare: <b>hair</b> heißt Haare, <b>comb</b> heißt Kamm, <b>brush</b> heißt Bürste und <b>mirror</b> heißt Spiegel. Ian zeigt sie mit Bildern und kurzen Sätzen, damit dein Kind sie in Ruhe nachspricht.",
+   "faq": [
+    {
+     "q": "Ab welchem Alter können Kinder diese englischen Wörter lernen?",
+     "a": "Diese Seite ist für Kinder von 2 bis 6 Jahren gedacht. Die Kleinsten zeigen und sprechen ein oder zwei Wörter nach, die Größeren können schon Sätze sagen wie I brush my hair."
+    },
+    {
+     "q": "Wie viele Wörter sollte ich am Anfang beibringen?",
+     "a": "Fang mit drei oder vier an, zum Beispiel <b>hair</b>, <b>comb</b>, <b>brush</b> und <b>mirror</b>. Wenn dein Kind sie sicher erkennt, nimm alle paar Tage ein neues Wort dazu, ganz ohne Eile."
+    },
+    {
+     "q": "Wie übe ich diese Wörter zu Hause auf Englisch?",
+     "a": "Nutze die Zeit beim Kämmen oder Haarewaschen. Sag <b>brush</b>, während du die Haare bürstest, oder <b>shampoo</b> beim Baden. Freu dich über jeden Versuch, auch wenn die Aussprache nicht perfekt ist."
+    }
+   ]
+  },
+  "it": {
+   "slug": "capelli-e-parrucchiere-in-inglese",
+   "topic": "Capelli e parrucchiere",
+   "title": "Capelli in inglese per bambini: 8 parole e pronuncia | Learn with Ian",
+   "h1": "Capelli e parrucchiere in inglese per bambini",
+   "desc": "Capelli e parrucchiere in inglese per bambini da 2 a 6 anni: 8 parole con significato e pronuncia, frasi facili e un cartone animato gratis.",
+   "lead": "Otto parole in inglese per parlare dei capelli e del parrucchiere, con il loro significato e la pronuncia. Leggile con il tuo bambino, guarda l'episodio e ripetete insieme.",
+   "words": [
+    {
+     "en": "hair",
+     "tr": "capelli",
+     "say": "ehr"
+    },
+    {
+     "en": "comb",
+     "tr": "pettine",
+     "say": "coum"
+    },
+    {
+     "en": "brush",
+     "tr": "spazzola",
+     "say": "brash"
+    },
+    {
+     "en": "mirror",
+     "tr": "specchio",
+     "say": "MI-rer"
+    },
+    {
+     "en": "shampoo",
+     "tr": "shampoo",
+     "say": "sciam-PU"
+    },
+    {
+     "en": "scissors",
+     "tr": "forbici",
+     "say": "SI-zers"
+    },
+    {
+     "en": "braid",
+     "tr": "treccia",
+     "say": "breid"
+    },
+    {
+     "en": "ponytail",
+     "tr": "coda di cavallo",
+     "say": "POU-ni-teil"
+    }
+   ],
+   "phrases": [
+    [
+     "I brush my hair.",
+     "Mi spazzolo i capelli."
+    ],
+    [
+     "Look in the mirror.",
+     "Guarda nello specchio."
+    ],
+    [
+     "I like my braid.",
+     "Mi piace la mia treccia."
+    ]
+   ],
+   "tips": [
+    "Mentre lo pettini, di' <b>comb</b> o <b>brush</b>. Il tuo bambino ripete la parola.",
+    "Davanti allo specchio, indica i capelli e di' <b>hair</b>. Poi lascia che lo dica lui.",
+    "Non correggere la pronuncia. Ripeti tu la parola con calma e continua a giocare."
+   ],
+   "answer": "Queste parole servono per parlare dei capelli in inglese: <b>hair</b> significa capelli, <b>comb</b> pettine, <b>brush</b> spazzola e <b>mirror</b> specchio. Ian le insegna con disegni e frasi brevi, perché il tuo bambino le ripeta con calma.",
+   "faq": [
+    {
+     "q": "A che età si possono imparare queste parole in inglese?",
+     "a": "Questa pagina è pensata per bambini da 2 a 6 anni. I più piccoli iniziano indicando e ripetendo una o due parole, i più grandi possono già dire frasi come I brush my hair."
+    },
+    {
+     "q": "Quante parole conviene insegnare all'inizio?",
+     "a": "Comincia con tre o quattro, per esempio <b>hair</b>, <b>comb</b>, <b>brush</b> e <b>mirror</b>. Quando le riconosce senza dubbi, aggiungine una nuova ogni pochi giorni, senza fretta."
+    },
+    {
+     "q": "Come posso esercitare queste parole in inglese a casa?",
+     "a": "Approfitta del momento in cui si pettinano o si lavano i capelli. Di' <b>brush</b> mentre li spazzoli o <b>shampoo</b> all'ora del bagnetto, e festeggia ogni tentativo anche se la pronuncia non è perfetta."
+    }
+   ]
+  }
+ },
+ {
+  "episode": "ian-s-car-day",
+  "group": "traffic",
+  "live_from": "2026-12-17",
+  "written_by": "robot",
+  "es": {
+   "slug": "senales-de-transito-en-ingles",
+   "topic": "Tránsito y señales",
+   "title": "Señales de tránsito en inglés para niños: 8 palabras con pronunciación | Learn with Ian",
+   "h1": "Señales de tránsito en inglés para niños",
+   "desc": "Las señales de tránsito en inglés para niños de 2 a 6 años: 8 palabras con su significado y cómo se pronuncian, frases fáciles y un dibujo animado gratis.",
+   "lead": "Ocho palabras en inglés para hablar de la calle, con lo que significan y cómo se dicen. Lee la lista con tu hijo, mira el episodio y repitan juntos.",
+   "words": [
+    {
+     "en": "stop",
+     "tr": "alto",
+     "say": "estop"
+    },
+    {
+     "en": "go",
+     "tr": "ir",
+     "say": "gou"
+    },
+    {
+     "en": "road",
+     "tr": "camino",
+     "say": "roud"
+    },
+    {
+     "en": "sign",
+     "tr": "señal",
+     "say": "sain"
+    },
+    {
+     "en": "bridge",
+     "tr": "puente",
+     "say": "bridch"
+    },
+    {
+     "en": "bus stop",
+     "tr": "parada de autobús",
+     "say": "BAS-estop"
+    },
+    {
+     "en": "traffic light",
+     "tr": "semáforo",
+     "say": "TRA-fik lait"
+    },
+    {
+     "en": "crosswalk",
+     "tr": "cruce peatonal",
+     "say": "KROS-uok"
+    }
+   ],
+   "phrases": [
+    [
+     "Stop at the crosswalk.",
+     "Alto en el cruce peatonal."
+    ],
+    [
+     "Go to the bus stop.",
+     "Vamos a la parada de autobús."
+    ],
+    [
+     "I see a bridge.",
+     "Veo un puente."
+    ]
+   ],
+   "tips": [
+    "Cuando salgan a caminar, di <b>stop</b> en cada esquina y <b>go</b> para seguir. Tu hijo se detiene y camina contigo.",
+    "Juega al semáforo en casa: tú dices <b>stop</b> o <b>go</b> y tu hijo se queda quieto o avanza.",
+    "No corrijas la pronunciación. Repite tú la palabra con calma y sigue jugando."
+   ],
+   "answer": "Las señales de tránsito en inglés se dicen así: <b>stop</b> es alto, <b>go</b> es ir, <b>traffic light</b> es semáforo y <b>bridge</b> es puente. Ian las enseña con dibujos y frases cortas, para que tu hijo las repita con calma.",
+   "faq": [
+    {
+     "q": "¿A qué edad pueden aprender estas palabras de la calle en inglés?",
+     "a": "Esta página está pensada para niños de 2 a 6 años. Los más pequeños empiezan con <b>stop</b> y <b>go</b>, y los mayores ya pueden decir frases como Stop at the crosswalk."
+    },
+    {
+     "q": "¿Con qué palabras conviene empezar?",
+     "a": "Empieza con <b>stop</b> y <b>go</b>, que son cortas y se pueden jugar con el cuerpo. Después agrega <b>road</b>, <b>sign</b> y <b>bridge</b>, una palabra nueva cada pocos días."
+    },
+    {
+     "q": "¿Cómo practico estas palabras en inglés en casa?",
+     "a": "Aprovecha los paseos: señala un <b>traffic light</b> o un <b>bus stop</b> y di la palabra en inglés. Deja que tu hijo la repita y celebra cada intento, aunque la pronunciación no sea perfecta."
+    }
+   ]
+  },
+  "pt": {
+   "slug": "sinais-de-transito-em-ingles",
+   "topic": "Trânsito e sinais",
+   "title": "Sinais de trânsito em inglês para crianças: 8 palavras com pronúncia | Learn with Ian",
+   "h1": "Sinais de trânsito em inglês para crianças",
+   "desc": "Os sinais de trânsito em inglês para crianças de 2 a 6 anos: 8 palavras com o significado e como se pronunciam, frases fáceis e um desenho animado grátis.",
+   "lead": "Oito palavras em inglês para falar da rua, com o que significam e como se falam. Leia a lista com seu filho, assistam ao episódio e repitam juntos.",
+   "words": [
+    {
+     "en": "stop",
+     "tr": "pare",
+     "say": "estóp"
+    },
+    {
+     "en": "go",
+     "tr": "ir",
+     "say": "gôu"
+    },
+    {
+     "en": "road",
+     "tr": "estrada",
+     "say": "rôud"
+    },
+    {
+     "en": "sign",
+     "tr": "placa",
+     "say": "sáin"
+    },
+    {
+     "en": "bridge",
+     "tr": "ponte",
+     "say": "brídj"
+    },
+    {
+     "en": "bus stop",
+     "tr": "ponto de ônibus",
+     "say": "BÂS-istóp"
+    },
+    {
+     "en": "traffic light",
+     "tr": "semáforo",
+     "say": "TRÉ-fik láit"
+    },
+    {
+     "en": "crosswalk",
+     "tr": "faixa de pedestres",
+     "say": "KRÓS-uók"
+    }
+   ],
+   "phrases": [
+    [
+     "Stop at the crosswalk.",
+     "Pare na faixa de pedestres."
+    ],
+    [
+     "Go to the bus stop.",
+     "Vá até o ponto de ônibus."
+    ],
+    [
+     "I see a bridge.",
+     "Eu vejo uma ponte."
+    ]
+   ],
+   "tips": [
+    "Quando saírem para caminhar, fale <b>stop</b> em cada esquina e <b>go</b> para seguir. Seu filho para e anda com você.",
+    "Brinque de semáforo em casa: você fala <b>stop</b> ou <b>go</b> e seu filho fica parado ou anda.",
+    "Não corrija a pronúncia. Repita a palavra com calma e continue brincando."
+   ],
+   "answer": "Os sinais de trânsito em inglês se dizem assim: <b>stop</b> é pare, <b>go</b> é ir, <b>traffic light</b> é semáforo e <b>bridge</b> é ponte. O Ian ensina com desenhos e frases curtas, para a criança repetir com calma.",
+   "faq": [
+    {
+     "q": "Com que idade a criança pode aprender essas palavras da rua em inglês?",
+     "a": "Esta página foi feita para crianças de 2 a 6 anos. Os menores começam com <b>stop</b> e <b>go</b>, e os maiores já conseguem dizer frases como Stop at the crosswalk."
+    },
+    {
+     "q": "Com quais palavras devo começar?",
+     "a": "Comece com <b>stop</b> e <b>go</b>, que são curtas e dá para brincar com o corpo. Depois acrescente <b>road</b>, <b>sign</b> e <b>bridge</b>, uma palavra nova a cada poucos dias."
+    },
+    {
+     "q": "Como praticar essas palavras em inglês em casa?",
+     "a": "Aproveite os passeios: aponte um <b>traffic light</b> ou um <b>bus stop</b> e fale a palavra em inglês. Deixe a criança repetir e comemore cada tentativa, mesmo que a pronúncia não saia perfeita."
+    }
+   ]
+  },
+  "fr": {
+   "slug": "panneaux-de-signalisation-en-anglais",
+   "topic": "Circulation et panneaux",
+   "title": "Panneaux de signalisation en anglais : 8 mots | Learn with Ian",
+   "h1": "Les panneaux de signalisation en anglais pour enfants",
+   "desc": "Les panneaux de la route en anglais pour enfants de 2 à 6 ans : 8 mots, leur sens, la prononciation, des phrases simples et un dessin animé gratuit.",
+   "lead": "Huit mots en anglais pour parler de la rue, avec leur sens et leur prononciation. Lisez la liste avec votre enfant, regardez l'épisode et répétez ensemble.",
+   "words": [
+    {
+     "en": "stop",
+     "tr": "arrêt",
+     "say": "stop"
+    },
+    {
+     "en": "go",
+     "tr": "aller",
+     "say": "gaou"
+    },
+    {
+     "en": "road",
+     "tr": "route",
+     "say": "raoud"
+    },
+    {
+     "en": "sign",
+     "tr": "panneau",
+     "say": "saïn"
+    },
+    {
+     "en": "bridge",
+     "tr": "pont",
+     "say": "bridj"
+    },
+    {
+     "en": "bus stop",
+     "tr": "arrêt de bus",
+     "say": "BEUS-stop"
+    },
+    {
+     "en": "traffic light",
+     "tr": "feu de circulation",
+     "say": "TRA-fik laït"
+    },
+    {
+     "en": "crosswalk",
+     "tr": "passage piéton",
+     "say": "KROSS-ouok"
+    }
+   ],
+   "phrases": [
+    [
+     "Stop at the crosswalk.",
+     "Arrête-toi au passage piéton."
+    ],
+    [
+     "Go to the bus stop.",
+     "Allons à l'arrêt de bus."
+    ],
+    [
+     "I see a bridge.",
+     "Je vois un pont."
+    ]
+   ],
+   "tips": [
+    "Quand vous partez en promenade, dites <b>stop</b> à chaque coin de rue et <b>go</b> pour repartir. Votre enfant s'arrête et marche avec vous.",
+    "Jouez au feu rouge à la maison : vous dites <b>stop</b> ou <b>go</b>, et votre enfant reste immobile ou avance.",
+    "Ne corrigez pas la prononciation. Répétez le mot calmement et continuez à jouer."
+   ],
+   "answer": "Voici les panneaux de signalisation en anglais : <b>stop</b> veut dire arrêt, <b>go</b> veut dire aller, <b>traffic light</b> veut dire feu de circulation et <b>bridge</b> veut dire pont. Ian les enseigne avec des dessins et des phrases courtes, pour que votre enfant les répète calmement.",
+   "faq": [
+    {
+     "q": "À partir de quel âge les enfants peuvent-ils apprendre ces mots de la rue en anglais ?",
+     "a": "Cette page est pensée pour les enfants de 2 à 6 ans. Les plus petits commencent avec <b>stop</b> et <b>go</b>, et les plus grands peuvent déjà dire des phrases comme Stop at the crosswalk."
+    },
+    {
+     "q": "Par quels mots vaut-il mieux commencer ?",
+     "a": "Commencez avec <b>stop</b> et <b>go</b>, qui sont courts et se jouent avec le corps. Ajoutez ensuite <b>road</b>, <b>sign</b> et <b>bridge</b>, un nouveau mot tous les quelques jours."
+    },
+    {
+     "q": "Comment pratiquer ces mots en anglais à la maison ?",
+     "a": "Profitez des promenades : montrez un <b>traffic light</b> ou un <b>bus stop</b> et dites le mot en anglais. Laissez votre enfant le répéter et félicitez chaque essai, même si la prononciation n'est pas parfaite."
+    }
+   ]
+  },
+  "de": {
+   "slug": "verkehrszeichen-auf-englisch-fuer-kinder",
+   "topic": "Verkehr und Schilder",
+   "title": "Verkehrszeichen auf Englisch für Kinder: 8 Wörter | Learn with Ian",
+   "h1": "Verkehrszeichen auf Englisch für Kinder",
+   "desc": "Verkehrszeichen auf Englisch für Kinder von 2 bis 6 Jahren: 8 Wörter mit Bedeutung und Aussprache, einfache Sätze und ein kostenloser Cartoon.",
+   "lead": "Acht englische Wörter für die Straße, mit Bedeutung und Aussprache. Lies die Liste mit deinem Kind, schaut euch die Folge an und sprecht die Wörter gemeinsam nach.",
+   "words": [
+    {
+     "en": "stop",
+     "tr": "Halt",
+     "say": "stopp"
+    },
+    {
+     "en": "go",
+     "tr": "gehen",
+     "say": "gou"
+    },
+    {
+     "en": "road",
+     "tr": "Straße",
+     "say": "roud"
+    },
+    {
+     "en": "sign",
+     "tr": "Schild",
+     "say": "sain"
+    },
+    {
+     "en": "bridge",
+     "tr": "Brücke",
+     "say": "bridsch"
+    },
+    {
+     "en": "bus stop",
+     "tr": "Bushaltestelle",
+     "say": "BAS-stopp"
+    },
+    {
+     "en": "traffic light",
+     "tr": "Ampel",
+     "say": "TRÄ-fik lait"
+    },
+    {
+     "en": "crosswalk",
+     "tr": "Zebrastreifen",
+     "say": "KROSS-wohk"
+    }
+   ],
+   "phrases": [
+    [
+     "Stop at the crosswalk.",
+     "Halt am Zebrastreifen."
+    ],
+    [
+     "Go to the bus stop.",
+     "Wir gehen zur Bushaltestelle."
+    ],
+    [
+     "I see a bridge.",
+     "Ich sehe eine Brücke."
+    ]
+   ],
+   "tips": [
+    "Wenn ihr spazieren geht, sag an jeder Ecke <b>stop</b> und dann <b>go</b>, um weiterzugehen. Dein Kind bleibt stehen und geht mit dir weiter.",
+    "Spielt zu Hause Ampel: Du sagst <b>stop</b> oder <b>go</b>, und dein Kind bleibt stehen oder läuft los.",
+    "Verbessere die Aussprache nicht. Sag das Wort noch einmal in Ruhe selbst und spielt einfach weiter."
+   ],
+   "answer": "Verkehrszeichen auf Englisch sagt man so: <b>stop</b> heißt Halt, <b>go</b> heißt gehen, <b>traffic light</b> heißt Ampel und <b>bridge</b> heißt Brücke. Ian zeigt sie mit Bildern und kurzen Sätzen, damit dein Kind sie in Ruhe nachsprechen kann.",
+   "faq": [
+    {
+     "q": "Ab welchem Alter können Kinder diese Wörter für die Straße auf Englisch lernen?",
+     "a": "Diese Seite ist für Kinder von 2 bis 6 Jahren gedacht. Die Kleinsten beginnen mit <b>stop</b> und <b>go</b>, und die Größeren können schon Sätze sagen wie Stop at the crosswalk."
+    },
+    {
+     "q": "Mit welchen Wörtern fängt man am besten an?",
+     "a": "Fang mit <b>stop</b> und <b>go</b> an. Die Wörter sind kurz und lassen sich mit dem Körper spielen. Danach nimm <b>road</b>, <b>sign</b> und <b>bridge</b> dazu, alle paar Tage ein neues Wort."
+    },
+    {
+     "q": "Wie übe ich diese Wörter zu Hause auf Englisch?",
+     "a": "Nutze eure Spaziergänge: Zeig auf eine <b>traffic light</b> oder eine <b>bus stop</b> und sag das Wort auf Englisch. Lass dein Kind es nachsprechen und freu dich über jeden Versuch, auch wenn die Aussprache noch nicht perfekt ist."
+    }
+   ]
+  },
+  "it": {
+   "slug": "segnali-stradali-in-inglese-per-bambini",
+   "topic": "Strada e segnali",
+   "title": "Segnali stradali in inglese: 8 parole con pronuncia | Learn with Ian",
+   "h1": "Segnali stradali in inglese per bambini",
+   "desc": "I segnali stradali in inglese per bambini da 2 a 6 anni: 8 parole con significato e pronuncia, frasi facili e un cartone animato gratis.",
+   "lead": "Otto parole in inglese per parlare della strada, con il loro significato e come si pronunciano. Leggi l'elenco con il tuo bambino, guarda l'episodio e ripetete insieme.",
+   "words": [
+    {
+     "en": "stop",
+     "tr": "stop, fermati",
+     "say": "stop"
+    },
+    {
+     "en": "go",
+     "tr": "andare",
+     "say": "gou"
+    },
+    {
+     "en": "road",
+     "tr": "strada",
+     "say": "roud"
+    },
+    {
+     "en": "sign",
+     "tr": "segnale, cartello",
+     "say": "sain"
+    },
+    {
+     "en": "bridge",
+     "tr": "ponte",
+     "say": "bridg"
+    },
+    {
+     "en": "bus stop",
+     "tr": "fermata dell'autobus",
+     "say": "BAS-stop"
+    },
+    {
+     "en": "traffic light",
+     "tr": "semaforo",
+     "say": "TRÈ-fik lait"
+    },
+    {
+     "en": "crosswalk",
+     "tr": "strisce pedonali",
+     "say": "KROS-uok"
+    }
+   ],
+   "phrases": [
+    [
+     "Stop at the crosswalk.",
+     "Fermati alle strisce pedonali."
+    ],
+    [
+     "Go to the bus stop.",
+     "Andiamo alla fermata dell'autobus."
+    ],
+    [
+     "I see a bridge.",
+     "Vedo un ponte."
+    ]
+   ],
+   "tips": [
+    "Quando uscite a fare una passeggiata, di' <b>stop</b> a ogni angolo e <b>go</b> per ripartire. Il tuo bambino si ferma e cammina con te.",
+    "Gioca al semaforo a casa: tu dici <b>stop</b> o <b>go</b> e il tuo bambino sta fermo o avanza.",
+    "Non correggere la pronuncia. Ripeti tu la parola con calma e continua a giocare."
+   ],
+   "answer": "I segnali stradali in inglese si dicono così: <b>stop</b> significa fermati, <b>go</b> significa andare, <b>traffic light</b> è il semaforo e <b>bridge</b> è il ponte. Ian li insegna con disegni e frasi brevi, così il tuo bambino li ripete con calma.",
+   "faq": [
+    {
+     "q": "A che età i bambini possono imparare queste parole della strada in inglese?",
+     "a": "Questa pagina è pensata per bambini da 2 a 6 anni. I più piccoli iniziano con <b>stop</b> e <b>go</b>, mentre i più grandi possono già dire frasi come Stop at the crosswalk."
+    },
+    {
+     "q": "Da quali parole conviene iniziare?",
+     "a": "Inizia con <b>stop</b> e <b>go</b>, che sono corte e si possono giocare con il corpo. Poi aggiungi <b>road</b>, <b>sign</b> e <b>bridge</b>, una parola nuova ogni pochi giorni."
+    },
+    {
+     "q": "Come posso far esercitare queste parole in inglese a casa?",
+     "a": "Approfitta delle passeggiate: indica un <b>traffic light</b> o un <b>bus stop</b> e di' la parola in inglese. Lascia che il tuo bambino la ripeta e festeggia ogni tentativo, anche se la pronuncia non è perfetta."
+    }
+   ]
+  }
  }
 ]

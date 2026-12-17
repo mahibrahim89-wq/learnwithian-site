@@ -121,7 +121,9 @@
   "Árboles y plantas": "Arbres et plantes",
   "Libros y lectura": "Livres et lecture",
   "Reciclaje": "Recyclage",
-  "Autos": "Voiture"
+  "Autos": "Voiture",
+  "Pelo y peluquería": "Cheveux et coiffure",
+  "Tránsito y señales": "Circulation et panneaux"
  },
  "de": {
   "Colores": "Farben",
@@ -245,7 +247,9 @@
   "Flores": "Blumen",
   "Reciclaje": "Recycling",
   "Libros y lectura": "Bücher und Lesen",
-  "Autos": "Autos"
+  "Autos": "Autos",
+  "Tránsito y señales": "Verkehr und Schilder",
+  "Pelo y peluquería": "Haare und Friseur"
  },
  "it": {
   "Colores": "Colori",
@@ -369,6 +373,8 @@
   "Flores": "Fiori",
   "Libros y lectura": "Libri e lettura",
   "Reciclaje": "Riciclo",
-  "Autos": "Macchine"
+  "Autos": "Macchine",
+  "Tránsito y señales": "Strada e segnali",
+  "Pelo y peluquería": "Capelli e parrucchiere"
  }
 }

@@ -7,31 +7,13 @@
    "out": 76960
   },
   "2026-12": {
-   "usd": 89.3059,
-   "calls": 1804,
-   "in": 5143795,
-   "out": 4924970
+   "usd": 90.607,
+   "calls": 1824,
+   "in": 5214083,
+   "out": 4997646
   }
  },
  "runs": [
-  {
-   "date": "2026-11-27",
-   "written": [
-    "christmas-words-game",
-    "winter-clothes-game"
-   ],
-   "skipped": [],
-   "planned": []
-  },
-  {
-   "date": "2026-11-27",
-   "written": [
-    "animal-sounds-game",
-    "plant-a-seed-activity"
-   ],
-   "skipped": [],
-   "planned": []
-  },
   {
    "date": "2026-11-28",
    "written": [
@@ -488,6 +470,13 @@
    "date": "2026-12-17",
    "robot": "geo",
    "topics": 1
+  },
+  {
+   "date": "2026-12-17",
+   "written": [],
+   "skipped": [],
+   "planned": [],
+   "reason": "no topic is waiting"
   }
  ]
 }
