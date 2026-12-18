@@ -7,29 +7,13 @@
    "out": 76960
   },
   "2026-12": {
-   "usd": 95.3501,
-   "calls": 1911,
-   "in": 5507490,
-   "out": 5255153
+   "usd": 97.3062,
+   "calls": 1942,
+   "in": 5619047,
+   "out": 5363239
   }
  },
  "runs": [
-  {
-   "date": "2026-11-29",
-   "written": [
-    "food-vocabulary-activities-for-toddlers"
-   ],
-   "skipped": [],
-   "planned": [
-    "food-vocabulary-activities-for-toddlers"
-   ]
-  },
-  {
-   "date": "2026-11-30",
-   "written": [],
-   "skipped": [],
-   "planned": []
-  },
   {
    "date": "2026-12-01",
    "written": [],
@@ -475,6 +459,21 @@
    ],
    "skipped": [],
    "planned": []
+  },
+  {
+   "date": "2026-12-18",
+   "robot": "geo",
+   "topics": 1
+  },
+  {
+   "date": "2026-12-18",
+   "written": [
+    "cold-day-activities-for-toddlers-at-home"
+   ],
+   "skipped": [],
+   "planned": [
+    "cold-day-activities-for-toddlers-at-home"
+   ]
   },
   {
    "date": "2026-12-18",

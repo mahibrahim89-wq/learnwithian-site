@@ -129,7 +129,10 @@
   "Año Nuevo": "Nouvel An",
   "Restaurante": "Restaurant",
   "Lavarse las manos": "Se laver les mains",
-  "Estación de bomberos": "Caserne de pompiers"
+  "Estación de bomberos": "Caserne de pompiers",
+  "Texturas": "Textures",
+  "Almuerzo y cena": "Déjeuner et dîner",
+  "Día acogedor": "Journée douillette"
  },
  "de": {
   "Colores": "Farben",
@@ -261,7 +264,10 @@
   "Restaurante": "Restaurant",
   "Año Nuevo": "Neujahr",
   "Estación de bomberos": "Feuerwehr",
-  "Lavarse las manos": "Hände waschen"
+  "Lavarse las manos": "Hände waschen",
+  "Almuerzo y cena": "Mittagessen und Abendessen",
+  "Texturas": "Texturen",
+  "Día acogedor": "Gemütlicher Tag"
  },
  "it": {
   "Colores": "Colori",
@@ -393,6 +399,9 @@
   "Año Nuevo": "Capodanno",
   "Restaurante": "Ristorante",
   "Lavarse las manos": "Lavarsi le mani",
-  "Estación de bomberos": "Caserma dei pompieri"
+  "Estación de bomberos": "Caserma dei pompieri",
+  "Almuerzo y cena": "Pranzo e cena",
+  "Día acogedor": "Giornata accogliente",
+  "Texturas": "Texture"
  }
 }

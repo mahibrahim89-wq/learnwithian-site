@@ -1153,6 +1153,23 @@
     "es": "juego de animales del bosque en inglés gratis",
     "pt": "jogo de floresta em inglês gratis"
    }
+  },
+  {
+   "id": "cold-day-activities-for-toddlers-at-home",
+   "episode": "ian-s-cozy-day",
+   "idea": "Children sit on a blanket \"cozy corner\" with a mug, a bowl and slippers. They take turns picking one item, saying its English word (blanket, mug, soup, slippers), then pretend to sip warm soup, give themselves a cozy self-hug and rub their hands together saying \"warm, warm, warm!\"",
+   "slugs": {
+    "en": "cold-day-activities-for-toddlers-at-home",
+    "es": "actividades-para-dias-frios-en-casa-para-ninos-en-ingles",
+    "pt": "atividades-para-dias-frios-em-casa-para-criancas-em-ingles"
+   },
+   "phrases": {
+    "en": "cold day activities for toddlers at home",
+    "es": "actividades para días fríos en casa para niños en inglés",
+    "pt": "atividades para dias frios em casa para crianças em inglês"
+   },
+   "added_by": "robot",
+   "added": "2026-12-18"
   }
  ]
 }

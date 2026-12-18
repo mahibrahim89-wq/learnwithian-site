@@ -341,7 +341,14 @@
   "guides:teach-numbers--to-": "824622624fc2fe53",
   "pages:forest-animals-hide-and-find": "da47ff5a6f81e033",
   "guides:teach-write-name-english-letters": "ff606bfaffce6e3f",
-  "guides:set-up-english-corner-at-home": "5684287428174353"
+  "guides:set-up-english-corner-at-home": "5684287428174353",
+  "words:ian-s-cozy-day:texturas-en-ingles": "cf9b2cb19c2678d0",
+  "words:ian-s-supermarket-trip:almuerzo-y-cena-en-ingles": "c96d645242c21d43",
+  "guides:teach-music-and-instrument-words": "bdbc40a4c2c8c5ae",
+  "pages:cold-day-activities-for-toddlers-at-home": "4676d21bbd5ef347",
+  "words:ian-s-cozy-day:dia-acogedor-en-ingles": "e4805c2635d4458e",
+  "guides:play-simon-says-in-english": "7f42cbc54baa9747",
+  "guides:teach-i-can-and-i-cant": "4460e4fa7cb634b5"
  },
  "de": {
   "ui:extras_nav": "48e3c518b20b396f",
@@ -685,7 +692,14 @@
   "guides:teach-numbers--to-": "824622624fc2fe53",
   "pages:forest-animals-hide-and-find": "da47ff5a6f81e033",
   "guides:teach-write-name-english-letters": "ff606bfaffce6e3f",
-  "guides:set-up-english-corner-at-home": "5684287428174353"
+  "guides:set-up-english-corner-at-home": "5684287428174353",
+  "words:ian-s-supermarket-trip:almuerzo-y-cena-en-ingles": "c96d645242c21d43",
+  "words:ian-s-cozy-day:texturas-en-ingles": "cf9b2cb19c2678d0",
+  "words:ian-s-cozy-day:dia-acogedor-en-ingles": "e4805c2635d4458e",
+  "guides:teach-music-and-instrument-words": "bdbc40a4c2c8c5ae",
+  "pages:cold-day-activities-for-toddlers-at-home": "4676d21bbd5ef347",
+  "guides:play-simon-says-in-english": "7f42cbc54baa9747",
+  "guides:teach-i-can-and-i-cant": "4460e4fa7cb634b5"
  },
  "it": {
   "_fails": {},
@@ -1029,6 +1043,13 @@
   "pages:forest-animals-hide-and-find": "da47ff5a6f81e033",
   "guides:teach-numbers--to-": "824622624fc2fe53",
   "guides:teach-write-name-english-letters": "ff606bfaffce6e3f",
-  "guides:set-up-english-corner-at-home": "5684287428174353"
+  "guides:set-up-english-corner-at-home": "5684287428174353",
+  "words:ian-s-supermarket-trip:almuerzo-y-cena-en-ingles": "c96d645242c21d43",
+  "words:ian-s-cozy-day:dia-acogedor-en-ingles": "e4805c2635d4458e",
+  "words:ian-s-cozy-day:texturas-en-ingles": "cf9b2cb19c2678d0",
+  "guides:teach-music-and-instrument-words": "bdbc40a4c2c8c5ae",
+  "pages:cold-day-activities-for-toddlers-at-home": "4676d21bbd5ef347",
+  "guides:play-simon-says-in-english": "7f42cbc54baa9747",
+  "guides:teach-i-can-and-i-cant": "4460e4fa7cb634b5"
  }
 }
