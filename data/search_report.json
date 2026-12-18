@@ -1,9 +1,9 @@
 {
- "date": "2026-12-17",
+ "date": "2026-12-18",
  "property": "https://learnwithian.com/",
  "totals": {
   "clicks": 10,
-  "impressions": 1692
+  "impressions": 1784
  },
  "pages": [
   {
@@ -28,6 +28,20 @@
    "position": 52.3
   },
   {
+   "url": "https://learnwithian.com/pt/palavras/natal-em-ingles.html",
+   "clicks": 0,
+   "impressions": 68,
+   "ctr": 0,
+   "position": 10.1
+  },
+  {
+   "url": "https://learnwithian.com/play/",
+   "clicks": 0,
+   "impressions": 62,
+   "ctr": 0,
+   "position": 61.5
+  },
+  {
    "url": "https://learnwithian.com/pt/palavras/dias-da-semana-em-ingles.html",
    "clicks": 0,
    "impressions": 62,
@@ -35,25 +49,11 @@
    "position": 58.4
   },
   {
-   "url": "https://learnwithian.com/pt/palavras/natal-em-ingles.html",
-   "clicks": 0,
-   "impressions": 60,
-   "ctr": 0,
-   "position": 10.0
-  },
-  {
    "url": "https://learnwithian.com/pt/palavras/animais-em-ingles.html",
    "clicks": 0,
    "impressions": 55,
    "ctr": 0,
    "position": 69.4
-  },
-  {
-   "url": "https://learnwithian.com/play/",
-   "clicks": 0,
-   "impressions": 39,
-   "ctr": 0,
-   "position": 64.9
   },
   {
    "url": "https://learnwithian.com/es/palabras/colores-en-ingles.html",
@@ -93,9 +93,16 @@
   {
    "url": "https://learnwithian.com/ep/ian-s-christmas-eve.html",
    "clicks": 0,
-   "impressions": 28,
+   "impressions": 29,
    "ctr": 0,
-   "position": 52.1
+   "position": 50.6
+  },
+  {
+   "url": "https://learnwithian.com/first-100-english-words.html",
+   "clicks": 0,
+   "impressions": 25,
+   "ctr": 0,
+   "position": 24.0
   },
   {
    "url": "https://learnwithian.com/ep/shape-hunt.html",
@@ -105,13 +112,6 @@
    "position": 85.2
   },
   {
-   "url": "https://learnwithian.com/first-100-english-words.html",
-   "clicks": 0,
-   "impressions": 24,
-   "ctr": 0,
-   "position": 24.5
-  },
-  {
    "url": "https://learnwithian.com/",
    "clicks": 2,
    "impressions": 23,
@@ -119,18 +119,18 @@
    "position": 5.6
   },
   {
+   "url": "https://learnwithian.com/guides/free-resources-preschoolers-learn-english-home.html",
+   "clicks": 0,
+   "impressions": 21,
+   "ctr": 0,
+   "position": 28.4
+  },
+  {
    "url": "https://learnwithian.com/es/primeras-100-palabras-en-ingles.html",
    "clicks": 0,
    "impressions": 20,
    "ctr": 0,
    "position": 17.4
-  },
-  {
-   "url": "https://learnwithian.com/guides/free-resources-preschoolers-learn-english-home.html",
-   "clicks": 0,
-   "impressions": 19,
-   "ctr": 0,
-   "position": 25.8
   },
   {
    "url": "https://learnwithian.com/guides/teach-hello-goodbye-please-thank-you-english.html",
@@ -147,6 +147,20 @@
    "position": 67.8
   },
   {
+   "url": "https://learnwithian.com/ep/ian-s-supermarket-trip.html",
+   "clicks": 0,
+   "impressions": 17,
+   "ctr": 0,
+   "position": 50.6
+  },
+  {
+   "url": "https://learnwithian.com/es/",
+   "clicks": 0,
+   "impressions": 17,
+   "ctr": 0,
+   "position": 5.1
+  },
+  {
    "url": "https://learnwithian.com/es/guias/ensenar-hola-adios-por-favor-gracias-ingles.html",
    "clicks": 0,
    "impressions": 17,
@@ -161,28 +175,21 @@
    "position": 58.8
   },
   {
-   "url": "https://learnwithian.com/ep/ian-s-supermarket-trip.html",
-   "clicks": 0,
-   "impressions": 16,
-   "ctr": 0,
-   "position": 49.9
-  },
-  {
-   "url": "https://learnwithian.com/es/",
-   "clicks": 0,
-   "impressions": 16,
-   "ctr": 0,
-   "position": 5
-  },
-  {
    "url": "https://learnwithian.com/fr/cartes/cartes-chiffres-anglais-1-a-10.html",
    "clicks": 0,
-   "impressions": 15,
+   "impressions": 16,
    "ctr": 0,
-   "position": 4.8
+   "position": 4.9
   },
   {
    "url": "https://learnwithian.com/es/palabras/zoologico-en-ingles.html",
+   "clicks": 0,
+   "impressions": 13,
+   "ctr": 0,
+   "position": 59
+  },
+  {
+   "url": "https://learnwithian.com/fr/mots/jours-de-la-semaine-en-anglais.html",
    "clicks": 0,
    "impressions": 13,
    "ctr": 0,
@@ -210,18 +217,18 @@
    "position": 8.4
   },
   {
-   "url": "https://learnwithian.com/fr/mots/jours-de-la-semaine-en-anglais.html",
-   "clicks": 0,
-   "impressions": 12,
-   "ctr": 0,
-   "position": 62.9
-  },
-  {
    "url": "https://learnwithian.com/pt/palavras/dentes-em-ingles.html",
    "clicks": 0,
    "impressions": 12,
    "ctr": 0,
    "position": 58.9
+  },
+  {
+   "url": "https://learnwithian.com/pt/palavras/partes-do-dia-em-ingles.html",
+   "clicks": 0,
+   "impressions": 12,
+   "ctr": 0,
+   "position": 8.7
   },
   {
    "url": "https://learnwithian.com/topic/food.html",
@@ -259,6 +266,13 @@
    "position": 32.9
   },
   {
+   "url": "https://learnwithian.com/guides/teach-preschooler-say-name-age-english.html",
+   "clicks": 1,
+   "impressions": 10,
+   "ctr": 0.1,
+   "position": 6.6
+  },
+  {
    "url": "https://learnwithian.com/es/palabras/formas-en-ingles.html",
    "clicks": 0,
    "impressions": 10,
@@ -294,6 +308,13 @@
    "position": 7.9
   },
   {
+   "url": "https://learnwithian.com/de/play/",
+   "clicks": 0,
+   "impressions": 9,
+   "ctr": 0,
+   "position": 43.2
+  },
+  {
    "url": "https://learnwithian.com/es/sobre.html",
    "clicks": 0,
    "impressions": 9,
@@ -306,6 +327,13 @@
    "impressions": 9,
    "ctr": 0,
    "position": 14.3
+  },
+  {
+   "url": "https://learnwithian.com/guides/free-printable-activities-teach-3-year-old-colors-english.html",
+   "clicks": 0,
+   "impressions": 9,
+   "ctr": 0,
+   "position": 16.9
   },
   {
    "url": "https://learnwithian.com/pt/palavras/familia-em-ingles.html",
@@ -322,18 +350,11 @@
    "position": 68.1
   },
   {
-   "url": "https://learnwithian.com/guides/teach-preschooler-say-name-age-english.html",
-   "clicks": 1,
-   "impressions": 8,
-   "ctr": 0.125,
-   "position": 6.8
-  },
-  {
-   "url": "https://learnwithian.com/de/play/",
+   "url": "https://learnwithian.com/episodes.html",
    "clicks": 0,
    "impressions": 8,
    "ctr": 0,
-   "position": 37.2
+   "position": 5.2
   },
   {
    "url": "https://learnwithian.com/guides/explain-how-plants-grow-to-preschooler.html",
@@ -341,13 +362,6 @@
    "impressions": 8,
    "ctr": 0,
    "position": 7.5
-  },
-  {
-   "url": "https://learnwithian.com/guides/free-printable-activities-teach-3-year-old-colors-english.html",
-   "clicks": 0,
-   "impressions": 8,
-   "ctr": 0,
-   "position": 17.9
   },
   {
    "url": "https://learnwithian.com/it/prime-100-parole-in-inglese.html",
@@ -385,11 +399,11 @@
    "position": 30.8
   },
   {
-   "url": "https://learnwithian.com/episodes.html",
+   "url": "https://learnwithian.com/es/tarjetas/tarjetas-numeros-en-ingles.html",
    "clicks": 0,
    "impressions": 7,
    "ctr": 0,
-   "position": 4.7
+   "position": 6.7
   },
   {
    "url": "https://learnwithian.com/flashcards/shapes-flashcards-for-toddlers.html",
@@ -397,6 +411,13 @@
    "impressions": 7,
    "ctr": 0,
    "position": 8.6
+  },
+  {
+   "url": "https://learnwithian.com/guides/shape-hunt-activity-for-toddlers.html",
+   "clicks": 0,
+   "impressions": 7,
+   "ctr": 0,
+   "position": 13.4
   },
   {
    "url": "https://learnwithian.com/pt/guias/aprender-ingles-confunde-a-crianca-pequena.html",
@@ -420,13 +441,6 @@
    "position": 6.1
   },
   {
-   "url": "https://learnwithian.com/pt/palavras/partes-do-dia-em-ingles.html",
-   "clicks": 0,
-   "impressions": 7,
-   "ctr": 0,
-   "position": 8.6
-  },
-  {
    "url": "https://learnwithian.com/topic/weather.html",
    "clicks": 0,
    "impressions": 7,
@@ -448,6 +462,13 @@
    "position": 17
   },
   {
+   "url": "https://learnwithian.com/guides/should-i-correct-my-child-mistakes-english.html",
+   "clicks": 0,
+   "impressions": 6,
+   "ctr": 0,
+   "position": 10.8
+  },
+  {
    "url": "https://learnwithian.com/guides/teach-shapes-3-year-old-english.html",
    "clicks": 0,
    "impressions": 6,
@@ -462,11 +483,32 @@
    "position": 19.7
   },
   {
+   "url": "https://learnwithian.com/pt/guias/brincadeiras-simples-crianca-3-anos-aprender-ingles.html",
+   "clicks": 0,
+   "impressions": 6,
+   "ctr": 0,
+   "position": 10
+  },
+  {
    "url": "https://learnwithian.com/pt/guias/desenhos-animados-ajudam-aprender-ingles.html",
    "clicks": 0,
    "impressions": 6,
    "ctr": 0,
    "position": 18.8
+  },
+  {
+   "url": "https://learnwithian.com/pt/palavras/animais-de-estimacao-em-ingles.html",
+   "clicks": 0,
+   "impressions": 6,
+   "ctr": 0,
+   "position": 16.3
+  },
+  {
+   "url": "https://learnwithian.com/pt/palavras/bebidas-em-ingles.html",
+   "clicks": 0,
+   "impressions": 6,
+   "ctr": 0,
+   "position": 10.2
   },
   {
    "url": "https://learnwithian.com/pt/palavras/zoologico-em-ingles.html",
@@ -490,6 +532,13 @@
    "position": 8
   },
   {
+   "url": "https://learnwithian.com/es/guias/ingles-americano-o-britanico-para-ninos.html",
+   "clicks": 0,
+   "impressions": 5,
+   "ctr": 0,
+   "position": 23.8
+  },
+  {
    "url": "https://learnwithian.com/es/palabras/saludos-en-ingles.html",
    "clicks": 0,
    "impressions": 5,
@@ -502,13 +551,6 @@
    "impressions": 5,
    "ctr": 0,
    "position": 52.8
-  },
-  {
-   "url": "https://learnwithian.com/guides/should-i-correct-my-child-mistakes-english.html",
-   "clicks": 0,
-   "impressions": 5,
-   "ctr": 0,
-   "position": 10.8
   },
   {
    "url": "https://learnwithian.com/guides/story-sequencing-cards-preschool-free.html",
@@ -532,25 +574,18 @@
    "position": 9
   },
   {
-   "url": "https://learnwithian.com/pt/guias/brincadeiras-simples-crianca-3-anos-aprender-ingles.html",
-   "clicks": 0,
-   "impressions": 5,
-   "ctr": 0,
-   "position": 11.8
-  },
-  {
-   "url": "https://learnwithian.com/pt/palavras/animais-de-estimacao-em-ingles.html",
-   "clicks": 0,
-   "impressions": 5,
-   "ctr": 0,
-   "position": 17.2
-  },
-  {
    "url": "https://learnwithian.com/de/woerter/gefuehle-auf-englisch-fuer-kinder.html",
    "clicks": 0,
    "impressions": 4,
    "ctr": 0,
    "position": 53.5
+  },
+  {
+   "url": "https://learnwithian.com/de/woerter/suessigkeiten-und-snacks-auf-englisch.html",
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 19.5
   },
   {
    "url": "https://learnwithian.com/ep/little-garden.html",
@@ -567,25 +602,11 @@
    "position": 24
   },
   {
-   "url": "https://learnwithian.com/es/guias/ingles-americano-o-britanico-para-ninos.html",
-   "clicks": 0,
-   "impressions": 4,
-   "ctr": 0,
-   "position": 23.5
-  },
-  {
    "url": "https://learnwithian.com/es/palabras/dulces-y-snacks-en-ingles.html",
    "clicks": 0,
    "impressions": 4,
    "ctr": 0,
    "position": 12.5
-  },
-  {
-   "url": "https://learnwithian.com/es/tarjetas/tarjetas-numeros-en-ingles.html",
-   "clicks": 0,
-   "impressions": 4,
-   "ctr": 0,
-   "position": 8.2
   },
   {
    "url": "https://learnwithian.com/fr/100-premiers-mots-en-anglais.html",
@@ -616,11 +637,11 @@
    "position": 9.8
   },
   {
-   "url": "https://learnwithian.com/guides/shape-hunt-activity-for-toddlers.html",
+   "url": "https://learnwithian.com/guides/color-games-in-english-for-preschoolers.html",
    "clicks": 0,
    "impressions": 4,
    "ctr": 0,
-   "position": 13.2
+   "position": 34.5
   },
   {
    "url": "https://learnwithian.com/guides/teach-action-words-run-jump-clap-english.html",
@@ -635,6 +656,13 @@
    "impressions": 4,
    "ctr": 0,
    "position": 21.8
+  },
+  {
+   "url": "https://learnwithian.com/guides/teach-child-say-i-like-english.html",
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 5.5
   },
   {
    "url": "https://learnwithian.com/play/counting-walk-activity.html",
@@ -658,6 +686,13 @@
    "position": 8.8
   },
   {
+   "url": "https://learnwithian.com/pt/guias/primeiras-palavras-em-ingles-crianca-2-anos.html",
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 4.5
+  },
+  {
    "url": "https://learnwithian.com/pt/palavras/praia-em-ingles.html",
    "clicks": 0,
    "impressions": 4,
@@ -677,13 +712,6 @@
    "impressions": 3,
    "ctr": 0,
    "position": 29
-  },
-  {
-   "url": "https://learnwithian.com/de/woerter/suessigkeiten-und-snacks-auf-englisch.html",
-   "clicks": 0,
-   "impressions": 3,
-   "ctr": 0,
-   "position": 21.3
   },
   {
    "url": "https://learnwithian.com/ep/ian-s-toast-and-jam.html",
@@ -714,6 +742,13 @@
    "position": 28.3
   },
   {
+   "url": "https://learnwithian.com/fr/ep/ian-s-snowy-day.html",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 8.7
+  },
+  {
    "url": "https://learnwithian.com/fr/ep/little-garden.html",
    "clicks": 0,
    "impressions": 3,
@@ -728,18 +763,32 @@
    "position": 4
   },
   {
-   "url": "https://learnwithian.com/guides/color-games-in-english-for-preschoolers.html",
-   "clicks": 0,
-   "impressions": 3,
-   "ctr": 0,
-   "position": 42.3
-  },
-  {
    "url": "https://learnwithian.com/guides/teach-food-words-english-young-children.html",
    "clicks": 0,
    "impressions": 3,
    "ctr": 0,
    "position": 20
+  },
+  {
+   "url": "https://learnwithian.com/guides/teach-i-you-my-your-english-young-child.html",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 9.3
+  },
+  {
+   "url": "https://learnwithian.com/guides/teach-toddler-animal-sounds-english.html",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 13.3
+  },
+  {
+   "url": "https://learnwithian.com/guides/teach-toddler-yes-no-english.html",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 7.7
   },
   {
    "url": "https://learnwithian.com/it/ep/ian-s-color-day.html",
@@ -896,6 +945,13 @@
    "position": 29
   },
   {
+   "url": "https://learnwithian.com/es/tarjetas/tarjetas-figuras-en-ingles.html",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 9
+  },
+  {
    "url": "https://learnwithian.com/fr/",
    "clicks": 0,
    "impressions": 2,
@@ -924,11 +980,11 @@
    "position": 6.5
   },
   {
-   "url": "https://learnwithian.com/fr/ep/ian-s-snowy-day.html",
+   "url": "https://learnwithian.com/fr/ep/ian-s-sea-day.html",
    "clicks": 0,
    "impressions": 2,
    "ctr": 0,
-   "position": 8.5
+   "position": 5
   },
   {
    "url": "https://learnwithian.com/fr/guides/anglais-americain-ou-britannique-pour-enfants.html",
@@ -980,18 +1036,18 @@
    "position": 41.5
   },
   {
+   "url": "https://learnwithian.com/guides/picture-books-teach-english-toddler.html",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 5
+  },
+  {
    "url": "https://learnwithian.com/guides/teach-child-english-at-home-not-fluent.html",
    "clicks": 0,
    "impressions": 2,
    "ctr": 0,
    "position": 7
-  },
-  {
-   "url": "https://learnwithian.com/guides/teach-child-say-i-like-english.html",
-   "clicks": 0,
-   "impressions": 2,
-   "ctr": 0,
-   "position": 4
   },
   {
    "url": "https://learnwithian.com/guides/teach-english-alphabet-4-year-old.html",
@@ -1008,25 +1064,18 @@
    "position": 5.5
   },
   {
-   "url": "https://learnwithian.com/guides/teach-i-you-my-your-english-young-child.html",
+   "url": "https://learnwithian.com/guides/teach-morning-afternoon-night-english-toddler.html",
    "clicks": 0,
    "impressions": 2,
    "ctr": 0,
-   "position": 9.5
+   "position": 5
   },
   {
-   "url": "https://learnwithian.com/guides/teach-toddler-animal-sounds-english.html",
+   "url": "https://learnwithian.com/guides/teach-preschooler-ask-questions-english.html",
    "clicks": 0,
    "impressions": 2,
    "ctr": 0,
-   "position": 4.5
-  },
-  {
-   "url": "https://learnwithian.com/guides/teach-toddler-yes-no-english.html",
-   "clicks": 0,
-   "impressions": 2,
-   "ctr": 0,
-   "position": 11
+   "position": 8.5
   },
   {
    "url": "https://learnwithian.com/it/ep/ian-s-christmas-eve.html",
@@ -1043,6 +1092,13 @@
    "position": 6
   },
   {
+   "url": "https://learnwithian.com/play/pet-vocabulary-activity-for-toddlers.html",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 37.5
+  },
+  {
    "url": "https://learnwithian.com/pt/ep/ian-s-color-day.html",
    "clicks": 0,
    "impressions": 2,
@@ -1050,18 +1106,18 @@
    "position": 7
   },
   {
-   "url": "https://learnwithian.com/pt/guias/primeiras-palavras-em-ingles-crianca-2-anos.html",
+   "url": "https://learnwithian.com/pt/guias/aprender-palavras-natal-ingles-criancas-pequenas.html",
    "clicks": 0,
    "impressions": 2,
    "ctr": 0,
-   "position": 8
+   "position": 4.5
   },
   {
-   "url": "https://learnwithian.com/pt/palavras/bebidas-em-ingles.html",
+   "url": "https://learnwithian.com/pt/palavras/clima-em-ingles.html",
    "clicks": 0,
    "impressions": 2,
    "ctr": 0,
-   "position": 9.5
+   "position": 7.5
   },
   {
    "url": "https://learnwithian.com/pt/palavras/formas-em-ingles.html",
@@ -1069,6 +1125,13 @@
    "impressions": 2,
    "ctr": 0,
    "position": 10
+  },
+  {
+   "url": "https://learnwithian.com/pt/palavras/natureza-e-clima-em-ingles.html",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 4.5
   },
   {
    "url": "https://learnwithian.com/pt/palavras/supermercado-em-ingles.html",
@@ -1127,11 +1190,25 @@
    "position": 2
   },
   {
+   "url": "https://learnwithian.com/de/ep/zoo-day.html",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 4
+  },
+  {
    "url": "https://learnwithian.com/de/lernkarten/formen-auf-englisch-lernkarten.html",
    "clicks": 0,
    "impressions": 1,
    "ctr": 0,
    "position": 10
+  },
+  {
+   "url": "https://learnwithian.com/de/ratgeber/emotionen-auf-englisch-beibringen-vorschulkind.html",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 3
   },
   {
    "url": "https://learnwithian.com/de/ratgeber/englische-verben-kindern-beibringen-run-jump-clap.html",
@@ -1146,6 +1223,13 @@
    "impressions": 1,
    "ctr": 0,
    "position": 10
+  },
+  {
+   "url": "https://learnwithian.com/de/ratgeber/kind-schaut-immer-dieselbe-englische-folge.html",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 1
   },
   {
    "url": "https://learnwithian.com/de/ratgeber/soll-ich-fehler-meines-kindes-auf-englisch-korrigieren.html",
@@ -1167,6 +1251,13 @@
    "impressions": 1,
    "ctr": 0,
    "position": 43
+  },
+  {
+   "url": "https://learnwithian.com/de/woerter/winter-auf-englisch-fuer-kinder.html",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 6
   },
   {
    "url": "https://learnwithian.com/dl/a-caca-as-formas-do-ian-folha-para-imprimir-gratis-ingles-para-criancas.pdf",
@@ -1225,13 +1316,6 @@
    "position": 6
   },
   {
-   "url": "https://learnwithian.com/es/tarjetas/tarjetas-figuras-en-ingles.html",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 10
-  },
-  {
    "url": "https://learnwithian.com/flashcards/numbers-1-10-flashcards-for-toddlers.html",
    "clicks": 0,
    "impressions": 1,
@@ -1260,6 +1344,13 @@
    "position": 10
   },
   {
+   "url": "https://learnwithian.com/fr/ep/toddler-learning-with-ian-bath-clothes-f.html",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 3
+  },
+  {
    "url": "https://learnwithian.com/fr/ep/zoo-day.html",
    "clicks": 0,
    "impressions": 1,
@@ -1274,6 +1365,13 @@
    "position": 79
   },
   {
+   "url": "https://learnwithian.com/fr/guides/apprendre-comptines-en-anglais-maternelle.html",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 59
+  },
+  {
    "url": "https://learnwithian.com/fr/guides/apprendre-mots-maison-anglais-tout-petit.html",
    "clicks": 0,
    "impressions": 1,
@@ -1281,11 +1379,11 @@
    "position": 5
   },
   {
-   "url": "https://learnwithian.com/guides/picture-books-teach-english-toddler.html",
+   "url": "https://learnwithian.com/guides/english-car-games-for-preschoolers.html",
    "clicks": 0,
    "impressions": 1,
    "ctr": 0,
-   "position": 5
+   "position": 7
   },
   {
    "url": "https://learnwithian.com/guides/simple-daily-english-routine-preschooler.html",
@@ -1295,18 +1393,11 @@
    "position": 8
   },
   {
-   "url": "https://learnwithian.com/guides/teach-morning-afternoon-night-english-toddler.html",
+   "url": "https://learnwithian.com/guides/teach-english-words-outdoors-at-the-park.html",
    "clicks": 0,
    "impressions": 1,
    "ctr": 0,
-   "position": 5
-  },
-  {
-   "url": "https://learnwithian.com/guides/teach-preschooler-ask-questions-english.html",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 4
+   "position": 3
   },
   {
    "url": "https://learnwithian.com/guides/teach-toddler-colors-in-english.html",
@@ -1314,97 +1405,6 @@
    "impressions": 1,
    "ctr": 0,
    "position": 43
-  },
-  {
-   "url": "https://learnwithian.com/guides/use-toddler-toys-to-teach-english-words.html",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 4
-  },
-  {
-   "url": "https://learnwithian.com/guides/what-age-can-child-start-learning-english.html",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 86
-  },
-  {
-   "url": "https://learnwithian.com/it/ep/ian-s-bubble-bath.html",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 2
-  },
-  {
-   "url": "https://learnwithian.com/it/ep/ian-s-new-year-countdown.html",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 41
-  },
-  {
-   "url": "https://learnwithian.com/it/ep/ian-s-puddle-day.html",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 13
-  },
-  {
-   "url": "https://learnwithian.com/it/ep/little-garden.html",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 62
-  },
-  {
-   "url": "https://learnwithian.com/it/ep/shape-hunt.html",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 6
-  },
-  {
-   "url": "https://learnwithian.com/it/guide/come-insegnare-verbi-azione-inglese-bambini.html",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 5
-  },
-  {
-   "url": "https://learnwithian.com/play/be-nice-to-animals-game.html",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 4
-  },
-  {
-   "url": "https://learnwithian.com/play/pet-vocabulary-activity-for-toddlers.html",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 56
-  },
-  {
-   "url": "https://learnwithian.com/play/plant-a-seed-activity.html",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 50
-  },
-  {
-   "url": "https://learnwithian.com/pt/ep/ian-s-christmas-eve.html",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 1
-  },
-  {
-   "url": "https://learnwithian.com/pt/ep/little-garden.html",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 70
   }
  ],
  "top_searches": [
@@ -1437,6 +1437,12 @@
    "clicks": 0,
    "impressions": 11,
    "position": 10
+  },
+  {
+   "query": "3 year old learning games free",
+   "clicks": 0,
+   "impressions": 8,
+   "position": 79
   },
   {
    "query": "numeros em ingles",
@@ -1473,12 +1479,6 @@
    "clicks": 0,
    "impressions": 7,
    "position": 57.7
-  },
-  {
-   "query": "3 year old learning games free",
-   "clicks": 0,
-   "impressions": 6,
-   "position": 79
   },
   {
    "query": "animais em inglês",
@@ -1541,6 +1541,12 @@
    "position": 65.6
   },
   {
+   "query": "como se fala natal em inglês",
+   "clicks": 0,
+   "impressions": 5,
+   "position": 12.8
+  },
+  {
    "query": "contar en ingles",
    "clicks": 0,
    "impressions": 5,
@@ -1557,6 +1563,12 @@
    "clicks": 0,
    "impressions": 5,
    "position": 90
+  },
+  {
+   "query": "inglés americano para niños",
+   "clicks": 0,
+   "impressions": 5,
+   "position": 23.8
   },
   {
    "query": "juegos en inglés para niños gratis",
@@ -1667,18 +1679,6 @@
    "position": 45.5
   },
   {
-   "query": "como se fala natal em inglês",
-   "clicks": 0,
-   "impressions": 4,
-   "position": 13
-  },
-  {
-   "query": "inglés americano para niños",
-   "clicks": 0,
-   "impressions": 4,
-   "position": 23.5
-  },
-  {
    "query": "nome das cores em ingles",
    "clicks": 0,
    "impressions": 4,
@@ -1731,6 +1731,12 @@
    "clicks": 0,
    "impressions": 4,
    "position": 58.8
+  },
+  {
+   "query": "toddler games online",
+   "clicks": 0,
+   "impressions": 4,
+   "position": 8.8
   },
   {
    "query": "todos los números en inglés",
@@ -1799,6 +1805,12 @@
    "position": 66
   },
   {
+   "query": "como fala natal em inglês?",
+   "clicks": 0,
+   "impressions": 3,
+   "position": 12.7
+  },
+  {
    "query": "como falar as cores em inglês",
    "clicks": 0,
    "impressions": 3,
@@ -1815,6 +1827,12 @@
    "clicks": 0,
    "impressions": 3,
    "position": 38.7
+  },
+  {
+   "query": "como se diz natal em inglês?",
+   "clicks": 0,
+   "impressions": 3,
+   "position": 12
   },
   {
    "query": "como se escreve dente em inglês",
@@ -1895,6 +1913,12 @@
    "position": 61.3
   },
   {
+   "query": "free games for toddlers online",
+   "clicks": 0,
+   "impressions": 3,
+   "position": 90.3
+  },
+  {
    "query": "free learning games for 3 year olds",
    "clicks": 0,
    "impressions": 3,
@@ -1929,6 +1953,12 @@
    "clicks": 0,
    "impressions": 3,
    "position": 36.3
+  },
+  {
+   "query": "natal em inglês",
+   "clicks": 0,
+   "impressions": 3,
+   "position": 11.3
   },
   {
    "query": "nome da semana em inglês",
@@ -1977,66 +2007,36 @@
    "clicks": 0,
    "impressions": 3,
    "position": 69.3
-  },
-  {
-   "query": "vazhdo",
-   "clicks": 0,
-   "impressions": 3,
-   "position": 2
-  },
-  {
-   "query": "vermelho em inglês",
-   "clicks": 0,
-   "impressions": 3,
-   "position": 55.3
-  },
-  {
-   "query": "weather activities pdf",
-   "clicks": 0,
-   "impressions": 3,
-   "position": 79.7
-  },
-  {
-   "query": "100 palavras em ingles com tradução",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 13.5
-  },
-  {
-   "query": "4 em ingles",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 52
   }
  ],
  "fixed": [
   {
-   "url": "https://learnwithian.com/guides/teach-child-say-i-like-english.html",
+   "url": "https://learnwithian.com/pt/guias/brincadeiras-simples-crianca-3-anos-aprender-ingles.html",
    "kind": "guide",
-   "position": 4,
-   "old": "How do I teach my child to say \"I like\" and \"I don't like\" in English? | Learn with Ian",
-   "new": "How to teach a child I like and I don't like in English | Learn with Ian"
+   "position": 10,
+   "old": "Quais brincadeiras ajudam uma criança de 3 anos a aprender inglês? | Learn with Ian",
+   "new": "Brincadeiras para aprender inglês aos 3 anos: 5 ideias grátis | Learn with Ian"
   },
   {
-   "url": "https://learnwithian.com/guides/should-i-correct-my-child-mistakes-english.html",
-   "kind": "guide",
-   "position": 10.8,
-   "old": "Should I correct my child's mistakes when they speak English? | Learn with Ian",
-   "new": "Should I correct my child's English mistakes? A gentle way | Learn with Ian"
+   "url": "https://learnwithian.com/pt/palavras/bebidas-em-ingles.html",
+   "kind": "words",
+   "position": 10.2,
+   "old": "As bebidas em inglês para crianças: 8 palavras com pronúncia | Learn with Ian",
+   "new": "Água e chá em inglês: water e tea, com 8 bebidas e pronúncia | Learn with Ian"
   },
   {
-   "url": "https://learnwithian.com/guides/teach-toddler-animal-sounds-english.html",
+   "url": "https://learnwithian.com/pt/guias/aprender-palavras-natal-ingles-criancas-pequenas.html",
    "kind": "guide",
    "position": 4.5,
-   "old": "Teach animal sounds in English to a toddler: moo, woof, meow | Learn with Ian",
-   "new": "Animal sounds in English for toddlers: moo, woof, meow | Learn with Ian"
+   "old": "Como aprender palavras de Natal em inglês com crianças pequenas? | Learn with Ian",
+   "new": "Palavras de Natal em inglês para crianças: jogo grátis de 15 minutos | Learn with Ian"
   },
   {
-   "url": "https://learnwithian.com/guides/teach-action-words-run-jump-clap-english.html",
-   "kind": "guide",
-   "position": 9.2,
-   "old": "How to teach action words like run, jump and clap in English | Learn with Ian",
-   "new": "Action Words: Teach Jump, Run and Clap in English | Learn with Ian"
+   "url": "https://learnwithian.com/pt/palavras/natureza-e-clima-em-ingles.html",
+   "kind": "words",
+   "position": 4.5,
+   "old": "Natureza e clima em inglês para crianças: 8 palavras com pronúncia | Learn with Ian",
+   "new": "Natureza e clima em inglês: 8 palavras para crianças com pronúncia | Learn with Ian"
   }
  ],
  "new_topics": [],
@@ -2044,8 +2044,8 @@
  "near_first_page": [
   {
    "url": "https://learnwithian.com/pt/palavras/natal-em-ingles.html",
-   "impressions": 60,
-   "position": 10.0
+   "impressions": 68,
+   "position": 10.1
   },
   {
    "url": "https://learnwithian.com/guides/teach-hello-goodbye-please-thank-you-english.html",
@@ -2063,14 +2063,19 @@
    "position": 5
   },
   {
+   "url": "https://learnwithian.com/guides/teach-preschooler-say-name-age-english.html",
+   "impressions": 10,
+   "position": 6.6
+  },
+  {
    "url": "https://learnwithian.com/es/palabras/navidad-en-ingles.html",
    "impressions": 12,
    "position": 8.4
   },
   {
-   "url": "https://learnwithian.com/guides/teach-preschooler-say-name-age-english.html",
-   "impressions": 8,
-   "position": 6.8
+   "url": "https://learnwithian.com/pt/palavras/partes-do-dia-em-ingles.html",
+   "impressions": 12,
+   "position": 8.7
   },
   {
    "url": "https://learnwithian.com/pt/guias/rotina-diaria-simples-ingles-educacao-infantil.html",
@@ -2083,17 +2088,22 @@
    "position": 7.5
   },
   {
+   "url": "https://learnwithian.com/es/tarjetas/tarjetas-numeros-en-ingles.html",
+   "impressions": 7,
+   "position": 6.7
+  },
+  {
    "url": "https://learnwithian.com/guides/free-english-activities-for-preschoolers.html",
    "impressions": 11,
    "position": 11.7
   },
   {
-   "url": "https://learnwithian.com/flashcards/shapes-flashcards-for-toddlers.html",
-   "impressions": 7,
-   "position": 8.6
+   "url": "https://learnwithian.com/pt/guias/primeiras-palavras-em-ingles-crianca-2-anos.html",
+   "impressions": 4,
+   "position": 4.5
   },
   {
-   "url": "https://learnwithian.com/pt/palavras/partes-do-dia-em-ingles.html",
+   "url": "https://learnwithian.com/flashcards/shapes-flashcards-for-toddlers.html",
    "impressions": 7,
    "position": 8.6
   },
@@ -2104,8 +2114,13 @@
   },
   {
    "url": "https://learnwithian.com/guides/free-resources-preschoolers-learn-english-home.html",
-   "impressions": 19,
-   "position": 25.8
+   "impressions": 21,
+   "position": 28.4
+  },
+  {
+   "url": "https://learnwithian.com/guides/teach-child-say-i-like-english.html",
+   "impressions": 4,
+   "position": 5.5
   },
   {
    "url": "https://learnwithian.com/pt/flashcards/flashcards-cores-em-ingles.html",
@@ -2128,6 +2143,16 @@
    "position": 16.5
   },
   {
+   "url": "https://learnwithian.com/pt/guias/brincadeiras-simples-crianca-3-anos-aprender-ingles.html",
+   "impressions": 6,
+   "position": 10
+  },
+  {
+   "url": "https://learnwithian.com/pt/palavras/bebidas-em-ingles.html",
+   "impressions": 6,
+   "position": 10.2
+  },
+  {
    "url": "https://learnwithian.com/pt/palavras/supermercado-em-ingles.html",
    "impressions": 2,
    "position": 3.5
@@ -2138,19 +2163,19 @@
    "position": 5.3
   },
   {
-   "url": "https://learnwithian.com/guides/teach-child-say-i-like-english.html",
-   "impressions": 2,
-   "position": 4
-  },
-  {
-   "url": "https://learnwithian.com/es/tarjetas/tarjetas-numeros-en-ingles.html",
-   "impressions": 4,
-   "position": 8.2
-  },
-  {
    "url": "https://learnwithian.com/guides/should-i-correct-my-child-mistakes-english.html",
-   "impressions": 5,
+   "impressions": 6,
    "position": 10.8
+  },
+  {
+   "url": "https://learnwithian.com/guides/free-printable-activities-teach-3-year-old-colors-english.html",
+   "impressions": 9,
+   "position": 16.9
+  },
+  {
+   "url": "https://learnwithian.com/guides/shape-hunt-activity-for-toddlers.html",
+   "impressions": 7,
+   "position": 13.4
   },
   {
    "url": "https://learnwithian.com/pt/guias/com-que-idade-crianca-pode-comecar-aprender-ingles.html",
@@ -2158,40 +2183,15 @@
    "position": 8.8
   },
   {
-   "url": "https://learnwithian.com/guides/free-printable-activities-teach-3-year-old-colors-english.html",
-   "impressions": 8,
-   "position": 17.9
-  },
-  {
    "url": "https://learnwithian.com/es/guias/libros-ilustrados-ensenar-ingles-nino-pequeno.html",
    "impressions": 2,
    "position": 4.5
   },
   {
-   "url": "https://learnwithian.com/guides/teach-toddler-animal-sounds-english.html",
+   "url": "https://learnwithian.com/pt/guias/aprender-palavras-natal-ingles-criancas-pequenas.html",
    "impressions": 2,
    "position": 4.5
-  },
-  {
-   "url": "https://learnwithian.com/guides/teach-action-words-run-jump-clap-english.html",
-   "impressions": 4,
-   "position": 9.2
-  },
-  {
-   "url": "https://learnwithian.com/play/counting-walk-activity.html",
-   "impressions": 4,
-   "position": 9.2
-  },
-  {
-   "url": "https://learnwithian.com/guides/story-sequencing-cards-preschool-free.html",
-   "impressions": 5,
-   "position": 11.8
-  },
-  {
-   "url": "https://learnwithian.com/pt/guias/brincadeiras-simples-crianca-3-anos-aprender-ingles.html",
-   "impressions": 5,
-   "position": 11.8
   }
  ],
- "spent_this_month_usd": 86.8314
+ "spent_this_month_usd": 93.4506
 }

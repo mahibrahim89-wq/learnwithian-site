@@ -4566,10 +4566,10 @@
   },
   "pt": {
    "slug": "aprender-palavras-natal-ingles-criancas-pequenas",
-   "title": "Como aprender palavras de Natal em inglês com crianças pequenas? | Learn with Ian",
+   "title": "Palavras de Natal em inglês para crianças: jogo grátis de 15 minutos | Learn with Ian",
    "h1": "Como aprender palavras de Natal em inglês com crianças pequenas?",
-   "desc": "Um jogo grátis de 15 minutos com palavras de Natal em inglês para crianças de 2 a 6 anos. Procurem objetos em casa, falem as palavras e brinquem.",
-   "answer": "Escolha só quatro palavras de Natal, como <b>tree</b>, <b>star</b>, <b>gift</b> e <b>stocking</b>. Diga cada palavra mostrando um objeto real ou um desenho simples, e depois brinquem de apontar, esconder e encontrar. De 2 a 6 anos, aprende-se melhor com poucas palavras, muita repetição e diversão.",
+   "desc": "Aprenda palavras de Natal em inglês com crianças de 2 a 6 anos. Jogo grátis de 15 minutos com quatro palavras, objetos de casa e muita brincadeira.",
+   "answer": "Para ensinar palavras de Natal em inglês, comece com só quatro: <b>tree</b>, <b>star</b>, <b>gift</b> e <b>stocking</b>. Mostre um objeto real ou um desenho simples, diga a palavra e brinquem de apontar, esconder e encontrar. De 2 a 6 anos, poucas palavras, muita repetição e diversão funcionam melhor.",
    "steps": [
     "Escolha quatro palavras (tree, star, gift, stocking) e encontre ou desenhe uma para cada: uma árvore de papel verde, uma estrela de papel, uma caixinha, uma meia limpa.",
     "Mostre cada uma, diga a palavra devagar e deixe seu filho apontar ou repetir, por exemplo: &ldquo;<b>Star</b>. Where is the <b>star</b>?&rdquo;",
@@ -4600,7 +4600,16 @@
    "fact_src": {
     "name": "Harvard Center on the Developing Child: Serve and Return",
     "url": "https://developingchild.harvard.edu/science/key-concepts/serve-and-return/"
-   }
+   },
+   "boosted": "2026-12-18",
+   "title_history": [
+    {
+     "date": "2026-12-18",
+     "old": "Como aprender palavras de Natal em inglês com crianças pequenas? | Learn with Ian",
+     "impressions": 2,
+     "position": 4.5
+    }
+   ]
   },
   "fr": {
    "slug": "apprendre-mots-noel-anglais-jeunes-enfants",
@@ -6244,10 +6253,10 @@
   },
   "pt": {
    "slug": "brincadeiras-simples-crianca-3-anos-aprender-ingles",
-   "title": "Quais brincadeiras ajudam uma criança de 3 anos a aprender inglês? | Learn with Ian",
+   "title": "Brincadeiras para aprender inglês aos 3 anos: 5 ideias grátis | Learn with Ian",
    "h1": "Quais brincadeiras simples ajudam uma criança de 3 anos a aprender inglês?",
-   "desc": "Cinco brincadeiras simples e gratuitas para uma criança de 3 anos aprender inglês em casa ou na escola. Quinze minutos com coisas comuns, de 2 a 6 anos.",
-   "answer": "As melhores brincadeiras para uma criança de 3 anos são curtas, divertidas e cheias de apontar, esconder e fazer de conta. Use coisas reais, como um copo, uma colher e um bichinho de pelúcia, e diga uma ou duas palavras em inglês por vez. Quinze minutos bastam para crianças de 2 a 6 anos.",
+   "desc": "Cinco brincadeiras grátis para uma criança de 3 anos aprender inglês em casa ou na escola. 15 minutos com coisas que você já tem, para crianças de 2 a 6 anos.",
+   "answer": "Para uma criança de 3 anos, as melhores brincadeiras são curtas e usam coisas reais: apontar, esconder e fazer de conta. Pegue um copo, uma colher ou um bichinho de pelúcia e diga só uma ou duas palavras em inglês por vez. Quinze minutos bastam, para crianças de 2 a 6 anos.",
    "steps": [
     "Coloque um cup, uma spoon, um bowl e um bichinho de pelúcia sobre uma toalha e diga cada nome em inglês devagar enquanto toca nele.",
     "Brinque de <b>Show me</b>: diga &ldquo;Show me the cup&rdquo; e deixe seu filho apontar, depois comemore &ldquo;Yes! Cup!&rdquo;",
@@ -6273,6 +6282,15 @@
      "Preciso falar inglês perfeito?",
      "Não. O que importa são palavras simples, sons claros e uma voz carinhosa. Aprender as palavras junto com seu filho é uma forma bonita de brincar."
     ]
+   ],
+   "boosted": "2026-12-18",
+   "title_history": [
+    {
+     "date": "2026-12-18",
+     "old": "Quais brincadeiras ajudam uma criança de 3 anos a aprender inglês? | Learn with Ian",
+     "impressions": 6,
+     "position": 10
+    }
    ]
   },
   "fr": {
