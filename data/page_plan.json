@@ -1131,6 +1131,28 @@
     "es": "juego de autos en inglés para niños",
     "pt": "jogo de carro em inglês"
    }
+  },
+  {
+   "id": "forest-animals-hide-and-find",
+   "episode": "ian-s-forest-day",
+   "idea": "Soft toys hide behind cushions and under a blanket 'forest'. The child finds each one and says 'deer', 'fox', 'owl' or 'squirrel', then copies how that animal moves, like flapping like an owl.",
+   "slugs": {
+    "en": "forest-animals-hide-and-find",
+    "es": "juego-de-animales-del-bosque-en-ingles",
+    "pt": "jogo-de-floresta-em-ingles"
+   },
+   "phrases": {
+    "en": "Forest animals game for kindergarten",
+    "es": "Juego de animales del bosque en inglés gratis",
+    "pt": "Jogo de floresta em inglês grátis"
+   },
+   "added_by": "scout",
+   "added": "2026-12-18",
+   "from_suggestions": {
+    "en": "forest animals game for kindergarten",
+    "es": "juego de animales del bosque en inglés gratis",
+    "pt": "jogo de floresta em inglês gratis"
+   }
   }
  ]
 }
