@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <url><loc>https://learnwithian.com/</loc><lastmod>2026-12-17</lastmod><priority>1.0</priority></url>
-  <url><loc>https://learnwithian.com/episodes.html</loc><lastmod>2026-12-17</lastmod><priority>0.9</priority></url>
-  <url><loc>https://learnwithian.com/lessons.html</loc><lastmod>2026-12-17</lastmod><priority>0.9</priority></url>
-  <url><loc>https://learnwithian.com/shop.html</loc><lastmod>2026-12-17</lastmod><priority>0.7</priority></url>
+  <url><loc>https://learnwithian.com/</loc><lastmod>2026-12-18</lastmod><priority>1.0</priority></url>
+  <url><loc>https://learnwithian.com/episodes.html</loc><lastmod>2026-12-18</lastmod><priority>0.9</priority></url>
+  <url><loc>https://learnwithian.com/lessons.html</loc><lastmod>2026-12-18</lastmod><priority>0.9</priority></url>
+  <url><loc>https://learnwithian.com/shop.html</loc><lastmod>2026-12-18</lastmod><priority>0.7</priority></url>
   <url><loc>https://learnwithian.com/ep/zoo-day.html</loc><lastmod>2026-11-13</lastmod><priority>0.8</priority><image:image><image:loc>https://learnwithian.com/img/activities/zoo-day-memory.png</image:loc></image:image><image:image><image:loc>https://learnwithian.com/img/activities/zoo-day-puzzle.png</image:loc></image:image><image:image><image:loc>https://learnwithian.com/img/activities/zoo-day-story.png</image:loc></image:image><image:image><image:loc>https://learnwithian.com/img/free/zoo-animals-for-toddlers-free-printable-worksheet.png</image:loc></image:image></url>
   <url><loc>https://learnwithian.com/ep/little-garden.html</loc><lastmod>2026-11-14</lastmod><priority>0.8</priority><image:image><image:loc>https://learnwithian.com/img/activities/little-garden-memory.png</image:loc></image:image><image:image><image:loc>https://learnwithian.com/img/activities/little-garden-puzzle.png</image:loc></image:image><image:image><image:loc>https://learnwithian.com/img/activities/little-garden-story.png</image:loc></image:image><image:image><image:loc>https://learnwithian.com/img/free/how-plants-grow-for-kids-free-printable-worksheet.png</image:loc></image:image></url>
   <url><loc>https://learnwithian.com/ep/shape-hunt.html</loc><lastmod>2026-11-15</lastmod><priority>0.8</priority><image:image><image:loc>https://learnwithian.com/img/activities/shape-hunt-memory.png</image:loc></image:image><image:image><image:loc>https://learnwithian.com/img/activities/shape-hunt-puzzle.png</image:loc></image:image><image:image><image:loc>https://learnwithian.com/img/activities/shape-hunt-story.png</image:loc></image:image><image:image><image:loc>https://learnwithian.com/img/free/learn-shapes-for-toddlers-free-printable-worksheet.png</image:loc></image:image></url>
@@ -1104,6 +1104,16 @@
   <url><loc>https://learnwithian.com/fr/mots/panneaux-de-signalisation-en-anglais.html</loc><priority>0.7</priority></url>
   <url><loc>https://learnwithian.com/de/woerter/verkehrszeichen-auf-englisch-fuer-kinder.html</loc><priority>0.7</priority></url>
   <url><loc>https://learnwithian.com/it/parole/segnali-stradali-in-inglese-per-bambini.html</loc><priority>0.7</priority></url>
+  <url><loc>https://learnwithian.com/es/palabras/carnaval-en-ingles.html</loc><priority>0.7</priority></url>
+  <url><loc>https://learnwithian.com/pt/palavras/carnaval-em-ingles.html</loc><priority>0.7</priority></url>
+  <url><loc>https://learnwithian.com/fr/mots/carnaval-en-anglais-pour-enfants.html</loc><priority>0.7</priority></url>
+  <url><loc>https://learnwithian.com/de/woerter/karneval-auf-englisch-fuer-kinder.html</loc><priority>0.7</priority></url>
+  <url><loc>https://learnwithian.com/it/parole/carnevale-in-inglese-per-bambini.html</loc><priority>0.7</priority></url>
+  <url><loc>https://learnwithian.com/es/palabras/dia-del-padre-en-ingles.html</loc><priority>0.7</priority></url>
+  <url><loc>https://learnwithian.com/pt/palavras/dia-dos-pais-em-ingles.html</loc><priority>0.7</priority></url>
+  <url><loc>https://learnwithian.com/fr/mots/fete-des-peres-en-anglais-pour-enfants.html</loc><priority>0.7</priority></url>
+  <url><loc>https://learnwithian.com/de/woerter/vatertag-auf-englisch-fuer-kinder.html</loc><priority>0.7</priority></url>
+  <url><loc>https://learnwithian.com/it/parole/festa-del-papa-in-inglese-per-bambini.html</loc><priority>0.7</priority></url>
   <url><loc>https://learnwithian.com/guides/teach-toddler-colors-in-english.html</loc><priority>0.7</priority></url>
   <url><loc>https://learnwithian.com/guides/teach-toddler-count-english.html</loc><priority>0.7</priority></url>
   <url><loc>https://learnwithian.com/guides/teach-shapes-3-year-old-english.html</loc><priority>0.7</priority></url>
@@ -1211,6 +1221,9 @@
   <url><loc>https://learnwithian.com/guides/teach-bug-garden-words-english-young-child.html</loc><priority>0.7</priority></url>
   <url><loc>https://learnwithian.com/guides/teach-child-th-sound-this-thank-you.html</loc><priority>0.7</priority></url>
   <url><loc>https://learnwithian.com/guides/teach-english-with-favorite-things-dinosaurs-princesses.html</loc><priority>0.7</priority></url>
+  <url><loc>https://learnwithian.com/guides/puppet-stuffed-animal-toddler-speak-english.html</loc><priority>0.7</priority></url>
+  <url><loc>https://learnwithian.com/guides/teach-english-pretend-play-store-restaurant.html</loc><priority>0.7</priority></url>
+  <url><loc>https://learnwithian.com/guides/keep-childs-english-going-holidays-trips.html</loc><priority>0.7</priority></url>
   <url><loc>https://learnwithian.com/es/guias/ensenar-colores-en-ingles-hijo-pequeno.html</loc><priority>0.7</priority></url>
   <url><loc>https://learnwithian.com/es/guias/ensenar-contar-ingles-nino-pequeno.html</loc><priority>0.7</priority></url>
   <url><loc>https://learnwithian.com/es/guias/ensenar-figuras-geometricas-ingles-nino-3-anos.html</loc><priority>0.7</priority></url>
@@ -1318,6 +1331,9 @@
   <url><loc>https://learnwithian.com/es/guias/ensenar-palabras-insectos-jardin-ingles-nino.html</loc><priority>0.7</priority></url>
   <url><loc>https://learnwithian.com/es/guias/ayudar-hijo-sonido-th-this-thank-you.html</loc><priority>0.7</priority></url>
   <url><loc>https://learnwithian.com/es/guias/ensenar-ingles-con-cosas-favoritas-dinosaurios-princesas.html</loc><priority>0.7</priority></url>
+  <url><loc>https://learnwithian.com/es/guias/marioneta-peluche-hijo-hablar-ingles.html</loc><priority>0.7</priority></url>
+  <url><loc>https://learnwithian.com/es/guias/ensenar-ingles-juegos-tienda-restaurante.html</loc><priority>0.7</priority></url>
+  <url><loc>https://learnwithian.com/es/guias/mantener-ingles-hijo-vacaciones-viajes.html</loc><priority>0.7</priority></url>
   <url><loc>https://learnwithian.com/pt/guias/ensinar-cores-em-ingles-filho-pequeno.html</loc><priority>0.7</priority></url>
   <url><loc>https://learnwithian.com/pt/guias/ensinar-crianca-contar-ingles.html</loc><priority>0.7</priority></url>
   <url><loc>https://learnwithian.com/pt/guias/ensinar-formas-ingles-crianca-3-anos.html</loc><priority>0.7</priority></url>
@@ -1425,6 +1441,9 @@
   <url><loc>https://learnwithian.com/pt/guias/ensinar-palavras-insetos-jardim-ingles-crianca.html</loc><priority>0.7</priority></url>
   <url><loc>https://learnwithian.com/pt/guias/ajudar-filho-som-th-this-thank-you.html</loc><priority>0.7</priority></url>
   <url><loc>https://learnwithian.com/pt/guias/ensinar-ingles-com-coisas-favoritas-dinossauros-princesas.html</loc><priority>0.7</priority></url>
+  <url><loc>https://learnwithian.com/pt/guias/fantoche-pelucia-filho-falar-ingles.html</loc><priority>0.7</priority></url>
+  <url><loc>https://learnwithian.com/pt/guias/ensinar-ingles-faz-de-conta-loja-restaurante.html</loc><priority>0.7</priority></url>
+  <url><loc>https://learnwithian.com/pt/guias/manter-ingles-filho-ferias-viagens.html</loc><priority>0.7</priority></url>
   <url><loc>https://learnwithian.com/fr/guides/apprendre-les-couleurs-en-anglais-enfant.html</loc><priority>0.7</priority></url>
   <url><loc>https://learnwithian.com/fr/guides/apprendre-a-compter-en-anglais-enfant.html</loc><priority>0.7</priority></url>
   <url><loc>https://learnwithian.com/fr/guides/apprendre-formes-geometriques-anglais-enfant-3-ans.html</loc><priority>0.7</priority></url>
@@ -1532,6 +1551,9 @@
   <url><loc>https://learnwithian.com/fr/guides/apprendre-mots-insectes-jardin-anglais-enfant.html</loc><priority>0.7</priority></url>
   <url><loc>https://learnwithian.com/fr/guides/aider-enfant-prononcer-th-anglais.html</loc><priority>0.7</priority></url>
   <url><loc>https://learnwithian.com/fr/guides/enseigner-anglais-enfant-dinosaures-princesses.html</loc><priority>0.7</priority></url>
+  <url><loc>https://learnwithian.com/fr/guides/marionnette-peluche-enfant-parler-anglais.html</loc><priority>0.7</priority></url>
+  <url><loc>https://learnwithian.com/fr/guides/apprendre-anglais-jeu-marchande-restaurant.html</loc><priority>0.7</priority></url>
+  <url><loc>https://learnwithian.com/fr/guides/garder-anglais-enfant-vacances-voyages.html</loc><priority>0.7</priority></url>
   <url><loc>https://learnwithian.com/de/ratgeber/farben-auf-englisch-beibringen-kind.html</loc><priority>0.7</priority></url>
   <url><loc>https://learnwithian.com/de/ratgeber/kleinkind-englisch-zaehlen-beibringen.html</loc><priority>0.7</priority></url>
   <url><loc>https://learnwithian.com/de/ratgeber/formen-auf-englisch-lernen-kind-3-jahre.html</loc><priority>0.7</priority></url>
@@ -1639,6 +1661,9 @@
   <url><loc>https://learnwithian.com/de/ratgeber/insekten-woerter-englisch-kind-beibringen-garten.html</loc><priority>0.7</priority></url>
   <url><loc>https://learnwithian.com/de/ratgeber/th-laut-englisch-kind-helfen-this-thank-you.html</loc><priority>0.7</priority></url>
   <url><loc>https://learnwithian.com/de/ratgeber/kindern-englisch-beibringen-dinosaurier-prinzessinnen-lieblingsthemen.html</loc><priority>0.7</priority></url>
+  <url><loc>https://learnwithian.com/de/ratgeber/handpuppe-kuscheltier-kind-englisch-sprechen.html</loc><priority>0.7</priority></url>
+  <url><loc>https://learnwithian.com/de/ratgeber/englisch-beibringen-kaufladen-restaurant-spiel.html</loc><priority>0.7</priority></url>
+  <url><loc>https://learnwithian.com/de/ratgeber/englisch-im-urlaub-mit-kind-wachhalten.html</loc><priority>0.7</priority></url>
   <url><loc>https://learnwithian.com/it/guide/insegnare-colori-in-inglese-bambino-piccolo.html</loc><priority>0.7</priority></url>
   <url><loc>https://learnwithian.com/it/guide/insegnare-a-contare-in-inglese-bambino-piccolo.html</loc><priority>0.7</priority></url>
   <url><loc>https://learnwithian.com/it/guide/insegnare-forme-geometriche-inglese-bambino-3-anni.html</loc><priority>0.7</priority></url>
@@ -1746,6 +1771,9 @@
   <url><loc>https://learnwithian.com/it/guide/insegnare-parole-insetti-giardino-inglese-bambini.html</loc><priority>0.7</priority></url>
   <url><loc>https://learnwithian.com/it/guide/come-aiutare-mio-figlio-suono-th-inglese.html</loc><priority>0.7</priority></url>
   <url><loc>https://learnwithian.com/it/guide/insegnare-inglese-con-dinosauri-e-principesse.html</loc><priority>0.7</priority></url>
+  <url><loc>https://learnwithian.com/it/guide/marionetta-peluche-bambino-parlare-inglese.html</loc><priority>0.7</priority></url>
+  <url><loc>https://learnwithian.com/it/guide/insegnare-inglese-giochi-negozio-ristorante.html</loc><priority>0.7</priority></url>
+  <url><loc>https://learnwithian.com/it/guide/mantenere-inglese-bambini-vacanze-viaggi.html</loc><priority>0.7</priority></url>
   <url><loc>https://learnwithian.com/first-100-english-words.html</loc><priority>0.8</priority></url>
   <url><loc>https://learnwithian.com/es/primeras-100-palabras-en-ingles.html</loc><priority>0.8</priority></url>
   <url><loc>https://learnwithian.com/pt/primeiras-100-palavras-em-ingles.html</loc><priority>0.8</priority></url>
@@ -1782,32 +1810,4 @@
   <url><loc>https://learnwithian.com/fr/a-propos.html</loc><priority>0.5</priority></url>
   <url><loc>https://learnwithian.com/de/ueber-uns.html</loc><priority>0.5</priority></url>
   <url><loc>https://learnwithian.com/it/chi-siamo.html</loc><priority>0.5</priority></url>
-  <url><loc>https://learnwithian.com/es/palabras/carnaval-en-ingles.html</loc><priority>0.7</priority></url>
-  <url><loc>https://learnwithian.com/pt/palavras/carnaval-em-ingles.html</loc><priority>0.7</priority></url>
-  <url><loc>https://learnwithian.com/fr/mots/carnaval-en-anglais-pour-enfants.html</loc><priority>0.7</priority></url>
-  <url><loc>https://learnwithian.com/de/woerter/karneval-auf-englisch-fuer-kinder.html</loc><priority>0.7</priority></url>
-  <url><loc>https://learnwithian.com/it/parole/carnevale-in-inglese-per-bambini.html</loc><priority>0.7</priority></url>
-  <url><loc>https://learnwithian.com/es/palabras/dia-del-padre-en-ingles.html</loc><priority>0.7</priority></url>
-  <url><loc>https://learnwithian.com/pt/palavras/dia-dos-pais-em-ingles.html</loc><priority>0.7</priority></url>
-  <url><loc>https://learnwithian.com/fr/mots/fete-des-peres-en-anglais-pour-enfants.html</loc><priority>0.7</priority></url>
-  <url><loc>https://learnwithian.com/de/woerter/vatertag-auf-englisch-fuer-kinder.html</loc><priority>0.7</priority></url>
-  <url><loc>https://learnwithian.com/it/parole/festa-del-papa-in-inglese-per-bambini.html</loc><priority>0.7</priority></url>
-  <url><loc>https://learnwithian.com/guides/puppet-stuffed-animal-toddler-speak-english.html</loc><priority>0.7</priority></url>
-  <url><loc>https://learnwithian.com/guides/teach-english-pretend-play-store-restaurant.html</loc><priority>0.7</priority></url>
-  <url><loc>https://learnwithian.com/guides/keep-childs-english-going-holidays-trips.html</loc><priority>0.7</priority></url>
-  <url><loc>https://learnwithian.com/es/guias/marioneta-peluche-hijo-hablar-ingles.html</loc><priority>0.7</priority></url>
-  <url><loc>https://learnwithian.com/es/guias/ensenar-ingles-juegos-tienda-restaurante.html</loc><priority>0.7</priority></url>
-  <url><loc>https://learnwithian.com/es/guias/mantener-ingles-hijo-vacaciones-viajes.html</loc><priority>0.7</priority></url>
-  <url><loc>https://learnwithian.com/pt/guias/fantoche-pelucia-filho-falar-ingles.html</loc><priority>0.7</priority></url>
-  <url><loc>https://learnwithian.com/pt/guias/ensinar-ingles-faz-de-conta-loja-restaurante.html</loc><priority>0.7</priority></url>
-  <url><loc>https://learnwithian.com/pt/guias/manter-ingles-filho-ferias-viagens.html</loc><priority>0.7</priority></url>
-  <url><loc>https://learnwithian.com/fr/guides/marionnette-peluche-enfant-parler-anglais.html</loc><priority>0.7</priority></url>
-  <url><loc>https://learnwithian.com/fr/guides/apprendre-anglais-jeu-marchande-restaurant.html</loc><priority>0.7</priority></url>
-  <url><loc>https://learnwithian.com/fr/guides/garder-anglais-enfant-vacances-voyages.html</loc><priority>0.7</priority></url>
-  <url><loc>https://learnwithian.com/de/ratgeber/handpuppe-kuscheltier-kind-englisch-sprechen.html</loc><priority>0.7</priority></url>
-  <url><loc>https://learnwithian.com/de/ratgeber/englisch-beibringen-kaufladen-restaurant-spiel.html</loc><priority>0.7</priority></url>
-  <url><loc>https://learnwithian.com/de/ratgeber/englisch-im-urlaub-mit-kind-wachhalten.html</loc><priority>0.7</priority></url>
-  <url><loc>https://learnwithian.com/it/guide/marionetta-peluche-bambino-parlare-inglese.html</loc><priority>0.7</priority></url>
-  <url><loc>https://learnwithian.com/it/guide/insegnare-inglese-giochi-negozio-ristorante.html</loc><priority>0.7</priority></url>
-  <url><loc>https://learnwithian.com/it/guide/mantenere-inglese-bambini-vacanze-viaggi.html</loc><priority>0.7</priority></url>
 </urlset>
