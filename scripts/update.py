@@ -173,6 +173,10 @@ def merge_seen(new):
     return allv
 
 
+_SL = ROOT / "data" / "store_links.json"
+STORE_LINKS = json.loads(_SL.read_text()) if _SL.exists() else {}  # youtube id -> {"name", "links": [{store, url}]}
+
+
 def episode_entries(allv):
     """Ordered list of episodes with products, manual data first."""
     manual = SHOP["episodes"]
@@ -190,7 +194,12 @@ def episode_entries(allv):
             eps.append({"id": v["id"], "num": m["num"], "slug": m["slug"], "title": m["title"],
                         "learn": m["learn"], "products": m["products"], "manual": True})
             continue
-        prods = group_products([l for l in v["links"] if l["url"] not in general_urls],
+        # store links the shop bot wrote in Drive (links.txt) but never put in the video description
+        extra = STORE_LINKS.get(v["id"], {})
+        have = {l["url"] for l in v["links"]}
+        extra_links = [{"label": extra.get("name", "Activity Pack"), "url": l["url"], "store": l["store"]}
+                       for l in extra.get("links", []) if l["url"] not in have]
+        prods = group_products([l for l in v["links"] + extra_links if l["url"] not in general_urls],
                                f"https://i.ytimg.com/vi/{v['id']}/mqdefault.jpg")
         title = short_title(v["title"])
         eps.append({"id": v["id"], "num": i, "slug": slugify(title), "title": title,
