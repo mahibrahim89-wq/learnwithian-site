@@ -44039,5 +44039,857 @@
     }
    ]
   }
+ },
+ {
+  "episode": "ian-s-new-year-countdown",
+  "group": "new-year",
+  "live_from": "2026-12-18",
+  "written_by": "robot",
+  "es": {
+   "slug": "ano-nuevo-en-ingles",
+   "topic": "Año Nuevo",
+   "title": "Año Nuevo en inglés para niños: 8 palabras con pronunciación | Learn with Ian",
+   "h1": "Año Nuevo en inglés para niños",
+   "desc": "Año Nuevo en inglés para niños de 2 a 6 años: 8 palabras con su significado y cómo se pronuncian, frases fáciles y un dibujo animado gratis para escucharlas.",
+   "lead": "Ocho palabras en inglés para la fiesta de Año Nuevo, con lo que significan y cómo se dicen. Lee la lista con tu hijo, mira el episodio y repitan juntos.",
+   "words": [
+    {
+     "en": "hat",
+     "tr": "sombrero",
+     "say": "jat"
+    },
+    {
+     "en": "party",
+     "tr": "fiesta",
+     "say": "PAR-ti"
+    },
+    {
+     "en": "clock",
+     "tr": "reloj",
+     "say": "clok"
+    },
+    {
+     "en": "wish",
+     "tr": "deseo",
+     "say": "uish"
+    },
+    {
+     "en": "cheers",
+     "tr": "salud (para brindar)",
+     "say": "chirs"
+    },
+    {
+     "en": "midnight",
+     "tr": "medianoche",
+     "say": "MID-nait"
+    },
+    {
+     "en": "confetti",
+     "tr": "confeti",
+     "say": "con-FE-ti"
+    },
+    {
+     "en": "fireworks",
+     "tr": "fuegos artificiales",
+     "say": "FAIR-uerks"
+    }
+   ],
+   "phrases": [
+    [
+     "I see fireworks.",
+     "Veo fuegos artificiales."
+    ],
+    [
+     "Make a wish.",
+     "Pide un deseo."
+    ],
+    [
+     "It is midnight.",
+     "Es medianoche."
+    ]
+   ],
+   "tips": [
+    "Pon un sombrero imaginario en tu cabeza y di <b>hat</b>. Tu hijo hace lo mismo y lo repite.",
+    "Mira un reloj y di <b>clock</b>. Luego levanten los vasos y digan <b>cheers</b> juntos.",
+    "No corrijas la pronunciación. Repite tú la palabra con calma y sigue jugando."
+   ],
+   "answer": "Las palabras de Año Nuevo en inglés se dicen así: <b>party</b> es fiesta, <b>clock</b> es reloj, <b>midnight</b> es medianoche y <b>fireworks</b> son los fuegos artificiales. Ian las enseña con dibujos y frases cortas, para que tu hijo las repita con calma.",
+   "faq": [
+    {
+     "q": "¿A qué edad pueden aprender estas palabras de Año Nuevo en inglés?",
+     "a": "Esta página está pensada para niños de 2 a 6 años. Los más pequeños empiezan repitiendo una o dos palabras, y los mayores ya pueden decir frases como Make a wish."
+    },
+    {
+     "q": "¿Cuántas palabras conviene enseñar al principio?",
+     "a": "Empieza con tres o cuatro, por ejemplo <b>hat</b>, <b>party</b>, <b>clock</b> y <b>cheers</b>. Cuando las reconozca sin dudar, agrega una nueva cada pocos días, sin apuro."
+    },
+    {
+     "q": "¿Cómo practico el vocabulario de Año Nuevo en inglés en casa?",
+     "a": "Jueguen a la cuenta regresiva hasta <b>midnight</b> y griten <b>cheers</b> al final. Deja que tu hijo diga una sola palabra, como <b>fireworks</b>, y celebra cada intento aunque la pronunciación no sea perfecta."
+    }
+   ]
+  },
+  "pt": {
+   "slug": "ano-novo-em-ingles",
+   "topic": "Ano Novo",
+   "title": "Ano Novo em inglês para crianças: 8 palavras com pronúncia | Learn with Ian",
+   "h1": "Ano Novo em inglês para crianças",
+   "desc": "Ano Novo em inglês para crianças de 2 a 6 anos: 8 palavras com o significado e como se pronunciam, frases fáceis e um desenho animado grátis para ouvir.",
+   "lead": "Oito palavras em inglês para a festa de Ano Novo, com o que significam e como se falam. Leia a lista com seu filho, assistam ao episódio e repitam juntos.",
+   "words": [
+    {
+     "en": "hat",
+     "tr": "chapéu",
+     "say": "rrét"
+    },
+    {
+     "en": "party",
+     "tr": "festa",
+     "say": "PÁR-ti"
+    },
+    {
+     "en": "clock",
+     "tr": "relógio",
+     "say": "clók"
+    },
+    {
+     "en": "wish",
+     "tr": "desejo",
+     "say": "uích"
+    },
+    {
+     "en": "cheers",
+     "tr": "saúde (no brinde)",
+     "say": "tchírz"
+    },
+    {
+     "en": "midnight",
+     "tr": "meia-noite",
+     "say": "MID-náit"
+    },
+    {
+     "en": "confetti",
+     "tr": "confete",
+     "say": "con-FÉ-ti"
+    },
+    {
+     "en": "fireworks",
+     "tr": "fogos de artifício",
+     "say": "FÁIR-uérks"
+    }
+   ],
+   "phrases": [
+    [
+     "I see fireworks.",
+     "Eu vejo fogos de artifício."
+    ],
+    [
+     "Make a wish.",
+     "Faça um desejo."
+    ],
+    [
+     "It is midnight.",
+     "É meia-noite."
+    ]
+   ],
+   "tips": [
+    "Coloque um chapéu imaginário na cabeça e diga <b>hat</b>. Seu filho faz o mesmo e repete.",
+    "Olhe para um relógio e diga <b>clock</b>. Depois levantem os copos e digam <b>cheers</b> juntos.",
+    "Não corrija a pronúncia. Repita a palavra com calma e continue brincando."
+   ],
+   "answer": "As palavras de Ano Novo em inglês se dizem assim: <b>party</b> é festa, <b>clock</b> é relógio, <b>midnight</b> é meia-noite e <b>fireworks</b> são os fogos de artifício. O Ian ensina com desenhos e frases curtas, para a criança repetir com calma.",
+   "faq": [
+    {
+     "q": "Com que idade a criança pode aprender essas palavras de Ano Novo em inglês?",
+     "a": "Esta página foi feita para crianças de 2 a 6 anos. Os menores começam repetindo uma ou duas palavras, e os maiores já conseguem dizer frases como Make a wish."
+    },
+    {
+     "q": "Quantas palavras devo ensinar no começo?",
+     "a": "Comece com três ou quatro, por exemplo <b>hat</b>, <b>party</b>, <b>clock</b> e <b>cheers</b>. Quando a criança reconhecer sem hesitar, acrescente uma nova a cada poucos dias, sem pressa."
+    },
+    {
+     "q": "Como praticar o vocabulário de Ano Novo em inglês em casa?",
+     "a": "Brinquem de contagem regressiva até <b>midnight</b> e gritem <b>cheers</b> no final. Deixe a criança dizer uma palavra só, como <b>fireworks</b>, e comemore cada tentativa, mesmo que a pronúncia não saia perfeita."
+    }
+   ]
+  },
+  "fr": {
+   "slug": "nouvel-an-en-anglais-pour-enfants",
+   "topic": "Nouvel An",
+   "title": "Nouvel An en anglais : 8 mots avec prononciation | Learn with Ian",
+   "h1": "Le Nouvel An en anglais pour les enfants",
+   "desc": "Le Nouvel An en anglais pour les enfants de 2 à 6 ans : 8 mots avec leur sens et leur prononciation, des phrases simples et un dessin animé gratuit.",
+   "lead": "Huit mots en anglais pour la fête du Nouvel An, avec leur sens et la façon de les dire. Lisez la liste avec votre enfant, regardez l'épisode et répétez ensemble.",
+   "words": [
+    {
+     "en": "hat",
+     "tr": "chapeau",
+     "say": "hatt"
+    },
+    {
+     "en": "party",
+     "tr": "fête",
+     "say": "PAR-ti"
+    },
+    {
+     "en": "clock",
+     "tr": "horloge",
+     "say": "clok"
+    },
+    {
+     "en": "wish",
+     "tr": "vœu",
+     "say": "ouich"
+    },
+    {
+     "en": "cheers",
+     "tr": "santé (pour trinquer)",
+     "say": "tchirz"
+    },
+    {
+     "en": "midnight",
+     "tr": "minuit",
+     "say": "MID-naït"
+    },
+    {
+     "en": "confetti",
+     "tr": "confettis",
+     "say": "kon-FÈ-ti"
+    },
+    {
+     "en": "fireworks",
+     "tr": "feux d'artifice",
+     "say": "FAÏR-ouerks"
+    }
+   ],
+   "phrases": [
+    [
+     "I see fireworks.",
+     "Je vois des feux d'artifice."
+    ],
+    [
+     "Make a wish.",
+     "Fais un vœu."
+    ],
+    [
+     "It is midnight.",
+     "Il est minuit."
+    ]
+   ],
+   "tips": [
+    "Mettez un chapeau imaginaire sur votre tête et dites <b>hat</b>. Votre enfant fait pareil et répète.",
+    "Regardez une horloge et dites <b>clock</b>. Puis levez vos verres et dites <b>cheers</b> ensemble.",
+    "Ne corrigez pas la prononciation. Répétez le mot calmement et continuez à jouer."
+   ],
+   "answer": "Voici les mots du Nouvel An en anglais : <b>party</b> veut dire fête, <b>clock</b> horloge, <b>midnight</b> minuit et <b>fireworks</b> feux d'artifice. Ian les enseigne avec des images et des phrases courtes, pour que votre enfant les répète tranquillement.",
+   "faq": [
+    {
+     "q": "À partir de quel âge les enfants peuvent-ils apprendre ces mots du Nouvel An en anglais ?",
+     "a": "Cette page est pensée pour les enfants de 2 à 6 ans. Les plus petits commencent par répéter un ou deux mots, et les plus grands peuvent déjà dire des phrases comme Make a wish."
+    },
+    {
+     "q": "Combien de mots faut-il enseigner au début ?",
+     "a": "Commencez par trois ou quatre, par exemple <b>hat</b>, <b>party</b>, <b>clock</b> et <b>cheers</b>. Quand votre enfant les reconnaît sans hésiter, ajoutez-en un nouveau tous les quelques jours, sans vous presser."
+    },
+    {
+     "q": "Comment pratiquer le vocabulaire du Nouvel An en anglais à la maison ?",
+     "a": "Jouez au compte à rebours jusqu'à <b>midnight</b> et criez <b>cheers</b> à la fin. Laissez votre enfant dire un seul mot, comme <b>fireworks</b>, et félicitez chaque essai, même si la prononciation n'est pas parfaite."
+    }
+   ]
+  },
+  "de": {
+   "slug": "neujahr-auf-englisch-fuer-kinder",
+   "topic": "Neujahr",
+   "title": "Neujahr auf Englisch: 8 Wörter mit Aussprache | Learn with Ian",
+   "h1": "Neujahr auf Englisch für Kinder",
+   "desc": "Neujahr auf Englisch für Kinder von 2 bis 6 Jahren: 8 Wörter mit Bedeutung und Aussprache, einfache Sätze und ein kostenloser Cartoon zum Anhören.",
+   "lead": "Acht englische Wörter für die Neujahrsfeier, mit Bedeutung und Aussprache. Lies die Liste mit deinem Kind, schau dir die Folge an und sprecht gemeinsam nach.",
+   "words": [
+    {
+     "en": "hat",
+     "tr": "Hut",
+     "say": "hät"
+    },
+    {
+     "en": "party",
+     "tr": "Feier",
+     "say": "PAR-ti"
+    },
+    {
+     "en": "clock",
+     "tr": "Uhr",
+     "say": "klok"
+    },
+    {
+     "en": "wish",
+     "tr": "Wunsch",
+     "say": "wisch"
+    },
+    {
+     "en": "cheers",
+     "tr": "Prost (beim Anstoßen)",
+     "say": "tschirs"
+    },
+    {
+     "en": "midnight",
+     "tr": "Mitternacht",
+     "say": "MID-nait"
+    },
+    {
+     "en": "confetti",
+     "tr": "Konfetti",
+     "say": "kon-FE-ti"
+    },
+    {
+     "en": "fireworks",
+     "tr": "Feuerwerk",
+     "say": "FAI-er-wörks"
+    }
+   ],
+   "phrases": [
+    [
+     "I see fireworks.",
+     "Ich sehe ein Feuerwerk."
+    ],
+    [
+     "Make a wish.",
+     "Wünsch dir etwas."
+    ],
+    [
+     "It is midnight.",
+     "Es ist Mitternacht."
+    ]
+   ],
+   "tips": [
+    "Setz dir einen eingebildeten Hut auf den Kopf und sag <b>hat</b>. Dein Kind macht es nach und wiederholt das Wort.",
+    "Schau auf eine Uhr und sag <b>clock</b>. Dann hebt ihr die Gläser und sagt zusammen <b>cheers</b>.",
+    "Verbessere die Aussprache nicht. Sag das Wort noch einmal in Ruhe vor und spielt weiter."
+   ],
+   "answer": "Die Neujahrswörter auf Englisch sagt man so: <b>party</b> ist die Feier, <b>clock</b> ist die Uhr, <b>midnight</b> ist die Mitternacht und <b>fireworks</b> ist das Feuerwerk. Ian zeigt sie mit Bildern und kurzen Sätzen, damit dein Kind sie in Ruhe nachsprechen kann.",
+   "faq": [
+    {
+     "q": "Ab welchem Alter können Kinder diese Neujahrswörter auf Englisch lernen?",
+     "a": "Diese Seite ist für Kinder von 2 bis 6 Jahren gedacht. Die Kleinsten wiederholen zuerst ein oder zwei Wörter, die Größeren können schon Sätze sagen wie Make a wish."
+    },
+    {
+     "q": "Wie viele Wörter sollte ich am Anfang beibringen?",
+     "a": "Fang mit drei oder vier an, zum Beispiel <b>hat</b>, <b>party</b>, <b>clock</b> und <b>cheers</b>. Wenn dein Kind sie sicher erkennt, nimm alle paar Tage ein neues Wort dazu, ganz ohne Eile."
+    },
+    {
+     "q": "Wie übe ich den Neujahrswortschatz auf Englisch zu Hause?",
+     "a": "Zählt zusammen rückwärts bis <b>midnight</b> und ruft am Ende <b>cheers</b>. Lass dein Kind ein einzelnes Wort sagen, zum Beispiel <b>fireworks</b>, und freu dich über jeden Versuch, auch wenn die Aussprache nicht perfekt ist."
+    }
+   ]
+  },
+  "it": {
+   "slug": "capodanno-in-inglese-per-bambini",
+   "topic": "Capodanno",
+   "title": "Capodanno in inglese per bambini: 8 parole | Learn with Ian",
+   "h1": "Capodanno in inglese per bambini",
+   "desc": "Capodanno in inglese per bambini da 2 a 6 anni: 8 parole con significato e pronuncia, frasi facili e un cartone animato gratis per ascoltarle.",
+   "lead": "Otto parole in inglese per la festa di Capodanno, con il loro significato e il modo in cui si dicono. Leggi la lista con il tuo bambino, guarda l'episodio e ripetete insieme.",
+   "words": [
+    {
+     "en": "hat",
+     "tr": "cappello",
+     "say": "het"
+    },
+    {
+     "en": "party",
+     "tr": "festa",
+     "say": "PAR-ti"
+    },
+    {
+     "en": "clock",
+     "tr": "orologio",
+     "say": "clok"
+    },
+    {
+     "en": "wish",
+     "tr": "desiderio",
+     "say": "uish"
+    },
+    {
+     "en": "cheers",
+     "tr": "salute (quando si brinda)",
+     "say": "ciirs"
+    },
+    {
+     "en": "midnight",
+     "tr": "mezzanotte",
+     "say": "MID-nait"
+    },
+    {
+     "en": "confetti",
+     "tr": "coriandoli",
+     "say": "con-FE-ti"
+    },
+    {
+     "en": "fireworks",
+     "tr": "fuochi d'artificio",
+     "say": "FAIER-uerks"
+    }
+   ],
+   "phrases": [
+    [
+     "I see fireworks.",
+     "Vedo i fuochi d'artificio."
+    ],
+    [
+     "Make a wish.",
+     "Esprimi un desiderio."
+    ],
+    [
+     "It is midnight.",
+     "È mezzanotte."
+    ]
+   ],
+   "tips": [
+    "Metti in testa un cappello immaginario e di' <b>hat</b>. Il tuo bambino fa lo stesso e lo ripete.",
+    "Guarda un orologio e di' <b>clock</b>. Poi alzate i bicchieri e dite <b>cheers</b> insieme.",
+    "Non correggere la pronuncia. Ripeti tu la parola con calma e continua a giocare."
+   ],
+   "answer": "Le parole di Capodanno in inglese si dicono così: <b>party</b> è festa, <b>clock</b> è orologio, <b>midnight</b> è mezzanotte e <b>fireworks</b> sono i fuochi d'artificio. Ian le insegna con disegni e frasi brevi, così il tuo bambino le ripete con calma.",
+   "faq": [
+    {
+     "q": "A che età si possono imparare queste parole di Capodanno in inglese?",
+     "a": "Questa pagina è pensata per bambini da 2 a 6 anni. I più piccoli iniziano ripetendo una o due parole, mentre i più grandi riescono già a dire frasi come Make a wish."
+    },
+    {
+     "q": "Quante parole conviene insegnare all'inizio?",
+     "a": "Comincia con tre o quattro, per esempio <b>hat</b>, <b>party</b>, <b>clock</b> e <b>cheers</b>. Quando le riconosce senza esitare, aggiungine una nuova ogni pochi giorni, senza fretta."
+    },
+    {
+     "q": "Come posso far praticare a casa il vocabolario di Capodanno in inglese?",
+     "a": "Giocate al conto alla rovescia fino a <b>midnight</b> e gridate <b>cheers</b> alla fine. Lascia che il tuo bambino dica una sola parola, come <b>fireworks</b>, e festeggia ogni tentativo, anche se la pronuncia non è perfetta."
+    }
+   ]
+  }
+ },
+ {
+  "episode": "ian-s-toast-and-jam",
+  "group": "restaurant",
+  "live_from": "2026-12-18",
+  "written_by": "robot",
+  "es": {
+   "slug": "restaurante-en-ingles",
+   "topic": "Restaurante",
+   "title": "Restaurante en inglés para niños: 8 palabras con pronunciación | Learn with Ian",
+   "h1": "Restaurante en inglés para niños",
+   "desc": "El restaurante en inglés para niños de 2 a 6 años: 8 palabras con su significado y cómo se pronuncian, frases fáciles y un dibujo animado gratis para escucharlas.",
+   "lead": "Ocho palabras en inglés para hablar del restaurante, con lo que significan y cómo se dicen. Léanlas juntos, miren el episodio y repitan con calma.",
+   "words": [
+    {
+     "en": "pizza",
+     "tr": "pizza",
+     "say": "PIT-sa"
+    },
+    {
+     "en": "soup",
+     "tr": "sopa",
+     "say": "sup"
+    },
+    {
+     "en": "menu",
+     "tr": "menú",
+     "say": "MEN-iu"
+    },
+    {
+     "en": "chef",
+     "tr": "chef, cocinero",
+     "say": "shef"
+    },
+    {
+     "en": "waiter",
+     "tr": "mesero",
+     "say": "UEI-ter"
+    },
+    {
+     "en": "napkin",
+     "tr": "servilleta",
+     "say": "NAP-kin"
+    },
+    {
+     "en": "order",
+     "tr": "pedir",
+     "say": "OR-der"
+    },
+    {
+     "en": "bill",
+     "tr": "cuenta",
+     "say": "bil"
+    }
+   ],
+   "phrases": [
+    [
+     "I want pizza, please.",
+     "Quiero pizza, por favor."
+    ],
+    [
+     "The waiter has the menu.",
+     "El mesero tiene el menú."
+    ],
+    [
+     "The bill, please.",
+     "La cuenta, por favor."
+    ]
+   ],
+   "tips": [
+    "Jueguen al restaurante en casa. Tu hijo es el <b>waiter</b> y tú pides la comida.",
+    "Cuando coman, di <b>soup</b> o <b>pizza</b> y deja que tu hijo repita la palabra.",
+    "No corrijas la pronunciación. Repite tú la palabra con calma y sigue jugando."
+   ],
+   "answer": "En un restaurante, el <b>menu</b> es el menú, el <b>waiter</b> es el mesero, el <b>chef</b> cocina y la <b>bill</b> es la cuenta. Ian enseña estas palabras con dibujos y frases cortas, para que tu hijo las repita con calma.",
+   "faq": [
+    {
+     "q": "¿A qué edad pueden aprender palabras del restaurante en inglés?",
+     "a": "Esta página está pensada para niños de 2 a 6 años. Los más pequeños repiten una palabra como <b>pizza</b> o <b>soup</b>, y los mayores ya pueden decir frases como I want pizza, please."
+    },
+    {
+     "q": "¿Cuántas palabras conviene enseñar al principio?",
+     "a": "Empieza con dos o tres, por ejemplo <b>pizza</b>, <b>soup</b> y <b>menu</b>. Cuando tu hijo las diga sin dudar, agrega una nueva cada pocos días, sin apuro."
+    },
+    {
+     "q": "¿Cómo practico estas palabras en casa?",
+     "a": "Jueguen a ser <b>waiter</b> y cliente a la hora de la comida. Deja que tu hijo responda con una sola palabra y celebra cada intento, aunque la pronunciación no sea perfecta."
+    }
+   ]
+  },
+  "pt": {
+   "slug": "restaurante-em-ingles",
+   "topic": "Restaurante",
+   "title": "Restaurante em inglês para crianças: 8 palavras com pronúncia | Learn with Ian",
+   "h1": "Restaurante em inglês para crianças",
+   "desc": "O restaurante em inglês para crianças de 2 a 6 anos: 8 palavras com o significado e como se pronunciam, frases fáceis e um desenho animado grátis para ouvir.",
+   "lead": "Oito palavras em inglês para falar do restaurante, com o que significam e como se falam. Leiam juntos, assistam ao episódio e repitam com calma.",
+   "words": [
+    {
+     "en": "pizza",
+     "tr": "pizza",
+     "say": "PIT-sa"
+    },
+    {
+     "en": "soup",
+     "tr": "sopa",
+     "say": "sup"
+    },
+    {
+     "en": "menu",
+     "tr": "cardápio",
+     "say": "MÉN-iu"
+    },
+    {
+     "en": "chef",
+     "tr": "chef, cozinheiro",
+     "say": "chéf"
+    },
+    {
+     "en": "waiter",
+     "tr": "garçom",
+     "say": "UÉI-ter"
+    },
+    {
+     "en": "napkin",
+     "tr": "guardanapo",
+     "say": "NÉP-kin"
+    },
+    {
+     "en": "order",
+     "tr": "pedir",
+     "say": "ÓR-der"
+    },
+    {
+     "en": "bill",
+     "tr": "conta",
+     "say": "bil"
+    }
+   ],
+   "phrases": [
+    [
+     "I want pizza, please.",
+     "Eu quero pizza, por favor."
+    ],
+    [
+     "The waiter has the menu.",
+     "O garçom tem o cardápio."
+    ],
+    [
+     "The bill, please.",
+     "A conta, por favor."
+    ]
+   ],
+   "tips": [
+    "Brinquem de restaurante em casa. Seu filho é o <b>waiter</b> e você faz o pedido.",
+    "Na hora de comer, fale <b>soup</b> ou <b>pizza</b> e deixe seu filho repetir a palavra.",
+    "Não corrija a pronúncia. Repita a palavra com calma e continue brincando."
+   ],
+   "answer": "Em um restaurante, o <b>menu</b> é o cardápio, o <b>waiter</b> é o garçom, o <b>chef</b> cozinha e a <b>bill</b> é a conta. O Ian ensina essas palavras com desenhos e frases curtas, para a criança repetir com calma.",
+   "faq": [
+    {
+     "q": "Com que idade a criança pode aprender palavras do restaurante em inglês?",
+     "a": "Esta página foi feita para crianças de 2 a 6 anos. Os menores repetem uma palavra como <b>pizza</b> ou <b>soup</b>, e os maiores já conseguem dizer frases como I want pizza, please."
+    },
+    {
+     "q": "Quantas palavras devo ensinar no começo?",
+     "a": "Comece com duas ou três, por exemplo <b>pizza</b>, <b>soup</b> e <b>menu</b>. Quando a criança disser sem hesitar, acrescente uma nova a cada poucos dias, sem pressa."
+    },
+    {
+     "q": "Como praticar essas palavras em casa?",
+     "a": "Brinquem de <b>waiter</b> e cliente na hora da refeição. Deixe a criança responder com uma palavra só e comemore cada tentativa, mesmo que a pronúncia não saia perfeita."
+    }
+   ]
+  },
+  "fr": {
+   "slug": "restaurant-en-anglais-pour-enfants",
+   "topic": "Restaurant",
+   "title": "Restaurant en anglais : 8 mots et prononciation | Learn with Ian",
+   "h1": "Restaurant en anglais pour enfants",
+   "desc": "Le restaurant en anglais pour les enfants de 2 à 6 ans : 8 mots avec leur sens et leur prononciation, des phrases faciles et un dessin animé gratuit.",
+   "lead": "Huit mots en anglais pour parler du restaurant, avec leur sens et leur prononciation. Lisez-les ensemble, regardez l'épisode et répétez calmement.",
+   "words": [
+    {
+     "en": "pizza",
+     "tr": "pizza",
+     "say": "PIT-sa"
+    },
+    {
+     "en": "soup",
+     "tr": "soupe",
+     "say": "soup"
+    },
+    {
+     "en": "menu",
+     "tr": "menu, carte",
+     "say": "MÈN-iou"
+    },
+    {
+     "en": "chef",
+     "tr": "chef, cuisinier",
+     "say": "chèf"
+    },
+    {
+     "en": "waiter",
+     "tr": "serveur",
+     "say": "OUÉ-teur"
+    },
+    {
+     "en": "napkin",
+     "tr": "serviette",
+     "say": "NAP-kine"
+    },
+    {
+     "en": "order",
+     "tr": "commander",
+     "say": "OR-deur"
+    },
+    {
+     "en": "bill",
+     "tr": "addition",
+     "say": "bil"
+    }
+   ],
+   "phrases": [
+    [
+     "I want pizza, please.",
+     "Je veux une pizza, s'il vous plaît."
+    ],
+    [
+     "The waiter has the menu.",
+     "Le serveur a le menu."
+    ],
+    [
+     "The bill, please.",
+     "L'addition, s'il vous plaît."
+    ]
+   ],
+   "tips": [
+    "Jouez au restaurant à la maison. Votre enfant est le <b>waiter</b> et vous commandez le repas.",
+    "Pendant le repas, dites <b>soup</b> ou <b>pizza</b> et laissez votre enfant répéter le mot.",
+    "Ne corrigez pas la prononciation. Répétez le mot calmement et continuez à jouer."
+   ],
+   "answer": "Au restaurant, le <b>menu</b> est la carte, le <b>waiter</b> est le serveur, le <b>chef</b> cuisine et la <b>bill</b> est l'addition. Ian enseigne ces mots avec des images et des phrases courtes, pour que votre enfant les répète calmement.",
+   "faq": [
+    {
+     "q": "À partir de quel âge peut-on apprendre les mots du restaurant en anglais ?",
+     "a": "Cette page est pensée pour les enfants de 2 à 6 ans. Les plus petits répètent un mot comme <b>pizza</b> ou <b>soup</b>, et les plus grands peuvent déjà dire des phrases comme I want pizza, please."
+    },
+    {
+     "q": "Combien de mots faut-il enseigner au début ?",
+     "a": "Commencez par deux ou trois, par exemple <b>pizza</b>, <b>soup</b> et <b>menu</b>. Quand votre enfant les dit sans hésiter, ajoutez un nouveau mot tous les quelques jours, sans vous presser."
+    },
+    {
+     "q": "Comment pratiquer ces mots à la maison ?",
+     "a": "Jouez au <b>waiter</b> et au client à l'heure du repas. Laissez votre enfant répondre avec un seul mot et félicitez chaque essai, même si la prononciation n'est pas parfaite."
+    }
+   ]
+  },
+  "de": {
+   "slug": "restaurant-auf-englisch-fuer-kinder",
+   "topic": "Restaurant",
+   "title": "Restaurant auf Englisch: 8 Wörter mit Aussprache | Learn with Ian",
+   "h1": "Restaurant auf Englisch für Kinder",
+   "desc": "Restaurant auf Englisch für Kinder von 2 bis 6 Jahren: 8 Wörter mit Bedeutung und Aussprache, einfache Sätze und ein kostenloser Cartoon zum Anhören.",
+   "lead": "Acht englische Wörter rund ums Restaurant, mit Bedeutung und Aussprache. Lies sie gemeinsam mit deinem Kind, schau dir die Folge an und sprecht die Wörter in Ruhe nach.",
+   "words": [
+    {
+     "en": "pizza",
+     "tr": "Pizza",
+     "say": "PIEH-tsa"
+    },
+    {
+     "en": "soup",
+     "tr": "Suppe",
+     "say": "suhp"
+    },
+    {
+     "en": "menu",
+     "tr": "Speisekarte",
+     "say": "MEN-ju"
+    },
+    {
+     "en": "chef",
+     "tr": "Koch, Küchenchef",
+     "say": "schef"
+    },
+    {
+     "en": "waiter",
+     "tr": "Kellner",
+     "say": "WEI-ta"
+    },
+    {
+     "en": "napkin",
+     "tr": "Serviette",
+     "say": "NÄP-kin"
+    },
+    {
+     "en": "order",
+     "tr": "bestellen",
+     "say": "OR-da"
+    },
+    {
+     "en": "bill",
+     "tr": "Rechnung",
+     "say": "bil"
+    }
+   ],
+   "phrases": [
+    [
+     "I want pizza, please.",
+     "Ich möchte Pizza, bitte."
+    ],
+    [
+     "The waiter has the menu.",
+     "Der Kellner hat die Speisekarte."
+    ],
+    [
+     "The bill, please.",
+     "Die Rechnung, bitte."
+    ]
+   ],
+   "tips": [
+    "Spielt zu Hause Restaurant. Dein Kind ist der <b>waiter</b> und du bestellst das Essen.",
+    "Sag beim Essen <b>soup</b> oder <b>pizza</b> und lass dein Kind das Wort nachsprechen.",
+    "Verbessere die Aussprache nicht. Sprich das Wort selbst noch einmal in Ruhe und spielt einfach weiter."
+   ],
+   "answer": "Im Restaurant ist die <b>menu</b> die Speisekarte, der <b>waiter</b> ist der Kellner, der <b>chef</b> kocht und die <b>bill</b> ist die Rechnung. Ian zeigt diese Wörter mit Bildern und kurzen Sätzen, damit dein Kind sie in Ruhe nachsprechen kann.",
+   "faq": [
+    {
+     "q": "Ab welchem Alter können Kinder Wörter rund ums Restaurant auf Englisch lernen?",
+     "a": "Diese Seite ist für Kinder von 2 bis 6 Jahren gedacht. Die Kleinsten sprechen ein Wort wie <b>pizza</b> oder <b>soup</b> nach, die Größeren können schon Sätze sagen wie I want pizza, please."
+    },
+    {
+     "q": "Wie viele Wörter sollte ich am Anfang beibringen?",
+     "a": "Fang mit zwei oder drei an, zum Beispiel <b>pizza</b>, <b>soup</b> und <b>menu</b>. Wenn dein Kind sie ohne Zögern sagt, nimm alle paar Tage ein neues dazu, ganz ohne Eile."
+    },
+    {
+     "q": "Wie übe ich diese Wörter zu Hause?",
+     "a": "Spielt zur Essenszeit <b>waiter</b> und Gast. Lass dein Kind mit einem einzigen Wort antworten und freu dich über jeden Versuch, auch wenn die Aussprache nicht perfekt ist."
+    }
+   ]
+  },
+  "it": {
+   "slug": "ristorante-in-inglese-per-bambini",
+   "topic": "Ristorante",
+   "title": "Ristorante in inglese per bambini: 8 parole | Learn with Ian",
+   "h1": "Ristorante in inglese per bambini",
+   "desc": "Il ristorante in inglese per bambini da 2 a 6 anni: 8 parole con significato e pronuncia, frasi facili e un cartone animato gratis per ascoltarle.",
+   "lead": "Otto parole in inglese per parlare del ristorante, con il loro significato e come si pronunciano. Leggile con il tuo bambino, guarda l'episodio e ripetile con calma.",
+   "words": [
+    {
+     "en": "pizza",
+     "tr": "pizza",
+     "say": "PIT-sa"
+    },
+    {
+     "en": "soup",
+     "tr": "zuppa",
+     "say": "sup"
+    },
+    {
+     "en": "menu",
+     "tr": "menù",
+     "say": "MEN-iu"
+    },
+    {
+     "en": "chef",
+     "tr": "chef, cuoco",
+     "say": "scef"
+    },
+    {
+     "en": "waiter",
+     "tr": "cameriere",
+     "say": "UEI-ter"
+    },
+    {
+     "en": "napkin",
+     "tr": "tovagliolo",
+     "say": "NAP-kin"
+    },
+    {
+     "en": "order",
+     "tr": "ordinare",
+     "say": "OR-der"
+    },
+    {
+     "en": "bill",
+     "tr": "conto",
+     "say": "bil"
+    }
+   ],
+   "phrases": [
+    [
+     "I want pizza, please.",
+     "Voglio la pizza, per favore."
+    ],
+    [
+     "The waiter has the menu.",
+     "Il cameriere ha il menù."
+    ],
+    [
+     "The bill, please.",
+     "Il conto, per favore."
+    ]
+   ],
+   "tips": [
+    "Gioca al ristorante in casa. Tuo figlio fa il <b>waiter</b> e tu ordini il cibo.",
+    "Quando mangiate, di' <b>soup</b> o <b>pizza</b> e lascia che tuo figlio ripeta la parola.",
+    "Non correggere la pronuncia. Ripeti tu la parola con calma e continua a giocare."
+   ],
+   "answer": "In un ristorante, il <b>menu</b> è il menù, il <b>waiter</b> è il cameriere, il <b>chef</b> cucina e la <b>bill</b> è il conto. Ian insegna queste parole con disegni e frasi brevi, così tuo figlio le ripete con calma.",
+   "faq": [
+    {
+     "q": "A che età si possono imparare le parole del ristorante in inglese?",
+     "a": "Questa pagina è pensata per bambini da 2 a 6 anni. I più piccoli ripetono una parola come <b>pizza</b> o <b>soup</b>, mentre i più grandi sanno già dire frasi come I want pizza, please."
+    },
+    {
+     "q": "Quante parole conviene insegnare all'inizio?",
+     "a": "Parti da due o tre, per esempio <b>pizza</b>, <b>soup</b> e <b>menu</b>. Quando tuo figlio le dice senza esitare, aggiungine una nuova ogni pochi giorni, senza fretta."
+    },
+    {
+     "q": "Come posso praticare queste parole a casa?",
+     "a": "Gioca a fare il <b>waiter</b> e il cliente all'ora dei pasti. Lascia che tuo figlio risponda con una sola parola e festeggia ogni tentativo, anche se la pronuncia non è perfetta."
+    }
+   ]
+  }
  }
 ]

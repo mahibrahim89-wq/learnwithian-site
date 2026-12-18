@@ -125,7 +125,9 @@
   "Pelo y peluquería": "Cheveux et coiffure",
   "Tránsito y señales": "Circulation et panneaux",
   "Carnaval": "Carnaval",
-  "Día del Padre": "Fête des pères"
+  "Día del Padre": "Fête des pères",
+  "Año Nuevo": "Nouvel An",
+  "Restaurante": "Restaurant"
  },
  "de": {
   "Colores": "Farben",
@@ -253,7 +255,9 @@
   "Tránsito y señales": "Verkehr und Schilder",
   "Pelo y peluquería": "Haare und Friseur",
   "Carnaval": "Karneval",
-  "Día del Padre": "Vatertag"
+  "Día del Padre": "Vatertag",
+  "Restaurante": "Restaurant",
+  "Año Nuevo": "Neujahr"
  },
  "it": {
   "Colores": "Colori",
@@ -381,6 +385,8 @@
   "Tránsito y señales": "Strada e segnali",
   "Pelo y peluquería": "Capelli e parrucchiere",
   "Día del Padre": "Festa del papà",
-  "Carnaval": "Carnevale"
+  "Carnaval": "Carnevale",
+  "Año Nuevo": "Capodanno",
+  "Restaurante": "Ristorante"
  }
 }

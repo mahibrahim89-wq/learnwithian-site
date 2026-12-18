@@ -1319,5 +1319,215 @@
   "evidence": "google",
   "es": "restaurante",
   "pt": "restaurante"
+ },
+ {
+  "id": "washing-hands",
+  "name": {
+   "en": "Washing Hands"
+  },
+  "words": [
+   "soap",
+   "water",
+   "towel",
+   "hands",
+   "sink",
+   "bubbles",
+   "clean",
+   "tissue"
+  ],
+  "by": "auto",
+  "added": "2026-12-18",
+  "evidence": "google",
+  "es": "lavarse las manos",
+  "pt": "lavar as mãos"
+ },
+ {
+  "id": "fire-station",
+  "name": {
+   "en": "Fire Station"
+  },
+  "words": [
+   "firefighter",
+   "fire truck",
+   "hose",
+   "helmet",
+   "ladder",
+   "siren",
+   "fire",
+   "water"
+  ],
+  "by": "auto",
+  "added": "2026-12-18",
+  "evidence": "google",
+  "es": "bomberos",
+  "pt": "bombeiros"
+ },
+ {
+  "id": "lunch-and-dinner",
+  "name": {
+   "en": "Lunch and Dinner"
+  },
+  "words": [
+   "rice",
+   "beans",
+   "soup",
+   "chicken",
+   "fish",
+   "pasta",
+   "salad",
+   "potato"
+  ],
+  "by": "auto",
+  "added": "2026-12-18",
+  "evidence": "google",
+  "es": "almuerzo y cena",
+  "pt": "almoço e jantar"
+ },
+ {
+  "id": "textures",
+  "name": {
+   "en": "Textures"
+  },
+  "words": [
+   "soft",
+   "hard",
+   "rough",
+   "smooth",
+   "sticky",
+   "wet",
+   "dry",
+   "fluffy"
+  ],
+  "by": "auto",
+  "added": "2026-12-18",
+  "evidence": "google",
+  "es": "texturas",
+  "pt": "texturas"
+ },
+ {
+  "id": "crafts",
+  "name": {
+   "en": "Crafts"
+  },
+  "words": [
+   "paper",
+   "scissors",
+   "glue",
+   "ribbon",
+   "glitter",
+   "tape",
+   "string",
+   "clay"
+  ],
+  "by": "auto",
+  "added": "2026-12-18",
+  "evidence": "google",
+  "es": "manualidades",
+  "pt": "trabalhos manuais"
+ },
+ {
+  "id": "post-office",
+  "name": {
+   "en": "Post Office"
+  },
+  "words": [
+   "letter",
+   "stamp",
+   "mailbox",
+   "envelope",
+   "package",
+   "postman",
+   "mail",
+   "address"
+  ],
+  "by": "auto",
+  "added": "2026-12-18",
+  "evidence": "google",
+  "es": "correo",
+  "pt": "correio"
+ },
+ {
+  "id": "money",
+  "name": {
+   "en": "Money"
+  },
+  "words": [
+   "money",
+   "coin",
+   "wallet",
+   "piggy bank",
+   "purse",
+   "shop",
+   "price",
+   "cash"
+  ],
+  "by": "auto",
+  "added": "2026-12-18",
+  "evidence": "google",
+  "es": "dinero",
+  "pt": "dinheiro"
+ },
+ {
+  "id": "clock-and-time",
+  "name": {
+   "en": "Clock and Time"
+  },
+  "words": [
+   "clock",
+   "watch",
+   "hour",
+   "minute",
+   "time",
+   "alarm",
+   "early",
+   "late"
+  ],
+  "by": "auto",
+  "added": "2026-12-18",
+  "evidence": "google",
+  "es": "el reloj y la hora",
+  "pt": "o relógio e as horas"
+ },
+ {
+  "id": "dairy-and-eggs",
+  "name": {
+   "en": "Dairy and Eggs"
+  },
+  "words": [
+   "milk",
+   "cheese",
+   "butter",
+   "yogurt",
+   "egg",
+   "cream",
+   "cow",
+   "ice cream"
+  ],
+  "by": "auto",
+  "added": "2026-12-18",
+  "evidence": "google",
+  "es": "lácteos y huevos",
+  "pt": "laticínios e ovos"
+ },
+ {
+  "id": "bags-and-accessories",
+  "name": {
+   "en": "Bags and Accessories"
+  },
+  "words": [
+   "bag",
+   "backpack",
+   "hat",
+   "glasses",
+   "scarf",
+   "umbrella",
+   "watch",
+   "necklace"
+  ],
+  "by": "auto",
+  "added": "2026-12-18",
+  "evidence": "google",
+  "es": "accesorios",
+  "pt": "acessórios"
  }
 ]
