@@ -348,7 +348,12 @@
   "pages:cold-day-activities-for-toddlers-at-home": "4676d21bbd5ef347",
   "words:ian-s-cozy-day:dia-acogedor-en-ingles": "e4805c2635d4458e",
   "guides:play-simon-says-in-english": "7f42cbc54baa9747",
-  "guides:teach-i-can-and-i-cant": "4460e4fa7cb634b5"
+  "guides:teach-i-can-and-i-cant": "4460e4fa7cb634b5",
+  "words:ian-s-vehicle-day:correo-en-ingles": "d62cb4ca2df31751",
+  "words:ian-s-drawing-day:manualidades-en-ingles": "fc1847c491bfcdc4",
+  "guides:teach-this-that-here-there": "4da20a83f6b81485",
+  "guides:teach-he-and-she": "25172947f848b571",
+  "guides:teach-more-all-done-again": "19c68b3d7b054408"
  },
  "de": {
   "ui:extras_nav": "48e3c518b20b396f",
@@ -699,7 +704,12 @@
   "guides:teach-music-and-instrument-words": "bdbc40a4c2c8c5ae",
   "pages:cold-day-activities-for-toddlers-at-home": "4676d21bbd5ef347",
   "guides:play-simon-says-in-english": "7f42cbc54baa9747",
-  "guides:teach-i-can-and-i-cant": "4460e4fa7cb634b5"
+  "guides:teach-i-can-and-i-cant": "4460e4fa7cb634b5",
+  "guides:teach-this-that-here-there": "4da20a83f6b81485",
+  "words:ian-s-drawing-day:manualidades-en-ingles": "fc1847c491bfcdc4",
+  "words:ian-s-vehicle-day:correo-en-ingles": "d62cb4ca2df31751",
+  "guides:teach-he-and-she": "25172947f848b571",
+  "guides:teach-more-all-done-again": "19c68b3d7b054408"
  },
  "it": {
   "_fails": {},
@@ -1050,6 +1060,11 @@
   "guides:teach-music-and-instrument-words": "bdbc40a4c2c8c5ae",
   "pages:cold-day-activities-for-toddlers-at-home": "4676d21bbd5ef347",
   "guides:play-simon-says-in-english": "7f42cbc54baa9747",
-  "guides:teach-i-can-and-i-cant": "4460e4fa7cb634b5"
+  "guides:teach-i-can-and-i-cant": "4460e4fa7cb634b5",
+  "guides:teach-this-that-here-there": "4da20a83f6b81485",
+  "words:ian-s-drawing-day:manualidades-en-ingles": "fc1847c491bfcdc4",
+  "guides:teach-he-and-she": "25172947f848b571",
+  "words:ian-s-vehicle-day:correo-en-ingles": "d62cb4ca2df31751",
+  "guides:teach-more-all-done-again": "19c68b3d7b054408"
  }
 }

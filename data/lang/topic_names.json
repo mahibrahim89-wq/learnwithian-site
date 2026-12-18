@@ -132,7 +132,9 @@
   "Estación de bomberos": "Caserne de pompiers",
   "Texturas": "Textures",
   "Almuerzo y cena": "Déjeuner et dîner",
-  "Día acogedor": "Journée douillette"
+  "Día acogedor": "Journée douillette",
+  "El correo": "Le courrier",
+  "Manualidades": "Bricolage"
  },
  "de": {
   "Colores": "Farben",
@@ -267,7 +269,9 @@
   "Lavarse las manos": "Hände waschen",
   "Almuerzo y cena": "Mittagessen und Abendessen",
   "Texturas": "Texturen",
-  "Día acogedor": "Gemütlicher Tag"
+  "Día acogedor": "Gemütlicher Tag",
+  "Manualidades": "Basteln",
+  "El correo": "Die Post"
  },
  "it": {
   "Colores": "Colori",
@@ -402,6 +406,8 @@
   "Estación de bomberos": "Caserma dei pompieri",
   "Almuerzo y cena": "Pranzo e cena",
   "Día acogedor": "Giornata accogliente",
-  "Texturas": "Texture"
+  "Texturas": "Texture",
+  "Manualidades": "Lavoretti",
+  "El correo": "La posta"
  }
 }

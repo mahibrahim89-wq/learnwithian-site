@@ -46963,5 +46963,857 @@
     }
    ]
   }
+ },
+ {
+  "episode": "ian-s-drawing-day",
+  "group": "crafts",
+  "live_from": "2026-12-19",
+  "written_by": "robot",
+  "es": {
+   "slug": "manualidades-en-ingles",
+   "topic": "Manualidades",
+   "title": "Manualidades en inglés para niños: 8 palabras con pronunciación | Learn with Ian",
+   "h1": "Manualidades en inglés para niños",
+   "desc": "Manualidades en inglés para niños de 2 a 6 años: 8 palabras con su significado y cómo se pronuncian, frases fáciles y un dibujo animado gratis para escucharlas.",
+   "lead": "Ocho palabras de manualidades en inglés, con lo que significan y cómo se dicen. Lee la lista con tu hijo, mira el episodio y repitan juntos.",
+   "words": [
+    {
+     "en": "paper",
+     "tr": "papel",
+     "say": "PEI-per"
+    },
+    {
+     "en": "glue",
+     "tr": "pegamento",
+     "say": "glu"
+    },
+    {
+     "en": "tape",
+     "tr": "cinta adhesiva",
+     "say": "teip"
+    },
+    {
+     "en": "string",
+     "tr": "hilo",
+     "say": "string"
+    },
+    {
+     "en": "scissors",
+     "tr": "tijeras",
+     "say": "SI-sers"
+    },
+    {
+     "en": "ribbon",
+     "tr": "listón",
+     "say": "RI-bon"
+    },
+    {
+     "en": "glitter",
+     "tr": "brillantina",
+     "say": "GLI-ter"
+    },
+    {
+     "en": "clay",
+     "tr": "arcilla",
+     "say": "clei"
+    }
+   ],
+   "phrases": [
+    [
+     "I cut the paper.",
+     "Corto el papel."
+    ],
+    [
+     "I need glue.",
+     "Necesito pegamento."
+    ],
+    [
+     "Tie the ribbon.",
+     "Ata el listón."
+    ]
+   ],
+   "tips": [
+    "Di la palabra en inglés y haz el gesto. Con <b>scissors</b>, corta el aire con los dedos.",
+    "Cuando tu hijo dibuje o juegue con papel, di <b>paper</b> y deja que lo repita.",
+    "No corrijas la pronunciación. Repite tú la palabra con calma y sigue jugando."
+   ],
+   "answer": "Las manualidades en inglés se dicen así: <b>paper</b> es papel, <b>glue</b> es pegamento, <b>scissors</b> son las tijeras y <b>ribbon</b> es el listón. Ian las enseña con dibujos y frases cortas, para que tu hijo las repita con calma.",
+   "faq": [
+    {
+     "q": "¿A qué edad pueden aprender palabras de manualidades en inglés?",
+     "a": "Esta página está pensada para niños de 2 a 6 años. Los más pequeños empiezan repitiendo una o dos palabras, y los mayores ya pueden decir frases como I cut the paper."
+    },
+    {
+     "q": "¿Cuántas palabras conviene enseñar al principio?",
+     "a": "Empieza con tres o cuatro, por ejemplo <b>paper</b>, <b>glue</b>, <b>tape</b> y <b>scissors</b>. Cuando las reconozca sin dudar, agrega una nueva cada pocos días, sin apuro."
+    },
+    {
+     "q": "¿Cómo practico estas palabras en inglés en casa?",
+     "a": "Cuando tu hijo dibuje, recorte o juegue, di el nombre de lo que usa, como <b>paper</b> o <b>glue</b>. Deja que responda con una sola palabra y celebra cada intento aunque la pronunciación no sea perfecta."
+    }
+   ]
+  },
+  "pt": {
+   "slug": "artesanato-em-ingles",
+   "topic": "Artesanato",
+   "title": "Artesanato em inglês para crianças: 8 palavras com pronúncia | Learn with Ian",
+   "h1": "Artesanato em inglês para crianças",
+   "desc": "Artesanato em inglês para crianças de 2 a 6 anos: 8 palavras com o significado e como se pronunciam, frases fáceis e um desenho animado grátis para ouvir.",
+   "lead": "Oito palavras de artesanato em inglês, com o que significam e como se falam. Leia a lista com seu filho, assistam ao episódio e repitam juntos.",
+   "words": [
+    {
+     "en": "paper",
+     "tr": "papel",
+     "say": "PÊI-per"
+    },
+    {
+     "en": "glue",
+     "tr": "cola",
+     "say": "glu"
+    },
+    {
+     "en": "tape",
+     "tr": "fita adesiva",
+     "say": "têip"
+    },
+    {
+     "en": "string",
+     "tr": "barbante",
+     "say": "string"
+    },
+    {
+     "en": "scissors",
+     "tr": "tesoura",
+     "say": "SI-zers"
+    },
+    {
+     "en": "ribbon",
+     "tr": "fita",
+     "say": "RI-bon"
+    },
+    {
+     "en": "glitter",
+     "tr": "purpurina",
+     "say": "GLI-ter"
+    },
+    {
+     "en": "clay",
+     "tr": "argila",
+     "say": "clêi"
+    }
+   ],
+   "phrases": [
+    [
+     "I cut the paper.",
+     "Eu corto o papel."
+    ],
+    [
+     "I need glue.",
+     "Eu preciso de cola."
+    ],
+    [
+     "Tie the ribbon.",
+     "Amarre a fita."
+    ]
+   ],
+   "tips": [
+    "Fale a palavra em inglês e faça o gesto. Com <b>scissors</b>, corte o ar com os dedos.",
+    "Quando seu filho desenhar ou brincar com papel, diga <b>paper</b> e deixe que ele repita.",
+    "Não corrija a pronúncia. Repita a palavra com calma e continue brincando."
+   ],
+   "answer": "O artesanato em inglês se diz assim: <b>paper</b> é papel, <b>glue</b> é cola, <b>scissors</b> é tesoura e <b>ribbon</b> é fita. O Ian ensina com desenhos e frases curtas, para a criança repetir com calma.",
+   "faq": [
+    {
+     "q": "Com que idade a criança pode aprender palavras de artesanato em inglês?",
+     "a": "Esta página foi feita para crianças de 2 a 6 anos. Os menores começam repetindo uma ou duas palavras, e os maiores já conseguem dizer frases como I cut the paper."
+    },
+    {
+     "q": "Quantas palavras devo ensinar no começo?",
+     "a": "Comece com três ou quatro, por exemplo <b>paper</b>, <b>glue</b>, <b>tape</b> e <b>scissors</b>. Quando a criança reconhecer sem hesitar, acrescente uma nova a cada poucos dias, sem pressa."
+    },
+    {
+     "q": "Como praticar essas palavras em inglês em casa?",
+     "a": "Quando seu filho desenhar, recortar ou brincar, diga o nome do que ele usa, como <b>paper</b> ou <b>glue</b>. Deixe a criança responder com uma palavra só e comemore cada tentativa, mesmo que a pronúncia não saia perfeita."
+    }
+   ]
+  },
+  "fr": {
+   "slug": "bricolage-en-anglais-pour-enfants",
+   "topic": "Bricolage",
+   "title": "Bricolage en anglais : 8 mots et prononciation | Learn with Ian",
+   "h1": "Bricolage en anglais pour enfants",
+   "desc": "Bricolage en anglais pour enfants de 2 à 6 ans : 8 mots avec leur sens et leur prononciation, des phrases faciles et un dessin animé gratuit.",
+   "lead": "Huit mots de bricolage en anglais, avec leur sens et leur prononciation. Lisez la liste avec votre enfant, regardez l'épisode et répétez ensemble.",
+   "words": [
+    {
+     "en": "paper",
+     "tr": "papier",
+     "say": "PÉÏ-peur"
+    },
+    {
+     "en": "glue",
+     "tr": "colle",
+     "say": "glou"
+    },
+    {
+     "en": "tape",
+     "tr": "ruban adhésif",
+     "say": "téïp"
+    },
+    {
+     "en": "string",
+     "tr": "ficelle",
+     "say": "strinng"
+    },
+    {
+     "en": "scissors",
+     "tr": "ciseaux",
+     "say": "SI-zeurz"
+    },
+    {
+     "en": "ribbon",
+     "tr": "ruban",
+     "say": "RI-beun"
+    },
+    {
+     "en": "glitter",
+     "tr": "paillettes",
+     "say": "GLI-teur"
+    },
+    {
+     "en": "clay",
+     "tr": "argile",
+     "say": "kléï"
+    }
+   ],
+   "phrases": [
+    [
+     "I cut the paper.",
+     "Je coupe le papier."
+    ],
+    [
+     "I need glue.",
+     "J'ai besoin de colle."
+    ],
+    [
+     "Tie the ribbon.",
+     "Attache le ruban."
+    ]
+   ],
+   "tips": [
+    "Dites le mot en anglais et faites le geste. Avec <b>scissors</b>, coupez l'air avec vos doigts.",
+    "Quand votre enfant dessine ou joue avec du papier, dites <b>paper</b> et laissez-le répéter.",
+    "Ne corrigez pas la prononciation. Répétez le mot calmement et continuez à jouer."
+   ],
+   "answer": "En anglais, les mots du bricolage se disent ainsi : <b>paper</b> veut dire papier, <b>glue</b> colle, <b>scissors</b> ciseaux et <b>ribbon</b> ruban. Ian les enseigne avec des images et des phrases courtes, pour que votre enfant les répète sans se presser.",
+   "faq": [
+    {
+     "q": "À partir de quel âge peut-on apprendre des mots de bricolage en anglais ?",
+     "a": "Cette page est pensée pour les enfants de 2 à 6 ans. Les plus petits commencent par répéter un ou deux mots, et les plus grands peuvent déjà dire des phrases comme I cut the paper."
+    },
+    {
+     "q": "Combien de mots faut-il enseigner au début ?",
+     "a": "Commencez par trois ou quatre mots, par exemple <b>paper</b>, <b>glue</b>, <b>tape</b> et <b>scissors</b>. Quand votre enfant les reconnaît sans hésiter, ajoutez un nouveau mot tous les quelques jours, sans vous presser."
+    },
+    {
+     "q": "Comment pratiquer ces mots en anglais à la maison ?",
+     "a": "Quand votre enfant dessine, découpe ou joue, dites le nom de ce qu'il utilise, comme <b>paper</b> ou <b>glue</b>. Laissez-le répondre avec un seul mot et félicitez chaque essai, même si la prononciation n'est pas parfaite."
+    }
+   ]
+  },
+  "de": {
+   "slug": "basteln-auf-englisch-fuer-kinder",
+   "topic": "Basteln",
+   "title": "Basteln auf Englisch für Kinder: 8 Wörter mit Aussprache | Learn with Ian",
+   "h1": "Basteln auf Englisch für Kinder",
+   "desc": "Basteln auf Englisch für Kinder von 2 bis 6 Jahren: 8 Wörter mit Bedeutung und Aussprache, einfache Sätze und ein kostenloser Cartoon zum Zuhören.",
+   "lead": "Acht Bastelwörter auf Englisch, mit Bedeutung und Aussprache. Lies die Liste gemeinsam mit deinem Kind, schaut euch die Folge an und sprecht die Wörter zusammen nach.",
+   "words": [
+    {
+     "en": "paper",
+     "tr": "Papier",
+     "say": "PEI-pa"
+    },
+    {
+     "en": "glue",
+     "tr": "Klebstoff",
+     "say": "gluu"
+    },
+    {
+     "en": "tape",
+     "tr": "Klebeband",
+     "say": "teip"
+    },
+    {
+     "en": "string",
+     "tr": "Schnur",
+     "say": "string"
+    },
+    {
+     "en": "scissors",
+     "tr": "Schere",
+     "say": "SI-sas"
+    },
+    {
+     "en": "ribbon",
+     "tr": "Band",
+     "say": "RI-ben"
+    },
+    {
+     "en": "glitter",
+     "tr": "Glitzer",
+     "say": "GLI-ta"
+    },
+    {
+     "en": "clay",
+     "tr": "Ton zum Modellieren",
+     "say": "klei"
+    }
+   ],
+   "phrases": [
+    [
+     "I cut the paper.",
+     "Ich schneide das Papier."
+    ],
+    [
+     "I need glue.",
+     "Ich brauche Klebstoff."
+    ],
+    [
+     "Tie the ribbon.",
+     "Binde das Band zu."
+    ]
+   ],
+   "tips": [
+    "Sag das Wort auf Englisch und mach die passende Geste dazu. Bei <b>scissors</b> schneidest du mit den Fingern in die Luft.",
+    "Wenn dein Kind malt oder mit Papier spielt, sag <b>paper</b> und lass es das Wort wiederholen.",
+    "Verbessere die Aussprache nicht. Sprich das Wort selbst noch einmal ruhig vor und spielt einfach weiter."
+   ],
+   "answer": "Bastelwörter auf Englisch sagt man so: <b>paper</b> heißt Papier, <b>glue</b> heißt Klebstoff, <b>scissors</b> heißt Schere und <b>ribbon</b> heißt Band. Ian zeigt die Wörter mit Bildern und kurzen Sätzen, damit dein Kind sie in Ruhe nachsprechen kann.",
+   "faq": [
+    {
+     "q": "Ab welchem Alter können Kinder Bastelwörter auf Englisch lernen?",
+     "a": "Diese Seite ist für Kinder von 2 bis 6 Jahren gedacht. Die Jüngsten wiederholen am Anfang ein oder zwei Wörter, die Älteren können schon Sätze sagen wie I cut the paper."
+    },
+    {
+     "q": "Wie viele Wörter sollte ich am Anfang beibringen?",
+     "a": "Fang mit drei oder vier an, zum Beispiel <b>paper</b>, <b>glue</b>, <b>tape</b> und <b>scissors</b>. Wenn dein Kind sie sicher erkennt, nimm alle paar Tage ein neues dazu, ganz ohne Eile."
+    },
+    {
+     "q": "Wie übe ich diese Wörter auf Englisch zu Hause?",
+     "a": "Wenn dein Kind malt, schneidet oder spielt, sag den Namen von dem, was es gerade benutzt, zum Beispiel <b>paper</b> oder <b>glue</b>. Lass es mit einem einzigen Wort antworten und freu dich über jeden Versuch, auch wenn die Aussprache nicht perfekt ist."
+    }
+   ]
+  },
+  "it": {
+   "slug": "lavoretti-in-inglese-per-bambini",
+   "topic": "Lavoretti",
+   "title": "Lavoretti in inglese: 8 parole con pronuncia | Learn with Ian",
+   "h1": "Lavoretti in inglese per bambini",
+   "desc": "Lavoretti in inglese per bambini da 2 a 6 anni: 8 parole con significato e pronuncia, frasi facili e un cartone animato gratis da ascoltare.",
+   "lead": "Otto parole dei lavoretti in inglese, con il loro significato e la pronuncia. Leggi la lista con il tuo bambino, guarda l'episodio e ripetete insieme.",
+   "words": [
+    {
+     "en": "paper",
+     "tr": "carta",
+     "say": "PEI-per"
+    },
+    {
+     "en": "glue",
+     "tr": "colla",
+     "say": "glu"
+    },
+    {
+     "en": "tape",
+     "tr": "nastro adesivo",
+     "say": "teip"
+    },
+    {
+     "en": "string",
+     "tr": "spago",
+     "say": "string"
+    },
+    {
+     "en": "scissors",
+     "tr": "forbici",
+     "say": "SI-zers"
+    },
+    {
+     "en": "ribbon",
+     "tr": "nastro",
+     "say": "RI-bon"
+    },
+    {
+     "en": "glitter",
+     "tr": "glitter",
+     "say": "GLI-ter"
+    },
+    {
+     "en": "clay",
+     "tr": "argilla",
+     "say": "clei"
+    }
+   ],
+   "phrases": [
+    [
+     "I cut the paper.",
+     "Taglio la carta."
+    ],
+    [
+     "I need glue.",
+     "Mi serve la colla."
+    ],
+    [
+     "Tie the ribbon.",
+     "Lega il nastro."
+    ]
+   ],
+   "tips": [
+    "Di' la parola in inglese e fai il gesto. Con <b>scissors</b>, taglia l'aria con le dita.",
+    "Quando il tuo bambino disegna o gioca con la carta, di' <b>paper</b> e lascia che lo ripeta.",
+    "Non correggere la pronuncia. Ripeti tu la parola con calma e continua a giocare."
+   ],
+   "answer": "I lavoretti in inglese si dicono così: <b>paper</b> è la carta, <b>glue</b> è la colla, <b>scissors</b> sono le forbici e <b>ribbon</b> è il nastro. Ian li insegna con disegni e frasi brevi, perché il tuo bambino li ripeta con calma.",
+   "faq": [
+    {
+     "q": "A che età si possono imparare le parole dei lavoretti in inglese?",
+     "a": "Questa pagina è pensata per bambini da 2 a 6 anni. I più piccoli iniziano ripetendo una o due parole, i più grandi possono già dire frasi come I cut the paper."
+    },
+    {
+     "q": "Quante parole conviene insegnare all'inizio?",
+     "a": "Comincia con tre o quattro, per esempio <b>paper</b>, <b>glue</b>, <b>tape</b> e <b>scissors</b>. Quando le riconosce senza esitare, aggiungine una nuova ogni pochi giorni, senza fretta."
+    },
+    {
+     "q": "Come posso esercitare queste parole in inglese a casa?",
+     "a": "Quando il tuo bambino disegna, ritaglia o gioca, di' il nome di ciò che usa, come <b>paper</b> o <b>glue</b>. Lascia che risponda con una sola parola e festeggia ogni tentativo, anche se la pronuncia non è perfetta."
+    }
+   ]
+  }
+ },
+ {
+  "episode": "ian-s-vehicle-day",
+  "group": "post-office",
+  "live_from": "2026-12-19",
+  "written_by": "robot",
+  "es": {
+   "slug": "correo-en-ingles",
+   "topic": "El correo",
+   "title": "El correo en inglés para niños: 8 palabras con pronunciación | Learn with Ian",
+   "h1": "El correo en inglés para niños",
+   "desc": "El correo en inglés para niños de 2 a 6 años: 8 palabras con su significado y cómo se pronuncian, frases fáciles y un dibujo animado gratis para escucharlas.",
+   "lead": "Ocho palabras del correo en inglés, con lo que significan y cómo se dicen. Lee la lista con tu hijo, mira el episodio y repitan juntos.",
+   "words": [
+    {
+     "en": "letter",
+     "tr": "carta",
+     "say": "LÉ-ter"
+    },
+    {
+     "en": "mail",
+     "tr": "correo",
+     "say": "meil"
+    },
+    {
+     "en": "stamp",
+     "tr": "sello",
+     "say": "stamp"
+    },
+    {
+     "en": "package",
+     "tr": "paquete",
+     "say": "PÁ-kich"
+    },
+    {
+     "en": "mailbox",
+     "tr": "buzón",
+     "say": "MEIL-boks"
+    },
+    {
+     "en": "postman",
+     "tr": "cartero",
+     "say": "POUST-man"
+    },
+    {
+     "en": "envelope",
+     "tr": "sobre",
+     "say": "EN-ve-loup"
+    },
+    {
+     "en": "address",
+     "tr": "dirección",
+     "say": "Á-dres"
+    }
+   ],
+   "phrases": [
+    [
+     "I have a letter.",
+     "Tengo una carta."
+    ],
+    [
+     "The postman has mail.",
+     "El cartero tiene correo."
+    ],
+    [
+     "The letter is in the mailbox.",
+     "La carta está en el buzón."
+    ]
+   ],
+   "tips": [
+    "Juega al cartero. Entrega una carta imaginaria y di <b>letter</b>. Tu hijo la recibe y repite.",
+    "Cuando vean un buzón en la calle, di <b>mailbox</b> y señálalo.",
+    "No corrijas la pronunciación. Repite tú la palabra con calma y sigue jugando."
+   ],
+   "answer": "El correo en inglés se dice así: <b>letter</b> es carta, <b>stamp</b> es sello, <b>package</b> es paquete y <b>postman</b> es cartero. Ian las enseña con dibujos y frases cortas, para que tu hijo las repita con calma.",
+   "faq": [
+    {
+     "q": "¿A qué edad pueden aprender las palabras del correo en inglés?",
+     "a": "Esta página está pensada para niños de 2 a 6 años. Los más pequeños empiezan repitiendo una o dos palabras, como <b>letter</b>, y los mayores ya pueden decir frases como I have a letter."
+    },
+    {
+     "q": "¿Cuántas palabras conviene enseñar al principio?",
+     "a": "Empieza con tres o cuatro, por ejemplo <b>letter</b>, <b>mail</b>, <b>stamp</b> y <b>package</b>. Cuando las reconozca sin dudar, agrega una nueva cada pocos días, sin apuro."
+    },
+    {
+     "q": "¿Cómo practico estas palabras en casa?",
+     "a": "Jueguen a enviar cartas. Dibujen en una hoja, métanla en un sobre y di <b>envelope</b>. Deja que tu hijo la lleve al buzón y celebra cada intento aunque la pronunciación no sea perfecta."
+    }
+   ]
+  },
+  "pt": {
+   "slug": "correio-em-ingles",
+   "topic": "O correio",
+   "title": "O correio em inglês para crianças: 8 palavras com pronúncia | Learn with Ian",
+   "h1": "O correio em inglês para crianças",
+   "desc": "O correio em inglês para crianças de 2 a 6 anos: 8 palavras com o significado e como se pronunciam, frases fáceis e um desenho animado grátis para ouvir.",
+   "lead": "Oito palavras do correio em inglês, com o que significam e como se falam. Leia a lista com seu filho, assistam ao episódio e repitam juntos.",
+   "words": [
+    {
+     "en": "letter",
+     "tr": "carta",
+     "say": "LÉ-târ"
+    },
+    {
+     "en": "mail",
+     "tr": "correspondência",
+     "say": "mêil"
+    },
+    {
+     "en": "stamp",
+     "tr": "selo",
+     "say": "stémp"
+    },
+    {
+     "en": "package",
+     "tr": "pacote",
+     "say": "PÉ-quidj"
+    },
+    {
+     "en": "mailbox",
+     "tr": "caixa de correio",
+     "say": "MÊIL-bócs"
+    },
+    {
+     "en": "postman",
+     "tr": "carteiro",
+     "say": "PÔUST-mãn"
+    },
+    {
+     "en": "envelope",
+     "tr": "envelope",
+     "say": "ÉN-ve-lôup"
+    },
+    {
+     "en": "address",
+     "tr": "endereço",
+     "say": "É-drés"
+    }
+   ],
+   "phrases": [
+    [
+     "I have a letter.",
+     "Eu tenho uma carta."
+    ],
+    [
+     "The postman has mail.",
+     "O carteiro tem correspondência."
+    ],
+    [
+     "The letter is in the mailbox.",
+     "A carta está na caixa de correio."
+    ]
+   ],
+   "tips": [
+    "Brinque de carteiro. Entregue uma carta imaginária e diga <b>letter</b>. Seu filho recebe e repete.",
+    "Quando vocês virem uma caixa de correio na rua, diga <b>mailbox</b> e aponte.",
+    "Não corrija a pronúncia. Repita a palavra com calma e continue brincando."
+   ],
+   "answer": "O correio em inglês se diz assim: <b>letter</b> é carta, <b>stamp</b> é selo, <b>package</b> é pacote e <b>postman</b> é carteiro. O Ian ensina com desenhos e frases curtas, para a criança repetir com calma.",
+   "faq": [
+    {
+     "q": "Com que idade a criança pode aprender as palavras do correio em inglês?",
+     "a": "Esta página foi feita para crianças de 2 a 6 anos. Os menores começam repetindo uma ou duas palavras, como <b>letter</b>, e os maiores já conseguem dizer frases como I have a letter."
+    },
+    {
+     "q": "Quantas palavras devo ensinar no começo?",
+     "a": "Comece com três ou quatro, por exemplo <b>letter</b>, <b>mail</b>, <b>stamp</b> e <b>package</b>. Quando a criança reconhecer sem hesitar, acrescente uma nova a cada poucos dias, sem pressa."
+    },
+    {
+     "q": "Como praticar essas palavras em casa?",
+     "a": "Brinquem de mandar cartas. Desenhem numa folha, coloquem num envelope e diga <b>envelope</b>. Deixe a criança levar até a caixa de correio e comemore cada tentativa, mesmo que a pronúncia não saia perfeita."
+    }
+   ]
+  },
+  "fr": {
+   "slug": "courrier-en-anglais-pour-enfants",
+   "topic": "Le courrier",
+   "title": "Le courrier en anglais : 8 mots avec prononciation | Learn with Ian",
+   "h1": "Le courrier en anglais pour enfants",
+   "desc": "Le courrier en anglais pour enfants de 2 à 6 ans : 8 mots avec leur sens et leur prononciation, des phrases simples et un dessin animé gratuit.",
+   "lead": "Huit mots du courrier en anglais, avec leur sens et leur prononciation. Lisez la liste avec votre enfant, regardez l'épisode et répétez ensemble.",
+   "words": [
+    {
+     "en": "letter",
+     "tr": "lettre",
+     "say": "LÈ-teur"
+    },
+    {
+     "en": "mail",
+     "tr": "courrier",
+     "say": "meïl"
+    },
+    {
+     "en": "stamp",
+     "tr": "timbre",
+     "say": "stamp"
+    },
+    {
+     "en": "package",
+     "tr": "colis",
+     "say": "PA-kidj"
+    },
+    {
+     "en": "mailbox",
+     "tr": "boîte aux lettres",
+     "say": "MEÏL-boks"
+    },
+    {
+     "en": "postman",
+     "tr": "facteur",
+     "say": "POUST-meun"
+    },
+    {
+     "en": "envelope",
+     "tr": "enveloppe",
+     "say": "ÈN-veu-loup"
+    },
+    {
+     "en": "address",
+     "tr": "adresse",
+     "say": "A-drèss"
+    }
+   ],
+   "phrases": [
+    [
+     "I have a letter.",
+     "J'ai une lettre."
+    ],
+    [
+     "The postman has mail.",
+     "Le facteur a du courrier."
+    ],
+    [
+     "The letter is in the mailbox.",
+     "La lettre est dans la boîte aux lettres."
+    ]
+   ],
+   "tips": [
+    "Jouez au facteur. Donnez une lettre imaginaire et dites <b>letter</b>. Votre enfant la reçoit et répète.",
+    "Quand vous voyez une boîte aux lettres dans la rue, dites <b>mailbox</b> et montrez-la du doigt.",
+    "Ne corrigez pas la prononciation. Répétez le mot calmement et continuez à jouer."
+   ],
+   "answer": "Voici le courrier en anglais : <b>letter</b> veut dire lettre, <b>stamp</b> timbre, <b>package</b> colis et <b>postman</b> facteur. Ian les présente avec des images et des phrases courtes, pour que votre enfant les répète tranquillement.",
+   "faq": [
+    {
+     "q": "À quel âge peut-on apprendre les mots du courrier en anglais ?",
+     "a": "Cette page est pensée pour les enfants de 2 à 6 ans. Les plus petits commencent par répéter un ou deux mots, comme <b>letter</b>, et les plus grands peuvent déjà dire des phrases comme I have a letter."
+    },
+    {
+     "q": "Combien de mots faut-il enseigner au début ?",
+     "a": "Commencez par trois ou quatre mots, par exemple <b>letter</b>, <b>mail</b>, <b>stamp</b> et <b>package</b>. Quand votre enfant les reconnaît sans hésiter, ajoutez un nouveau mot tous les quelques jours, sans vous presser."
+    },
+    {
+     "q": "Comment pratiquer ces mots à la maison ?",
+     "a": "Jouez à envoyer des lettres. Dessinez sur une feuille, glissez-la dans une enveloppe et dites <b>envelope</b>. Laissez votre enfant la porter à la boîte aux lettres et félicitez chaque essai, même si la prononciation n'est pas parfaite."
+    }
+   ]
+  },
+  "de": {
+   "slug": "post-auf-englisch-fuer-kinder",
+   "topic": "Die Post",
+   "title": "Post auf Englisch: 8 Wörter mit Aussprache | Learn with Ian",
+   "h1": "Die Post auf Englisch für Kinder",
+   "desc": "Post auf Englisch für Kinder von 2 bis 6 Jahren: 8 Wörter mit Bedeutung und Aussprache, einfache Sätze und ein kostenloser Cartoon zum Zuhören.",
+   "lead": "Acht Wörter rund um die Post auf Englisch, mit Bedeutung und Aussprache. Lies die Liste mit deinem Kind, schaut euch die Folge an und sprecht gemeinsam nach.",
+   "words": [
+    {
+     "en": "letter",
+     "tr": "Brief",
+     "say": "LÄ-ter"
+    },
+    {
+     "en": "mail",
+     "tr": "Post",
+     "say": "mejl"
+    },
+    {
+     "en": "stamp",
+     "tr": "Briefmarke",
+     "say": "stämp"
+    },
+    {
+     "en": "package",
+     "tr": "Paket",
+     "say": "PÄ-kidsch"
+    },
+    {
+     "en": "mailbox",
+     "tr": "Briefkasten",
+     "say": "MEJL-boks"
+    },
+    {
+     "en": "postman",
+     "tr": "Briefträger",
+     "say": "POUST-män"
+    },
+    {
+     "en": "envelope",
+     "tr": "Briefumschlag",
+     "say": "EN-we-loup"
+    },
+    {
+     "en": "address",
+     "tr": "Adresse",
+     "say": "Ä-dräs"
+    }
+   ],
+   "phrases": [
+    [
+     "I have a letter.",
+     "Ich habe einen Brief."
+    ],
+    [
+     "The postman has mail.",
+     "Der Briefträger hat Post."
+    ],
+    [
+     "The letter is in the mailbox.",
+     "Der Brief ist im Briefkasten."
+    ]
+   ],
+   "tips": [
+    "Spielt Briefträger. Gib deinem Kind einen Brief, den es nur in der Fantasie gibt, und sag <b>letter</b>. Dein Kind nimmt ihn entgegen und sagt das Wort nach.",
+    "Wenn ihr unterwegs einen Briefkasten seht, sag <b>mailbox</b> und zeig darauf.",
+    "Verbessere die Aussprache nicht. Sag das Wort selbst noch einmal in Ruhe und spielt weiter."
+   ],
+   "answer": "So sagt man die Post auf Englisch: <b>letter</b> heißt Brief, <b>stamp</b> heißt Briefmarke, <b>package</b> heißt Paket und <b>postman</b> heißt Briefträger. Ian zeigt die Wörter mit Bildern und kurzen Sätzen, damit dein Kind sie in Ruhe nachsprechen kann.",
+   "faq": [
+    {
+     "q": "Ab welchem Alter können Kinder die Wörter rund um die Post auf Englisch lernen?",
+     "a": "Diese Seite ist für Kinder von 2 bis 6 Jahren gedacht. Die Kleinsten sprechen zuerst ein oder zwei Wörter nach, zum Beispiel <b>letter</b>. Die Größeren können schon Sätze sagen wie I have a letter."
+    },
+    {
+     "q": "Wie viele Wörter sollte ich am Anfang beibringen?",
+     "a": "Fang mit drei oder vier Wörtern an, zum Beispiel <b>letter</b>, <b>mail</b>, <b>stamp</b> und <b>package</b>. Wenn dein Kind sie ohne Zögern erkennt, nimm alle paar Tage ein neues Wort dazu, ganz ohne Eile."
+    },
+    {
+     "q": "Wie übe ich diese Wörter zu Hause?",
+     "a": "Spielt Briefe verschicken. Malt etwas auf ein Blatt Papier, steckt es in einen Umschlag und sag <b>envelope</b>. Lass dein Kind den Brief zum Briefkasten bringen und freu dich über jeden Versuch, auch wenn die Aussprache nicht perfekt ist."
+    }
+   ]
+  },
+  "it": {
+   "slug": "posta-in-inglese-per-bambini",
+   "topic": "La posta",
+   "title": "La posta in inglese per bambini: 8 parole | Learn with Ian",
+   "h1": "La posta in inglese per bambini",
+   "desc": "La posta in inglese per bambini da 2 a 6 anni: 8 parole con significato e pronuncia, frasi facili e un cartone animato gratis per ascoltarle.",
+   "lead": "Otto parole della posta in inglese, con il loro significato e come si dicono. Leggi la lista con il tuo bambino, guarda l'episodio e ripetete insieme.",
+   "words": [
+    {
+     "en": "letter",
+     "tr": "lettera",
+     "say": "LÈ-ter"
+    },
+    {
+     "en": "mail",
+     "tr": "posta",
+     "say": "mèil"
+    },
+    {
+     "en": "stamp",
+     "tr": "francobollo",
+     "say": "stèmp"
+    },
+    {
+     "en": "package",
+     "tr": "pacco",
+     "say": "PÈ-kidj"
+    },
+    {
+     "en": "mailbox",
+     "tr": "cassetta della posta",
+     "say": "MÈIL-boks"
+    },
+    {
+     "en": "postman",
+     "tr": "postino",
+     "say": "PÒUST-man"
+    },
+    {
+     "en": "envelope",
+     "tr": "busta",
+     "say": "ÈN-ve-lòup"
+    },
+    {
+     "en": "address",
+     "tr": "indirizzo",
+     "say": "À-dres"
+    }
+   ],
+   "phrases": [
+    [
+     "I have a letter.",
+     "Ho una lettera."
+    ],
+    [
+     "The postman has mail.",
+     "Il postino ha la posta."
+    ],
+    [
+     "The letter is in the mailbox.",
+     "La lettera è nella cassetta della posta."
+    ]
+   ],
+   "tips": [
+    "Gioca al postino. Consegna una lettera immaginaria e di' <b>letter</b>. Il tuo bambino la riceve e ripete.",
+    "Quando vedete una cassetta della posta per strada, di' <b>mailbox</b> e indicala.",
+    "Non correggere la pronuncia. Ripeti tu la parola con calma e continua a giocare."
+   ],
+   "answer": "La posta in inglese si dice così: <b>letter</b> è lettera, <b>stamp</b> è francobollo, <b>package</b> è pacco e <b>postman</b> è postino. Ian le insegna con disegni e frasi brevi, perché il tuo bambino le ripeta con calma.",
+   "faq": [
+    {
+     "q": "A che età si possono imparare le parole della posta in inglese?",
+     "a": "Questa pagina è pensata per bambini da 2 a 6 anni. I più piccoli iniziano ripetendo una o due parole, come <b>letter</b>, e i più grandi sanno già dire frasi come I have a letter."
+    },
+    {
+     "q": "Quante parole conviene insegnare all'inizio?",
+     "a": "Comincia con tre o quattro, per esempio <b>letter</b>, <b>mail</b>, <b>stamp</b> e <b>package</b>. Quando le riconosce senza esitare, aggiungine una nuova ogni pochi giorni, senza fretta."
+    },
+    {
+     "q": "Come posso far esercitare queste parole a casa?",
+     "a": "Giocate a spedire lettere. Disegnate su un foglio, mettetelo in una busta e di' <b>envelope</b>. Lascia che il tuo bambino la porti alla cassetta della posta e festeggia ogni tentativo, anche se la pronuncia non è perfetta."
+    }
+   ]
+  }
  }
 ]
