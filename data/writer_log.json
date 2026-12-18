@@ -7,23 +7,13 @@
    "out": 76960
   },
   "2026-12": {
-   "usd": 93.6583,
-   "calls": 1879,
-   "in": 5410356,
-   "out": 5161807
+   "usd": 95.3223,
+   "calls": 1907,
+   "in": 5501049,
+   "out": 5254588
   }
  },
  "runs": [
-  {
-   "date": "2026-11-29",
-   "written": [
-    "countdown-game-for-preschoolers"
-   ],
-   "skipped": [],
-   "planned": [
-    "countdown-game-for-preschoolers"
-   ]
-  },
   {
    "date": "2026-11-29",
    "written": [
@@ -477,6 +467,19 @@
    "skipped": [],
    "planned": [],
    "reason": "no topic is waiting"
+  },
+  {
+   "date": "2026-12-18",
+   "written": [
+    "forest-animals-hide-and-find"
+   ],
+   "skipped": [],
+   "planned": []
+  },
+  {
+   "date": "2026-12-18",
+   "robot": "geo",
+   "topics": 1
   }
  ]
 }

@@ -339,6 +339,16 @@
    "activity": "Camping pour de faux. Posez une couverture sur deux chaises pour faire une tente. Placez à côté un sac à dos, une lampe de poche et un coussin pour faire le sac de couchage. Les enfants prennent chacun leur tour un objet et disent son nom en anglais. Ensuite, ils cherchent avec des jumelles faites avec les mains une pomme de pin cachée dans la salle. Quand vous dites bonne nuit, tous se blottissent comme des campeurs qui ont sommeil.",
    "tips": "Montez une tente avec un drap sur deux chaises et lisez une histoire à l'intérieur avec une lampe de poche. | Remplissez ensemble un sac à dos avec trois objets de camping et nommez chacun en anglais. | Faites des jumelles avec vos mains et cherchez trois objets verts dans la maison ou dans le jardin.",
    "words": "tent = tente | backpack = sac à dos | flashlight = lampe de poche"
+  },
+  "jqRGZhAB45o": {
+   "title": "La journée douillette de Ian",
+   "goal": "Les enfants nomment en anglais les mots pour avoir bien chaud à la maison (blanket, slippers, pajamas, soup, mug, fireplace) et jouent à se réchauffer avec un câlin à soi-même et en se frottant les mains.",
+   "before": "Montrez une couverture ou des chaussons. Demandez : qu'est-ce qu'on enfile ou qu'on pose sur soi pour avoir bien chaud à la maison quand il fait froid dehors ?",
+   "pause": "Quelle tête d'animal ont les chaussons ? | Que fait Ian avec ses bras pour se sentir bien au chaud ? | Quel plat chaud y a-t-il dans le bol à côté de la tasse orange ?",
+   "after": "Faisons-nous un gros câlin à nous-mêmes ; puis frottons-nous vite les mains et disons \"warm, warm, warm!\"",
+   "activity": "Coin douillet. Étendez une couverture par terre et posez dessus une tasse, un bol et des chaussons ou des chaussures d'intérieur. Les enfants prennent à tour de rôle un objet et disent son mot en anglais (mug, soup, slippers, blanket) ; ensuite, ils font semblant de manger une soupe chaude et soufflent dessus. Terminez tous assis sur la couverture avec un gros câlin à soi-même.",
+   "tips": "Faites un nid douillet avec des couvertures et des coussins, et lisez une histoire à l'intérieur en pyjama. | Frottez-vous vite les mains jusqu'à ce qu'elles soient chaudes, puis posez vos mains chaudes sur les joues de l'autre. | Avant de dormir, mettez bien en vue le pyjama, les chaussons et une couverture, et nommez chaque chose en anglais.",
+   "words": "blanket = couverture | slippers = chaussons | mug = tasse"
   }
  },
  "de": {
@@ -681,6 +691,16 @@
    "activity": "Camping zum Spielen. Lege eine Decke über zwei Stühle, das ist das Zelt. Stell einen Rucksack, eine Taschenlampe und ein Kissen als Schlafsack daneben. Die Kinder nehmen der Reihe nach einen Gegenstand und sagen sein Campingwort auf Englisch. Danach suchen sie mit Fernglas-Händen einen versteckten Kiefernzapfen im Zimmer. Wenn du gute Nacht sagst, kuscheln sich alle wie müde Camper zusammen.",
    "tips": "Spanne ein Laken über zwei Stühle und lies darin mit einer Taschenlampe eine Geschichte vor. | Packe zusammen mit deinem Kind einen Rucksack mit drei Campingsachen und nennt jede auf Englisch. | Forme mit den Händen ein Fernglas und suche drei grüne Dinge im Haus oder im Garten.",
    "words": "tent = Zelt | backpack = Rucksack | flashlight = Taschenlampe"
+  },
+  "jqRGZhAB45o": {
+   "title": "Ians gemütlicher Tag",
+   "goal": "Die Kinder nennen die Wörter, mit denen es zu Hause schön warm wird (blanket, slippers, pajamas, soup, mug, fireplace). Sie spielen, wie man warm wird: sich selbst umarmen und die Hände aneinander reiben.",
+   "before": "Zeig eine Decke oder ein Paar Hausschuhe. Frag: Was ziehen wir an oder legen wir uns um, damit uns zu Hause warm ist, wenn es draußen kalt ist?",
+   "pause": "Welches Tiergesicht haben die Hausschuhe? | Was macht Ian mit den Armen, damit er sich geborgen fühlt? | Welches warme Essen ist in der Schüssel neben der orangefarbenen Tasse?",
+   "after": "Umarmt euch selbst ganz fest. Reibt dann schnell die Hände aneinander und sagt „warm, warm, warm!“",
+   "activity": "Kuschelecke. Breite eine Decke auf dem Boden aus und leg eine Tasse, eine Schüssel und Hausschuhe darauf. Die Kinder kommen nacheinander dran, nehmen einen Gegenstand und sagen sein Wort auf Englisch (mug, soup, slippers, blanket). Danach tun sie so, als würden sie warme Suppe essen, und pusten. Zum Schluss sitzen alle auf der Decke und umarmen sich selbst ganz fest.",
+   "tips": "Baut aus Decken und Kissen ein gemütliches Nest und lest drinnen im Schlafanzug eine Geschichte vor. | Reibt die Hände schnell aneinander, bis sie warm sind, und legt sie dann auf die Wangen des anderen. | Legt vor dem Schlafengehen Schlafanzug, Hausschuhe und eine Decke bereit und nennt jedes Teil auf Englisch.",
+   "words": "blanket = Decke | slippers = Hausschuhe | mug = Tasse"
   }
  },
  "it": {
@@ -1023,6 +1043,16 @@
    "activity": "Campeggio per finta. Metti una coperta su due sedie per fare una tenda. Sistema accanto uno zaino, una lanterna e un cuscino come sacco a pelo. I bambini, a turno, prendono un oggetto e dicono in inglese la sua parola del campeggio; poi cercano con i binocoli fatti con le mani una pigna nascosta nella stanza. Quando dici buonanotte, tutti si rannicchiano come campeggiatori assonnati.",
    "tips": "Montate una tenda con un lenzuolo sopra due sedie e leggete una storia là dentro con una torcia. | Riempite insieme uno zaino con tre cose da campeggio e dite il nome di ciascuna in inglese. | Fate dei binocoli con le mani e cercate tre cose verdi in casa o in giardino.",
    "words": "tent = tenda | backpack = zaino | flashlight = torcia"
+  },
+  "jqRGZhAB45o": {
+   "title": "La giornata al calduccio di Ian",
+   "goal": "I bambini dicono le parole per stare al calduccio in casa (blanket, slippers, pajamas, soup, mug, fireplace) e giocano a scaldarsi abbracciando se stessi e strofinandosi le mani.",
+   "before": "Mostra una coperta o un paio di pantofole. Chiedi: che cosa ci mettiamo addosso per stare al calduccio in casa quando fuori fa freddo?",
+   "pause": "Che faccia da animale hanno le pantofole? | Che cosa fa Ian con le braccia per sentirsi coccolato? | Quale cibo caldo c'è nella ciotola accanto alla tazza arancione?",
+   "after": "Fatti un grande abbraccio; poi strofina le mani velocemente e di' \"warm, warm, warm!\"",
+   "activity": "Angolo accogliente. Stendi una coperta sul pavimento e appoggia sopra una tazza, una ciotola e un paio di pantofole o di scarpe da casa. I bambini, a turno, prendono un oggetto e dicono la sua parola in inglese (mug, soup, slippers, blanket); poi fanno finta di mangiare la zuppa calda e di soffiarci sopra. Concludi con tutti seduti sulla coperta, ognuno con un grande abbraccio a se stesso.",
+   "tips": "Costruisci un nido accogliente con coperte e cuscini e leggi una storia là dentro, in pigiama. | Strofina le mani velocemente finché si scaldano, poi appoggia le mani calde sulle guance del tuo bambino. | Prima di dormire, metti in vista il pigiama, le pantofole e una coperta e di' il nome di ogni cosa in inglese.",
+   "words": "blanket = coperta | slippers = pantofole | mug = tazza"
   }
  }
 }

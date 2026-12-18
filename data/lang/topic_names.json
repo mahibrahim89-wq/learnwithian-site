@@ -127,7 +127,9 @@
   "Carnaval": "Carnaval",
   "Día del Padre": "Fête des pères",
   "Año Nuevo": "Nouvel An",
-  "Restaurante": "Restaurant"
+  "Restaurante": "Restaurant",
+  "Lavarse las manos": "Se laver les mains",
+  "Estación de bomberos": "Caserne de pompiers"
  },
  "de": {
   "Colores": "Farben",
@@ -257,7 +259,9 @@
   "Carnaval": "Karneval",
   "Día del Padre": "Vatertag",
   "Restaurante": "Restaurant",
-  "Año Nuevo": "Neujahr"
+  "Año Nuevo": "Neujahr",
+  "Estación de bomberos": "Feuerwehr",
+  "Lavarse las manos": "Hände waschen"
  },
  "it": {
   "Colores": "Colori",
@@ -387,6 +391,8 @@
   "Día del Padre": "Festa del papà",
   "Carnaval": "Carnevale",
   "Año Nuevo": "Capodanno",
-  "Restaurante": "Ristorante"
+  "Restaurante": "Ristorante",
+  "Lavarse las manos": "Lavarsi le mani",
+  "Estación de bomberos": "Caserma dei pompieri"
  }
 }
