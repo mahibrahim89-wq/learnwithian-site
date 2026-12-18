@@ -25,7 +25,8 @@
   "ian-s-camping-day": "zoo-garden",
   "ian-s-sea-day": "zoo-garden",
   "ian-s-forest-day": "zoo-garden",
-  "ian-s-pond-day": "zoo-garden"
+  "ian-s-pond-day": "zoo-garden",
+  "ian-s-cozy-day": "winter"
  },
  "pins": [
   {
@@ -10347,6 +10348,186 @@
    "description": "Can You Say Blanket? Baby Ian Learns Cozy Words!. A short free learning video for toddlers and preschoolers, ages 2 to 6, from the Learn with Ian YouTube channel. Simple English words, calm and friendly.",
    "link": "https://learnwithian.com/v/aBgEvZWtaQ4.html",
    "img": "/img/pins/yt-aBgEvZWtaQ4.jpg"
+  },
+  {
+   "id": "play-cold-day-activities-for-toddlers-at-home-en",
+   "lang": "en",
+   "date": "2027-01-29",
+   "topic": "cold-day-activities-for-toddlers-at-home",
+   "episode": "ian-s-cozy-day",
+   "board": "winter",
+   "title": "Cold Day Activities for Toddlers at Home: a 15-Minute Cozy Corner Game",
+   "description": "Free cold day activities for toddlers at home, ages 2 to 6. Build a cozy corner, say four warm words in English and pretend to sip soup. Free printables too.",
+   "link": "https://learnwithian.com/play/cold-day-activities-for-toddlers-at-home.html?pin=en",
+   "img": "/img/pins/play-cold-day-activities-for-toddlers-at-home-en.jpg"
+  },
+  {
+   "id": "play-cold-day-activities-for-toddlers-at-home-es",
+   "lang": "es",
+   "date": "2027-01-29",
+   "topic": "cold-day-activities-for-toddlers-at-home",
+   "episode": "ian-s-cozy-day",
+   "board": "es-ingles",
+   "title": "Actividades para Días Fríos en Casa para Niños en Inglés: Rincón Acogedor",
+   "description": "Actividades gratis para días fríos en casa, de 2 a 6 años. Arma un rincón acogedor, di cuatro palabras en inglés y finge tomar sopa. Incluye juegos imprimibles gratis.",
+   "link": "https://learnwithian.com/es/play/actividades-para-dias-frios-en-casa-para-ninos-en-ingles.html?pin=es",
+   "img": "/img/pins/play-cold-day-activities-for-toddlers-at-home-es.jpg"
+  },
+  {
+   "id": "play-cold-day-activities-for-toddlers-at-home-pt",
+   "lang": "pt",
+   "date": "2027-01-29",
+   "topic": "cold-day-activities-for-toddlers-at-home",
+   "episode": "ian-s-cozy-day",
+   "board": "pt-ingles",
+   "title": "Atividades para Dias Frios em Casa para Crianças em Inglês: Cantinho Aconchegante",
+   "description": "Atividades grátis para dias frios em casa, de 2 a 6 anos. Monte um cantinho aconchegante, diga palavras em inglês e finja tomar sopa. Inclui jogos para imprimir grátis.",
+   "link": "https://learnwithian.com/pt/play/atividades-para-dias-frios-em-casa-para-criancas-em-ingles.html?pin=pt",
+   "img": "/img/pins/play-cold-day-activities-for-toddlers-at-home-pt.jpg"
+  },
+  {
+   "id": "play-cold-day-activities-for-toddlers-at-home-fr",
+   "lang": "fr",
+   "date": "2027-05-23",
+   "topic": "cold-day-activities-for-toddlers-at-home",
+   "episode": "ian-s-cozy-day",
+   "board": "fr-anglais",
+   "title": "Activités pour jours froids à la maison en anglais : le coin douillet",
+   "description": "Activités gratuites pour jours froids à la maison, 2 à 6 ans. Installez un coin douillet, dites quatre mots en anglais et faites semblant de boire la soupe.",
+   "link": "https://learnwithian.com/fr/play/activites-jours-froids-maison-enfants-anglais.html?pin=fr",
+   "img": "/img/pins/play-cold-day-activities-for-toddlers-at-home-fr.jpg"
+  },
+  {
+   "id": "play-cold-day-activities-for-toddlers-at-home-de",
+   "lang": "de",
+   "date": "2027-05-24",
+   "topic": "cold-day-activities-for-toddlers-at-home",
+   "episode": "ian-s-cozy-day",
+   "board": "de-englisch",
+   "title": "Aktivitäten für kalte Tage zuhause auf Englisch: Die Kuschelecke",
+   "description": "Kostenlose Aktivitäten für kalte Tage zuhause, 2 bis 6 Jahre. Baut eine Kuschelecke und sagt vier Wörter auf Englisch. Mit Spielen zum Ausdrucken.",
+   "link": "https://learnwithian.com/de/play/kalte-tage-aktivitaeten-zuhause-kinder-englisch.html?pin=de",
+   "img": "/img/pins/play-cold-day-activities-for-toddlers-at-home-de.jpg"
+  },
+  {
+   "id": "play-cold-day-activities-for-toddlers-at-home-it",
+   "lang": "it",
+   "date": "2027-05-24",
+   "topic": "cold-day-activities-for-toddlers-at-home",
+   "episode": "ian-s-cozy-day",
+   "board": "it-inglese",
+   "title": "Attività per giorni freddi in casa per bambini: l'angolo accogliente in 15 minuti",
+   "description": "Attività gratis per giorni freddi in casa, da 2 a 6 anni. Crea un angolino caldo, di' quattro parole in inglese e fai finta di mangiare la zuppa.",
+   "link": "https://learnwithian.com/it/play/attivita-giorni-freddi-in-casa-bambini.html?pin=it",
+   "img": "/img/pins/play-cold-day-activities-for-toddlers-at-home-it.jpg"
+  },
+  {
+   "id": "words-dia-acogedor-en-ingles-fr",
+   "lang": "fr",
+   "date": "2027-05-24",
+   "topic": "words-dia-acogedor-en-ingles",
+   "episode": "ian-s-cozy-day",
+   "board": "fr-anglais",
+   "title": "Journée cocooning en anglais pour enfants",
+   "description": "6 mots anglais pour une journée cocooning, avec sens et prononciation, phrases faciles et dessin animé gratuit. Pour les enfants de 2 à 6 ans.",
+   "link": "https://learnwithian.com/fr/mots/journee-cocooning-en-anglais-enfants.html?pin=words",
+   "img": "/img/pins/words-dia-acogedor-en-ingles-fr.jpg"
+  },
+  {
+   "id": "words-dia-acogedor-en-ingles-de",
+   "lang": "de",
+   "date": "2027-05-25",
+   "topic": "words-dia-acogedor-en-ingles",
+   "episode": "ian-s-cozy-day",
+   "board": "de-englisch",
+   "title": "Gemütlicher Tag auf Englisch für Kinder",
+   "description": "Gemütliche Wörter für zu Hause auf Englisch für Kinder von 2 bis 6 Jahren: 6 Wörter mit Bedeutung und Aussprache, einfache Sätze und ein kostenloser Cartoon.",
+   "link": "https://learnwithian.com/de/woerter/gemuetlicher-tag-auf-englisch-fuer-kinder.html?pin=words",
+   "img": "/img/pins/words-dia-acogedor-en-ingles-de.jpg"
+  },
+  {
+   "id": "words-dia-acogedor-en-ingles-it",
+   "lang": "it",
+   "date": "2027-05-25",
+   "topic": "words-dia-acogedor-en-ingles",
+   "episode": "ian-s-cozy-day",
+   "board": "it-inglese",
+   "title": "Giornata accogliente in inglese per bambini",
+   "description": "Le parole della casa al calduccio in inglese per bambini da 2 a 6 anni: 6 parole con significato e pronuncia, frasi facili e un cartone animato gratis.",
+   "link": "https://learnwithian.com/it/parole/giornata-accogliente-in-inglese-per-bambini.html?pin=words",
+   "img": "/img/pins/words-dia-acogedor-en-ingles-it.jpg"
+  },
+  {
+   "id": "words-almuerzo-y-cena-en-ingles-fr",
+   "lang": "fr",
+   "date": "2027-05-25",
+   "topic": "words-almuerzo-y-cena-en-ingles",
+   "episode": "ian-s-supermarket-trip",
+   "board": "fr-anglais",
+   "title": "Déjeuner et dîner en anglais pour enfants",
+   "description": "Déjeuner et dîner en anglais pour enfants de 2 à 6 ans : 8 mots avec leur sens et leur prononciation, des phrases simples et un dessin animé gratuit.",
+   "link": "https://learnwithian.com/fr/mots/dejeuner-et-diner-en-anglais-pour-enfants.html?pin=words",
+   "img": "/img/pins/words-almuerzo-y-cena-en-ingles-fr.jpg"
+  },
+  {
+   "id": "words-almuerzo-y-cena-en-ingles-de",
+   "lang": "de",
+   "date": "2027-05-26",
+   "topic": "words-almuerzo-y-cena-en-ingles",
+   "episode": "ian-s-supermarket-trip",
+   "board": "de-englisch",
+   "title": "Mittagessen und Abendessen auf Englisch für Kinder",
+   "description": "Mittagessen und Abendessen auf Englisch für Kinder von 2 bis 6 Jahren: 8 Wörter mit Bedeutung und Aussprache, einfache Sätze und ein kostenloser Cartoon.",
+   "link": "https://learnwithian.com/de/woerter/mittagessen-und-abendessen-auf-englisch.html?pin=words",
+   "img": "/img/pins/words-almuerzo-y-cena-en-ingles-de.jpg"
+  },
+  {
+   "id": "words-almuerzo-y-cena-en-ingles-it",
+   "lang": "it",
+   "date": "2027-05-26",
+   "topic": "words-almuerzo-y-cena-en-ingles",
+   "episode": "ian-s-supermarket-trip",
+   "board": "it-inglese",
+   "title": "Pranzo e cena in inglese per bambini",
+   "description": "Pranzo e cena in inglese per bambini da 2 a 6 anni: 8 parole con significato e pronuncia, frasi facili e un cartone animato gratis.",
+   "link": "https://learnwithian.com/it/parole/pranzo-e-cena-in-inglese-per-bambini.html?pin=words",
+   "img": "/img/pins/words-almuerzo-y-cena-en-ingles-it.jpg"
+  },
+  {
+   "id": "words-texturas-en-ingles-fr",
+   "lang": "fr",
+   "date": "2027-05-26",
+   "topic": "words-texturas-en-ingles",
+   "episode": "ian-s-cozy-day",
+   "board": "fr-anglais",
+   "title": "Les textures en anglais pour les enfants",
+   "description": "Les textures en anglais pour enfants de 2 à 6 ans : 8 mots avec leur sens et leur prononciation, des phrases faciles et un dessin animé gratuit.",
+   "link": "https://learnwithian.com/fr/mots/textures-en-anglais-pour-enfants.html?pin=words",
+   "img": "/img/pins/words-texturas-en-ingles-fr.jpg"
+  },
+  {
+   "id": "words-texturas-en-ingles-de",
+   "lang": "de",
+   "date": "2027-05-27",
+   "topic": "words-texturas-en-ingles",
+   "episode": "ian-s-cozy-day",
+   "board": "de-englisch",
+   "title": "Texturen auf Englisch für Kinder",
+   "description": "Texturen auf Englisch für Kinder von 2 bis 6 Jahren: 8 Wörter mit Bedeutung und Aussprache, einfache Sätze und ein kostenloser Cartoon zum Zuhören.",
+   "link": "https://learnwithian.com/de/woerter/texturen-auf-englisch-fuer-kinder.html?pin=words",
+   "img": "/img/pins/words-texturas-en-ingles-de.jpg"
+  },
+  {
+   "id": "words-texturas-en-ingles-it",
+   "lang": "it",
+   "date": "2027-05-27",
+   "topic": "words-texturas-en-ingles",
+   "episode": "ian-s-cozy-day",
+   "board": "it-inglese",
+   "title": "Texture in inglese per bambini",
+   "description": "Le texture in inglese per bambini da 2 a 6 anni: 8 parole con significato e pronuncia, frasi facili e un cartone animato gratis per ascoltarle.",
+   "link": "https://learnwithian.com/it/parole/texture-in-inglese-per-bambini.html?pin=words",
+   "img": "/img/pins/words-texturas-en-ingles-it.jpg"
   }
  ]
 }
