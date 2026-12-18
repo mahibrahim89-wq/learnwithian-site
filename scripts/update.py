@@ -121,7 +121,23 @@ def short_title(t):
     return parts[0]
 
 
+STORE_NAMES = r"Amazon|Gumroad|Payhip|Lulu|Ko-fi|itch\.io|Teemill|Zazzle|TeePublic|Spreadshop|Tes|TPT|Etsy|Redbubble"
+
+
+def is_store_only(label):
+    """'| Gumroad', 'Etsy', '': the same product again on another store."""
+    return re.fullmatch(r"[\s|·•\-:]*(%s)?[\s|·•\-:]*" % STORE_NAMES, label, re.I) is not None
+
+
 def clean_name(label):
+    label = label.strip()
+    label = re.sub(r"^[^\w$(]+", "", label)                                  # leading emoji
+    label = re.sub(r"\s+for this episode\b", "", label, flags=re.I)
+    label = re.sub(r"\s*\(\$\d+(\.\d+)?\)", "", label)                         # ($3.99)
+    label = re.sub(r":\s*(%s)\s*$" % STORE_NAMES, "", label, flags=re.I)       # ...: Payhip
+    label = re.sub(r"\s*\([^()]*\b(%s|EP\s*\d+|\$\d)[^()]*\)" % STORE_NAMES, "", label, flags=re.I)  # (EP8, Payhip)
+    label = re.sub(r"\s+on (%s)\b.*$" % STORE_NAMES, "", label, flags=re.I)    # ... on TPT (teachers store)
+    label = re.sub(r"^FREE\b", "Free", label)
     name = label.split("): ")[-1] if "): " in label else label
     name = re.sub(r"\s*\(Ep\s*\d+\)", "", name)
     name = re.sub(r"\s+on (Gumroad|Payhip|Amazon|Lulu|Ko-fi|itch\.io)$", "", name, flags=re.I)
@@ -219,10 +235,21 @@ def group_products(links, image=""):
         names = sorted((clean_name(l["label"]) for l in tagged), key=len, reverse=True)
         prods.append({"id": slugify(names[0]), "name": names[0], "about": "", "image": image,
                       "links": [{"format": format_of(l["store"], l["label"]), "store": l["store"], "url": l["url"]} for l in tagged]})
+    bundle_names = {slugify(g["name"]) for g in [SHOP.get("bundle") or {"name": ""}]} | {"all-ian-printables-ebooks"}
     for l in other:
-        name = clean_name(l["label"]) or l["store"]
-        prods.append({"id": slugify(name), "name": name, "about": "", "image": image,
-                      "links": [{"format": format_of(l["store"], l["label"]), "store": l["store"], "url": l["url"]}]})
+        link = {"format": format_of(l["store"], l["label"]), "store": l["store"], "url": l["url"]}
+        if is_store_only(l["label"]) and prods:   # same product, one more store
+            prods[-1]["links"].append(link)
+            continue
+        name = "Printable activity pack" if is_store_only(l["label"]) else (clean_name(l["label"]) or "Printable activity pack")
+        if slugify(name) in bundle_names:    # the bundle already has its own box at the top
+            continue
+        key = slugify(name.split(",")[0])
+        same = next((p for p in prods if slugify(p["name"].split(",")[0]) == key), None)
+        if same:                             # the same book on Amazon, Etsy, TPT... is one card
+            same["links"].append(link)
+            continue
+        prods.append({"id": slugify(name), "name": name, "about": "", "image": image, "links": [link]})
     return prods
 
 
@@ -283,12 +310,38 @@ def bundle_html(b):
             f'<span>Instant download &middot; {esc(l["store"])}</span></a></div></section>')
 
 
+def shop_short_name(title):
+    """Short label for the shop: 'Zoo Day', or 'Mix: Bath, Clothes, Food...' for a compilation."""
+    t = title.split(": ")[-1].strip()
+    parts = [x.strip() for x in t.split(" - ")]
+    if len(parts) >= 2 and parts[0].lower().startswith("toddler learning with ian"):
+        return "Mix: " + parts[1]
+    return re.sub(r"^Ian['\u2019]s\s+", "", t)
+
+
 def render_shop(eps, style):
     ep_blocks = []
+    soon = []
+    jump_items = []
     for e in eps:
+        # the bundle has its own box at the top; repeat links to one store page are shown once
+        prods_ok = []
+        for p in e["products"]:
+            if slugify(p["name"]).startswith("all-ian-"):
+                continue
+            seen_urls = set()
+            links = [l for l in p["links"] if not (l["url"] in seen_urls or seen_urls.add(l["url"]))]
+            prods_ok.append(dict(p, links=links))
+        e = dict(e, products=prods_ok)
         thumb = f'https://i.ytimg.com/vi/{e["id"]}/mqdefault.jpg'
-        prods = "".join(product_html(p, thumb) for p in e["products"]) or \
-            '<p class="pnone">Books and printables for this episode are coming soon.</p>'
+        if not e["products"]:
+            soon.append(
+                f'<a class="soonep" id="{esc(e["slug"])}" href="https://www.youtube.com/watch?v={esc(e["id"])}">'
+                f'<img src="{esc(thumb)}" alt="" width="320" height="180" loading="lazy">'
+                f'<b>{esc(shop_short_name(e["title"]))}</b><span>Watch free &rarr;</span></a>')
+            continue
+        jump_items.append((e["slug"], shop_short_name(e["title"])))
+        prods = "".join(product_html(p, thumb) for p in e["products"])
         ep_blocks.append(f'''
     <section class="shopep" id="{esc(e["slug"])}">
       <div class="shophead">
@@ -301,7 +354,14 @@ def render_shop(eps, style):
       </div>
       <div class="pgrid">{prods}</div>
     </section>''')
-    jump = "".join(f'<a href="#{esc(e["slug"])}">{esc(e["title"].split(": ")[-1])}</a>' for e in eps)
+    jump = "".join(f'<a href="#{esc(slug)}">{esc(name)}</a>' for slug, name in jump_items)
+    soon_html = (f'''
+  <section class="shopgen" id="coming-soon">
+    <span class="kicker">Printables coming soon</span>
+    <h2>More episodes</h2>
+    <p class="note-buy">Books and printables for these episodes are on the way. Watch them free on YouTube now.</p>
+    <div class="soongrid">{"".join(soon)}</div>
+  </section>''' if soon else "")
     general = "".join(product_html(p) for p in SHOP["general"])
     stores = "".join(f'<a class="shopcard" href="{esc(s["url"])}"><b>{esc(s["name"])}</b><span>{esc(s["what"])}</span></a>'
                      for s in SHOP["stores"])
@@ -313,8 +373,16 @@ def render_shop(eps, style):
 .filters .flabel { font-weight: 700; margin-right: 2px; }
 .filters button { font: inherit; font-weight: 700; font-size: 17px; padding: 9px 18px; border-radius: 999px; border: 3px solid var(--ink); background: #fff; color: var(--ink); cursor: pointer; }
 .filters button[aria-pressed="true"] { background: var(--ink); color: #fff; }
-.jumpline { margin-top: 14px; font-size: 15px; color: var(--ink-soft); display: flex; flex-wrap: wrap; gap: 6px 14px; }
-.jumpline a { font-weight: 700; color: var(--ink); }
+.jumpline { margin-top: 16px; font-size: 15px; color: var(--ink-soft); display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.jumpline > span { font-weight: 700; color: var(--ink); margin-right: 4px; }
+.jumpline a { font-weight: 700; color: var(--ink); text-decoration: none; background: #fff; border: 2px solid #ecdcbc; border-radius: 999px; padding: 6px 14px; line-height: 1.2; }
+.jumpline a:hover { border-color: var(--ink); }
+.soongrid { margin-top: 18px; display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 14px; }
+.soonep { display: flex; flex-direction: column; gap: 4px; background: #fff; border: 2px solid #ecdcbc; border-radius: 16px; padding: 8px 8px 10px; text-decoration: none; color: var(--ink); scroll-margin-top: 110px; }
+.soonep:hover { border-color: var(--ink); }
+.soonep img { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 10px; background: #f3e8d2; }
+.soonep b { font-size: 16px; line-height: 1.25; padding: 2px 4px 0; }
+.soonep span { font-size: 14px; color: var(--berry); font-weight: 700; padding: 0 4px; }
 .bundle { margin-top: 26px; display: grid; grid-template-columns: 220px 1fr; gap: 26px; align-items: center; background: #fff; border: 3px solid var(--ink); border-radius: 26px; padding: 22px 26px; box-shadow: 8px 8px 0 var(--sun); }
 .bcovers { position: relative; height: 190px; }
 .bcovers img { position: absolute; top: 0; width: 120px; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 10px; border: 3px solid var(--ink); background: #fff; }
@@ -349,7 +417,7 @@ def render_shop(eps, style):
 .pother { font-size: 15px; color: var(--ink-soft); margin-top: 2px; }
 .pother summary { cursor: pointer; font-weight: 700; color: var(--ink); width: fit-content; }
 .pother ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 4px; }
-.pother ul a, .jumpline a, .watchlink { display: inline-block; padding: 8px 2px; }
+.pother ul a, .watchlink { display: inline-block; padding: 8px 2px; }
 .pother a { font-weight: 700; }
 .pnone { color: var(--ink-soft); }
 .note-buy { font-size: 15px; color: var(--ink-soft); margin-top: 14px; }
@@ -429,6 +497,7 @@ def render_shop(eps, style):
   </div>
   {bundle_html(SHOP.get("bundle"))}
 {"".join(ep_blocks)}
+{soon_html}
   <section class="shopgen prods" id="for-every-child">
     <span class="kicker">For every child</span>
     <h2>ABC and T-shirts</h2>
