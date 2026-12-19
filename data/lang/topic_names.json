@@ -134,7 +134,9 @@
   "Almuerzo y cena": "Déjeuner et dîner",
   "Día acogedor": "Journée douillette",
   "El correo": "Le courrier",
-  "Manualidades": "Bricolage"
+  "Manualidades": "Bricolage",
+  "Dinero": "L'argent",
+  "Reloj y hora": "Horloge et heure"
  },
  "de": {
   "Colores": "Farben",
@@ -271,7 +273,9 @@
   "Texturas": "Texturen",
   "Día acogedor": "Gemütlicher Tag",
   "Manualidades": "Basteln",
-  "El correo": "Die Post"
+  "El correo": "Die Post",
+  "Dinero": "Geld",
+  "Reloj y hora": "Uhr und Uhrzeit"
  },
  "it": {
   "Colores": "Colori",
@@ -408,6 +412,8 @@
   "Día acogedor": "Giornata accogliente",
   "Texturas": "Texture",
   "Manualidades": "Lavoretti",
-  "El correo": "La posta"
+  "El correo": "La posta",
+  "Dinero": "Soldi",
+  "Reloj y hora": "Orologio e ora"
  }
 }

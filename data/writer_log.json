@@ -7,19 +7,13 @@
    "out": 76960
   },
   "2026-12": {
-   "usd": 98.6765,
-   "calls": 1966,
-   "in": 5703240,
-   "out": 5437740
+   "usd": 100.0004,
+   "calls": 1987,
+   "in": 5779973,
+   "out": 5510650
   }
  },
  "runs": [
-  {
-   "date": "2026-12-01",
-   "written": [],
-   "skipped": [],
-   "planned": []
-  },
   {
    "date": "2026-12-02",
    "written": [],
@@ -468,6 +462,13 @@
    "date": "2026-12-18",
    "robot": "geo",
    "topics": 1
+  },
+  {
+   "date": "2026-12-19",
+   "written": [],
+   "skipped": [],
+   "planned": [],
+   "reason": "no topic is waiting"
   },
   {
    "date": "2026-12-19",

@@ -47815,5 +47815,807 @@
     }
    ]
   }
+ },
+ {
+  "episode": "ian-s-market-day",
+  "group": "money",
+  "live_from": "2026-12-19",
+  "written_by": "robot",
+  "es": {
+   "slug": "dinero-en-ingles",
+   "topic": "Dinero",
+   "title": "El dinero en inglés para niños: 6 palabras con pronunciación | Learn with Ian",
+   "h1": "El dinero en inglés para niños",
+   "desc": "El dinero en inglés para niños de 2 a 6 años: 6 palabras con su significado y cómo se pronuncian, frases fáciles y un dibujo animado gratis para escucharlas.",
+   "lead": "Seis palabras del dinero en inglés, con lo que significan y cómo se dicen. Lee la lista con tu hijo, mira el episodio y repitan juntos.",
+   "words": [
+    {
+     "en": "coin",
+     "tr": "moneda",
+     "say": "koin"
+    },
+    {
+     "en": "money",
+     "tr": "dinero",
+     "say": "MA-ni"
+    },
+    {
+     "en": "cash",
+     "tr": "efectivo",
+     "say": "kash"
+    },
+    {
+     "en": "purse",
+     "tr": "monedero",
+     "say": "pers"
+    },
+    {
+     "en": "wallet",
+     "tr": "billetera",
+     "say": "UÓ-let"
+    },
+    {
+     "en": "piggy bank",
+     "tr": "alcancía",
+     "say": "PI-gui bank"
+    }
+   ],
+   "phrases": [
+    [
+     "I have a coin.",
+     "Tengo una moneda."
+    ],
+    [
+     "It is my wallet.",
+     "Es mi billetera."
+    ],
+    [
+     "The money is in the piggy bank.",
+     "El dinero está en la alcancía."
+    ]
+   ],
+   "tips": [
+    "Haz como que tienes una moneda en la mano y di <b>coin</b>. Tu hijo la repite.",
+    "Cuando vean una billetera o un monedero en casa, di <b>wallet</b> o <b>purse</b> y señálalo.",
+    "No corrijas la pronunciación. Repite tú la palabra con calma y sigue jugando."
+   ],
+   "answer": "Las palabras del dinero en inglés se dicen así: <b>coin</b> es moneda, <b>money</b> es dinero, <b>wallet</b> es billetera y <b>piggy bank</b> es alcancía. Ian las enseña con dibujos y frases cortas, para que tu hijo las repita con calma.",
+   "faq": [
+    {
+     "q": "¿A qué edad pueden aprender las palabras del dinero en inglés?",
+     "a": "Esta página está pensada para niños de 2 a 6 años. Los más pequeños empiezan repitiendo una o dos palabras, como <b>coin</b>, y los mayores ya pueden decir frases como I have a coin."
+    },
+    {
+     "q": "¿Cuántas palabras conviene enseñar al principio?",
+     "a": "Empieza con dos o tres, por ejemplo <b>coin</b>, <b>money</b> y <b>wallet</b>. Cuando tu hijo las reconozca sin dudar, agrega una nueva cada pocos días, sin apuro."
+    },
+    {
+     "q": "¿Cómo practico estas palabras en inglés en casa?",
+     "a": "Cuando veas una moneda o una alcancía, di la palabra en inglés y deja que tu hijo la repita. Celebra cada intento, aunque la pronunciación no sea perfecta."
+    }
+   ]
+  },
+  "pt": {
+   "slug": "dinheiro-em-ingles",
+   "topic": "Dinheiro",
+   "title": "O dinheiro em inglês para crianças: 6 palavras com pronúncia | Learn with Ian",
+   "h1": "O dinheiro em inglês para crianças",
+   "desc": "O dinheiro em inglês para crianças de 2 a 6 anos: 6 palavras com o significado e como se pronunciam, frases fáceis e um desenho animado grátis para ouvir.",
+   "lead": "Seis palavras do dinheiro em inglês, com o que significam e como se falam. Leia a lista com seu filho, assistam ao episódio e repitam juntos.",
+   "words": [
+    {
+     "en": "coin",
+     "tr": "moeda",
+     "say": "kóin"
+    },
+    {
+     "en": "money",
+     "tr": "dinheiro",
+     "say": "MÂ-ni"
+    },
+    {
+     "en": "cash",
+     "tr": "dinheiro vivo",
+     "say": "késh"
+    },
+    {
+     "en": "purse",
+     "tr": "bolsa",
+     "say": "pârs"
+    },
+    {
+     "en": "wallet",
+     "tr": "carteira",
+     "say": "UÓ-let"
+    },
+    {
+     "en": "piggy bank",
+     "tr": "cofrinho",
+     "say": "PI-gui bénk"
+    }
+   ],
+   "phrases": [
+    [
+     "I have a coin.",
+     "Eu tenho uma moeda."
+    ],
+    [
+     "It is my wallet.",
+     "É a minha carteira."
+    ],
+    [
+     "The money is in the piggy bank.",
+     "O dinheiro está no cofrinho."
+    ]
+   ],
+   "tips": [
+    "Faça de conta que tem uma moeda na mão e diga <b>coin</b>. Seu filho repete.",
+    "Quando vocês virem uma carteira ou uma bolsa em casa, diga <b>wallet</b> ou <b>purse</b> e aponte.",
+    "Não corrija a pronúncia. Repita a palavra com calma e continue brincando."
+   ],
+   "answer": "As palavras do dinheiro em inglês se dizem assim: <b>coin</b> é moeda, <b>money</b> é dinheiro, <b>wallet</b> é carteira e <b>piggy bank</b> é cofrinho. O Ian ensina com desenhos e frases curtas, para a criança repetir com calma.",
+   "faq": [
+    {
+     "q": "Com que idade a criança pode aprender as palavras do dinheiro em inglês?",
+     "a": "Esta página foi feita para crianças de 2 a 6 anos. Os menores começam repetindo uma ou duas palavras, como <b>coin</b>, e os maiores já conseguem dizer frases como I have a coin."
+    },
+    {
+     "q": "Quantas palavras devo ensinar no começo?",
+     "a": "Comece com duas ou três, por exemplo <b>coin</b>, <b>money</b> e <b>wallet</b>. Quando a criança reconhecer sem hesitar, acrescente uma nova a cada poucos dias, sem pressa."
+    },
+    {
+     "q": "Como praticar essas palavras em inglês em casa?",
+     "a": "Quando você vir uma moeda ou um cofrinho, diga a palavra em inglês e deixe a criança repetir. Comemore cada tentativa, mesmo que a pronúncia não saia perfeita."
+    }
+   ]
+  },
+  "fr": {
+   "slug": "argent-en-anglais-pour-enfants",
+   "topic": "L'argent",
+   "title": "L'argent en anglais pour enfants : 6 mots | Learn with Ian",
+   "h1": "L'argent en anglais pour les enfants",
+   "desc": "L'argent en anglais pour les enfants de 2 à 6 ans : 6 mots avec leur sens et leur prononciation, des phrases simples et un dessin animé gratuit.",
+   "lead": "Six mots de l'argent en anglais, avec leur sens et leur prononciation. Lisez la liste avec votre enfant, regardez l'épisode et répétez ensemble.",
+   "words": [
+    {
+     "en": "coin",
+     "tr": "pièce de monnaie",
+     "say": "koïn"
+    },
+    {
+     "en": "money",
+     "tr": "argent",
+     "say": "MEU-ni"
+    },
+    {
+     "en": "cash",
+     "tr": "argent liquide",
+     "say": "kach"
+    },
+    {
+     "en": "purse",
+     "tr": "porte-monnaie",
+     "say": "peurs"
+    },
+    {
+     "en": "wallet",
+     "tr": "portefeuille",
+     "say": "OUO-lit"
+    },
+    {
+     "en": "piggy bank",
+     "tr": "tirelire",
+     "say": "PI-gui bènk"
+    }
+   ],
+   "phrases": [
+    [
+     "I have a coin.",
+     "J'ai une pièce."
+    ],
+    [
+     "It is my wallet.",
+     "C'est mon portefeuille."
+    ],
+    [
+     "The money is in the piggy bank.",
+     "L'argent est dans la tirelire."
+    ]
+   ],
+   "tips": [
+    "Faites semblant de tenir une pièce dans la main et dites <b>coin</b>. Votre enfant la répète.",
+    "Quand vous voyez un portefeuille ou un porte-monnaie à la maison, dites <b>wallet</b> ou <b>purse</b> et montrez-le du doigt.",
+    "Ne corrigez pas la prononciation. Répétez le mot calmement et continuez à jouer."
+   ],
+   "answer": "Les mots de l'argent en anglais se disent ainsi : <b>coin</b> veut dire pièce de monnaie, <b>money</b> veut dire argent, <b>wallet</b> veut dire portefeuille et <b>piggy bank</b> veut dire tirelire. Ian les enseigne avec des images et des phrases courtes, pour que votre enfant les répète sans se presser.",
+   "faq": [
+    {
+     "q": "À quel âge peut-on apprendre les mots de l'argent en anglais ?",
+     "a": "Cette page est pensée pour les enfants de 2 à 6 ans. Les plus petits commencent par répéter un ou deux mots, comme <b>coin</b>, et les plus grands peuvent déjà dire des phrases comme I have a coin."
+    },
+    {
+     "q": "Combien de mots faut-il enseigner au début ?",
+     "a": "Commencez par deux ou trois mots, par exemple <b>coin</b>, <b>money</b> et <b>wallet</b>. Quand votre enfant les reconnaît sans hésiter, ajoutez un nouveau mot tous les quelques jours, sans vous presser."
+    },
+    {
+     "q": "Comment pratiquer ces mots en anglais à la maison ?",
+     "a": "Quand vous voyez une pièce ou une tirelire, dites le mot en anglais et laissez votre enfant le répéter. Félicitez chaque essai, même si la prononciation n'est pas parfaite."
+    }
+   ]
+  },
+  "de": {
+   "slug": "geld-auf-englisch-fuer-kinder",
+   "topic": "Geld",
+   "title": "Geld auf Englisch: 6 Wörter mit Aussprache | Learn with Ian",
+   "h1": "Geld auf Englisch für Kinder",
+   "desc": "Geld auf Englisch für Kinder von 2 bis 6 Jahren: 6 Wörter mit Bedeutung und Aussprache, einfache Sätze und ein kostenloser Cartoon zum Zuhören.",
+   "lead": "Sechs Wörter rund ums Geld auf Englisch, mit Bedeutung und Aussprache. Lies die Liste mit deinem Kind, seht euch die Folge an und sprecht gemeinsam nach.",
+   "words": [
+    {
+     "en": "coin",
+     "tr": "die Münze",
+     "say": "koin"
+    },
+    {
+     "en": "money",
+     "tr": "das Geld",
+     "say": "MA-ni"
+    },
+    {
+     "en": "cash",
+     "tr": "das Bargeld",
+     "say": "käsch"
+    },
+    {
+     "en": "purse",
+     "tr": "die Geldbörse",
+     "say": "pörs"
+    },
+    {
+     "en": "wallet",
+     "tr": "die Brieftasche",
+     "say": "WO-lit"
+    },
+    {
+     "en": "piggy bank",
+     "tr": "das Sparschwein",
+     "say": "PI-gi bänk"
+    }
+   ],
+   "phrases": [
+    [
+     "I have a coin.",
+     "Ich habe eine Münze."
+    ],
+    [
+     "It is my wallet.",
+     "Das ist meine Brieftasche."
+    ],
+    [
+     "The money is in the piggy bank.",
+     "Das Geld ist im Sparschwein."
+    ]
+   ],
+   "tips": [
+    "Tu so, als hättest du eine Münze in der Hand, und sag <b>coin</b>. Dein Kind spricht es nach.",
+    "Wenn ihr zu Hause eine Brieftasche oder eine Geldbörse seht, sag <b>wallet</b> oder <b>purse</b> und zeig darauf.",
+    "Verbessere die Aussprache nicht. Sag das Wort noch einmal in Ruhe und spielt einfach weiter."
+   ],
+   "answer": "So sagst du die Wörter rund ums Geld auf Englisch: <b>coin</b> heißt Münze, <b>money</b> heißt Geld, <b>wallet</b> heißt Brieftasche und <b>piggy bank</b> heißt Sparschwein. Ian zeigt sie mit Bildern und kurzen Sätzen, damit dein Kind sie in Ruhe nachsprechen kann.",
+   "faq": [
+    {
+     "q": "Ab welchem Alter können Kinder die Wörter rund ums Geld auf Englisch lernen?",
+     "a": "Diese Seite ist für Kinder von 2 bis 6 Jahren gedacht. Die Kleinsten sprechen zuerst ein oder zwei Wörter nach, zum Beispiel <b>coin</b>. Die Größeren können schon Sätze sagen wie I have a coin."
+    },
+    {
+     "q": "Wie viele Wörter sollte ich am Anfang üben?",
+     "a": "Fang mit zwei oder drei Wörtern an, zum Beispiel <b>coin</b>, <b>money</b> und <b>wallet</b>. Wenn dein Kind sie sicher erkennt, nimm alle paar Tage ein neues dazu, ganz ohne Eile."
+    },
+    {
+     "q": "Wie übe ich diese Wörter zu Hause auf Englisch?",
+     "a": "Wenn du eine Münze oder ein Sparschwein siehst, sag das Wort auf Englisch und lass dein Kind es nachsprechen. Freu dich über jeden Versuch, auch wenn die Aussprache noch nicht perfekt ist."
+    }
+   ]
+  },
+  "it": {
+   "slug": "soldi-in-inglese-per-bambini",
+   "topic": "Soldi",
+   "title": "Soldi in inglese per bambini: 6 parole e pronuncia | Learn with Ian",
+   "h1": "I soldi in inglese per bambini",
+   "desc": "I soldi in inglese per bambini da 2 a 6 anni: 6 parole con il significato e la pronuncia, frasi facili e un cartone animato gratis da ascoltare.",
+   "lead": "Sei parole sui soldi in inglese, con il loro significato e come si pronunciano. Leggi la lista con il tuo bambino, guarda l'episodio e ripetete insieme.",
+   "words": [
+    {
+     "en": "coin",
+     "tr": "moneta",
+     "say": "koin"
+    },
+    {
+     "en": "money",
+     "tr": "soldi",
+     "say": "MA-ni"
+    },
+    {
+     "en": "cash",
+     "tr": "contanti",
+     "say": "kesh"
+    },
+    {
+     "en": "purse",
+     "tr": "borsellino",
+     "say": "pers"
+    },
+    {
+     "en": "wallet",
+     "tr": "portafoglio",
+     "say": "UÒ-let"
+    },
+    {
+     "en": "piggy bank",
+     "tr": "salvadanaio",
+     "say": "PI-ghi benk"
+    }
+   ],
+   "phrases": [
+    [
+     "I have a coin.",
+     "Ho una moneta."
+    ],
+    [
+     "It is my wallet.",
+     "È il mio portafoglio."
+    ],
+    [
+     "The money is in the piggy bank.",
+     "I soldi sono nel salvadanaio."
+    ]
+   ],
+   "tips": [
+    "Fai finta di avere una moneta in mano e dì <b>coin</b>. Il tuo bambino la ripete.",
+    "Quando vedete un portafoglio o un borsellino in casa, dì <b>wallet</b> o <b>purse</b> e indicalo.",
+    "Non correggere la pronuncia. Ripeti tu la parola con calma e continua a giocare."
+   ],
+   "answer": "Le parole sui soldi in inglese si dicono così: <b>coin</b> è moneta, <b>money</b> sono i soldi, <b>wallet</b> è portafoglio e <b>piggy bank</b> è salvadanaio. Ian le insegna con disegni e frasi corte, perché il tuo bambino le ripeta con calma.",
+   "faq": [
+    {
+     "q": "A che età si possono imparare le parole dei soldi in inglese?",
+     "a": "Questa pagina è pensata per bambini da 2 a 6 anni. I più piccoli iniziano ripetendo una o due parole, come <b>coin</b>, e i più grandi possono già dire frasi come I have a coin."
+    },
+    {
+     "q": "Quante parole conviene insegnare all'inizio?",
+     "a": "Inizia con due o tre, per esempio <b>coin</b>, <b>money</b> e <b>wallet</b>. Quando il tuo bambino le riconosce senza dubbi, aggiungine una nuova ogni qualche giorno, senza fretta."
+    },
+    {
+     "q": "Come faccio a praticare queste parole in inglese a casa?",
+     "a": "Quando vedi una moneta o un salvadanaio, dì la parola in inglese e lascia che il tuo bambino la ripeta. Festeggia ogni tentativo, anche se la pronuncia non è perfetta."
+    }
+   ]
+  }
+ },
+ {
+  "episode": "ian-s-new-year-countdown",
+  "group": "clock-and-time",
+  "live_from": "2026-12-19",
+  "written_by": "robot",
+  "es": {
+   "slug": "reloj-y-hora-en-ingles",
+   "topic": "Reloj y hora",
+   "title": "Reloj y hora en inglés para niños: 8 palabras con pronunciación | Learn with Ian",
+   "h1": "Reloj y hora en inglés para niños",
+   "desc": "El reloj y la hora en inglés para niños de 2 a 6 años: 8 palabras con su significado y cómo se pronuncian, frases fáciles y un dibujo animado gratis para escucharlas.",
+   "lead": "Ocho palabras en inglés para hablar del reloj y de la hora, con lo que significan y cómo se dicen. Lee la lista con tu hijo, mira el episodio y repitan juntos.",
+   "words": [
+    {
+     "en": "clock",
+     "tr": "reloj",
+     "say": "klok"
+    },
+    {
+     "en": "time",
+     "tr": "hora, tiempo",
+     "say": "taim"
+    },
+    {
+     "en": "watch",
+     "tr": "reloj de pulsera",
+     "say": "uach"
+    },
+    {
+     "en": "hour",
+     "tr": "hora (60 minutos)",
+     "say": "AU-er"
+    },
+    {
+     "en": "minute",
+     "tr": "minuto",
+     "say": "MÍ-nit"
+    },
+    {
+     "en": "alarm",
+     "tr": "alarma",
+     "say": "a-LARM"
+    },
+    {
+     "en": "early",
+     "tr": "temprano",
+     "say": "ÉR-li"
+    },
+    {
+     "en": "late",
+     "tr": "tarde",
+     "say": "leit"
+    }
+   ],
+   "phrases": [
+    [
+     "What time is it?",
+     "¿Qué hora es?"
+    ],
+    [
+     "The clock is big.",
+     "El reloj es grande."
+    ],
+    [
+     "I am not late.",
+     "No llego tarde."
+    ]
+   ],
+   "tips": [
+    "Cuando veas un reloj en casa, señálalo y di <b>clock</b>. Tu hijo lo repite.",
+    "Pregunta What time is it? antes de comer o de dormir y responde tú con calma.",
+    "No corrijas la pronunciación. Repite tú la palabra y sigue jugando."
+   ],
+   "answer": "Estas palabras sirven para hablar del tiempo: <b>clock</b> es reloj, <b>hour</b> es hora, <b>minute</b> es minuto y <b>alarm</b> es alarma. Ian las enseña con dibujos y frases cortas, para que tu hijo las repita con calma.",
+   "faq": [
+    {
+     "q": "¿A qué edad pueden aprender las palabras del reloj en inglés?",
+     "a": "Esta página está pensada para niños de 2 a 6 años. Los más pequeños empiezan señalando el <b>clock</b> y repitiendo una palabra, y los mayores ya pueden decir frases como I am not late."
+    },
+    {
+     "q": "¿Cuántas palabras conviene enseñar al principio?",
+     "a": "Empieza con dos o tres, por ejemplo <b>clock</b>, <b>time</b> y <b>alarm</b>. Cuando las reconozca sin dudar, agrega una nueva cada pocos días, sin apuro."
+    },
+    {
+     "q": "¿Cómo practico la hora en inglés en casa?",
+     "a": "Pregunta What time is it? en los momentos del día, como el desayuno o la hora de dormir. Deja que tu hijo responda con una palabra, como <b>early</b> o <b>late</b>, y celebra cada intento aunque la pronunciación no sea perfecta."
+    }
+   ]
+  },
+  "pt": {
+   "slug": "relogio-e-hora-em-ingles",
+   "topic": "Relógio e hora",
+   "title": "Relógio e hora em inglês para crianças: 8 palavras com pronúncia | Learn with Ian",
+   "h1": "Relógio e hora em inglês para crianças",
+   "desc": "O relógio e a hora em inglês para crianças de 2 a 6 anos: 8 palavras com o significado e como se pronunciam, frases fáceis e um desenho animado grátis para ouvir.",
+   "lead": "Oito palavras em inglês para falar do relógio e da hora, com o que significam e como se falam. Leia a lista com seu filho, assistam ao episódio e repitam juntos.",
+   "words": [
+    {
+     "en": "clock",
+     "tr": "relógio",
+     "say": "clók"
+    },
+    {
+     "en": "time",
+     "tr": "hora, tempo",
+     "say": "táim"
+    },
+    {
+     "en": "watch",
+     "tr": "relógio de pulso",
+     "say": "uótch"
+    },
+    {
+     "en": "hour",
+     "tr": "hora (60 minutos)",
+     "say": "ÁU-er"
+    },
+    {
+     "en": "minute",
+     "tr": "minuto",
+     "say": "MÍ-nit"
+    },
+    {
+     "en": "alarm",
+     "tr": "alarme",
+     "say": "a-LÂRM"
+    },
+    {
+     "en": "early",
+     "tr": "cedo",
+     "say": "ÂR-li"
+    },
+    {
+     "en": "late",
+     "tr": "tarde, atrasado",
+     "say": "léit"
+    }
+   ],
+   "phrases": [
+    [
+     "What time is it?",
+     "Que horas são?"
+    ],
+    [
+     "The clock is big.",
+     "O relógio é grande."
+    ],
+    [
+     "I am not late.",
+     "Eu não estou atrasado."
+    ]
+   ],
+   "tips": [
+    "Quando vir um relógio em casa, aponte e diga <b>clock</b>. Seu filho repete.",
+    "Pergunte What time is it? antes de comer ou de dormir e responda você com calma.",
+    "Não corrija a pronúncia. Repita a palavra com calma e continue brincando."
+   ],
+   "answer": "Estas palavras servem para falar do tempo: <b>clock</b> é relógio, <b>hour</b> é hora, <b>minute</b> é minuto e <b>alarm</b> é alarme. O Ian ensina com desenhos e frases curtas, para a criança repetir com calma.",
+   "faq": [
+    {
+     "q": "Com que idade a criança pode aprender as palavras do relógio em inglês?",
+     "a": "Esta página foi feita para crianças de 2 a 6 anos. Os menores começam apontando o <b>clock</b> e repetindo uma palavra, e os maiores já conseguem dizer frases como I am not late."
+    },
+    {
+     "q": "Quantas palavras devo ensinar no começo?",
+     "a": "Comece com duas ou três, por exemplo <b>clock</b>, <b>time</b> e <b>alarm</b>. Quando a criança reconhecer sem hesitar, acrescente uma nova a cada poucos dias, sem pressa."
+    },
+    {
+     "q": "Como praticar a hora em inglês em casa?",
+     "a": "Pergunte What time is it? nos momentos do dia, como o café da manhã ou a hora de dormir. Deixe a criança responder com uma palavra só, como <b>early</b> ou <b>late</b>, e comemore cada tentativa, mesmo que a pronúncia não saia perfeita."
+    }
+   ]
+  },
+  "fr": {
+   "slug": "horloge-et-heure-en-anglais",
+   "topic": "Horloge et heure",
+   "title": "Horloge et heure en anglais : 8 mots et prononciation | Learn with Ian",
+   "h1": "Horloge et heure en anglais pour enfants",
+   "desc": "L'horloge et l'heure en anglais pour les enfants de 2 à 6 ans : 8 mots avec leur sens et leur prononciation, des phrases simples et un dessin animé gratuit.",
+   "lead": "Huit mots anglais pour parler de l'horloge et de l'heure, avec leur sens et leur prononciation. Lisez la liste avec votre enfant, regardez l'épisode et répétez ensemble.",
+   "words": [
+    {
+     "en": "clock",
+     "tr": "horloge, pendule",
+     "say": "clok"
+    },
+    {
+     "en": "time",
+     "tr": "heure, temps",
+     "say": "taïm"
+    },
+    {
+     "en": "watch",
+     "tr": "montre",
+     "say": "ouotch"
+    },
+    {
+     "en": "hour",
+     "tr": "heure (60 minutes)",
+     "say": "AOU-eur"
+    },
+    {
+     "en": "minute",
+     "tr": "minute",
+     "say": "MI-nit"
+    },
+    {
+     "en": "alarm",
+     "tr": "alarme, réveil",
+     "say": "eu-LARM"
+    },
+    {
+     "en": "early",
+     "tr": "tôt, en avance",
+     "say": "EUR-li"
+    },
+    {
+     "en": "late",
+     "tr": "tard, en retard",
+     "say": "leït"
+    }
+   ],
+   "phrases": [
+    [
+     "What time is it?",
+     "Quelle heure est-il ?"
+    ],
+    [
+     "The clock is big.",
+     "L'horloge est grande."
+    ],
+    [
+     "I am not late.",
+     "Je ne suis pas en retard."
+    ]
+   ],
+   "tips": [
+    "Quand vous voyez une horloge à la maison, montrez-la du doigt et dites <b>clock</b>. Votre enfant répète.",
+    "Demandez What time is it? avant le repas ou le coucher, puis répondez vous-même calmement.",
+    "Ne corrigez pas la prononciation. Répétez simplement le mot et continuez à jouer."
+   ],
+   "answer": "Ces mots servent à parler du temps : <b>clock</b> veut dire horloge, <b>hour</b> veut dire heure, <b>minute</b> veut dire minute et <b>alarm</b> veut dire alarme. Ian les présente avec des images et des phrases courtes, pour que votre enfant les répète tranquillement.",
+   "faq": [
+    {
+     "q": "À quel âge peut-on apprendre les mots de l'horloge en anglais ?",
+     "a": "Cette page est pensée pour les enfants de 2 à 6 ans. Les plus petits commencent par montrer la <b>clock</b> du doigt et répéter un mot. Les plus grands peuvent déjà dire des phrases comme I am not late."
+    },
+    {
+     "q": "Combien de mots faut-il enseigner au début ?",
+     "a": "Commencez par deux ou trois mots, par exemple <b>clock</b>, <b>time</b> et <b>alarm</b>. Quand votre enfant les reconnaît sans hésiter, ajoutez un mot nouveau tous les quelques jours, sans vous presser."
+    },
+    {
+     "q": "Comment pratiquer l'heure en anglais à la maison ?",
+     "a": "Demandez What time is it? à différents moments de la journée, comme le petit-déjeuner ou le coucher. Laissez votre enfant répondre avec un seul mot, comme <b>early</b> ou <b>late</b>, et félicitez chaque essai, même si la prononciation n'est pas parfaite."
+    }
+   ]
+  },
+  "de": {
+   "slug": "uhr-und-uhrzeit-auf-englisch-fuer-kinder",
+   "topic": "Uhr und Uhrzeit",
+   "title": "Uhrzeit auf Englisch: 8 Wörter mit Aussprache | Learn with Ian",
+   "h1": "Uhr und Uhrzeit auf Englisch für Kinder",
+   "desc": "Uhr und Uhrzeit auf Englisch für Kinder von 2 bis 6 Jahren: 8 Wörter mit Bedeutung und Aussprache, einfache Sätze und ein kostenloser Cartoon zum Anhören.",
+   "lead": "Acht englische Wörter rund um die Uhr und die Uhrzeit, mit Bedeutung und Aussprache. Lies die Liste mit deinem Kind, schau die Folge an und sprecht zusammen nach.",
+   "words": [
+    {
+     "en": "clock",
+     "tr": "Uhr",
+     "say": "klok"
+    },
+    {
+     "en": "time",
+     "tr": "Zeit, Uhrzeit",
+     "say": "taim"
+    },
+    {
+     "en": "watch",
+     "tr": "Armbanduhr",
+     "say": "wotsch"
+    },
+    {
+     "en": "hour",
+     "tr": "Stunde (60 Minuten)",
+     "say": "AU-er"
+    },
+    {
+     "en": "minute",
+     "tr": "Minute",
+     "say": "MI-nit"
+    },
+    {
+     "en": "alarm",
+     "tr": "Alarm, Wecker",
+     "say": "e-LARM"
+    },
+    {
+     "en": "early",
+     "tr": "früh",
+     "say": "ÖR-li"
+    },
+    {
+     "en": "late",
+     "tr": "spät",
+     "say": "leit"
+    }
+   ],
+   "phrases": [
+    [
+     "What time is it?",
+     "Wie spät ist es?"
+    ],
+    [
+     "The clock is big.",
+     "Die Uhr ist groß."
+    ],
+    [
+     "I am not late.",
+     "Ich komme nicht zu spät."
+    ]
+   ],
+   "tips": [
+    "Wenn du zu Hause eine Uhr siehst, zeig darauf und sag <b>clock</b>. Dein Kind spricht es nach.",
+    "Frag What time is it? vor dem Essen oder vor dem Schlafen und antworte dann selbst in Ruhe.",
+    "Verbessere die Aussprache nicht. Sprich das Wort noch einmal vor und spielt einfach weiter."
+   ],
+   "answer": "Mit diesen Wörtern spricht man über die Zeit: <b>clock</b> heißt Uhr, <b>hour</b> heißt Stunde, <b>minute</b> heißt Minute und <b>alarm</b> heißt Alarm. Ian zeigt sie mit Bildern und kurzen Sätzen, damit dein Kind sie in Ruhe nachsprechen kann.",
+   "faq": [
+    {
+     "q": "Ab welchem Alter können Kinder die Wörter zur Uhr auf Englisch lernen?",
+     "a": "Diese Seite ist für Kinder von 2 bis 6 Jahren gedacht. Die Kleinsten zeigen auf die <b>clock</b> und sprechen ein Wort nach. Die Größeren können schon Sätze sagen wie I am not late."
+    },
+    {
+     "q": "Wie viele Wörter sollte ich am Anfang beibringen?",
+     "a": "Fang mit zwei oder drei Wörtern an, zum Beispiel <b>clock</b>, <b>time</b> und <b>alarm</b>. Wenn dein Kind sie ohne Zögern erkennt, nimm alle paar Tage ein neues dazu, ganz ohne Eile."
+    },
+    {
+     "q": "Wie übe ich die Uhrzeit auf Englisch zu Hause?",
+     "a": "Frag What time is it? zu festen Zeiten im Tag, zum Beispiel beim Frühstück oder vor dem Schlafengehen. Lass dein Kind mit einem Wort antworten, etwa <b>early</b> oder <b>late</b>, und freu dich über jeden Versuch, auch wenn die Aussprache nicht perfekt ist."
+    }
+   ]
+  },
+  "it": {
+   "slug": "orologio-e-ora-in-inglese-per-bambini",
+   "topic": "Orologio e ora",
+   "title": "Orologio e ora in inglese: 8 parole con pronuncia | Learn with Ian",
+   "h1": "Orologio e ora in inglese per bambini",
+   "desc": "Orologio e ora in inglese per bambini da 2 a 6 anni: 8 parole con significato e pronuncia, frasi facili e un cartone animato gratis da ascoltare.",
+   "lead": "Otto parole in inglese per parlare di orologio e di ora, con il loro significato e come si pronunciano. Leggi la lista con il tuo bambino, guarda l'episodio e ripetete insieme.",
+   "words": [
+    {
+     "en": "clock",
+     "tr": "orologio",
+     "say": "clok"
+    },
+    {
+     "en": "time",
+     "tr": "ora, tempo",
+     "say": "taim"
+    },
+    {
+     "en": "watch",
+     "tr": "orologio da polso",
+     "say": "uoch"
+    },
+    {
+     "en": "hour",
+     "tr": "ora (60 minuti)",
+     "say": "AU-er"
+    },
+    {
+     "en": "minute",
+     "tr": "minuto",
+     "say": "MI-nit"
+    },
+    {
+     "en": "alarm",
+     "tr": "sveglia",
+     "say": "a-LARM"
+    },
+    {
+     "en": "early",
+     "tr": "presto",
+     "say": "ER-li"
+    },
+    {
+     "en": "late",
+     "tr": "tardi",
+     "say": "leit"
+    }
+   ],
+   "phrases": [
+    [
+     "What time is it?",
+     "Che ora è?"
+    ],
+    [
+     "The clock is big.",
+     "L'orologio è grande."
+    ],
+    [
+     "I am not late.",
+     "Non sono in ritardo."
+    ]
+   ],
+   "tips": [
+    "Quando vedi un orologio in casa, indicalo e di' <b>clock</b>. Il tuo bambino lo ripete.",
+    "Chiedi What time is it? prima di mangiare o di dormire e rispondi tu con calma.",
+    "Non correggere la pronuncia. Ripeti tu la parola e continua a giocare."
+   ],
+   "answer": "Queste parole servono per parlare del tempo: <b>clock</b> è orologio, <b>hour</b> è ora, <b>minute</b> è minuto e <b>alarm</b> è sveglia. Ian le insegna con disegni e frasi brevi, perché il tuo bambino le ripeta con calma.",
+   "faq": [
+    {
+     "q": "A che età si possono imparare le parole dell'orologio in inglese?",
+     "a": "Questa pagina è pensata per bambini da 2 a 6 anni. I più piccoli iniziano indicando il <b>clock</b> e ripetendo una parola, mentre i più grandi possono già dire frasi come I am not late."
+    },
+    {
+     "q": "Quante parole conviene insegnare all'inizio?",
+     "a": "Comincia con due o tre, per esempio <b>clock</b>, <b>time</b> e <b>alarm</b>. Quando le riconosce senza esitare, aggiungine una nuova ogni pochi giorni, senza fretta."
+    },
+    {
+     "q": "Come posso praticare l'ora in inglese a casa?",
+     "a": "Chiedi What time is it? nei momenti della giornata, come la colazione o l'ora di andare a dormire. Lascia che il tuo bambino risponda con una parola, come <b>early</b> o <b>late</b>, e festeggia ogni tentativo, anche se la pronuncia non è perfetta."
+    }
+   ]
+  }
  }
 ]
