@@ -10600,6 +10600,78 @@
    "description": "La posta in inglese per bambini da 2 a 6 anni: 8 parole con significato e pronuncia, frasi facili e un cartone animato gratis per ascoltarle.",
    "link": "https://learnwithian.com/it/parole/posta-in-inglese-per-bambini.html?pin=words",
    "img": "/img/pins/words-correo-en-ingles-it.jpg"
+  },
+  {
+   "id": "words-dinero-en-ingles-fr",
+   "lang": "fr",
+   "date": "2027-05-29",
+   "topic": "words-dinero-en-ingles",
+   "episode": "ian-s-market-day",
+   "board": "fr-anglais",
+   "title": "L'argent en anglais pour les enfants",
+   "description": "L'argent en anglais pour les enfants de 2 à 6 ans : 6 mots avec leur sens et leur prononciation, des phrases simples et un dessin animé gratuit.",
+   "link": "https://learnwithian.com/fr/mots/argent-en-anglais-pour-enfants.html?pin=words",
+   "img": "/img/pins/words-dinero-en-ingles-fr.jpg"
+  },
+  {
+   "id": "words-dinero-en-ingles-de",
+   "lang": "de",
+   "date": "2027-05-30",
+   "topic": "words-dinero-en-ingles",
+   "episode": "ian-s-market-day",
+   "board": "de-englisch",
+   "title": "Geld auf Englisch für Kinder",
+   "description": "Geld auf Englisch für Kinder von 2 bis 6 Jahren: 6 Wörter mit Bedeutung und Aussprache, einfache Sätze und ein kostenloser Cartoon zum Zuhören.",
+   "link": "https://learnwithian.com/de/woerter/geld-auf-englisch-fuer-kinder.html?pin=words",
+   "img": "/img/pins/words-dinero-en-ingles-de.jpg"
+  },
+  {
+   "id": "words-dinero-en-ingles-it",
+   "lang": "it",
+   "date": "2027-05-30",
+   "topic": "words-dinero-en-ingles",
+   "episode": "ian-s-market-day",
+   "board": "it-inglese",
+   "title": "I soldi in inglese per bambini",
+   "description": "I soldi in inglese per bambini da 2 a 6 anni: 6 parole con il significato e la pronuncia, frasi facili e un cartone animato gratis da ascoltare.",
+   "link": "https://learnwithian.com/it/parole/soldi-in-inglese-per-bambini.html?pin=words",
+   "img": "/img/pins/words-dinero-en-ingles-it.jpg"
+  },
+  {
+   "id": "words-reloj-y-hora-en-ingles-fr",
+   "lang": "fr",
+   "date": "2027-05-30",
+   "topic": "words-reloj-y-hora-en-ingles",
+   "episode": "ian-s-new-year-countdown",
+   "board": "fr-anglais",
+   "title": "Horloge et heure en anglais pour enfants",
+   "description": "L'horloge et l'heure en anglais pour les enfants de 2 à 6 ans : 8 mots avec leur sens et leur prononciation, des phrases simples et un dessin animé gratuit.",
+   "link": "https://learnwithian.com/fr/mots/horloge-et-heure-en-anglais.html?pin=words",
+   "img": "/img/pins/words-reloj-y-hora-en-ingles-fr.jpg"
+  },
+  {
+   "id": "words-reloj-y-hora-en-ingles-de",
+   "lang": "de",
+   "date": "2027-05-31",
+   "topic": "words-reloj-y-hora-en-ingles",
+   "episode": "ian-s-new-year-countdown",
+   "board": "de-englisch",
+   "title": "Uhr und Uhrzeit auf Englisch für Kinder",
+   "description": "Uhr und Uhrzeit auf Englisch für Kinder von 2 bis 6 Jahren: 8 Wörter mit Bedeutung und Aussprache, einfache Sätze und ein kostenloser Cartoon zum Anhören.",
+   "link": "https://learnwithian.com/de/woerter/uhr-und-uhrzeit-auf-englisch-fuer-kinder.html?pin=words",
+   "img": "/img/pins/words-reloj-y-hora-en-ingles-de.jpg"
+  },
+  {
+   "id": "words-reloj-y-hora-en-ingles-it",
+   "lang": "it",
+   "date": "2027-05-31",
+   "topic": "words-reloj-y-hora-en-ingles",
+   "episode": "ian-s-new-year-countdown",
+   "board": "it-inglese",
+   "title": "Orologio e ora in inglese per bambini",
+   "description": "Orologio e ora in inglese per bambini da 2 a 6 anni: 8 parole con significato e pronuncia, frasi facili e un cartone animato gratis da ascoltare.",
+   "link": "https://learnwithian.com/it/parole/orologio-e-ora-in-inglese-per-bambini.html?pin=words",
+   "img": "/img/pins/words-reloj-y-hora-en-ingles-it.jpg"
   }
  ]
 }
