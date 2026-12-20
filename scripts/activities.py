@@ -46,13 +46,13 @@ CSS = """<style>
 .actbox { background: #fff; border: 3px solid var(--line); border-radius: 20px; padding: 18px 20px; margin-top: 18px; }
 .actbox h2 { margin: 4px 0 4px; font-size: clamp(22px, 4vw, 28px); font-weight: 800; }
 .actbox > p { margin: 0 0 10px; color: var(--ink-soft); }
-.actgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 14px; }
-.actcard { display: flex; flex-direction: column; gap: 6px; }
+.actgrid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 18px; }
+.actcard { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
 .actcard img { width: 100%; aspect-ratio: 2/3; object-fit: cover; border-radius: 12px; border: 2px solid var(--line); background: #fff; }
-.actcard b { font-size: 16px; line-height: 1.25; }
+.actcard b { font-size: 17px; line-height: 1.25; }
 .actcard .dl { font-size: 15px; }
 .actcard .dl a { color: var(--sky); font-weight: 700; }
-.actcard .how { font-size: 14px; color: var(--ink-soft); line-height: 1.3; }
+.actcard .how { font-size: 15px; color: var(--ink-soft); line-height: 1.35; }
 .actep { margin: 14px 0 4px; font-size: 18px; }
 .actep a { color: var(--ink); }
 </style>"""
@@ -236,7 +236,14 @@ def main():
 {"".join(i[1] for i in items)}</channel>
 </rss>
 '''
-    (ROOT / "activities.xml").write_text(feed)
+    # pins.py stores the Pinterest items in this same feed. Keep that block.
+    feed_path = ROOT / "activities.xml"
+    if feed_path.exists():
+        old = feed_path.read_text()
+        pins = re.search(r"<!--PINS-->.*?<!--/PINS-->\n?", old, re.S)
+        if pins:
+            feed = feed.replace("</channel>", pins.group(0) + "</channel>", 1)
+    feed_path.write_text(feed)
     print(f"activities shown: {len(acts)} on {len(by_ep)} episode pages, feed items: {len(items)}")
 
 

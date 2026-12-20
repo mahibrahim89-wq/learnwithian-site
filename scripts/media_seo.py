@@ -186,7 +186,9 @@ def image_sitemap():
     sm = ROOT / "sitemap.xml"
     if not sm.exists():
         return 0
-    text = re.sub(r"<image:image>.*?</image:image>", "", sm.read_text(), flags=re.S)
+    # Keep pictures already listed for a page. discover.py adds the game and
+    # flashcard pictures; stripping every image here left only the free worksheets.
+    text = sm.read_text()
     if "xmlns:image=" not in text:
         text = text.replace('<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
                             '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
@@ -202,9 +204,11 @@ def image_sitemap():
         page = ROOT / rel
         if not page.exists():
             return m.group(0)
+        have = set(re.findall(r"<image:loc>(.*?)</image:loc>", m.group(0)))
         pics = sorted(set(re.findall(r'src="(/img/free/[^"]+)"', page.read_text())))
-        count += len(pics)
-        imgs = "".join(f"<image:image><image:loc>{SITE}{p}</image:loc></image:image>" for p in pics)
+        missing = [p for p in pics if SITE + p not in have]
+        count += len(missing)
+        imgs = "".join(f"<image:image><image:loc>{SITE}{p}</image:loc></image:image>" for p in missing)
         return m.group(0).replace("</url>", imgs + "</url>", 1) if imgs else m.group(0)
 
     text = re.sub(r"<url><loc>([^<]+)</loc>.*?</url>", add, text)

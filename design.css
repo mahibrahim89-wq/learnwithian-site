@@ -1,0 +1,27 @@
+/* Layout fixes that sit on top of each page's inline styles. */
+html { scroll-padding-top: 7.5rem; }
+.plan, section, [id] { scroll-margin-top: 7.5rem; }
+
+.actgrid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 18px; }
+.actcard { min-width: 0; }
+.actcard b, .actcard .how, .actcard .dl { overflow-wrap: anywhere; }
+
+.pgrid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 440px), 1fr)); gap: 18px; }
+.jumpbox { margin-top: 14px; background: #fff; border: 2px solid var(--line); border-radius: 16px; padding: 8px 14px; }
+.jumpbox summary { cursor: pointer; font-weight: 700; color: var(--ink); }
+.jumpline { margin-top: 10px; }
+
+body > footer .wrap { display: flex; justify-content: space-between; gap: 12px 24px; flex-wrap: wrap; align-items: flex-start; }
+.foot-nav { display: flex; flex-wrap: wrap; gap: 8px 16px; }
+.foot-nav a { color: var(--ink); font-weight: 700; text-decoration: none; }
+.foot-nav a:hover { color: var(--sky); }
+.nav .en-note { display: inline-block; margin-left: 4px; font-size: 11px; font-weight: 800; letter-spacing: .04em; color: var(--ink-soft); }
+
+img, iframe, video { max-width: 100%; }
+.bar, .nav, .wrap { min-width: 0; }
+
+@media (max-width: 640px) {
+  .nav a { white-space: normal; }
+  .pbtn { width: 100%; }
+  .shophead { align-items: flex-start; }
+}

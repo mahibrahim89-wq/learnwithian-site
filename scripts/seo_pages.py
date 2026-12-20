@@ -83,6 +83,9 @@ def products_html(e):
 def page(e, v, l, others, style):
     vid = e["id"]
     short = e["title"].split(": ")[-1] if "Ian" in e["title"].split(": ")[-1] else e["title"]
+    if short.lower().startswith("toddler learning with ian"):
+        bits = [p.strip() for p in short.split(" - ")]
+        short = bits[1] if len(bits) >= 2 else short
     kw = keyword_part(v.get("title", ""), short)
     h1 = f"{kw}: {short}" if kw else short
     title = f"{h1} – Free Video & Lesson Plan"
@@ -184,6 +187,17 @@ def page(e, v, l, others, style):
 <footer>
   <div class="wrap">
     <span>&copy; 2026 Learn with Ian &middot; <a href="{CHANNEL}">YouTube</a></span>
+    <nav class="foot-nav" aria-label="Footer">
+      <a href="/free.html">Free printables</a>
+      <a href="/lessons.html">Lesson plans</a>
+      <a href="/shop.html">Shop</a>
+      <a href="/es/">Español</a>
+      <a href="/pt/">Português</a>
+      <a href="/fr/">Français</a>
+      <a href="/de/">Deutsch</a>
+      <a href="/it/">Italiano</a>
+      <a href="/#contact">Contact</a>
+    </nav>
     <span>hello@learnwithian.com</span>
   </div>
 </footer>

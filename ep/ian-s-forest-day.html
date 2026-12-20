@@ -293,6 +293,11 @@ body > footer .wrap { display: flex; justify-content: space-between; gap: 12px; 
 .langbar b { color: var(--sun); }
 @media (max-width: 640px) { .nav a.navfree::before, .nav .nf-x { display: none; } .freestrip .fs-links { font-size: 16px; } .signup.signup-mini form { flex-wrap: wrap; } .signup.signup-mini input[type=email] { flex-basis: 100%; } .signup.signup-mini .btn { width: 100%; } .topbar:not(.scrolled) .nav { gap: 4px 12px; } .topbar:not(.scrolled) .nav a { font-size: 14px; white-space: nowrap; } }
 .nav .nf-s { display: none; }
+.nav .en-note { display: inline-block; margin-left: 4px; font-size: 11px; font-weight: 800; letter-spacing: .04em; color: var(--ink-soft); }
+.foot-nav { display: flex; flex-wrap: wrap; gap: 8px 16px; }
+.foot-nav a { color: var(--ink); font-weight: 700; text-decoration: none; }
+html { scroll-padding-top: 7.5rem; }
+.plan, section, [id] { scroll-margin-top: 7.5rem; }
 @media (max-width: 640px) {
   .nav .nf-s { display: inline; }
   .topbar.inner .bar { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 2px 10px; }
@@ -304,18 +309,19 @@ body > footer .wrap { display: flex; justify-content: space-between; gap: 12px; 
 .actbox { background: #fff; border: 3px solid var(--line); border-radius: 20px; padding: 18px 20px; margin-top: 18px; }
 .actbox h2 { margin: 4px 0 4px; font-size: clamp(22px, 4vw, 28px); font-weight: 800; }
 .actbox > p { margin: 0 0 10px; color: var(--ink-soft); }
-.actgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 14px; }
-.actcard { display: flex; flex-direction: column; gap: 6px; }
+.actgrid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 18px; }
+.actcard { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
 .actcard img { width: 100%; aspect-ratio: 2/3; object-fit: cover; border-radius: 12px; border: 2px solid var(--line); background: #fff; }
-.actcard b { font-size: 16px; line-height: 1.25; }
+.actcard b { font-size: 17px; line-height: 1.25; }
 .actcard .dl { font-size: 15px; }
 .actcard .dl a { color: var(--sky); font-weight: 700; }
-.actcard .how { font-size: 14px; color: var(--ink-soft); line-height: 1.3; }
+.actcard .how { font-size: 15px; color: var(--ink-soft); line-height: 1.35; }
 .actep { margin: 14px 0 4px; font-size: 18px; }
 .actep a { color: var(--ink); }
 </style><!--/X:ACTCSS--><!--X:ACTLD--><script type="application/ld+json">{"@context": "https://schema.org", "@type": "ItemList", "name": "Free printable Forest Day activities for preschool", "itemListElement": [{"@type": "ListItem", "position": 1, "item": {"@type": "LearningResource", "name": "Forest Day Sequencing Cards for Preschool – Free Printable", "description": "Free printable story sequencing cards for preschool and toddlers, made from the Learn with Ian episode Ian's Forest Day. Ages 2 to 6. PDF in US Letter and A4. Watch the episode together, then play. learnwithian.com", "url": "https://learnwithian.com/ep/ian-s-forest-day.html#free-story", "image": "https://learnwithian.com/img/activities/ian-s-forest-day-story.png", "learningResourceType": "Activity", "educationalLevel": "Preschool", "typicalAgeRange": "2-6", "isAccessibleForFree": true, "inLanguage": "en", "encodingFormat": "application/pdf", "publisher": {"@type": "Organization", "name": "Learn with Ian", "url": "https://learnwithian.com"}}}, {"@type": "ListItem", "position": 2, "item": {"@type": "LearningResource", "name": "Forest Day Picture Puzzle for Toddlers – Free Printable", "description": "Free printable picture puzzle for preschool and toddlers, made from the Learn with Ian episode Ian's Forest Day. Ages 2 to 6. PDF in US Letter and A4. Watch the episode together, then play. learnwithian.com", "url": "https://learnwithian.com/ep/ian-s-forest-day.html#free-puzzle", "image": "https://learnwithian.com/img/activities/ian-s-forest-day-puzzle.png", "learningResourceType": "Activity", "educationalLevel": "Preschool", "typicalAgeRange": "2-6", "isAccessibleForFree": true, "inLanguage": "en", "encodingFormat": "application/pdf", "publisher": {"@type": "Organization", "name": "Learn with Ian", "url": "https://learnwithian.com"}}}, {"@type": "ListItem", "position": 3, "item": {"@type": "LearningResource", "name": "Forest Day Memory Match Game for Toddlers – Free Printable", "description": "Free printable memory match game for preschool and toddlers, made from the Learn with Ian episode Ian's Forest Day. Ages 2 to 6. PDF in US Letter and A4. Watch the episode together, then play. learnwithian.com", "url": "https://learnwithian.com/ep/ian-s-forest-day.html#free-memory", "image": "https://learnwithian.com/img/activities/ian-s-forest-day-memory.png", "learningResourceType": "Activity", "educationalLevel": "Preschool", "typicalAgeRange": "2-6", "isAccessibleForFree": true, "inLanguage": "en", "encodingFormat": "application/pdf", "publisher": {"@type": "Organization", "name": "Learn with Ian", "url": "https://learnwithian.com"}}}]}</script><!--/X:ACTLD--><meta name="robots" content="max-image-preview:large">
 <meta property="og:image:width" content="1280"><meta property="og:image:height" content="720">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/design.css">
 </head>
 <body>
 <!--X:LANG--><div class="langbar noprint"><span aria-hidden="true">🌎</span> <b>English</b> · <a href="/es/ep/ian-s-forest-day.html" hreflang="es" lang="es">Español</a> · <a href="/pt/ep/ian-s-forest-day.html" hreflang="pt" lang="pt">Português</a> · <a href="/fr/ep/ian-s-forest-day.html" hreflang="fr" lang="fr">Français</a> · <a href="/de/ep/ian-s-forest-day.html" hreflang="de" lang="de">Deutsch</a> · <a href="/it/ep/ian-s-forest-day.html" hreflang="it" lang="it">Italiano</a></div><!--/X:LANG--><header class="topbar scrolled inner" id="topbar">
@@ -332,7 +338,7 @@ body > footer .wrap { display: flex; justify-content: space-between; gap: 12px; 
   </div>
 </header>
 <main class="wrap swrap">
-  <p class="crumbs"><a href="/">Home</a> › <a href="/episodes.html">Episodes</a> › Episode 35</p>
+  <p class="crumbs"><a href="/">Home</a> › <a href="/episodes.html">Episodes</a> › Episode 32</p>
   <h1>Forest Animals for Toddlers: Ian&#x27;s Forest Day</h1>
   <p class="lead"><b>Your child learns:</b> Children name forest animals (deer, fox, owl, squirrel, hedgehog, raccoon) and play pretend forest animals by flapping like an owl and nibbling like a squirrel.</p>
   <div class="player">
@@ -360,7 +366,7 @@ body > footer .wrap { display: flex; justify-content: space-between; gap: 12px; 
     <h2>Worksheets for this episode</h2>
     <ul><li><a href="https://learnwithian.gumroad.com/l/quxhj">Activity Pack</a></li><li><a href="/dl/free-preschool-teacher-pack-counting-tracing-worksheets.pdf">Free printable teacher pack</a> <span>Counting, tracing and shapes. Free for every class.</span></li></ul>
     <p><a href="/shop.html#ian-s-forest-day">See every store for this episode</a></p>
-  </section><!--X:TIPS--><section class="sbox" id="play-at-home"><span class="kicker">For parents</span><h2>Play at home</h2><ul><li>Go on a leaf hunt in a park or garden, collect a few leaves and count them together.</li><li>Flap your arms like an owl and call hoo-hoo, then eat a snack in tiny bites like a squirrel.</li><li>Curl up small like a hedgehog under a blanket, then pop out and say a forest animal word: deer, fox, owl, squirrel, hedgehog or raccoon.</li><li class="wv"><a href="/play/forest-animals-activities-preschool.html">Forest Animals Activities for Preschoolers: a 15-Minute Freeze Game</a></li><li class="wv"><a href="/play/forest-animals-hide-and-find.html">Forest Animals Game for Kindergarten: Hide and Find the Soft Toys</a></li></ul></section><section class="signup noprint"><span class="badge-free">FREE</span>
+  </section><!--X:TIPS--><section class="sbox" id="play-at-home"><span class="kicker">For parents</span><h2>Play at home</h2><ul><li>Go on a leaf hunt in a park or garden, collect a few leaves and count them together.</li><li>Flap your arms like an owl and call hoo-hoo, then eat a snack in tiny bites like a squirrel.</li><li>Curl up small like a hedgehog under a blanket, then pop out and say a forest animal word: deer, fox, owl, squirrel, hedgehog or raccoon.</li></ul></section><section class="signup noprint"><span class="badge-free">FREE</span>
     <h2>Get a free printable page every week</h2>
     <form class="signupform" action="https://script.google.com/macros/s/AKfycbwjGNFh65Ps70_1M2Zb3xj_B87JFUUIV2fqu1QFeRZDQcku1mBjtV3TP4QFbYIVLMg/exec" method="post">
       <input type="email" name="email" required placeholder="Your email" aria-label="Your email">
@@ -374,7 +380,7 @@ body > footer .wrap { display: flex; justify-content: space-between; gap: 12px; 
   <section class="sbox" id="more">
     <span class="kicker">More episodes</span>
     <h2>Watch next</h2>
-    <ul><li><a href="/ep/ian-s-cozy-day.html">Ian&#x27;s Cozy Day</a></li><li><a href="/ep/ian-s-camping-day.html">Ian&#x27;s Camping Day</a></li><li><a href="/ep/toddler-learning-with-ian-boats-pond-mus.html">Toddler Learning with Ian - Boats, Pond, Music, Vehicles, Forest &amp; Sea - Toddler Videos</a></li><li><a href="/ep/ian-s-sea-day.html">Ian&#x27;s Sea Day</a></li></ul>
+    <ul><li><a href="/ep/ian-s-cozy-day.html">Ian&#x27;s Cozy Day</a></li><li><a href="/ep/ian-s-camping-day.html">Ian&#x27;s Camping Day</a></li><li><a href="/ep/ian-s-sea-day.html">Ian&#x27;s Sea Day</a></li><li><a href="/ep/ian-s-vehicle-day.html">Ian&#x27;s Vehicle Day</a></li></ul>
     <p><a href="https://www.youtube.com/@LearnWithIanKids?sub_confirmation=1">Subscribe on YouTube for a new episode every week</a></p>
   </section>
 </main>

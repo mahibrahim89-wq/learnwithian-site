@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>La journée de la musique d&#x27;Ian – Learn with Ian</title>
-<meta name="description" content="La journée de la musique d&#x27;Ian: Les enfants nomment des instruments de musique (trompette, flûte, violon, tambourin, maracas, harpe) et jouent à faire de la m">
+<title>La journée des instruments d&#x27;Ian – Learn with Ian</title>
+<meta name="description" content="La journée des instruments d&#x27;Ian: Les enfants nomment des instruments de musique (trompette, flûte, violon, tambourin, maracas, harpe) et jouent à faire de la">
 <link rel="canonical" href="https://learnwithian.com/fr/ep/ian-s-music-day.html">
 <link rel="alternate" hreflang="en" href="https://learnwithian.com/ep/ian-s-music-day.html">
 <link rel="alternate" hreflang="es" href="https://learnwithian.com/es/ep/ian-s-music-day.html">
@@ -12,13 +12,14 @@
 <link rel="alternate" hreflang="fr" href="https://learnwithian.com/fr/ep/ian-s-music-day.html">
 <link rel="alternate" hreflang="de" href="https://learnwithian.com/de/ep/ian-s-music-day.html">
 <link rel="alternate" hreflang="it" href="https://learnwithian.com/it/ep/ian-s-music-day.html">
-<meta property="og:title" content="La journée de la musique d&#x27;Ian – Learn with Ian">
-<meta property="og:description" content="La journée de la musique d&#x27;Ian: Les enfants nomment des instruments de musique (trompette, flûte, violon, tambourin, maracas, harpe) et jouent à faire de la m">
+<meta property="og:title" content="La journée des instruments d&#x27;Ian – Learn with Ian">
+<meta property="og:description" content="La journée des instruments d&#x27;Ian: Les enfants nomment des instruments de musique (trompette, flûte, violon, tambourin, maracas, harpe) et jouent à faire de la">
 <meta property="og:url" content="https://learnwithian.com/fr/ep/ian-s-music-day.html">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23ffb321'/%3E%3Cpath d='M26 46V18M20 18h12M20 46h12' stroke='%231d2b45' stroke-width='6' stroke-linecap='round'/%3E%3Ccircle cx='44' cy='22' r='5' fill='%23ec4f7b'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/design.css">
 <style>
 
 /* Layout idea: the channel's own look (sunny thumbnails, rainbow rounded letters) on a warm page. The episode plays in the first screen; then real episode thumbnails, a teachers' band, the shops. */
@@ -40,7 +41,7 @@
   color-scheme: light;
 }
 * { box-sizing: border-box; }
-html { scroll-behavior: smooth; }
+html { scroll-behavior: smooth; scroll-padding-top: 7.5rem; }
 body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--body); font-size: 18px; line-height: 1.55; }
 img { max-width: 100%; display: block; }
 a { color: var(--sky); }
@@ -176,7 +177,7 @@ p { margin: 0; max-width: 62ch; }
 .jump a { background: #fff; border: 2px solid var(--ink); border-radius: 999px; padding: 6px 16px; font-weight: 700; font-size: 16px; color: var(--ink); text-decoration: none; }
 .jump a:nth-child(1) { background: #dff3e3; } .jump a:nth-child(2) { background: #e8f6d9; } .jump a:nth-child(3) { background: #e4f1fd; } .jump a:nth-child(4) { background: #fff1d6; }
 .jump a:hover { transform: translateY(-2px); }
-.plan, section { scroll-margin-top: 80px; }
+.plan, section, [id] { scroll-margin-top: 7.5rem; }
 .story { padding: 20px 0 40px; }
 .storybox blockquote { margin: 0; background: var(--sun); border: 3px solid var(--ink); border-radius: 26px; padding: 30px 32px; box-shadow: 8px 8px 0 var(--ink); }
 .storybox blockquote p { font-family: var(--display); font-weight: 800; font-size: clamp(24px, 3.4vw, 34px); line-height: 1.2; max-width: 40ch; }
@@ -184,7 +185,11 @@ p { margin: 0; max-width: 62ch; }
 .storybox blockquote footer { margin-top: 12px; font-weight: 700; font-size: 17px; }
 
 body > footer { padding: 36px 0 52px; border-top: 2px dashed var(--line); margin-top: 20px; color: var(--ink-soft); font-size: 15px; }
-body > footer .wrap { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+body > footer .wrap { display: flex; justify-content: space-between; gap: 12px 24px; flex-wrap: wrap; align-items: flex-start; }
+.foot-nav { display: flex; flex-wrap: wrap; gap: 8px 16px; }
+.foot-nav a { color: var(--ink); font-weight: 700; text-decoration: none; }
+.foot-nav a:hover { color: var(--sky); }
+.nav .en-note { display: inline-block; margin-left: 4px; font-size: 11px; font-weight: 800; letter-spacing: .04em; color: var(--ink-soft); }
 
 @media (max-width: 900px) {
   .hero, .teach { grid-template-columns: 1fr; }
@@ -280,6 +285,11 @@ body > footer .wrap { display: flex; justify-content: space-between; gap: 12px; 
 .langbar b { color: var(--sun); }
 @media (max-width: 640px) { .nav a.navfree::before, .nav .nf-x { display: none; } .freestrip .fs-links { font-size: 16px; } .signup.signup-mini form { flex-wrap: wrap; } .signup.signup-mini input[type=email] { flex-basis: 100%; } .signup.signup-mini .btn { width: 100%; } .topbar:not(.scrolled) .nav { gap: 4px 12px; } .topbar:not(.scrolled) .nav a { font-size: 14px; white-space: nowrap; } }
 .nav .nf-s { display: none; }
+.nav .en-note { display: inline-block; margin-left: 4px; font-size: 11px; font-weight: 800; letter-spacing: .04em; color: var(--ink-soft); }
+.foot-nav { display: flex; flex-wrap: wrap; gap: 8px 16px; }
+.foot-nav a { color: var(--ink); font-weight: 700; text-decoration: none; }
+html { scroll-padding-top: 7.5rem; }
+.plan, section, [id] { scroll-margin-top: 7.5rem; }
 @media (max-width: 640px) {
   .nav .nf-s { display: inline; }
   .topbar.inner .bar { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 2px 10px; }
@@ -287,20 +297,16 @@ body > footer .wrap { display: flex; justify-content: space-between; gap: 12px; 
   .topbar.inner .nav a { font-size: 12.5px; white-space: nowrap; padding: 3px 0; }
 }
 @media print { .noprint, header, footer, .signup { display: none !important; } }
-</style><!--/X:CSS--><meta name="robots" content="max-image-preview:large">
-<meta property="og:image" content="https://i.ytimg.com/vi/pBCvOHEqBaw/maxresdefault.jpg">
-<meta property="og:image:width" content="1280"><meta property="og:image:height" content="720">
-<meta name="twitter:card" content="summary_large_image">
-</head>
+</style><!--/X:CSS--></head>
 <body>
 <!--X:LANG--><div class="langbar noprint"><span aria-hidden="true">🌎</span> <a href="/ep/ian-s-music-day.html" hreflang="en" lang="en">English</a> · <a href="/es/ep/ian-s-music-day.html" hreflang="es" lang="es">Español</a> · <a href="/pt/ep/ian-s-music-day.html" hreflang="pt" lang="pt">Português</a> · <b>Français</b> · <a href="/de/ep/ian-s-music-day.html" hreflang="de" lang="de">Deutsch</a> · <a href="/it/ep/ian-s-music-day.html" hreflang="it" lang="it">Italiano</a></div><!--/X:LANG--><header class="topbar scrolled inner" id="topbar">
   <div class="wrap bar">
     <a class="logo rainbow" translate="no" href="/" aria-label="Learn with Ian, home"><span class="w"><span>L</span><span>E</span><span>A</span><span>R</span><span>N</span></span> <span class="w"><span>W</span><span>I</span><span>T</span><span>H</span></span> <span class="w"><span>I</span><span>A</span><span>N</span></span></a>
     <nav class="nav" aria-label="Main">
-      <a class="navfree" href="/free.html"><span class="nf-s">Gratuit</span><span class="nf-x">Fiches gratuites</span></a>
+      <a class="navfree" href="/free.html"><span class="nf-s">Gratuit</span><span class="nf-x">Fiches gratuites</span> <span class="en-note" lang="en">EN</span></a>
       <a href="/fr/">Épisodes</a>
-      <a href="/lessons.html">Plans de cours</a>
-      <a href="/shop.html">Boutique</a>
+      <a href="/lessons.html">Plans de cours <span class="en-note" lang="en">EN</span></a>
+      <a href="/shop.html">Boutique <span class="en-note" lang="en">EN</span></a>
       <a href="/#contact">Contact</a>
     </nav>
     <a class="subnow" href="https://www.youtube.com/@LearnWithIanKids?sub_confirmation=1">Subscribe</a>
@@ -308,16 +314,16 @@ body > footer .wrap { display: flex; justify-content: space-between; gap: 12px; 
 </header>
 <main class="wrap xpage">
 <p class="crumbs"><a href="/fr/">Tous les épisodes</a> · <a href="/ep/ian-s-music-day.html">English</a></p>
-  <h1>La journée de la musique d&#x27;Ian</h1>
+  <h1>La journée des instruments d&#x27;Ian</h1>
   <p class="lead"><b>Votre enfant apprend :</b> Les enfants nomment des instruments de musique (trompette, flûte, violon, tambourin, maracas, harpe) et jouent à faire de la musique en soufflant dans une trompette imaginaire et en secouant des maracas imaginaires.</p>
   <section class="enbox"><h2><span aria-hidden="true">⭐</span> Apprendre l'anglais en jouant</h2><p>Les épisodes sont en anglais simple et lent : des couleurs, des nombres et des animaux que votre enfant écoute et répète.</p><p>Le plan de cours et les questions sont en français, pour que vous puissiez l'accompagner.</p><p class="words"><b>Mots en anglais de cet épisode :</b> <span lang="en">trumpet = trompette</span><span lang="en">violin = violon</span><span lang="en">harp = harpe</span></p></section>
-  <div class="player"><iframe src="https://www.youtube-nocookie.com/embed/pBCvOHEqBaw?rel=0&hl=fr&cc_lang_pref=fr" title="La journée de la musique d&#x27;Ian" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+  <div class="player"><iframe src="https://www.youtube-nocookie.com/embed/pBCvOHEqBaw?rel=0&hl=fr&cc_lang_pref=fr" title="La journée des instruments d&#x27;Ian" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
   <p class="small"><a href="https://www.youtube.com/watch?v=pBCvOHEqBaw">Voir gratuitement sur YouTube</a></p>
   <section class="freebox"><img src="/img/free/la-journee-de-la-musique-d-ian-feuille-a-imprimer-gratuite-anglais-pour-enfants.png" alt="Feuille à imprimer gratuite – La journée de la musique d&#x27;Ian (anglais pour enfants de 2 à 6 ans)" loading="lazy" width="120" height="160"><div><span class="badge-free">FREE</span><h2>Fiche gratuite à imprimer</h2><a class="btn btn-green" href="/dl/la-journee-de-la-musique-d-ian-feuille-a-imprimer-gratuite-anglais-pour-enfants.pdf">Télécharger le PDF gratuit</a></div></section>
   <section class="sbox"><span class="badge-free">FREE</span><h2>Plan de cours gratuit</h2>
     <h3>Avant de regarder</h3><ul><li>Montrez un instrument jouet ou dessinez une trompette au tableau. Demandez : Qui a écouté de la musique aujourd&#x27;hui ? Quels instruments connais-tu ?</li></ul><h3>Pause et questions</h3><ul><li>Quel instrument doré et brillant Ian fait-il semblant de jouer ?</li><li>Qu&#x27;est-ce qu&#x27;on secoue pour faire un son shh-shh ?</li><li>Quel grand instrument a beaucoup de longues cordes ?</li></ul>
     <h3>Après l'épisode</h3><ul><li>Soufflez ensemble dans une trompette imaginaire, tou-tou, puis secouez des maracas imaginaires bien haut et bien bas.</li></ul><h3>Activité</h3><p>Les instruments figés. Les enfants marchent dans la salle pendant que vous dites le nom d&#x27;un instrument : trumpet, flute, violin, tambourine, maracas ou harp. Ils font semblant d&#x27;en jouer : ils soufflent dans la trompette, tiennent la flûte sur le côté, jouent du violon, frappent le tambourin, secouent les maracas ou pincent les cordes de la harpe. Quand vous applaudissez deux fois, tous restent immobiles comme des statues.</p></section>
-  <section class="sbox"><h2>Jeux à faire à la maison</h2><ul><li>Mettez une cuillère de riz cru dans une petite bouteille en plastique, fermez bien le bouchon et secouez-la ensemble comme une maraca.</li><li>Frappez le couvercle d&#x27;une casserole ou une assiette en plastique avec la main, comme un tambourin, et comptez les coups à voix haute.</li><li>Jouez à être un orchestre : l&#x27;un souffle dans une trompette imaginaire, l&#x27;autre joue d&#x27;un violon imaginaire, puis échangez les rôles et dites le nom de chaque instrument.</li><li class="wv"><a href="/fr/mots/instruments-de-musique-en-anglais-pour-enfants.html">Les instruments de musique en anglais pour enfants</a></li><li class="wv"><a href="/fr/play/activites-de-musique-maternelle-en-anglais.html">Activités de musique en anglais pour les petits : une fanfare imaginaire</a></li><li class="wv"><a href="/fr/play/instruments-de-musique-en-anglais-pour-enfants.html">Instruments de musique en anglais pour enfants : jeu de mime</a></li></ul></section>
+  <section class="sbox"><h2>Jeux à faire à la maison</h2><ul><li>Mettez une cuillère de riz cru dans une petite bouteille en plastique, fermez bien le bouchon et secouez-la ensemble comme une maraca.</li><li>Frappez le couvercle d&#x27;une casserole ou une assiette en plastique avec la main, comme un tambourin, et comptez les coups à voix haute.</li><li>Jouez à être un orchestre : l&#x27;un souffle dans une trompette imaginaire, l&#x27;autre joue d&#x27;un violon imaginaire, puis échangez les rôles et dites le nom de chaque instrument.</li></ul></section>
   <section class="signup noprint"><span class="badge-free">FREE</span>
     <h2>Recevez une fiche gratuite à imprimer chaque semaine</h2>
     <form class="signupform" action="https://script.google.com/macros/s/AKfycbwjGNFh65Ps70_1M2Zb3xj_B87JFUUIV2fqu1QFeRZDQcku1mBjtV3TP4QFbYIVLMg/exec" method="post">
@@ -340,7 +346,18 @@ document.querySelectorAll('form.signupform').forEach((f) => f.addEventListener('
 </main>
 <footer>
   <div class="wrap">
-    <span>&copy; 2026 <a class="wv" href="/fr/a-propos.html">Learn with Ian</a> &middot; <a href="https://www.youtube.com/@LearnWithIanKids">YouTube</a> &middot; <a class="wv" href="/fr/play/">Activités</a></span>
+    <span>&copy; 2026 Learn with Ian &middot; <a href="https://www.youtube.com/@LearnWithIanKids">YouTube</a></span>
+    <nav class="foot-nav" aria-label="Footer">
+      <a href="/free.html">Fiches gratuites <span class="en-note" lang="en">EN</span></a>
+      <a href="/lessons.html">Plans de cours <span class="en-note" lang="en">EN</span></a>
+      <a href="/shop.html">Boutique <span class="en-note" lang="en">EN</span></a>
+      <a href="/es/" hreflang="es" lang="es">Español</a>
+      <a href="/pt/" hreflang="pt" lang="pt">Português</a>
+      <a href="/fr/" hreflang="fr" lang="fr">Français</a>
+      <a href="/de/" hreflang="de" lang="de">Deutsch</a>
+      <a href="/it/" hreflang="it" lang="it">Italiano</a>
+      <a href="/#contact">Contact</a>
+    </nav>
     <span>hello@learnwithian.com</span>
   </div>
 </footer>
