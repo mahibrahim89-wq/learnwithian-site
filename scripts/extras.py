@@ -589,7 +589,10 @@ def decorate(path, extra_css=True):
     s = s.replace('<a class="navfree" href="/free.html">Free printables</a>', NAVFREE)
     if path != ROOT / "index.html":  # every page but the home page keeps its menu line on phones
         s = s.replace('<header class="topbar scrolled" id="topbar">', '<header class="topbar scrolled inner" id="topbar">')
-    s = between(s, "LANG", langbar(path), anchor_before='<header class="topbar')
+    # Keep an existing language bar. Other builders write the matching page in
+    # each language; replacing that bar here sent visitors to the language home.
+    if "<!--X:LANG-->" not in s:
+        s = between(s, "LANG", langbar(path), anchor_before='<header class="topbar')
     if 'href="/design.css"' not in s:
         s = s.replace("</head>", '<link rel="stylesheet" href="/design.css">\n</head>', 1)
     if 'class="navfree"' not in s:

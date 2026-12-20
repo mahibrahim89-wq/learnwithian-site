@@ -236,7 +236,14 @@ def main():
 {"".join(i[1] for i in items)}</channel>
 </rss>
 '''
-    (ROOT / "activities.xml").write_text(feed)
+    # pins.py stores the Pinterest items in this same feed. Keep that block.
+    feed_path = ROOT / "activities.xml"
+    if feed_path.exists():
+        old = feed_path.read_text()
+        pins = re.search(r"<!--PINS-->.*?<!--/PINS-->\n?", old, re.S)
+        if pins:
+            feed = feed.replace("</channel>", pins.group(0) + "</channel>", 1)
+    feed_path.write_text(feed)
     print(f"activities shown: {len(acts)} on {len(by_ep)} episode pages, feed items: {len(items)}")
 
 
