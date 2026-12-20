@@ -37,7 +37,7 @@
   color-scheme: light;
 }
 * { box-sizing: border-box; }
-html { scroll-behavior: smooth; }
+html { scroll-behavior: smooth; scroll-padding-top: 7.5rem; }
 body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--body); font-size: 18px; line-height: 1.55; }
 img { max-width: 100%; display: block; }
 a { color: var(--sky); }
@@ -173,7 +173,7 @@ p { margin: 0; max-width: 62ch; }
 .jump a { background: #fff; border: 2px solid var(--ink); border-radius: 999px; padding: 6px 16px; font-weight: 700; font-size: 16px; color: var(--ink); text-decoration: none; }
 .jump a:nth-child(1) { background: #dff3e3; } .jump a:nth-child(2) { background: #e8f6d9; } .jump a:nth-child(3) { background: #e4f1fd; } .jump a:nth-child(4) { background: #fff1d6; }
 .jump a:hover { transform: translateY(-2px); }
-.plan, section { scroll-margin-top: 80px; }
+.plan, section, [id] { scroll-margin-top: 7.5rem; }
 .story { padding: 20px 0 40px; }
 .storybox blockquote { margin: 0; background: var(--sun); border: 3px solid var(--ink); border-radius: 26px; padding: 30px 32px; box-shadow: 8px 8px 0 var(--ink); }
 .storybox blockquote p { font-family: var(--display); font-weight: 800; font-size: clamp(24px, 3.4vw, 34px); line-height: 1.2; max-width: 40ch; }
@@ -181,7 +181,11 @@ p { margin: 0; max-width: 62ch; }
 .storybox blockquote footer { margin-top: 12px; font-weight: 700; font-size: 17px; }
 
 body > footer { padding: 36px 0 52px; border-top: 2px dashed var(--line); margin-top: 20px; color: var(--ink-soft); font-size: 15px; }
-body > footer .wrap { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+body > footer .wrap { display: flex; justify-content: space-between; gap: 12px 24px; flex-wrap: wrap; align-items: flex-start; }
+.foot-nav { display: flex; flex-wrap: wrap; gap: 8px 16px; }
+.foot-nav a { color: var(--ink); font-weight: 700; text-decoration: none; }
+.foot-nav a:hover { color: var(--sky); }
+.nav .en-note { display: inline-block; margin-left: 4px; font-size: 11px; font-weight: 800; letter-spacing: .04em; color: var(--ink-soft); }
 
 @media (max-width: 900px) {
   .hero, .teach { grid-template-columns: 1fr; }
@@ -212,6 +216,7 @@ body > footer .wrap { display: flex; justify-content: space-between; gap: 12px; 
   .btn, .ep, .shopcard { transition: none; }
 }
 </style>
+<link rel="stylesheet" href="/design.css">
 <!--X:CSS--><style>
 .badge-free { display: inline-block; background: var(--leaf); color: #fff; font-family: var(--display); font-weight: 800; font-size: 14px; letter-spacing: .04em; padding: 2px 10px; border-radius: 999px; border: 2px solid var(--ink); vertical-align: middle; }
 .nav a.navfree { color: var(--leaf); }
@@ -275,6 +280,11 @@ body > footer .wrap { display: flex; justify-content: space-between; gap: 12px; 
 .langbar b { color: var(--sun); }
 @media (max-width: 640px) { .nav a.navfree::before, .nav .nf-x { display: none; } .freestrip .fs-links { font-size: 16px; } .signup.signup-mini form { flex-wrap: wrap; } .signup.signup-mini input[type=email] { flex-basis: 100%; } .signup.signup-mini .btn { width: 100%; } .topbar:not(.scrolled) .nav { gap: 4px 12px; } .topbar:not(.scrolled) .nav a { font-size: 14px; white-space: nowrap; } }
 .nav .nf-s { display: none; }
+.nav .en-note { display: inline-block; margin-left: 4px; font-size: 11px; font-weight: 800; letter-spacing: .04em; color: var(--ink-soft); }
+.foot-nav { display: flex; flex-wrap: wrap; gap: 8px 16px; }
+.foot-nav a { color: var(--ink); font-weight: 700; text-decoration: none; }
+html { scroll-padding-top: 7.5rem; }
+.plan, section, [id] { scroll-margin-top: 7.5rem; }
 @media (max-width: 640px) {
   .nav .nf-s { display: inline; }
   .topbar.inner .bar { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 2px 10px; }
@@ -354,7 +364,7 @@ body > footer .wrap { display: flex; justify-content: space-between; gap: 12px; 
       <div class="eps">
 <!--AUTO:EPS-->
         <article class="ep">
-          <div class="pic"><img src="https://i.ytimg.com/vi/jqRGZhAB45o/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/jqRGZhAB45o/mqdefault.jpg'" alt="Warm at Home for Toddlers: Ian&#x27;s Cozy Day – free cartoon for ages 2 to 6" loading="lazy" width="1280" height="720"><span class="tag">Episode 39</span><span class="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="#fff" d="M7 4l14 8-14 8z"/></svg></span></div>
+          <div class="pic"><img src="https://i.ytimg.com/vi/jqRGZhAB45o/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/jqRGZhAB45o/mqdefault.jpg'" alt="Warm at Home for Toddlers: Ian&#x27;s Cozy Day – free cartoon for ages 2 to 6" loading="lazy" width="1280" height="720"><span class="tag">Episode 35</span><span class="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="#fff" d="M7 4l14 8-14 8z"/></svg></span></div>
           <div class="txt">
             <h3>Ian&#x27;s Cozy Day</h3>
             <a class="cover" href="ep/ian-s-cozy-day.html" target="_blank" rel="noopener"><span>Watch Ian&#x27;s Cozy Day</span></a>
@@ -362,7 +372,7 @@ body > footer .wrap { display: flex; justify-content: space-between; gap: 12px; 
           </div>
         </article>
         <article class="ep">
-          <div class="pic"><img src="https://i.ytimg.com/vi/WIVghGlFs24/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/WIVghGlFs24/mqdefault.jpg'" alt="Camping for Toddlers: Ian&#x27;s Camping Day – free cartoon for ages 2 to 6" loading="lazy" width="1280" height="720"><span class="tag">Episode 38</span><span class="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="#fff" d="M7 4l14 8-14 8z"/></svg></span></div>
+          <div class="pic"><img src="https://i.ytimg.com/vi/WIVghGlFs24/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/WIVghGlFs24/mqdefault.jpg'" alt="Camping for Toddlers: Ian&#x27;s Camping Day – free cartoon for ages 2 to 6" loading="lazy" width="1280" height="720"><span class="tag">Episode 34</span><span class="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="#fff" d="M7 4l14 8-14 8z"/></svg></span></div>
           <div class="txt">
             <h3>Ian&#x27;s Camping Day</h3>
             <a class="cover" href="ep/ian-s-camping-day.html" target="_blank" rel="noopener"><span>Watch Ian&#x27;s Camping Day</span></a>
@@ -370,19 +380,19 @@ body > footer .wrap { display: flex; justify-content: space-between; gap: 12px; 
           </div>
         </article>
         <article class="ep">
-          <div class="pic"><img src="https://i.ytimg.com/vi/Eeox2sCLKdg/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/Eeox2sCLKdg/mqdefault.jpg'" alt="Toddler Learning with Ian - Boats, Pond, Music, Vehicles, Forest &amp; Sea - Toddler Videos – free cartoon for ages 2 to 6" loading="lazy" width="1280" height="720"><span class="tag">Episode 37</span><span class="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="#fff" d="M7 4l14 8-14 8z"/></svg></span></div>
-          <div class="txt">
-            <h3>Toddler Learning with Ian - Boats, Pond, Music, Vehicles, Forest &amp; Sea - Toddler Videos</h3>
-            <a class="cover" href="ep/toddler-learning-with-ian-boats-pond-mus.html" target="_blank" rel="noopener"><span>Watch Toddler Learning with Ian - Boats, Pond, Music, Vehicles, Forest &amp; Sea - Toddler Videos</span></a>
-            <p class="shop"><a href="ep/toddler-learning-with-ian-boats-pond-mus.html" target="_blank" rel="noopener">Lesson plan &amp; worksheets</a> &middot; <a href="shop.html#toddler-learning-with-ian-boats-pond-mus">Shop this episode</a></p>
-          </div>
-        </article>
-        <article class="ep">
-          <div class="pic"><img src="https://i.ytimg.com/vi/TunSM63M-mM/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/TunSM63M-mM/mqdefault.jpg'" alt="Sea Animals for Toddlers: Ian&#x27;s Sea Day – free cartoon for ages 2 to 6" loading="lazy" width="1280" height="720"><span class="tag">Episode 36</span><span class="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="#fff" d="M7 4l14 8-14 8z"/></svg></span></div>
+          <div class="pic"><img src="https://i.ytimg.com/vi/TunSM63M-mM/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/TunSM63M-mM/mqdefault.jpg'" alt="Sea Animals for Toddlers: Ian&#x27;s Sea Day – free cartoon for ages 2 to 6" loading="lazy" width="1280" height="720"><span class="tag">Episode 33</span><span class="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="#fff" d="M7 4l14 8-14 8z"/></svg></span></div>
           <div class="txt">
             <h3>Ian&#x27;s Sea Day</h3>
             <a class="cover" href="ep/ian-s-sea-day.html" target="_blank" rel="noopener"><span>Watch Ian&#x27;s Sea Day</span></a>
             <p class="shop"><a href="ep/ian-s-sea-day.html" target="_blank" rel="noopener">Lesson plan &amp; worksheets</a> &middot; <a href="shop.html#ian-s-sea-day">Shop this episode</a></p>
+          </div>
+        </article>
+        <article class="ep">
+          <div class="pic"><img src="https://i.ytimg.com/vi/vp-6ei9d1CA/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/vp-6ei9d1CA/mqdefault.jpg'" alt="Forest Animals for Toddlers: Ian&#x27;s Forest Day – free cartoon for ages 2 to 6" loading="lazy" width="1280" height="720"><span class="tag">Episode 32</span><span class="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="#fff" d="M7 4l14 8-14 8z"/></svg></span></div>
+          <div class="txt">
+            <h3>Ian&#x27;s Forest Day</h3>
+            <a class="cover" href="ep/ian-s-forest-day.html" target="_blank" rel="noopener"><span>Watch Ian&#x27;s Forest Day</span></a>
+            <p class="shop"><a href="ep/ian-s-forest-day.html" target="_blank" rel="noopener">Lesson plan &amp; worksheets</a> &middot; <a href="shop.html#ian-s-forest-day">Shop this episode</a></p>
           </div>
         </article>
       <!--/AUTO:EPS-->
@@ -506,7 +516,18 @@ body > footer .wrap { display: flex; justify-content: space-between; gap: 12px; 
 
 <footer>
   <div class="wrap">
-    <span>© 2026 <a class="wv" href="/about.html">Learn with Ian</a> · <a href="https://www.youtube.com/@LearnWithIanKids">YouTube</a> &middot; <a class="wv" href="/play/">Activities</a></span>
+    <span>© 2026 <a class="wv" href="/about.html">Learn with Ian</a> · <a href="https://www.youtube.com/@LearnWithIanKids">YouTube</a></span>
+    <nav class="foot-nav" aria-label="Footer">
+      <a href="/free.html">Free printables</a>
+      <a href="/lessons.html">Lesson plans</a>
+      <a href="/shop.html">Shop</a>
+      <a href="/es/">Español</a>
+      <a href="/pt/">Português</a>
+      <a href="/fr/">Français</a>
+      <a href="/de/">Deutsch</a>
+      <a href="/it/">Italiano</a>
+      <a href="/#contact">Contact</a>
+    </nav>
     <span>hello@learnwithian.com</span>
   </div>
 </footer>

@@ -184,6 +184,17 @@ def render_page(lessons, style):
 <footer>
   <div class="wrap">
     <span>&copy; 2026 Learn with Ian &middot; <a href="https://www.youtube.com/@LearnWithIanKids">YouTube</a></span>
+    <nav class="foot-nav" aria-label="Footer">
+      <a href="free.html">Free printables</a>
+      <a href="lessons.html">Lesson plans</a>
+      <a href="shop.html">Shop</a>
+      <a href="es/">Español</a>
+      <a href="pt/">Português</a>
+      <a href="fr/">Français</a>
+      <a href="de/">Deutsch</a>
+      <a href="it/">Italiano</a>
+      <a href="./#contact">Contact</a>
+    </nav>
     <span>hello@learnwithian.com</span>
   </div>
 </footer>

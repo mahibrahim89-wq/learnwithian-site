@@ -7,7 +7,12 @@ left out here, and so are bedtime stories: both live in their own YouTube playli
 import html
 import re
 
-COMPILATION = re.compile(r"\b1\s*hour\b|\bcompilation\b|\bbedtime stor(y|ies)\b", re.I)
+# Mix videos are titled "Toddler Learning with Ian - Boats, Pond, ..." and are
+# compilations even when the title never says "compilation" or "1 hour".
+COMPILATION = re.compile(
+    r"\b1\s*hour\b|\bcompilation\b|\bbedtime stor(?:y|ies)\b|^toddler learning with ian\s*-",
+    re.I,
+)
 HOME_COUNT = 4
 
 
@@ -95,6 +100,17 @@ def render_page(eps, style):
 <footer>
   <div class="wrap">
     <span>&copy; 2026 Learn with Ian &middot; <a href="https://www.youtube.com/@LearnWithIanKids">YouTube</a></span>
+    <nav class="foot-nav" aria-label="Footer">
+      <a href="free.html">Free printables</a>
+      <a href="lessons.html">Lesson plans</a>
+      <a href="shop.html">Shop</a>
+      <a href="es/">Español</a>
+      <a href="pt/">Português</a>
+      <a href="fr/">Français</a>
+      <a href="de/">Deutsch</a>
+      <a href="it/">Italiano</a>
+      <a href="./#contact">Contact</a>
+    </nav>
     <span>hello@learnwithian.com</span>
   </div>
 </footer>

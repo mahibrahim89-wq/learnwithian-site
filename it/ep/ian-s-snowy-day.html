@@ -19,6 +19,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/design.css">
 <style>
 
 /* Layout idea: the channel's own look (sunny thumbnails, rainbow rounded letters) on a warm page. The episode plays in the first screen; then real episode thumbnails, a teachers' band, the shops. */
@@ -40,7 +41,7 @@
   color-scheme: light;
 }
 * { box-sizing: border-box; }
-html { scroll-behavior: smooth; }
+html { scroll-behavior: smooth; scroll-padding-top: 7.5rem; }
 body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--body); font-size: 18px; line-height: 1.55; }
 img { max-width: 100%; display: block; }
 a { color: var(--sky); }
@@ -176,7 +177,7 @@ p { margin: 0; max-width: 62ch; }
 .jump a { background: #fff; border: 2px solid var(--ink); border-radius: 999px; padding: 6px 16px; font-weight: 700; font-size: 16px; color: var(--ink); text-decoration: none; }
 .jump a:nth-child(1) { background: #dff3e3; } .jump a:nth-child(2) { background: #e8f6d9; } .jump a:nth-child(3) { background: #e4f1fd; } .jump a:nth-child(4) { background: #fff1d6; }
 .jump a:hover { transform: translateY(-2px); }
-.plan, section { scroll-margin-top: 80px; }
+.plan, section, [id] { scroll-margin-top: 7.5rem; }
 .story { padding: 20px 0 40px; }
 .storybox blockquote { margin: 0; background: var(--sun); border: 3px solid var(--ink); border-radius: 26px; padding: 30px 32px; box-shadow: 8px 8px 0 var(--ink); }
 .storybox blockquote p { font-family: var(--display); font-weight: 800; font-size: clamp(24px, 3.4vw, 34px); line-height: 1.2; max-width: 40ch; }
@@ -184,7 +185,11 @@ p { margin: 0; max-width: 62ch; }
 .storybox blockquote footer { margin-top: 12px; font-weight: 700; font-size: 17px; }
 
 body > footer { padding: 36px 0 52px; border-top: 2px dashed var(--line); margin-top: 20px; color: var(--ink-soft); font-size: 15px; }
-body > footer .wrap { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+body > footer .wrap { display: flex; justify-content: space-between; gap: 12px 24px; flex-wrap: wrap; align-items: flex-start; }
+.foot-nav { display: flex; flex-wrap: wrap; gap: 8px 16px; }
+.foot-nav a { color: var(--ink); font-weight: 700; text-decoration: none; }
+.foot-nav a:hover { color: var(--sky); }
+.nav .en-note { display: inline-block; margin-left: 4px; font-size: 11px; font-weight: 800; letter-spacing: .04em; color: var(--ink-soft); }
 
 @media (max-width: 900px) {
   .hero, .teach { grid-template-columns: 1fr; }
@@ -280,6 +285,11 @@ body > footer .wrap { display: flex; justify-content: space-between; gap: 12px; 
 .langbar b { color: var(--sun); }
 @media (max-width: 640px) { .nav a.navfree::before, .nav .nf-x { display: none; } .freestrip .fs-links { font-size: 16px; } .signup.signup-mini form { flex-wrap: wrap; } .signup.signup-mini input[type=email] { flex-basis: 100%; } .signup.signup-mini .btn { width: 100%; } .topbar:not(.scrolled) .nav { gap: 4px 12px; } .topbar:not(.scrolled) .nav a { font-size: 14px; white-space: nowrap; } }
 .nav .nf-s { display: none; }
+.nav .en-note { display: inline-block; margin-left: 4px; font-size: 11px; font-weight: 800; letter-spacing: .04em; color: var(--ink-soft); }
+.foot-nav { display: flex; flex-wrap: wrap; gap: 8px 16px; }
+.foot-nav a { color: var(--ink); font-weight: 700; text-decoration: none; }
+html { scroll-padding-top: 7.5rem; }
+.plan, section, [id] { scroll-margin-top: 7.5rem; }
 @media (max-width: 640px) {
   .nav .nf-s { display: inline; }
   .topbar.inner .bar { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 2px 10px; }
@@ -287,20 +297,16 @@ body > footer .wrap { display: flex; justify-content: space-between; gap: 12px; 
   .topbar.inner .nav a { font-size: 12.5px; white-space: nowrap; padding: 3px 0; }
 }
 @media print { .noprint, header, footer, .signup { display: none !important; } }
-</style><!--/X:CSS--><meta name="robots" content="max-image-preview:large">
-<meta property="og:image" content="https://i.ytimg.com/vi/g-E2RaXlU0s/maxresdefault.jpg">
-<meta property="og:image:width" content="1280"><meta property="og:image:height" content="720">
-<meta name="twitter:card" content="summary_large_image">
-</head>
+</style><!--/X:CSS--></head>
 <body>
 <!--X:LANG--><div class="langbar noprint"><span aria-hidden="true">🌎</span> <a href="/ep/ian-s-snowy-day.html" hreflang="en" lang="en">English</a> · <a href="/es/ep/ian-s-snowy-day.html" hreflang="es" lang="es">Español</a> · <a href="/pt/ep/ian-s-snowy-day.html" hreflang="pt" lang="pt">Português</a> · <a href="/fr/ep/ian-s-snowy-day.html" hreflang="fr" lang="fr">Français</a> · <a href="/de/ep/ian-s-snowy-day.html" hreflang="de" lang="de">Deutsch</a> · <b>Italiano</b></div><!--/X:LANG--><header class="topbar scrolled inner" id="topbar">
   <div class="wrap bar">
     <a class="logo rainbow" translate="no" href="/" aria-label="Learn with Ian, home"><span class="w"><span>L</span><span>E</span><span>A</span><span>R</span><span>N</span></span> <span class="w"><span>W</span><span>I</span><span>T</span><span>H</span></span> <span class="w"><span>I</span><span>A</span><span>N</span></span></a>
     <nav class="nav" aria-label="Main">
-      <a class="navfree" href="/free.html"><span class="nf-s">Gratis</span><span class="nf-x">Schede gratis</span></a>
+      <a class="navfree" href="/free.html"><span class="nf-s">Gratis</span><span class="nf-x">Schede gratis</span> <span class="en-note" lang="en">EN</span></a>
       <a href="/it/">Episodi</a>
-      <a href="/lessons.html">Piani della lezione</a>
-      <a href="/shop.html">Negozio</a>
+      <a href="/lessons.html">Piani della lezione <span class="en-note" lang="en">EN</span></a>
+      <a href="/shop.html">Negozio <span class="en-note" lang="en">EN</span></a>
       <a href="/#contact">Contatti</a>
     </nav>
     <a class="subnow" href="https://www.youtube.com/@LearnWithIanKids?sub_confirmation=1">Subscribe</a>
@@ -317,7 +323,7 @@ body > footer .wrap { display: flex; justify-content: space-between; gap: 12px; 
   <section class="sbox"><span class="badge-free">FREE</span><h2>Piano della lezione gratis</h2>
     <h3>Prima di guardare</h3><ul><li>Mostra un cappello, una sciarpa o un guanto. Chiedi: quando usiamo questo? In un giorno caldo o freddo?</li></ul><h3>Pausa e domanda</h3><ul><li>Cosa cade dalla finestra?</li><li>Cosa si mette Ian per non avere freddo?</li><li>Cosa hanno fatto con la neve?</li></ul>
     <h3>Dopo l'episodio</h3><ul><li>Chiedi a ogni bambino di dire una cosa che Ian indossava sulla neve e di indicare dove va sul corpo.</li></ul><h3>Attività</h3><p>Vestirsi per la neve. Metti al centro cappelli, sciarpe, guanti e cappotti. A turno, ogni bambino indossa un capo e dice il suo nome. Poi la classe conta quanti capi indossa.</p></section>
-  <section class="sbox"><h2>Giochi per casa</h2><ul><li>Prima di uscire, lascia che tuo figlio dica il nome di ogni capo caldo che si mette.</li><li>Fai la &#x27;neve&#x27; con palline di cotone e contale fino a cinque insieme a tuo figlio.</li><li>Parla del tempo ogni mattina con tuo figlio: oggi fa caldo o freddo?</li><li class="wv"><a href="/it/parole/inverno-in-inglese-per-bambini.html">L&#x27;inverno in inglese per bambini</a></li><li class="wv"><a href="/it/parole/vestiti-in-inglese-per-bambini.html">I vestiti in inglese per bambini</a></li><li class="wv"><a href="/it/parole/meteo-in-inglese-per-bambini.html">Il meteo in inglese per bambini</a></li><li class="wv"><a href="/it/play/vestiti-invernali-in-inglese-per-bambini.html">Vestiti invernali in inglese per bambini: il gioco dei travestimenti</a></li><li class="wv"><a href="/it/play/attivita-invernali-in-inglese-per-bambini.html">Attività invernali in inglese per bambini: palle di neve in casa</a></li></ul></section>
+  <section class="sbox"><h2>Giochi per casa</h2><ul><li>Prima di uscire, lascia che tuo figlio dica il nome di ogni capo caldo che si mette.</li><li>Fai la &#x27;neve&#x27; con palline di cotone e contale fino a cinque insieme a tuo figlio.</li><li>Parla del tempo ogni mattina con tuo figlio: oggi fa caldo o freddo?</li></ul></section>
   <section class="signup noprint"><span class="badge-free">FREE</span>
     <h2>Ricevi una scheda gratis ogni settimana</h2>
     <form class="signupform" action="https://script.google.com/macros/s/AKfycbwjGNFh65Ps70_1M2Zb3xj_B87JFUUIV2fqu1QFeRZDQcku1mBjtV3TP4QFbYIVLMg/exec" method="post">
@@ -340,7 +346,18 @@ document.querySelectorAll('form.signupform').forEach((f) => f.addEventListener('
 </main>
 <footer>
   <div class="wrap">
-    <span>&copy; 2026 <a class="wv" href="/it/chi-siamo.html">Learn with Ian</a> &middot; <a href="https://www.youtube.com/@LearnWithIanKids">YouTube</a> &middot; <a class="wv" href="/it/play/">Attività</a></span>
+    <span>&copy; 2026 Learn with Ian &middot; <a href="https://www.youtube.com/@LearnWithIanKids">YouTube</a></span>
+    <nav class="foot-nav" aria-label="Footer">
+      <a href="/free.html">Schede gratis <span class="en-note" lang="en">EN</span></a>
+      <a href="/lessons.html">Piani della lezione <span class="en-note" lang="en">EN</span></a>
+      <a href="/shop.html">Negozio <span class="en-note" lang="en">EN</span></a>
+      <a href="/es/" hreflang="es" lang="es">Español</a>
+      <a href="/pt/" hreflang="pt" lang="pt">Português</a>
+      <a href="/fr/" hreflang="fr" lang="fr">Français</a>
+      <a href="/de/" hreflang="de" lang="de">Deutsch</a>
+      <a href="/it/" hreflang="it" lang="it">Italiano</a>
+      <a href="/#contact">Contatti</a>
+    </nav>
     <span>hello@learnwithian.com</span>
   </div>
 </footer>

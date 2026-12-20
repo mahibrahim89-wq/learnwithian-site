@@ -118,6 +118,10 @@ def short_title(t):
     for p in parts:
         if "Ian's" in p or "Ian’s" in p:
             return p
+    # Keep the topic list from a mix title, without the raw YouTube wording.
+    mix = [p.strip() for p in (t or "").split(" - ")]
+    if len(mix) >= 2 and mix[0].lower().startswith("toddler learning with ian"):
+        return mix[1]
     return parts[0]
 
 
@@ -177,9 +181,35 @@ _SL = ROOT / "data" / "store_links.json"
 STORE_LINKS = json.loads(_SL.read_text()) if _SL.exists() else {}  # youtube id -> {"name", "links": [{store, url}]}
 
 
+def official_episode_nums():
+    """Episode numbers from the lesson sheet, which is the channel's real scheme.
+
+    Counting every YouTube upload, including mix videos the old compilation
+    check missed, pushed later cards ahead of the lesson-plan numbers
+    (Cozy Day showed as Episode 39 on the cards and Episode 35 on the plans).
+    """
+    import csv
+    nums = {}
+    for name, id_key, num_key in (
+        ("lessons.csv", "youtube_id", "episode"),
+        ("extras.csv", "youtube_id", "episode"),
+    ):
+        path = ROOT / "data" / name
+        if not path.exists():
+            continue
+        with path.open(newline="", encoding="utf-8") as f:
+            for row in csv.DictReader(f):
+                vid = (row.get(id_key) or "").strip()
+                num = (row.get(num_key) or "").strip()
+                if vid and num.isdigit() and vid not in nums:
+                    nums[vid] = int(num)
+    return nums
+
+
 def episode_entries(allv):
     """Ordered list of episodes with products, manual data first."""
     manual = SHOP["episodes"]
+    official = official_episode_nums()
     eps = []
     general_urls = ({l["url"] for g in SHOP["general"] + [SHOP.get("bundle") or {"links": []}] for l in g["links"]}
                     | {s["url"] for s in SHOP["stores"]})
@@ -187,11 +217,15 @@ def episode_entries(allv):
     for vid, m in manual.items():
         if not any(v["id"] == vid for v in known):
             known.append({"id": vid, "title": m["title"], "published": "0", "links": []})
-    known.sort(key=lambda v: (manual.get(v["id"], {}).get("num", 999), v["published"]))
-    for i, v in enumerate(known, 1):
+    known.sort(key=lambda v: (manual.get(v["id"], {}).get("num") or official.get(v["id"], 999), v["published"]))
+    next_num = max([0, *manual_nums(manual), *official.values()]) + 1
+    used = set()
+    for v in known:
         m = manual.get(v["id"])
         if m:
-            eps.append({"id": v["id"], "num": m["num"], "slug": m["slug"], "title": m["title"],
+            num = m["num"]
+            used.add(num)
+            eps.append({"id": v["id"], "num": num, "slug": m["slug"], "title": m["title"],
                         "learn": m["learn"], "products": m["products"], "manual": True})
             continue
         # store links the shop bot wrote in Drive (links.txt) but never put in the video description
@@ -202,17 +236,29 @@ def episode_entries(allv):
         prods = group_products([l for l in v["links"] + extra_links if l["url"] not in general_urls],
                                f"https://i.ytimg.com/vi/{v['id']}/mqdefault.jpg")
         title = short_title(v["title"])
-        eps.append({"id": v["id"], "num": i, "slug": slugify(title), "title": title,
+        num = official.get(v["id"])
+        if not num or num in used:
+            while next_num in used:
+                next_num += 1
+            num = next_num
+            next_num += 1
+        used.add(num)
+        eps.append({"id": v["id"], "num": num, "slug": slugify(title), "title": title,
                     "learn": "", "products": prods, "manual": False})
+    eps.sort(key=lambda e: e["num"])
     return eps
+
+
+def manual_nums(manual):
+    return [m["num"] for m in manual.values() if isinstance(m.get("num"), int)]
 
 
 FORMATS = {
     # format: (button title, how it reaches you, filter group)
-    "printable": ("Printable PDF", "Instant download, print at home", "printable"),
-    "ebook": ("eBook", "Instant download, read on a tablet", "book"),
-    "paperback": ("Paperback book", "Printed and shipped to your door", "book"),
-    "tshirt": ("Kids T-shirts", "Printed and shipped to your door", "tshirt"),
+    "printable": ("Get printable PDF", "Print at home", "printable"),
+    "ebook": ("Get the eBook", "Read on a tablet", "book"),
+    "paperback": ("Paperback book", "Ships to your door", "book"),
+    "tshirt": ("Kids T-shirts", "Ships to your door", "tshirt"),
     "bundle": ("Get the bundle", "Instant download", "printable"),
 }
 TEE_SVG = ('<svg viewBox="0 0 120 150" role="img" aria-label="Ian T-shirt"><rect width="120" height="150" fill="#fff1d6"/>'
@@ -278,7 +324,7 @@ def buy_button(l, i):
     title, how, _ = FORMATS.get(l["format"], FORMATS["printable"])
     cls = "pbtn pbtn-main" if i == 0 else "pbtn pbtn-alt"
     return (f'<a class="{cls}" href="{esc(l["url"])}"><b>{title}</b>'
-            f'<span>{how} &middot; {esc(l["store"])}</span></a>')
+            f'<span>{esc(l["store"])} &middot; {how}</span></a>')
 
 
 def other_stores(rest):
@@ -382,9 +428,10 @@ def render_shop(eps, style):
 .filters .flabel { font-weight: 700; margin-right: 2px; }
 .filters button { font: inherit; font-weight: 700; font-size: 17px; padding: 9px 18px; border-radius: 999px; border: 3px solid var(--ink); background: #fff; color: var(--ink); cursor: pointer; }
 .filters button[aria-pressed="true"] { background: var(--ink); color: #fff; }
-.jumpline { margin-top: 16px; font-size: 15px; color: var(--ink-soft); display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
-.jumpline > span { font-weight: 700; color: var(--ink); margin-right: 4px; }
-.jumpline a { font-weight: 700; color: var(--ink); text-decoration: none; background: #fff; border: 2px solid #ecdcbc; border-radius: 999px; padding: 6px 14px; line-height: 1.2; }
+.jumpbox { margin-top: 14px; background: #fff; border: 2px solid var(--line); border-radius: 16px; padding: 8px 14px; }
+.jumpbox summary { cursor: pointer; font-weight: 700; color: var(--ink); }
+.jumpline { margin-top: 10px; font-size: 15px; color: var(--ink-soft); display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.jumpline a { font-weight: 700; color: var(--ink); text-decoration: none; background: #fff9ef; border: 2px solid #ecdcbc; border-radius: 999px; padding: 6px 12px; line-height: 1.2; }
 .jumpline a:hover { border-color: var(--ink); }
 .soongrid { margin-top: 18px; display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 14px; }
 .soonep { display: flex; flex-direction: column; gap: 4px; background: #fff; border: 2px solid #ecdcbc; border-radius: 16px; padding: 8px 8px 10px; text-decoration: none; color: var(--ink); scroll-margin-top: 110px; }
@@ -406,7 +453,7 @@ def render_shop(eps, style):
 .shophead img { width: 180px; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 14px; border: 3px solid var(--ink); }
 .shophead h2 { font-size: clamp(26px, 3.4vw, 36px); }
 .watchlink { font-weight: 700; color: var(--ink); text-decoration-color: var(--sun); text-decoration-thickness: 3px; text-underline-offset: 4px; }
-.pgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 440px), 1fr)); gap: 18px; }
+.pgrid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 440px), 1fr)); gap: 18px; }
 .pcard { display: grid; grid-template-columns: 150px 1fr; gap: 18px; background: #fff; border: 3px solid var(--ink); border-radius: 22px; padding: 16px; scroll-margin-top: 90px; }
 .pcard:target { box-shadow: 0 0 0 5px var(--sun); }
 .pcard[hidden], .shopep[hidden], .shopgen[hidden] { display: none; }
@@ -416,7 +463,7 @@ def render_shop(eps, style):
 .pbody h3 { font-size: 21px; }
 .pabout { font-size: 16px; color: var(--ink-soft); }
 .pbtns { display: grid; gap: 10px; margin-top: 4px; }
-.pbtn { display: flex; flex-direction: column; gap: 1px; padding: 10px 16px; border-radius: 16px; border: 3px solid var(--ink); text-decoration: none; box-shadow: 0 4px 0 var(--ink); transition: transform .15s ease, box-shadow .15s ease; }
+.pbtn { display: flex; flex-direction: column; gap: 2px; padding: 12px 16px; border-radius: 16px; border: 3px solid var(--ink); text-decoration: none; box-shadow: 0 4px 0 var(--ink); transition: transform .15s ease, box-shadow .15s ease; }
 .pbtn:hover { transform: translateY(-2px); box-shadow: 0 6px 0 var(--ink); }
 .pbtn b { font-size: 18px; line-height: 1.2; }
 .pbtn span { font-size: 14px; line-height: 1.3; }
@@ -483,8 +530,8 @@ def render_shop(eps, style):
   <div class="wrap bar">
     <a class="logo rainbow" translate="no" href="./" aria-label="Learn with Ian, home"><span class="w"><span>L</span><span>E</span><span>A</span><span>R</span><span>N</span></span> <span class="w"><span>W</span><span>I</span><span>T</span><span>H</span></span> <span class="w"><span>I</span><span>A</span><span>N</span></span></a>
     <nav class="nav" aria-label="Main">
-      <a href="./#episodes">Episodes</a>
-      <a href="./#lessons">Lesson plans</a>
+      <a href="episodes.html">Episodes</a>
+      <a href="lessons.html">Lesson plans</a>
       <a href="shop.html" aria-current="page">Shop</a>
       <a href="./#contact">Contact</a>
     </nav>
@@ -502,7 +549,10 @@ def render_shop(eps, style):
       <button type="button" data-f="book" aria-pressed="false">Books</button>
       <button type="button" data-f="tshirt" aria-pressed="false">T-shirts</button>
     </div>
-    <nav class="jumpline" aria-label="Jump to an episode"><span>Jump to:</span>{jump}<a href="#for-every-child">ABC &amp; T-shirts</a></nav>
+    <details class="jumpbox">
+      <summary>Jump to an episode</summary>
+      <nav class="jumpline" aria-label="Jump to an episode">{jump}<a href="#for-every-child">ABC &amp; T-shirts</a></nav>
+    </details>
   </div>
   {bundle_html(SHOP.get("bundle"))}
 {"".join(ep_blocks)}
@@ -522,6 +572,17 @@ def render_shop(eps, style):
 <footer>
   <div class="wrap">
     <span>&copy; 2026 Learn with Ian &middot; <a href="https://www.youtube.com/@LearnWithIanKids">YouTube</a></span>
+    <nav class="foot-nav" aria-label="Footer">
+      <a href="free.html">Free printables</a>
+      <a href="lessons.html">Lesson plans</a>
+      <a href="shop.html">Shop</a>
+      <a href="es/">Español</a>
+      <a href="pt/">Português</a>
+      <a href="fr/">Français</a>
+      <a href="de/">Deutsch</a>
+      <a href="it/">Italiano</a>
+      <a href="./#contact">Contact</a>
+    </nav>
     <span>hello@learnwithian.com</span>
   </div>
 </footer>

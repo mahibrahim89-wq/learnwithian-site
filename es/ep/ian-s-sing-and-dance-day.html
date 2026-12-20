@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>El día de la música de Ian – Learn with Ian</title>
-<meta name="description" content="El día de la música de Ian: Los niños nombran palabras de música (tambor, aplaudir, cantar, bailar, piano, guitarra) y aplauden o se balancean siguiendo un ri">
+<title>El día de cantar y bailar de Ian – Learn with Ian</title>
+<meta name="description" content="El día de cantar y bailar de Ian: Los niños nombran palabras de música (tambor, aplaudir, cantar, bailar, piano, guitarra) y aplauden o se balancean siguiendo">
 <link rel="canonical" href="https://learnwithian.com/es/ep/ian-s-sing-and-dance-day.html">
 <link rel="alternate" hreflang="en" href="https://learnwithian.com/ep/ian-s-sing-and-dance-day.html">
 <link rel="alternate" hreflang="es" href="https://learnwithian.com/es/ep/ian-s-sing-and-dance-day.html">
@@ -12,13 +12,14 @@
 <link rel="alternate" hreflang="fr" href="https://learnwithian.com/fr/ep/ian-s-sing-and-dance-day.html">
 <link rel="alternate" hreflang="de" href="https://learnwithian.com/de/ep/ian-s-sing-and-dance-day.html">
 <link rel="alternate" hreflang="it" href="https://learnwithian.com/it/ep/ian-s-sing-and-dance-day.html">
-<meta property="og:title" content="El día de la música de Ian – Learn with Ian">
-<meta property="og:description" content="El día de la música de Ian: Los niños nombran palabras de música (tambor, aplaudir, cantar, bailar, piano, guitarra) y aplauden o se balancean siguiendo un ri">
+<meta property="og:title" content="El día de cantar y bailar de Ian – Learn with Ian">
+<meta property="og:description" content="El día de cantar y bailar de Ian: Los niños nombran palabras de música (tambor, aplaudir, cantar, bailar, piano, guitarra) y aplauden o se balancean siguiendo">
 <meta property="og:url" content="https://learnwithian.com/es/ep/ian-s-sing-and-dance-day.html">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23ffb321'/%3E%3Cpath d='M26 46V18M20 18h12M20 46h12' stroke='%231d2b45' stroke-width='6' stroke-linecap='round'/%3E%3Ccircle cx='44' cy='22' r='5' fill='%23ec4f7b'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/design.css">
 <style>
 
 /* Layout idea: the channel's own look (sunny thumbnails, rainbow rounded letters) on a warm page. The episode plays in the first screen; then real episode thumbnails, a teachers' band, the shops. */
@@ -40,7 +41,7 @@
   color-scheme: light;
 }
 * { box-sizing: border-box; }
-html { scroll-behavior: smooth; }
+html { scroll-behavior: smooth; scroll-padding-top: 7.5rem; }
 body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--body); font-size: 18px; line-height: 1.55; }
 img { max-width: 100%; display: block; }
 a { color: var(--sky); }
@@ -176,7 +177,7 @@ p { margin: 0; max-width: 62ch; }
 .jump a { background: #fff; border: 2px solid var(--ink); border-radius: 999px; padding: 6px 16px; font-weight: 700; font-size: 16px; color: var(--ink); text-decoration: none; }
 .jump a:nth-child(1) { background: #dff3e3; } .jump a:nth-child(2) { background: #e8f6d9; } .jump a:nth-child(3) { background: #e4f1fd; } .jump a:nth-child(4) { background: #fff1d6; }
 .jump a:hover { transform: translateY(-2px); }
-.plan, section { scroll-margin-top: 80px; }
+.plan, section, [id] { scroll-margin-top: 7.5rem; }
 .story { padding: 20px 0 40px; }
 .storybox blockquote { margin: 0; background: var(--sun); border: 3px solid var(--ink); border-radius: 26px; padding: 30px 32px; box-shadow: 8px 8px 0 var(--ink); }
 .storybox blockquote p { font-family: var(--display); font-weight: 800; font-size: clamp(24px, 3.4vw, 34px); line-height: 1.2; max-width: 40ch; }
@@ -184,7 +185,11 @@ p { margin: 0; max-width: 62ch; }
 .storybox blockquote footer { margin-top: 12px; font-weight: 700; font-size: 17px; }
 
 body > footer { padding: 36px 0 52px; border-top: 2px dashed var(--line); margin-top: 20px; color: var(--ink-soft); font-size: 15px; }
-body > footer .wrap { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+body > footer .wrap { display: flex; justify-content: space-between; gap: 12px 24px; flex-wrap: wrap; align-items: flex-start; }
+.foot-nav { display: flex; flex-wrap: wrap; gap: 8px 16px; }
+.foot-nav a { color: var(--ink); font-weight: 700; text-decoration: none; }
+.foot-nav a:hover { color: var(--sky); }
+.nav .en-note { display: inline-block; margin-left: 4px; font-size: 11px; font-weight: 800; letter-spacing: .04em; color: var(--ink-soft); }
 
 @media (max-width: 900px) {
   .hero, .teach { grid-template-columns: 1fr; }
@@ -280,6 +285,11 @@ body > footer .wrap { display: flex; justify-content: space-between; gap: 12px; 
 .langbar b { color: var(--sun); }
 @media (max-width: 640px) { .nav a.navfree::before, .nav .nf-x { display: none; } .freestrip .fs-links { font-size: 16px; } .signup.signup-mini form { flex-wrap: wrap; } .signup.signup-mini input[type=email] { flex-basis: 100%; } .signup.signup-mini .btn { width: 100%; } .topbar:not(.scrolled) .nav { gap: 4px 12px; } .topbar:not(.scrolled) .nav a { font-size: 14px; white-space: nowrap; } }
 .nav .nf-s { display: none; }
+.nav .en-note { display: inline-block; margin-left: 4px; font-size: 11px; font-weight: 800; letter-spacing: .04em; color: var(--ink-soft); }
+.foot-nav { display: flex; flex-wrap: wrap; gap: 8px 16px; }
+.foot-nav a { color: var(--ink); font-weight: 700; text-decoration: none; }
+html { scroll-padding-top: 7.5rem; }
+.plan, section, [id] { scroll-margin-top: 7.5rem; }
 @media (max-width: 640px) {
   .nav .nf-s { display: inline; }
   .topbar.inner .bar { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 2px 10px; }
@@ -287,20 +297,16 @@ body > footer .wrap { display: flex; justify-content: space-between; gap: 12px; 
   .topbar.inner .nav a { font-size: 12.5px; white-space: nowrap; padding: 3px 0; }
 }
 @media print { .noprint, header, footer, .signup { display: none !important; } }
-</style><!--/X:CSS--><meta name="robots" content="max-image-preview:large">
-<meta property="og:image" content="https://i.ytimg.com/vi/-wZx-y71v1U/maxresdefault.jpg">
-<meta property="og:image:width" content="1280"><meta property="og:image:height" content="720">
-<meta name="twitter:card" content="summary_large_image">
-</head>
+</style><!--/X:CSS--></head>
 <body>
 <!--X:LANG--><div class="langbar noprint"><span aria-hidden="true">🌎</span> <a href="/ep/ian-s-sing-and-dance-day.html" hreflang="en" lang="en">English</a> · <b>Español</b> · <a href="/pt/ep/ian-s-sing-and-dance-day.html" hreflang="pt" lang="pt">Português</a> · <a href="/fr/ep/ian-s-sing-and-dance-day.html" hreflang="fr" lang="fr">Français</a> · <a href="/de/ep/ian-s-sing-and-dance-day.html" hreflang="de" lang="de">Deutsch</a> · <a href="/it/ep/ian-s-sing-and-dance-day.html" hreflang="it" lang="it">Italiano</a></div><!--/X:LANG--><header class="topbar scrolled inner" id="topbar">
   <div class="wrap bar">
     <a class="logo rainbow" translate="no" href="/" aria-label="Learn with Ian, home"><span class="w"><span>L</span><span>E</span><span>A</span><span>R</span><span>N</span></span> <span class="w"><span>W</span><span>I</span><span>T</span><span>H</span></span> <span class="w"><span>I</span><span>A</span><span>N</span></span></a>
     <nav class="nav" aria-label="Main">
-      <a class="navfree" href="/free.html"><span class="nf-s">Gratis</span><span class="nf-x">Hojas gratis</span></a>
+      <a class="navfree" href="/free.html"><span class="nf-s">Gratis</span><span class="nf-x">Hojas gratis</span> <span class="en-note" lang="en">EN</span></a>
       <a href="/es/">Episodios</a>
-      <a href="/lessons.html">Planes de clase</a>
-      <a href="/shop.html">Tienda</a>
+      <a href="/lessons.html">Planes de clase <span class="en-note" lang="en">EN</span></a>
+      <a href="/shop.html">Tienda <span class="en-note" lang="en">EN</span></a>
       <a href="/#contact">Contacto</a>
     </nav>
     <a class="subnow" href="https://www.youtube.com/@LearnWithIanKids?sub_confirmation=1">Subscribe</a>
@@ -308,16 +314,16 @@ body > footer .wrap { display: flex; justify-content: space-between; gap: 12px; 
 </header>
 <main class="wrap xpage">
 <p class="crumbs"><a href="/es/">Todos los episodios</a> · <a href="/ep/ian-s-sing-and-dance-day.html">English</a></p>
-  <h1>El día de la música de Ian</h1>
+  <h1>El día de cantar y bailar de Ian</h1>
   <p class="lead"><b>Tu hijo aprende:</b> Los niños nombran palabras de música (tambor, aplaudir, cantar, bailar, piano, guitarra) y aplauden o se balancean siguiendo un ritmo constante.</p>
   <section class="enbox"><h2><span aria-hidden="true">⭐</span> Aprende inglés jugando</h2><p>Los episodios están en inglés sencillo y lento: colores, números y animales que tu hijo escucha y repite.</p><p>El plan de clase y las preguntas están en español, para que puedas acompañarlo.</p><p class="words"><b>Palabras en inglés de este episodio:</b> <span lang="en">drum = tambor</span><span lang="en">clap = aplaudir</span><span lang="en">sing = cantar</span></p></section>
-  <div class="player"><iframe src="https://www.youtube-nocookie.com/embed/-wZx-y71v1U?rel=0&hl=es&cc_lang_pref=es" title="El día de la música de Ian" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+  <div class="player"><iframe src="https://www.youtube-nocookie.com/embed/-wZx-y71v1U?rel=0&hl=es&cc_lang_pref=es" title="El día de cantar y bailar de Ian" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
   <p class="small"><a href="https://www.youtube.com/watch?v=-wZx-y71v1U">Ver gratis en YouTube</a></p>
   <section class="freebox"><img src="/img/free/el-dia-de-la-musica-de-ian-hoja-para-imprimir-gratis-ingles-para-ninos.png" alt="Hoja para imprimir gratis – El día de la música de Ian (inglés para niños de 2 a 6 años)" loading="lazy" width="120" height="160"><div><span class="badge-free">FREE</span><h2>Hoja gratis para imprimir</h2><a class="btn btn-green" href="/dl/el-dia-de-la-musica-de-ian-hoja-para-imprimir-gratis-ingles-para-ninos.pdf">Descargar PDF gratis</a></div></section>
   <section class="sbox"><span class="badge-free">FREE</span><h2>Plan de clase gratis</h2>
     <h3>Antes de ver</h3><ul><li>Aplaude un ritmo lento y pide a los niños que te imiten. Pregunta: ¿qué hace música en tu casa?</li></ul><h3>Pausa y pregunta</h3><ul><li>¿Qué toca Ian con sus dos palitos?</li><li>¿Puedes aplaudir como el papá de Ian?</li><li>¿Cuál tiene teclas blancas y negras, el piano o la guitarra?</li></ul>
     <h3>Después del episodio</h3><ul><li>Pon una canción corta y deja que los niños aplaudan al ritmo; luego se balancean suavemente de un lado a otro.</li></ul><h3>Actividad</h3><p>Aplaude y congélate. Siéntense en círculo. La maestra toca un ritmo constante en una mesa o una caja como si fuera un tambor y todos aplauden. Cuando el sonido para, todos se quedan quietos como estatuas. Luego cada niño dice una palabra de música: tambor, aplaudir, cantar, bailar, piano o guitarra.</p></section>
-  <section class="sbox"><h2>Juegos para casa</h2><ul><li>Pon una olla boca abajo, dale a tu hijo una cuchara de madera y toquen juntos un ritmo lento de tambor.</li><li>Aplaudan al ritmo de la canción favorita de tu hijo, primero lento y luego rápido.</li><li>Hagan una pequeña fiesta de baile en la sala: canten, balancéense suavemente y quédense quietos cuando pare la música.</li><li class="wv"><a href="/es/palabras/musica-en-ingles.html">La música en inglés para niños</a></li><li class="wv"><a href="/es/palabras/carnaval-en-ingles.html">Carnaval en inglés para niños</a></li><li class="wv"><a href="/es/play/baile-de-la-estatua-para-ninos-pequenos-en-ingles.html">Baile de la Estatua para Niños Pequeños en Inglés</a></li></ul></section>
+  <section class="sbox"><h2>Juegos para casa</h2><ul><li>Pon una olla boca abajo, dale a tu hijo una cuchara de madera y toquen juntos un ritmo lento de tambor.</li><li>Aplaudan al ritmo de la canción favorita de tu hijo, primero lento y luego rápido.</li><li>Hagan una pequeña fiesta de baile en la sala: canten, balancéense suavemente y quédense quietos cuando pare la música.</li></ul></section>
   <section class="signup noprint"><span class="badge-free">FREE</span>
     <h2>Recibe una hoja gratis cada semana</h2>
     <form class="signupform" action="https://script.google.com/macros/s/AKfycbwjGNFh65Ps70_1M2Zb3xj_B87JFUUIV2fqu1QFeRZDQcku1mBjtV3TP4QFbYIVLMg/exec" method="post">
@@ -340,7 +346,18 @@ document.querySelectorAll('form.signupform').forEach((f) => f.addEventListener('
 </main>
 <footer>
   <div class="wrap">
-    <span>&copy; 2026 <a class="wv" href="/es/sobre.html">Learn with Ian</a> &middot; <a href="https://www.youtube.com/@LearnWithIanKids">YouTube</a> &middot; <a class="wv" href="/es/play/">Actividades</a></span>
+    <span>&copy; 2026 Learn with Ian &middot; <a href="https://www.youtube.com/@LearnWithIanKids">YouTube</a></span>
+    <nav class="foot-nav" aria-label="Footer">
+      <a href="/free.html">Hojas gratis <span class="en-note" lang="en">EN</span></a>
+      <a href="/lessons.html">Planes de clase <span class="en-note" lang="en">EN</span></a>
+      <a href="/shop.html">Tienda <span class="en-note" lang="en">EN</span></a>
+      <a href="/es/" hreflang="es" lang="es">Español</a>
+      <a href="/pt/" hreflang="pt" lang="pt">Português</a>
+      <a href="/fr/" hreflang="fr" lang="fr">Français</a>
+      <a href="/de/" hreflang="de" lang="de">Deutsch</a>
+      <a href="/it/" hreflang="it" lang="it">Italiano</a>
+      <a href="/#contact">Contacto</a>
+    </nav>
     <span>hello@learnwithian.com</span>
   </div>
 </footer>

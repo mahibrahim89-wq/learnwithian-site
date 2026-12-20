@@ -143,6 +143,11 @@ CSS = """
 .langbar b { color: var(--sun); }
 @media (max-width: 640px) { .nav a.navfree::before, .nav .nf-x { display: none; } .freestrip .fs-links { font-size: 16px; } .signup.signup-mini form { flex-wrap: wrap; } .signup.signup-mini input[type=email] { flex-basis: 100%; } .signup.signup-mini .btn { width: 100%; } .topbar:not(.scrolled) .nav { gap: 4px 12px; } .topbar:not(.scrolled) .nav a { font-size: 14px; white-space: nowrap; } }
 .nav .nf-s { display: none; }
+.nav .en-note { display: inline-block; margin-left: 4px; font-size: 11px; font-weight: 800; letter-spacing: .04em; color: var(--ink-soft); }
+.foot-nav { display: flex; flex-wrap: wrap; gap: 8px 16px; }
+.foot-nav a { color: var(--ink); font-weight: 700; text-decoration: none; }
+html { scroll-padding-top: 7.5rem; }
+.plan, section, [id] { scroll-margin-top: 7.5rem; }
 @media (max-width: 640px) {
   .nav .nf-s { display: inline; }
   .topbar.inner .bar { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 2px 10px; }
@@ -210,7 +215,39 @@ def load_extras():
                 if isinstance(r[lang], dict) and r.get(f"words_{lang}") and not r[lang].get("words"):
                     r[lang]["words"] = r[f"words_{lang}"]
             out[r["youtube_id"]] = r
+    disambiguate_titles(out)
     return out
+
+
+# Two music episodes were both translated as "music day". Keep the instrument
+# episode on that name and give Sing and Dance Day its own title.
+TITLE_FIX = {
+    "-wZx-y71v1U": {
+        "es": "El día de cantar y bailar de Ian",
+        "pt": "O dia de cantar e dançar do Ian",
+        "fr": "La journée de chanter et danser d'Ian",
+        "de": "Ians Sing- und Tanztag",
+        "it": "Il giorno di canto e ballo di Ian",
+    },
+    "pBCvOHEqBaw": {
+        "es": "El día de los instrumentos de Ian",
+        "pt": "O dia dos instrumentos do Ian",
+        "fr": "La journée des instruments d'Ian",
+        "de": "Ians Instrumententag",
+        "it": "Il giorno degli strumenti di Ian",
+    },
+}
+
+
+def disambiguate_titles(rows):
+    for vid, titles in TITLE_FIX.items():
+        row = rows.get(vid)
+        if not row:
+            continue
+        for lang, title in titles.items():
+            block = row.get(lang)
+            if isinstance(block, dict):
+                block["title"] = title
 
 
 def enbox(lang, words=""):
@@ -243,9 +280,12 @@ def shell(title, desc, canonical, body, style, lang="en", alternates=""):
     _n = NAV.get(lang) or NAV["en"]
     head_nav = (_n["eps"], _n["plans"], _n["shop"], _n["free"])
     eps_url = "/episodes.html" if lang == "en" else f"/{lang}/"
+    en_note = "" if lang == "en" else ' <span class="en-note" lang="en">EN</span>'
     free_a = NAVFREE if lang == "en" else (f'<a class="navfree" href="/free.html"><span class="nf-s">{_n.get("free_s") or _n["free"]}</span>'
-                                           f'<span class="nf-x">{_n["free"]}</span></a>')
+                                           f'<span class="nf-x">{_n["free"]}</span>{en_note}</a>')
     contact = _n.get("contact") or "Contact"
+    plans_href = "/lessons.html"
+    shop_href = "/shop.html"
     return f'''<!DOCTYPE html>
 <html lang="{lang}">
 <head>
@@ -261,6 +301,7 @@ def shell(title, desc, canonical, body, style, lang="en", alternates=""):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/design.css">
 <style>
 {style}
 .nav a[aria-current] {{ color: var(--berry); }}
@@ -273,8 +314,8 @@ def shell(title, desc, canonical, body, style, lang="en", alternates=""):
     <nav class="nav" aria-label="Main">
       {free_a}
       <a href="{eps_url}">{head_nav[0]}</a>
-      <a href="/lessons.html">{head_nav[1]}</a>
-      <a href="/shop.html">{head_nav[2]}</a>
+      <a href="{plans_href}">{head_nav[1]}{en_note}</a>
+      <a href="{shop_href}">{head_nav[2]}{en_note}</a>
       <a href="/#contact">{contact}</a>
     </nav>
     <a class="subnow" href="{CHANNEL}?sub_confirmation=1">Subscribe</a>
@@ -286,6 +327,17 @@ def shell(title, desc, canonical, body, style, lang="en", alternates=""):
 <footer>
   <div class="wrap">
     <span>&copy; 2026 Learn with Ian &middot; <a href="{CHANNEL}">YouTube</a></span>
+    <nav class="foot-nav" aria-label="Footer">
+      <a href="/free.html">{_n["free"]}{en_note}</a>
+      <a href="/lessons.html">{_n["plans"]}{en_note}</a>
+      <a href="/shop.html">{_n["shop"]}{en_note}</a>
+      <a href="/es/" hreflang="es" lang="es">Español</a>
+      <a href="/pt/" hreflang="pt" lang="pt">Português</a>
+      <a href="/fr/" hreflang="fr" lang="fr">Français</a>
+      <a href="/de/" hreflang="de" lang="de">Deutsch</a>
+      <a href="/it/" hreflang="it" lang="it">Italiano</a>
+      <a href="/#contact">{contact}</a>
+    </nav>
     <span>hello@learnwithian.com</span>
   </div>
 </footer>
@@ -538,6 +590,8 @@ def decorate(path, extra_css=True):
     if path != ROOT / "index.html":  # every page but the home page keeps its menu line on phones
         s = s.replace('<header class="topbar scrolled" id="topbar">', '<header class="topbar scrolled inner" id="topbar">')
     s = between(s, "LANG", langbar(path), anchor_before='<header class="topbar')
+    if 'href="/design.css"' not in s:
+        s = s.replace("</head>", '<link rel="stylesheet" href="/design.css">\n</head>', 1)
     if 'class="navfree"' not in s:
         s = re.sub(r'(<nav class="nav" aria-label="Main">)', lambda m: m.group(1) + "\n      " + NAVFREE, s, count=1)
     path.write_text(s)
