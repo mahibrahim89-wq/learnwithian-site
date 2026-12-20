@@ -149,6 +149,7 @@ def render_page(lessons, style):
 <meta name="description" content="Free preschool lesson plans for every Learn with Ian episode: a goal, questions to ask, and one hands-on activity. Print the one you need.">
 <meta property="og:title" content="Free lesson plans for every Learn with Ian episode">
 <meta property="og:url" content="https://learnwithian.com/lessons.html">
+<link rel="canonical" href="https://learnwithian.com/lessons.html">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23ffb321'/%3E%3Cpath d='M26 46V18M20 18h12M20 46h12' stroke='%231d2b45' stroke-width='6' stroke-linecap='round'/%3E%3Ccircle cx='44' cy='22' r='5' fill='%23ec4f7b'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
