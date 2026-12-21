@@ -6,10 +6,10 @@ html { scroll-padding-top: 7.5rem; }
 .actcard { min-width: 0; }
 .actcard b, .actcard .how, .actcard .dl { overflow-wrap: anywhere; }
 
-.pgrid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 440px), 1fr)); gap: 18px; }
-.jumpbox { margin-top: 14px; background: #fff; border: 2px solid var(--line); border-radius: 16px; padding: 8px 14px; }
-.jumpbox summary { cursor: pointer; font-weight: 700; color: var(--ink); }
-.jumpline { margin-top: 10px; }
+.pgrid { display: grid; grid-template-columns: 1fr; gap: 14px; }
+.jumpbox { margin-top: 12px; background: #fff; border: 2px solid var(--line); border-radius: 16px; padding: 0; }
+.jumpbox summary { cursor: pointer; font-weight: 700; color: var(--ink); min-height: 48px; display: flex; align-items: center; padding: 10px 14px; }
+.jumpline { margin-top: 0; }
 
 body > footer .wrap { display: flex; justify-content: space-between; gap: 12px 24px; flex-wrap: wrap; align-items: flex-start; }
 .foot-nav { display: flex; flex-wrap: wrap; gap: 8px 16px; }
@@ -20,8 +20,47 @@ body > footer .wrap { display: flex; justify-content: space-between; gap: 12px 2
 img, iframe, video { max-width: 100%; }
 .bar, .nav, .wrap { min-width: 0; }
 
+/* Language switcher: one row on wide screens, two even rows of three on phones. */
+.langbar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 0;
+  padding: 4px 8px;
+  font-size: 14px;
+  line-height: 1.3;
+}
+.langbar a, .langbar b {
+  display: inline-flex;
+  align-items: center;
+  min-height: 36px;
+  padding: 4px 6px;
+}
+.langbar a { text-underline-offset: 3px; }
+
 @media (max-width: 640px) {
   .nav a { white-space: normal; }
   .pbtn { width: 100%; }
   .shophead { align-items: flex-start; }
+  .langbar {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    justify-content: center !important;
+    font-size: 0 !important;
+    padding: 4px 6px 6px !important;
+    gap: 0 !important;
+  }
+  .langbar > span[aria-hidden="true"] { display: none !important; }
+  .langbar a, .langbar b {
+    font-size: 14px !important;
+    width: 33.333% !important;
+    justify-content: center !important;
+    min-height: 40px !important;
+    padding: 6px 4px !important;
+  }
+}
+
+@media (min-width: 900px) {
+  .pgrid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
 }

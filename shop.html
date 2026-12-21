@@ -8,6 +8,7 @@
 <meta property="og:title" content="Shop Learn with Ian: books and printables from every episode">
 <meta property="og:image" content="https://i.ytimg.com/vi/baG8fJsSXFg/maxresdefault.jpg">
 <meta property="og:url" content="https://learnwithian.com/shop.html">
+<link rel="canonical" href="https://learnwithian.com/shop.html">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23ffb321'/%3E%3Cpath d='M26 46V18M20 18h12M20 46h12' stroke='%231d2b45' stroke-width='6' stroke-linecap='round'/%3E%3Ccircle cx='44' cy='22' r='5' fill='%23ec4f7b'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -213,72 +214,78 @@ body > footer .wrap { display: flex; justify-content: space-between; gap: 12px 2
 }
 
 
-.shopwrap { padding: 24px 0 40px; }
-.shopintro h1 { font-size: clamp(36px, 6vw, 60px); font-weight: 800; }
-.shopintro p { margin-top: 8px; color: var(--ink-soft); font-size: 19px; }
-.filters { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; align-items: center; }
-.filters .flabel { font-weight: 700; margin-right: 2px; }
-.filters button { font: inherit; font-weight: 700; font-size: 17px; padding: 9px 18px; border-radius: 999px; border: 3px solid var(--ink); background: #fff; color: var(--ink); cursor: pointer; }
+.shopwrap { padding: 20px 0 44px; }
+.shopintro h1 { font-size: clamp(32px, 6vw, 52px); font-weight: 800; }
+.shopintro p { margin-top: 8px; color: var(--ink-soft); font-size: 18px; }
+.filters { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 18px; }
+.filters .flabel { grid-column: 1 / -1; font-weight: 700; }
+.filters button { font: inherit; font-weight: 700; font-size: 16px; min-height: 48px; padding: 10px 14px; border-radius: 16px; border: 3px solid var(--ink); background: #fff; color: var(--ink); cursor: pointer; }
 .filters button[aria-pressed="true"] { background: var(--ink); color: #fff; }
-.jumpbox { margin-top: 14px; background: #fff; border: 2px solid var(--line); border-radius: 16px; padding: 8px 14px; }
-.jumpbox summary { cursor: pointer; font-weight: 700; color: var(--ink); }
-.jumpline { margin-top: 10px; font-size: 15px; color: var(--ink-soft); display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
-.jumpline a { font-weight: 700; color: var(--ink); text-decoration: none; background: #fff9ef; border: 2px solid #ecdcbc; border-radius: 999px; padding: 6px 12px; line-height: 1.2; }
+.jumpbox { margin-top: 12px; background: #fff; border: 2px solid var(--line); border-radius: 16px; padding: 0; }
+.jumpbox summary { cursor: pointer; font-weight: 700; color: var(--ink); min-height: 48px; display: flex; align-items: center; padding: 10px 14px; }
+.jumpline { margin: 0; padding: 0 14px 14px; font-size: 15px; color: var(--ink-soft); display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.jumpline a { font-weight: 700; color: var(--ink); text-decoration: none; background: #fff9ef; border: 2px solid #ecdcbc; border-radius: 999px; padding: 8px 12px; line-height: 1.2; min-height: 40px; display: inline-flex; align-items: center; }
 .jumpline a:hover { border-color: var(--ink); }
-.soongrid { margin-top: 18px; display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 14px; }
+.soongrid { margin-top: 16px; display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
 .soonep { display: flex; flex-direction: column; gap: 4px; background: #fff; border: 2px solid #ecdcbc; border-radius: 16px; padding: 8px 8px 10px; text-decoration: none; color: var(--ink); scroll-margin-top: 110px; }
 .soonep:hover { border-color: var(--ink); }
 .soonep img { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 10px; background: #f3e8d2; }
 .soonep b { font-size: 16px; line-height: 1.25; padding: 2px 4px 0; }
 .soonep span { font-size: 14px; color: var(--berry); font-weight: 700; padding: 0 4px; }
-.bundle { margin-top: 26px; display: grid; grid-template-columns: 220px 1fr; gap: 26px; align-items: center; background: #fff; border: 3px solid var(--ink); border-radius: 26px; padding: 22px 26px; box-shadow: 8px 8px 0 var(--sun); }
-.bcovers { position: relative; height: 190px; }
-.bcovers img { position: absolute; top: 0; width: 120px; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 10px; border: 3px solid var(--ink); background: #fff; }
-.bcovers img:nth-child(1) { left: 0; transform: rotate(-7deg); }
-.bcovers img:nth-child(2) { left: 50px; top: 8px; z-index: 1; }
-.bcovers img:nth-child(3) { left: 100px; transform: rotate(7deg); }
-.bbody h2 { font-size: clamp(26px, 3.4vw, 36px); }
+.bundle { margin-top: 22px; display: grid; grid-template-columns: 1fr; gap: 16px; align-items: center; background: #fff; border: 3px solid var(--ink); border-radius: 24px; padding: 16px; box-shadow: 6px 6px 0 var(--sun); }
+.bcovers { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+.bcovers img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 12px; border: 3px solid var(--ink); background: #fff; }
+.bbody h2 { font-size: clamp(24px, 3.4vw, 34px); }
 .bbody p { margin-top: 6px; color: var(--ink-soft); }
-.bbtn { margin-top: 14px; max-width: 340px; }
-.shopep, .shopgen { padding: 34px 0; border-bottom: 2px dashed var(--line); }
-.shophead { display: flex; gap: 18px; align-items: center; margin-bottom: 18px; flex-wrap: wrap; }
-.shophead img { width: 180px; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 14px; border: 3px solid var(--ink); }
-.shophead h2 { font-size: clamp(26px, 3.4vw, 36px); }
+.bbtn { margin-top: 14px; }
+.shopep, .shopgen { padding: 26px 0; border-bottom: 2px dashed var(--line); }
+.shophead { display: grid; grid-template-columns: 104px 1fr; gap: 12px; align-items: center; margin-bottom: 14px; }
+.shophead img { width: 104px; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 12px; border: 3px solid var(--ink); }
+.shophead h2 { font-size: clamp(22px, 3.2vw, 32px); }
 .watchlink { font-weight: 700; color: var(--ink); text-decoration-color: var(--sun); text-decoration-thickness: 3px; text-underline-offset: 4px; }
-.pgrid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 440px), 1fr)); gap: 18px; }
-.pcard { display: grid; grid-template-columns: 150px 1fr; gap: 18px; background: #fff; border: 3px solid var(--ink); border-radius: 22px; padding: 16px; scroll-margin-top: 90px; }
+.pgrid { display: grid; grid-template-columns: 1fr; gap: 14px; }
+.pcard { display: grid; grid-template-columns: 92px 1fr; gap: 12px; background: #fff; border: 3px solid var(--ink); border-radius: 20px; padding: 12px; scroll-margin-top: 90px; }
 .pcard:target { box-shadow: 0 0 0 5px var(--sun); }
 .pcard[hidden], .shopep[hidden], .shopgen[hidden] { display: none; }
 .pimg { display: block; align-self: start; border-radius: 12px; overflow: hidden; border: 2px solid var(--line); background: #fff8ea; }
 .pimg img, .pimg svg { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; display: block; }
 .pbody { display: flex; flex-direction: column; gap: 8px; min-width: 0; }
-.pbody h3 { font-size: 21px; }
-.pabout { font-size: 16px; color: var(--ink-soft); }
-.pbtns { display: grid; gap: 10px; margin-top: 4px; }
-.pbtn { display: flex; flex-direction: column; gap: 2px; padding: 12px 16px; border-radius: 16px; border: 3px solid var(--ink); text-decoration: none; box-shadow: 0 4px 0 var(--ink); transition: transform .15s ease, box-shadow .15s ease; }
+.pbody h3 { font-size: 19px; }
+.pabout { font-size: 15px; color: var(--ink-soft); }
+.pbtns { display: grid; gap: 10px; margin-top: 2px; }
+.pbtn { display: flex; flex-direction: column; justify-content: center; gap: 2px; min-height: 48px; padding: 10px 14px; border-radius: 14px; border: 3px solid var(--ink); text-decoration: none; box-shadow: 0 4px 0 var(--ink); transition: transform .15s ease, box-shadow .15s ease; }
 .pbtn:hover { transform: translateY(-2px); box-shadow: 0 6px 0 var(--ink); }
-.pbtn b { font-size: 18px; line-height: 1.2; }
+.pbtn b { font-size: 17px; line-height: 1.2; }
 .pbtn span { font-size: 14px; line-height: 1.3; }
 .pbtn-main { background: #ff2f2f; color: #fff; }
 .pbtn-alt { background: #fff; color: var(--ink); }
 .pbtn-alt span { color: var(--ink-soft); }
 .pother { font-size: 15px; color: var(--ink-soft); margin-top: 2px; }
-.pother summary { cursor: pointer; font-weight: 700; color: var(--ink); width: fit-content; }
+.pother summary { cursor: pointer; font-weight: 700; color: var(--ink); width: fit-content; min-height: 40px; display: flex; align-items: center; }
 .pother ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 4px; }
 .pother ul a, .watchlink { display: inline-block; padding: 8px 2px; }
 .pother a { font-weight: 700; }
 .pnone { color: var(--ink-soft); }
 .note-buy { font-size: 15px; color: var(--ink-soft); margin-top: 14px; }
 .nav a[aria-current] { color: var(--berry); }
-@media (max-width: 640px) {
-  .bundle { grid-template-columns: 1fr; padding: 18px; gap: 14px; }
-  .bcovers { height: 150px; }
-  .bcovers img { width: 95px; }
-  .bcovers img:nth-child(2) { left: 70px; } .bcovers img:nth-child(3) { left: 140px; }
-  .pcard { grid-template-columns: 96px 1fr; gap: 14px; padding: 14px; }
-  .pbody h3 { font-size: 19px; }
-  .shophead img { width: 130px; }
-  .filters button { font-size: 16px; padding: 8px 14px; }
+.shops { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.shopcard { min-height: 72px; }
+@media (min-width: 720px) {
+  .filters { display: flex; flex-wrap: wrap; align-items: center; }
+  .filters .flabel { grid-column: auto; margin-right: 4px; }
+  .filters button { border-radius: 999px; min-height: 44px; padding: 9px 18px; font-size: 17px; }
+  .bundle { grid-template-columns: 280px 1fr; gap: 24px; padding: 22px 26px; box-shadow: 8px 8px 0 var(--sun); }
+  .bbtn { max-width: 340px; }
+  .shophead { grid-template-columns: 168px 1fr; gap: 16px; }
+  .shophead img { width: 168px; border-radius: 14px; }
+  .pcard { grid-template-columns: 132px 1fr; gap: 16px; padding: 16px; }
+  .pbody h3 { font-size: 21px; }
+  .pabout { font-size: 16px; }
+  .soongrid { grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 14px; }
+  .shops { grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 16px; }
+}
+@media (min-width: 900px) {
+  .pgrid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
 }
 @media (prefers-reduced-motion: reduce) { .pbtn { transition: none; } }
 
@@ -359,7 +366,6 @@ html { scroll-padding-top: 7.5rem; }
 }
 @media print { .noprint, header, footer, .signup { display: none !important; } }
 </style><!--/X:CSS--><link rel="stylesheet" href="/design.css">
-<link rel="canonical" href="https://learnwithian.com/shop.html">
 </head>
 <body>
 <!--X:LANG--><div class="langbar noprint"><span aria-hidden="true">🌎</span> <b>English</b> · <a href="/es/" hreflang="es" lang="es">Español</a> · <a href="/pt/" hreflang="pt" lang="pt">Português</a> · <a href="/fr/" hreflang="fr" lang="fr">Français</a> · <a href="/de/" hreflang="de" lang="de">Deutsch</a> · <a href="/it/" hreflang="it" lang="it">Italiano</a></div><!--/X:LANG--><header class="topbar scrolled inner" id="topbar">
@@ -380,7 +386,7 @@ html { scroll-padding-top: 7.5rem; }
     <h1>Shop Learn with Ian</h1>
     <p>Books and printables from the episodes your child loves. You pay on a store you trust, and the price is shown there.</p>
     <div class="filters" role="group" aria-label="Show">
-      <span class="flabel">Show:</span>
+      <span class="flabel">Show</span>
       <button type="button" data-f="all" aria-pressed="true">Everything</button>
       <button type="button" data-f="printable" aria-pressed="false">Print at home</button>
       <button type="button" data-f="book" aria-pressed="false">Books</button>
@@ -391,11 +397,11 @@ html { scroll-padding-top: 7.5rem; }
       <nav class="jumpline" aria-label="Jump to an episode"><a href="#zoo-day">Zoo Day</a><a href="#little-garden">Little Garden</a><a href="#shape-hunt">Shape Hunt</a><a href="#number-walk">Number Walk</a><a href="#ian-s-color-day">Color Day</a><a href="#ian-s-snowy-day">Snowy Day</a><a href="#ian-s-christmas-eve">Christmas Eve</a><a href="#ian-s-new-year-countdown">New Year Countdown</a><a href="#ian-s-supermarket-trip">Supermarket Trip</a><a href="#ian-s-bubble-bath">Bubble Bath</a><a href="#ian-s-red-shoes">Red Shoes</a><a href="#ian-s-toast-and-jam">Toast and Jam</a><a href="#ian-s-kite-day">Kite Day</a><a href="#ian-s-puddle-day">Puddle Day</a><a href="#ian-s-beach-day">Beach Day</a><a href="#ian-s-pet-friends">Pet Friends</a><a href="#ian-s-doctor-visit">Doctor Visit</a><a href="#ian-s-sparkly-teeth">Sparkly Teeth</a><a href="#ian-s-pond-day">Pond Day</a><a href="#ian-s-music-day">Music Day</a><a href="#ian-s-vehicle-day">Vehicle Day</a><a href="#ian-s-forest-day">Forest Day</a><a href="#ian-s-sea-day">Sea Day</a><a href="#ian-s-camping-day">Camping Day</a><a href="#ian-s-cozy-day">Cozy Day</a><a href="#for-every-child">ABC &amp; T-shirts</a></nav>
     </details>
   </div>
-  <section class="bundle" id="bundle" aria-labelledby="bundle-h"><div class="bcovers" aria-hidden="true"><img src="https://m.media-amazon.com/images/P/B0HRRWB3TR.01._SCLZZZZZZZ_.jpg" alt="Learn with Ian" loading="lazy"><img src="https://public-files.gumroad.com/0wkmr4u5yn1gbvcy7l99nuv8ff17" alt="Learn with Ian" loading="lazy"><img src="https://public-files.gumroad.com/nrqjoy1v6mq0tujtrumbmt2e4ao3" alt="Learn with Ian" loading="lazy"></div><div class="bbody"><span class="kicker">Want everything?</span><h2 id="bundle-h">All Ian books in one download</h2><p>Every Ian book in one download, so you don&#x27;t have to choose.</p><a class="pbtn pbtn-main bbtn" href="https://learnwithian.gumroad.com/l/jwxgyp"><b>Get the bundle</b><span>Instant download &middot; Gumroad</span></a></div></section>
+  <section class="bundle" id="bundle" aria-labelledby="bundle-h"><div class="bcovers" aria-hidden="true"><img src="https://m.media-amazon.com/images/P/B0HRRWB3TR.01._SCLZZZZZZZ_.jpg" alt="" loading="lazy"><img src="https://public-files.gumroad.com/0wkmr4u5yn1gbvcy7l99nuv8ff17" alt="" loading="lazy"><img src="https://public-files.gumroad.com/nrqjoy1v6mq0tujtrumbmt2e4ao3" alt="" loading="lazy"></div><div class="bbody"><span class="kicker">Want everything?</span><h2 id="bundle-h">All Ian books in one download</h2><p>Every Ian book in one download, so you don&#x27;t have to choose.</p><a class="pbtn pbtn-main bbtn" href="https://learnwithian.gumroad.com/l/jwxgyp"><b>Get the bundle</b><span>Instant download &middot; Gumroad</span></a></div></section>
 
     <section class="shopep" id="zoo-day">
       <div class="shophead">
-        <a href="ep/zoo-day.html" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/baG8fJsSXFg/mqdefault.jpg" alt="Zoo Animals for Toddlers: Ian&#x27;s Zoo Day – free cartoon for ages 2 to 6" width="320" height="180" loading="lazy"></a>
+        <a href="ep/zoo-day.html" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/baG8fJsSXFg/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"></a>
         <div>
           <span class="kicker">Episode 1</span>
           <h2>Ian&#x27;s Zoo Day</h2>
@@ -406,7 +412,7 @@ html { scroll-padding-top: 7.5rem; }
     </section>
     <section class="shopep" id="little-garden">
       <div class="shophead">
-        <a href="ep/little-garden.html" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/oUq2iLSBxUU/mqdefault.jpg" alt="How Plants Grow for Kids: Ian&#x27;s Little Garden – free cartoon for ages 2 to 6" width="320" height="180" loading="lazy"></a>
+        <a href="ep/little-garden.html" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/oUq2iLSBxUU/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"></a>
         <div>
           <span class="kicker">Episode 2</span>
           <h2>How Plants Grow: Ian&#x27;s Little Garden</h2>
@@ -417,7 +423,7 @@ html { scroll-padding-top: 7.5rem; }
     </section>
     <section class="shopep" id="shape-hunt">
       <div class="shophead">
-        <a href="ep/shape-hunt.html" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/E2k4atUZDsg/mqdefault.jpg" alt="Learn Shapes for Toddlers: Ian&#x27;s Shape Hunt – free cartoon for ages 2 to 6" width="320" height="180" loading="lazy"></a>
+        <a href="ep/shape-hunt.html" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/E2k4atUZDsg/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"></a>
         <div>
           <span class="kicker">Episode 3</span>
           <h2>Shapes: Ian&#x27;s Shape Hunt</h2>
@@ -428,7 +434,7 @@ html { scroll-padding-top: 7.5rem; }
     </section>
     <section class="shopep" id="number-walk">
       <div class="shophead">
-        <a href="ep/number-walk.html" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/_5Jwth51cnc/mqdefault.jpg" alt="Counting 1 to 5 for Toddlers: Ian&#x27;s Number Walk – free cartoon for ages 2 to 6" width="320" height="180" loading="lazy"></a>
+        <a href="ep/number-walk.html" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/_5Jwth51cnc/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"></a>
         <div>
           <span class="kicker">Episode 4</span>
           <h2>1 2 3 4 5: Ian&#x27;s Number Walk</h2>
@@ -439,7 +445,7 @@ html { scroll-padding-top: 7.5rem; }
     </section>
     <section class="shopep" id="ian-s-color-day">
       <div class="shophead">
-        <a href="ep/ian-s-color-day.html" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/5Cwxl4TWipE/mqdefault.jpg" alt="Colors for Toddlers: Ian&#x27;s Color Day – free cartoon for ages 2 to 6" width="320" height="180" loading="lazy"></a>
+        <a href="ep/ian-s-color-day.html" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/5Cwxl4TWipE/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"></a>
         <div>
           <span class="kicker">Episode 5</span>
           <h2>Ian&#x27;s Color Day</h2>
@@ -450,7 +456,7 @@ html { scroll-padding-top: 7.5rem; }
     </section>
     <section class="shopep" id="ian-s-snowy-day">
       <div class="shophead">
-        <a href="ep/ian-s-snowy-day.html" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/g-E2RaXlU0s/mqdefault.jpg" alt="Snow for Toddlers: Ian&#x27;s Snowy Day – free cartoon for ages 2 to 6" width="320" height="180" loading="lazy"></a>
+        <a href="ep/ian-s-snowy-day.html" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/g-E2RaXlU0s/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"></a>
         <div>
           <span class="kicker">Episode 6</span>
           <h2>Ian&#x27;s Snowy Day</h2>
@@ -461,7 +467,7 @@ html { scroll-padding-top: 7.5rem; }
     </section>
     <section class="shopep" id="ian-s-christmas-eve">
       <div class="shophead">
-        <a href="ep/ian-s-christmas-eve.html" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/TAyFj_YT8KM/mqdefault.jpg" alt="Christmas for Toddlers: Ian&#x27;s Christmas Eve – free cartoon for ages 2 to 6" width="320" height="180" loading="lazy"></a>
+        <a href="ep/ian-s-christmas-eve.html" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/TAyFj_YT8KM/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"></a>
         <div>
           <span class="kicker">Episode 7</span>
           <h2>Ian&#x27;s Christmas Eve</h2>
@@ -472,7 +478,7 @@ html { scroll-padding-top: 7.5rem; }
     </section>
     <section class="shopep" id="ian-s-new-year-countdown">
       <div class="shophead">
-        <a href="ep/ian-s-new-year-countdown.html" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/6GWbhQzhfSY/mqdefault.jpg" alt="Counting 6 to 10 for Toddlers: Ian&#x27;s New Year Countdown – free cartoon for ages 2 to 6" width="320" height="180" loading="lazy"></a>
+        <a href="ep/ian-s-new-year-countdown.html" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/6GWbhQzhfSY/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"></a>
         <div>
           <span class="kicker">Episode 8</span>
           <h2>Ian&#x27;s New Year Countdown</h2>
@@ -483,7 +489,7 @@ html { scroll-padding-top: 7.5rem; }
     </section>
     <section class="shopep" id="ian-s-supermarket-trip">
       <div class="shophead">
-        <a href="ep/ian-s-supermarket-trip.html" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/4j1E2-drJls/mqdefault.jpg" alt="Supermarket Words for Toddlers: Ian&#x27;s Supermarket Trip – free cartoon for ages 2 to 6" width="320" height="180" loading="lazy"></a>
+        <a href="ep/ian-s-supermarket-trip.html" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/4j1E2-drJls/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"></a>
         <div>
           <span class="kicker">Episode 9</span>
           <h2>Ian&#x27;s Supermarket Trip</h2>
@@ -494,7 +500,7 @@ html { scroll-padding-top: 7.5rem; }
     </section>
     <section class="shopep" id="ian-s-bubble-bath">
       <div class="shophead">
-        <a href="ep/ian-s-bubble-bath.html" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/LZlH-ahGnH0/mqdefault.jpg" alt="Bath Time for Toddlers: Ian&#x27;s Bubble Bath – free cartoon for ages 2 to 6" width="320" height="180" loading="lazy"></a>
+        <a href="ep/ian-s-bubble-bath.html" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/LZlH-ahGnH0/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"></a>
         <div>
           <span class="kicker">Episode 10</span>
           <h2>Ian&#x27;s Bubble Bath</h2>
@@ -505,7 +511,7 @@ html { scroll-padding-top: 7.5rem; }
     </section>
     <section class="shopep" id="ian-s-red-shoes">
       <div class="shophead">
-        <a href="ep/ian-s-red-shoes.html" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/omAcwqbfriE/mqdefault.jpg" alt="Getting Dressed for Toddlers: Ian&#x27;s Red Shoes – free cartoon for ages 2 to 6" width="320" height="180" loading="lazy"></a>
+        <a href="ep/ian-s-red-shoes.html" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/omAcwqbfriE/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"></a>
         <div>
           <span class="kicker">Episode 11</span>
           <h2>Ian&#x27;s Red Shoes</h2>
@@ -516,7 +522,7 @@ html { scroll-padding-top: 7.5rem; }
     </section>
     <section class="shopep" id="ian-s-toast-and-jam">
       <div class="shophead">
-        <a href="ep/ian-s-toast-and-jam.html" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/VOuUg2IRKrk/mqdefault.jpg" alt="Breakfast for Toddlers: Ian&#x27;s Toast and Jam – free cartoon for ages 2 to 6" width="320" height="180" loading="lazy"></a>
+        <a href="ep/ian-s-toast-and-jam.html" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/VOuUg2IRKrk/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"></a>
         <div>
           <span class="kicker">Episode 12</span>
           <h2>Ian&#x27;s Toast and Jam</h2>
@@ -527,7 +533,7 @@ html { scroll-padding-top: 7.5rem; }
     </section>
     <section class="shopep" id="ian-s-kite-day">
       <div class="shophead">
-        <a href="ep/ian-s-kite-day.html" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/Vm6jFMi0Dik/mqdefault.jpg" alt="Park Day for Toddlers: Ian&#x27;s Kite Day – free cartoon for ages 2 to 6" width="320" height="180" loading="lazy"></a>
+        <a href="ep/ian-s-kite-day.html" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/Vm6jFMi0Dik/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"></a>
         <div>
           <span class="kicker">Episode 13</span>
           <h2>Ian&#x27;s Kite Day</h2>
@@ -538,7 +544,7 @@ html { scroll-padding-top: 7.5rem; }
     </section>
     <section class="shopep" id="ian-s-puddle-day">
       <div class="shophead">
-        <a href="ep/ian-s-puddle-day.html" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/HKLPnlWnh2M/mqdefault.jpg" alt="Rainy Day for Toddlers: Ian&#x27;s Puddle Day – free cartoon for ages 2 to 6" width="320" height="180" loading="lazy"></a>
+        <a href="ep/ian-s-puddle-day.html" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/HKLPnlWnh2M/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"></a>
         <div>
           <span class="kicker">Episode 14</span>
           <h2>Ian&#x27;s Puddle Day</h2>
@@ -549,7 +555,7 @@ html { scroll-padding-top: 7.5rem; }
     </section>
     <section class="shopep" id="ian-s-beach-day">
       <div class="shophead">
-        <a href="ep/ian-s-beach-day.html" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/1PeJfRYY7AU/mqdefault.jpg" alt="Beach Day for Toddlers: Ian&#x27;s Beach Day – free cartoon for ages 2 to 6" width="320" height="180" loading="lazy"></a>
+        <a href="ep/ian-s-beach-day.html" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/1PeJfRYY7AU/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"></a>
         <div>
           <span class="kicker">Episode 15</span>
           <h2>Ian&#x27;s Beach Day</h2>
@@ -560,7 +566,7 @@ html { scroll-padding-top: 7.5rem; }
     </section>
     <section class="shopep" id="ian-s-pet-friends">
       <div class="shophead">
-        <a href="ep/ian-s-pet-friends.html" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/Gu9kLGbrAzA/mqdefault.jpg" alt="Pets for Toddlers: Ian&#x27;s Pet Friends – free cartoon for ages 2 to 6" width="320" height="180" loading="lazy"></a>
+        <a href="ep/ian-s-pet-friends.html" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/Gu9kLGbrAzA/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"></a>
         <div>
           <span class="kicker">Episode 16</span>
           <h2>Ian&#x27;s Pet Friends</h2>
@@ -571,7 +577,7 @@ html { scroll-padding-top: 7.5rem; }
     </section>
     <section class="shopep" id="ian-s-doctor-visit">
       <div class="shophead">
-        <a href="ep/ian-s-doctor-visit.html" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/ad_hWZdcL0M/mqdefault.jpg" alt="Going to the Doctor for Toddlers: Ian&#x27;s Doctor Visit – free cartoon for ages 2 to 6" width="320" height="180" loading="lazy"></a>
+        <a href="ep/ian-s-doctor-visit.html" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/ad_hWZdcL0M/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"></a>
         <div>
           <span class="kicker">Episode 17</span>
           <h2>Ian&#x27;s Doctor Visit</h2>
@@ -582,7 +588,7 @@ html { scroll-padding-top: 7.5rem; }
     </section>
     <section class="shopep" id="ian-s-sparkly-teeth">
       <div class="shophead">
-        <a href="ep/ian-s-sparkly-teeth.html" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/xUOOslhgzFU/mqdefault.jpg" alt="Brushing Teeth for Toddlers: Ian&#x27;s Sparkly Teeth – free cartoon for ages 2 to 6" width="320" height="180" loading="lazy"></a>
+        <a href="ep/ian-s-sparkly-teeth.html" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/xUOOslhgzFU/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"></a>
         <div>
           <span class="kicker">Episode 18</span>
           <h2>Ian&#x27;s Sparkly Teeth</h2>
@@ -593,7 +599,7 @@ html { scroll-padding-top: 7.5rem; }
     </section>
     <section class="shopep" id="ian-s-pond-day">
       <div class="shophead">
-        <a href="ep/ian-s-pond-day.html" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/UYnmVuKg530/mqdefault.jpg" alt="Pond Animals for Toddlers: Ian&#x27;s Pond Day – free cartoon for ages 2 to 6" width="320" height="180" loading="lazy"></a>
+        <a href="ep/ian-s-pond-day.html" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/UYnmVuKg530/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"></a>
         <div>
           <span class="kicker">Episode 29</span>
           <h2>Ian&#x27;s Pond Day</h2>
@@ -604,7 +610,7 @@ html { scroll-padding-top: 7.5rem; }
     </section>
     <section class="shopep" id="ian-s-music-day">
       <div class="shophead">
-        <a href="ep/ian-s-music-day.html" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/pBCvOHEqBaw/mqdefault.jpg" alt="Musical Instruments for Toddlers: Ian&#x27;s Music Day – free cartoon for ages 2 to 6" width="320" height="180" loading="lazy"></a>
+        <a href="ep/ian-s-music-day.html" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/pBCvOHEqBaw/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"></a>
         <div>
           <span class="kicker">Episode 30</span>
           <h2>Ian&#x27;s Music Day</h2>
@@ -615,7 +621,7 @@ html { scroll-padding-top: 7.5rem; }
     </section>
     <section class="shopep" id="ian-s-vehicle-day">
       <div class="shophead">
-        <a href="ep/ian-s-vehicle-day.html" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/AE_4je1ixwE/mqdefault.jpg" alt="Vehicles for Toddlers: Ian&#x27;s Vehicle Day – free cartoon for ages 2 to 6" width="320" height="180" loading="lazy"></a>
+        <a href="ep/ian-s-vehicle-day.html" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/AE_4je1ixwE/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"></a>
         <div>
           <span class="kicker">Episode 31</span>
           <h2>Ian&#x27;s Vehicle Day</h2>
@@ -626,7 +632,7 @@ html { scroll-padding-top: 7.5rem; }
     </section>
     <section class="shopep" id="ian-s-forest-day">
       <div class="shophead">
-        <a href="ep/ian-s-forest-day.html" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/vp-6ei9d1CA/mqdefault.jpg" alt="Forest Animals for Toddlers: Ian&#x27;s Forest Day – free cartoon for ages 2 to 6" width="320" height="180" loading="lazy"></a>
+        <a href="ep/ian-s-forest-day.html" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/vp-6ei9d1CA/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"></a>
         <div>
           <span class="kicker">Episode 32</span>
           <h2>Ian&#x27;s Forest Day</h2>
@@ -637,7 +643,7 @@ html { scroll-padding-top: 7.5rem; }
     </section>
     <section class="shopep" id="ian-s-sea-day">
       <div class="shophead">
-        <a href="ep/ian-s-sea-day.html" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/TunSM63M-mM/mqdefault.jpg" alt="Sea Animals for Toddlers: Ian&#x27;s Sea Day – free cartoon for ages 2 to 6" width="320" height="180" loading="lazy"></a>
+        <a href="ep/ian-s-sea-day.html" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/TunSM63M-mM/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"></a>
         <div>
           <span class="kicker">Episode 33</span>
           <h2>Ian&#x27;s Sea Day</h2>
@@ -648,7 +654,7 @@ html { scroll-padding-top: 7.5rem; }
     </section>
     <section class="shopep" id="ian-s-camping-day">
       <div class="shophead">
-        <a href="ep/ian-s-camping-day.html" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/WIVghGlFs24/mqdefault.jpg" alt="Camping for Toddlers: Ian&#x27;s Camping Day – free cartoon for ages 2 to 6" width="320" height="180" loading="lazy"></a>
+        <a href="ep/ian-s-camping-day.html" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/WIVghGlFs24/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"></a>
         <div>
           <span class="kicker">Episode 34</span>
           <h2>Ian&#x27;s Camping Day</h2>
@@ -659,7 +665,7 @@ html { scroll-padding-top: 7.5rem; }
     </section>
     <section class="shopep" id="ian-s-cozy-day">
       <div class="shophead">
-        <a href="ep/ian-s-cozy-day.html" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/jqRGZhAB45o/mqdefault.jpg" alt="Warm at Home for Toddlers: Ian&#x27;s Cozy Day – free cartoon for ages 2 to 6" width="320" height="180" loading="lazy"></a>
+        <a href="ep/ian-s-cozy-day.html" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/jqRGZhAB45o/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"></a>
         <div>
           <span class="kicker">Episode 35</span>
           <h2>Ian&#x27;s Cozy Day</h2>
@@ -673,7 +679,7 @@ html { scroll-padding-top: 7.5rem; }
     <span class="kicker">Printables coming soon</span>
     <h2>More episodes</h2>
     <p class="note-buy">Books and printables for these episodes are on the way. Watch them free on YouTube now.</p>
-    <div class="soongrid"><a class="soonep" id="ian-s-farm-day" href="https://www.youtube.com/watch?v=v8cr7e2s3Es"><img src="https://i.ytimg.com/vi/v8cr7e2s3Es/mqdefault.jpg" alt="Farm Animals for Toddlers: Ian&#x27;s Farm Day – free cartoon for ages 2 to 6" width="320" height="180" loading="lazy"><b>Farm Day</b><span>Watch free &rarr;</span></a><a class="soonep" id="ian-s-car-day" href="https://www.youtube.com/watch?v=69epOzd4xJ8"><img src="https://i.ytimg.com/vi/69epOzd4xJ8/mqdefault.jpg" alt="Cars for Toddlers: Ian&#x27;s Car Day – free cartoon for ages 2 to 6" width="320" height="180" loading="lazy"><b>Car Day</b><span>Watch free &rarr;</span></a><a class="soonep" id="ian-s-sing-and-dance-day" href="https://www.youtube.com/watch?v=-wZx-y71v1U"><img src="https://i.ytimg.com/vi/-wZx-y71v1U/mqdefault.jpg" alt="Music for Toddlers: Ian&#x27;s Sing and Dance Day – free cartoon for ages 2 to 6" width="320" height="180" loading="lazy"><b>Sing and Dance Day</b><span>Watch free &rarr;</span></a><a class="soonep" id="ian-s-toy-day" href="https://www.youtube.com/watch?v=wicknOB0D8U"><img src="https://i.ytimg.com/vi/wicknOB0D8U/mqdefault.jpg" alt="Toys for Toddlers: Ian&#x27;s Toy Day – free cartoon for ages 2 to 6" width="320" height="180" loading="lazy"><b>Toy Day</b><span>Watch free &rarr;</span></a><a class="soonep" id="ian-s-drawing-day" href="https://www.youtube.com/watch?v=9lnmmoGU95A"><img src="https://i.ytimg.com/vi/9lnmmoGU95A/mqdefault.jpg" alt="Drawing for Toddlers: Ian&#x27;s Drawing Day – free cartoon for ages 2 to 6" width="320" height="180" loading="lazy"><b>Drawing Day</b><span>Watch free &rarr;</span></a><a class="soonep" id="ian-s-clean-up-day" href="https://www.youtube.com/watch?v=McnghqB-83Y"><img src="https://i.ytimg.com/vi/McnghqB-83Y/mqdefault.jpg" alt="Cleaning Up for Toddlers: Ian&#x27;s Clean-Up Day – free cartoon for ages 2 to 6" width="320" height="180" loading="lazy"><b>Clean-Up Day</b><span>Watch free &rarr;</span></a><a class="soonep" id="ian-s-train-day" href="https://www.youtube.com/watch?v=Lg2AEi45pQ0"><img src="https://i.ytimg.com/vi/Lg2AEi45pQ0/mqdefault.jpg" alt="Trains for Toddlers: Ian&#x27;s Train Day – free cartoon for ages 2 to 6" width="320" height="180" loading="lazy"><b>Train Day</b><span>Watch free &rarr;</span></a><a class="soonep" id="ian-s-feelings-day" href="https://www.youtube.com/watch?v=RHZgSYvPpjQ"><img src="https://i.ytimg.com/vi/RHZgSYvPpjQ/mqdefault.jpg" alt="Feelings for Toddlers: Ian&#x27;s Feelings Day – free cartoon for ages 2 to 6" width="320" height="180" loading="lazy"><b>Feelings Day</b><span>Watch free &rarr;</span></a><a class="soonep" id="ian-s-market-day" href="https://www.youtube.com/watch?v=fZI3qGd8sCE"><img src="https://i.ytimg.com/vi/fZI3qGd8sCE/mqdefault.jpg" alt="Market Words for Toddlers: Ian&#x27;s Market Day – free cartoon for ages 2 to 6" width="320" height="180" loading="lazy"><b>Market Day</b><span>Watch free &rarr;</span></a><a class="soonep" id="ian-s-boat-day" href="https://www.youtube.com/watch?v=hAivue4_rrU"><img src="https://i.ytimg.com/vi/hAivue4_rrU/mqdefault.jpg" alt="Boat Words for Toddlers: Ian&#x27;s Boat Day – free cartoon for ages 2 to 6" width="320" height="180" loading="lazy"><b>Boat Day</b><span>Watch free &rarr;</span></a></div>
+    <div class="soongrid"><a class="soonep" id="ian-s-farm-day" href="https://www.youtube.com/watch?v=v8cr7e2s3Es"><img src="https://i.ytimg.com/vi/v8cr7e2s3Es/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><b>Farm Day</b><span>Watch free &rarr;</span></a><a class="soonep" id="ian-s-car-day" href="https://www.youtube.com/watch?v=69epOzd4xJ8"><img src="https://i.ytimg.com/vi/69epOzd4xJ8/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><b>Car Day</b><span>Watch free &rarr;</span></a><a class="soonep" id="ian-s-sing-and-dance-day" href="https://www.youtube.com/watch?v=-wZx-y71v1U"><img src="https://i.ytimg.com/vi/-wZx-y71v1U/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><b>Sing and Dance Day</b><span>Watch free &rarr;</span></a><a class="soonep" id="ian-s-toy-day" href="https://www.youtube.com/watch?v=wicknOB0D8U"><img src="https://i.ytimg.com/vi/wicknOB0D8U/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><b>Toy Day</b><span>Watch free &rarr;</span></a><a class="soonep" id="ian-s-drawing-day" href="https://www.youtube.com/watch?v=9lnmmoGU95A"><img src="https://i.ytimg.com/vi/9lnmmoGU95A/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><b>Drawing Day</b><span>Watch free &rarr;</span></a><a class="soonep" id="ian-s-clean-up-day" href="https://www.youtube.com/watch?v=McnghqB-83Y"><img src="https://i.ytimg.com/vi/McnghqB-83Y/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><b>Clean-Up Day</b><span>Watch free &rarr;</span></a><a class="soonep" id="ian-s-train-day" href="https://www.youtube.com/watch?v=Lg2AEi45pQ0"><img src="https://i.ytimg.com/vi/Lg2AEi45pQ0/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><b>Train Day</b><span>Watch free &rarr;</span></a><a class="soonep" id="ian-s-feelings-day" href="https://www.youtube.com/watch?v=RHZgSYvPpjQ"><img src="https://i.ytimg.com/vi/RHZgSYvPpjQ/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><b>Feelings Day</b><span>Watch free &rarr;</span></a><a class="soonep" id="ian-s-market-day" href="https://www.youtube.com/watch?v=fZI3qGd8sCE"><img src="https://i.ytimg.com/vi/fZI3qGd8sCE/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><b>Market Day</b><span>Watch free &rarr;</span></a><a class="soonep" id="ian-s-boat-day" href="https://www.youtube.com/watch?v=hAivue4_rrU"><img src="https://i.ytimg.com/vi/hAivue4_rrU/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><b>Boat Day</b><span>Watch free &rarr;</span></a></div>
   </section>
   <section class="shopgen prods" id="for-every-child">
     <span class="kicker">For every child</span>
