@@ -421,72 +421,78 @@ def render_shop(eps, style):
     stores = "".join(f'<a class="shopcard" href="{esc(s["url"])}"><b>{esc(s["name"])}</b><span>{esc(s["what"])}</span></a>'
                      for s in SHOP["stores"])
     shop_css = """
-.shopwrap { padding: 24px 0 40px; }
-.shopintro h1 { font-size: clamp(36px, 6vw, 60px); font-weight: 800; }
-.shopintro p { margin-top: 8px; color: var(--ink-soft); font-size: 19px; }
-.filters { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; align-items: center; }
-.filters .flabel { font-weight: 700; margin-right: 2px; }
-.filters button { font: inherit; font-weight: 700; font-size: 17px; padding: 9px 18px; border-radius: 999px; border: 3px solid var(--ink); background: #fff; color: var(--ink); cursor: pointer; }
+.shopwrap { padding: 20px 0 44px; }
+.shopintro h1 { font-size: clamp(32px, 6vw, 52px); font-weight: 800; }
+.shopintro p { margin-top: 8px; color: var(--ink-soft); font-size: 18px; }
+.filters { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 18px; }
+.filters .flabel { grid-column: 1 / -1; font-weight: 700; }
+.filters button { font: inherit; font-weight: 700; font-size: 16px; min-height: 48px; padding: 10px 14px; border-radius: 16px; border: 3px solid var(--ink); background: #fff; color: var(--ink); cursor: pointer; }
 .filters button[aria-pressed="true"] { background: var(--ink); color: #fff; }
-.jumpbox { margin-top: 14px; background: #fff; border: 2px solid var(--line); border-radius: 16px; padding: 8px 14px; }
-.jumpbox summary { cursor: pointer; font-weight: 700; color: var(--ink); }
-.jumpline { margin-top: 10px; font-size: 15px; color: var(--ink-soft); display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
-.jumpline a { font-weight: 700; color: var(--ink); text-decoration: none; background: #fff9ef; border: 2px solid #ecdcbc; border-radius: 999px; padding: 6px 12px; line-height: 1.2; }
+.jumpbox { margin-top: 12px; background: #fff; border: 2px solid var(--line); border-radius: 16px; padding: 0; }
+.jumpbox summary { cursor: pointer; font-weight: 700; color: var(--ink); min-height: 48px; display: flex; align-items: center; padding: 10px 14px; }
+.jumpline { margin: 0; padding: 0 14px 14px; font-size: 15px; color: var(--ink-soft); display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.jumpline a { font-weight: 700; color: var(--ink); text-decoration: none; background: #fff9ef; border: 2px solid #ecdcbc; border-radius: 999px; padding: 8px 12px; line-height: 1.2; min-height: 40px; display: inline-flex; align-items: center; }
 .jumpline a:hover { border-color: var(--ink); }
-.soongrid { margin-top: 18px; display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 14px; }
+.soongrid { margin-top: 16px; display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
 .soonep { display: flex; flex-direction: column; gap: 4px; background: #fff; border: 2px solid #ecdcbc; border-radius: 16px; padding: 8px 8px 10px; text-decoration: none; color: var(--ink); scroll-margin-top: 110px; }
 .soonep:hover { border-color: var(--ink); }
 .soonep img { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 10px; background: #f3e8d2; }
 .soonep b { font-size: 16px; line-height: 1.25; padding: 2px 4px 0; }
 .soonep span { font-size: 14px; color: var(--berry); font-weight: 700; padding: 0 4px; }
-.bundle { margin-top: 26px; display: grid; grid-template-columns: 220px 1fr; gap: 26px; align-items: center; background: #fff; border: 3px solid var(--ink); border-radius: 26px; padding: 22px 26px; box-shadow: 8px 8px 0 var(--sun); }
-.bcovers { position: relative; height: 190px; }
-.bcovers img { position: absolute; top: 0; width: 120px; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 10px; border: 3px solid var(--ink); background: #fff; }
-.bcovers img:nth-child(1) { left: 0; transform: rotate(-7deg); }
-.bcovers img:nth-child(2) { left: 50px; top: 8px; z-index: 1; }
-.bcovers img:nth-child(3) { left: 100px; transform: rotate(7deg); }
-.bbody h2 { font-size: clamp(26px, 3.4vw, 36px); }
+.bundle { margin-top: 22px; display: grid; grid-template-columns: 1fr; gap: 16px; align-items: center; background: #fff; border: 3px solid var(--ink); border-radius: 24px; padding: 16px; box-shadow: 6px 6px 0 var(--sun); }
+.bcovers { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+.bcovers img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 12px; border: 3px solid var(--ink); background: #fff; }
+.bbody h2 { font-size: clamp(24px, 3.4vw, 34px); }
 .bbody p { margin-top: 6px; color: var(--ink-soft); }
-.bbtn { margin-top: 14px; max-width: 340px; }
-.shopep, .shopgen { padding: 34px 0; border-bottom: 2px dashed var(--line); }
-.shophead { display: flex; gap: 18px; align-items: center; margin-bottom: 18px; flex-wrap: wrap; }
-.shophead img { width: 180px; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 14px; border: 3px solid var(--ink); }
-.shophead h2 { font-size: clamp(26px, 3.4vw, 36px); }
+.bbtn { margin-top: 14px; }
+.shopep, .shopgen { padding: 26px 0; border-bottom: 2px dashed var(--line); }
+.shophead { display: grid; grid-template-columns: 104px 1fr; gap: 12px; align-items: center; margin-bottom: 14px; }
+.shophead img { width: 104px; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 12px; border: 3px solid var(--ink); }
+.shophead h2 { font-size: clamp(22px, 3.2vw, 32px); }
 .watchlink { font-weight: 700; color: var(--ink); text-decoration-color: var(--sun); text-decoration-thickness: 3px; text-underline-offset: 4px; }
-.pgrid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 440px), 1fr)); gap: 18px; }
-.pcard { display: grid; grid-template-columns: 150px 1fr; gap: 18px; background: #fff; border: 3px solid var(--ink); border-radius: 22px; padding: 16px; scroll-margin-top: 90px; }
+.pgrid { display: grid; grid-template-columns: 1fr; gap: 14px; }
+.pcard { display: grid; grid-template-columns: 92px 1fr; gap: 12px; background: #fff; border: 3px solid var(--ink); border-radius: 20px; padding: 12px; scroll-margin-top: 90px; }
 .pcard:target { box-shadow: 0 0 0 5px var(--sun); }
 .pcard[hidden], .shopep[hidden], .shopgen[hidden] { display: none; }
 .pimg { display: block; align-self: start; border-radius: 12px; overflow: hidden; border: 2px solid var(--line); background: #fff8ea; }
 .pimg img, .pimg svg { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; display: block; }
 .pbody { display: flex; flex-direction: column; gap: 8px; min-width: 0; }
-.pbody h3 { font-size: 21px; }
-.pabout { font-size: 16px; color: var(--ink-soft); }
-.pbtns { display: grid; gap: 10px; margin-top: 4px; }
-.pbtn { display: flex; flex-direction: column; gap: 2px; padding: 12px 16px; border-radius: 16px; border: 3px solid var(--ink); text-decoration: none; box-shadow: 0 4px 0 var(--ink); transition: transform .15s ease, box-shadow .15s ease; }
+.pbody h3 { font-size: 19px; }
+.pabout { font-size: 15px; color: var(--ink-soft); }
+.pbtns { display: grid; gap: 10px; margin-top: 2px; }
+.pbtn { display: flex; flex-direction: column; justify-content: center; gap: 2px; min-height: 48px; padding: 10px 14px; border-radius: 14px; border: 3px solid var(--ink); text-decoration: none; box-shadow: 0 4px 0 var(--ink); transition: transform .15s ease, box-shadow .15s ease; }
 .pbtn:hover { transform: translateY(-2px); box-shadow: 0 6px 0 var(--ink); }
-.pbtn b { font-size: 18px; line-height: 1.2; }
+.pbtn b { font-size: 17px; line-height: 1.2; }
 .pbtn span { font-size: 14px; line-height: 1.3; }
 .pbtn-main { background: #ff2f2f; color: #fff; }
 .pbtn-alt { background: #fff; color: var(--ink); }
 .pbtn-alt span { color: var(--ink-soft); }
 .pother { font-size: 15px; color: var(--ink-soft); margin-top: 2px; }
-.pother summary { cursor: pointer; font-weight: 700; color: var(--ink); width: fit-content; }
+.pother summary { cursor: pointer; font-weight: 700; color: var(--ink); width: fit-content; min-height: 40px; display: flex; align-items: center; }
 .pother ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 4px; }
 .pother ul a, .watchlink { display: inline-block; padding: 8px 2px; }
 .pother a { font-weight: 700; }
 .pnone { color: var(--ink-soft); }
 .note-buy { font-size: 15px; color: var(--ink-soft); margin-top: 14px; }
 .nav a[aria-current] { color: var(--berry); }
-@media (max-width: 640px) {
-  .bundle { grid-template-columns: 1fr; padding: 18px; gap: 14px; }
-  .bcovers { height: 150px; }
-  .bcovers img { width: 95px; }
-  .bcovers img:nth-child(2) { left: 70px; } .bcovers img:nth-child(3) { left: 140px; }
-  .pcard { grid-template-columns: 96px 1fr; gap: 14px; padding: 14px; }
-  .pbody h3 { font-size: 19px; }
-  .shophead img { width: 130px; }
-  .filters button { font-size: 16px; padding: 8px 14px; }
+.shops { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.shopcard { min-height: 72px; }
+@media (min-width: 720px) {
+  .filters { display: flex; flex-wrap: wrap; align-items: center; }
+  .filters .flabel { grid-column: auto; margin-right: 4px; }
+  .filters button { border-radius: 999px; min-height: 44px; padding: 9px 18px; font-size: 17px; }
+  .bundle { grid-template-columns: 280px 1fr; gap: 24px; padding: 22px 26px; box-shadow: 8px 8px 0 var(--sun); }
+  .bbtn { max-width: 340px; }
+  .shophead { grid-template-columns: 168px 1fr; gap: 16px; }
+  .shophead img { width: 168px; border-radius: 14px; }
+  .pcard { grid-template-columns: 132px 1fr; gap: 16px; padding: 16px; }
+  .pbody h3 { font-size: 21px; }
+  .pabout { font-size: 16px; }
+  .soongrid { grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 14px; }
+  .shops { grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 16px; }
+}
+@media (min-width: 900px) {
+  .pgrid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
 }
 @media (prefers-reduced-motion: reduce) { .pbtn { transition: none; } }
 """
@@ -544,7 +550,7 @@ def render_shop(eps, style):
     <h1>Shop Learn with Ian</h1>
     <p>Books and printables from the episodes your child loves. You pay on a store you trust, and the price is shown there.</p>
     <div class="filters" role="group" aria-label="Show">
-      <span class="flabel">Show:</span>
+      <span class="flabel">Show</span>
       <button type="button" data-f="all" aria-pressed="true">Everything</button>
       <button type="button" data-f="printable" aria-pressed="false">Print at home</button>
       <button type="button" data-f="book" aria-pressed="false">Books</button>
