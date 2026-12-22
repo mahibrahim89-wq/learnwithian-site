@@ -1,0 +1,32 @@
+name: Pinterest pins (free, no paid key)
+
+on:
+  schedule:
+    - cron: "23 5 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: site-writes
+  cancel-in-progress: false
+
+jobs:
+  pins:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Put today's ready pins in the Pinterest feeds
+        run: python3 scripts/pins.py
+      - name: Save changes
+        run: |
+          git config user.name "learnwithian-bot"
+          git config user.email "hello@learnwithian.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "No new pins today."
+          else
+            git commit -m "Pinterest pins of the day"
+            for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 20; done
+          fi
