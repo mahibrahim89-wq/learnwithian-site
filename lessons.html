@@ -213,15 +213,56 @@ body > footer .wrap { display: flex; justify-content: space-between; gap: 12px 2
 
 
 .lwrap { padding: 24px 0 48px; }
-.lhead h1 { font-size: clamp(34px, 6vw, 56px); font-weight: 800; }
-.lhead p { margin-top: 8px; color: var(--ink-soft); font-size: 19px; }
-.filters { display: flex; flex-wrap: wrap; gap: 10px; margin: 20px 0 24px; }
-.filters button { font: inherit; font-weight: 700; font-size: 17px; padding: 8px 18px; border-radius: 999px; border: 3px solid var(--ink); background: #fff; color: var(--ink); cursor: pointer; }
-.filters button[aria-pressed="true"] { background: var(--ink); color: #fff; }
+.lhead h1 { font-size: clamp(32px, 6vw, 52px); font-weight: 800; }
+.lhead p { margin-top: 8px; color: var(--ink-soft); font-size: 18px; }
 .nav a[aria-current] { color: var(--berry); }
+.topicpick { display: none; margin-top: 18px; font-weight: 700; }
+.js .topicpick { display: flex; align-items: center; gap: 10px; }
+.topicpick select { font: inherit; font-weight: 700; min-height: 48px; padding: 8px 14px; border-radius: 14px; border: 3px solid var(--ink); background: #fff; color: var(--ink); flex: 1; max-width: 260px; }
+.pickgrid { margin-top: 16px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.pick { display: flex; flex-direction: column; gap: 4px; background: #fff; border: 2px solid var(--line); border-radius: 18px; padding: 8px 8px 12px; text-decoration: none; color: var(--ink); }
+.pick:hover { border-color: var(--ink); }
+.pick[hidden] { display: none; }
+.pick img { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 12px; background: #f3e8d2; }
+.pick b { font-size: 17px; line-height: 1.25; padding: 4px 4px 0; }
+.pick span { font-size: 14px; color: var(--ink-soft); padding: 0 4px; }
+.morebtn, .backbtn { display: none; font: inherit; font-weight: 700; font-size: 17px; min-height: 48px; padding: 10px 20px; border-radius: 999px; border: 3px solid var(--ink); background: #fff; color: var(--ink); cursor: pointer; text-decoration: none; }
+.morebtn { margin: 18px auto 0; }
+.backbtn { width: fit-content; align-items: center; margin-bottom: 18px; }
+.js .pickgrid:not(.all) .pick:nth-child(n+9) { display: none; }
+.js .pickgrid:not(.all) + .morebtn { display: block; }
+.js .lview { display: none; }
+.js.one > * { display: none; }
+.js.one > .backbtn { display: inline-flex; }
+.js.one > .lview.open { display: block; margin-top: 0; }
+.lview { padding: 0; margin-top: 36px; max-width: 760px; }
+.lvhead { display: grid; gap: 14px; }
+.lvhead img { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 18px; border: 3px solid var(--ink); }
+.lvhead h2 { font-size: clamp(28px, 5vw, 40px); }
+.lvmeta { color: var(--ink-soft); font-size: 16px; margin-top: 2px; }
+.lview .printbtn { font: inherit; font-weight: 700; font-size: 17px; min-height: 48px; padding: 10px 22px; margin-top: 12px; border-radius: 999px; border: 3px solid var(--ink); background: var(--sun); color: var(--ink); cursor: pointer; }
+.lvgoal { max-width: none; margin-top: 20px; background: #fff1d6; border-radius: 18px; padding: 16px 18px; font-size: 18px; }
+.lvgoal b { display: block; font-family: var(--display); font-weight: 800; font-size: 20px; }
+.lvsteps { list-style: none; counter-reset: step; margin: 24px 0; padding: 0; display: grid; gap: 22px; }
+.lvsteps > li { counter-increment: step; position: relative; padding-left: 54px; }
+.lvsteps > li::before { content: counter(step); position: absolute; left: 0; top: 0; width: 38px; height: 38px; border-radius: 50%; background: var(--ink); color: #fff; font-family: var(--display); font-weight: 800; font-size: 20px; display: grid; place-items: center; }
+.lvsteps h3 { font-size: 22px; line-height: 38px; }
+.lvsteps ul { list-style: none; margin: 4px 0 0; padding: 0; }
+.lvsteps li li { padding: 8px 0; font-size: 18px; border-top: 2px solid var(--line); }
+.lvsteps li li:first-child { border-top: 0; }
+.lvsteps p { font-size: 18px; margin-top: 6px; }
+@media (min-width: 720px) {
+  .pickgrid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+  .lvhead { grid-template-columns: 300px 1fr; gap: 24px; align-items: center; }
+}
 @media print {
-  body.print-one > header, body.print-one > footer, body.print-one .lhead, body.print-one .filters, body.print-one .plan:not(.printing), body.print-one .printbtn, body.print-one .open { display: none !important; }
-  body.print-one .plan { border: 0; padding: 0; }
+  body > header, body > footer, .langbar, .backbtn, .lview .printbtn, .lvsteps + p { display: none !important; }
+  .lwrap { padding: 0; }
+  .lvhead { grid-template-columns: 170px 1fr; gap: 16px; align-items: center; }
+  .lvsteps { gap: 10px; margin: 14px 0; }
+  .lvsteps > li { break-inside: avoid; }
+  .lvgoal { border: 2px solid #000; }
+  .lvsteps > li::before { background: #fff; color: #000; border: 2px solid #000; }
 }
 
 </style>
@@ -318,504 +359,683 @@ html { scroll-padding-top: 7.5rem; }
   </div>
 </header>
 <main class="wrap lwrap">
-  <div class="lhead">
-    <span class="kicker">Free lesson plans</span>
-    <h1>A lesson plan for every episode</h1>
-    <p>Ready for circle time: a goal, questions to ask, and one hands-on activity with things you already have in class. Tap a plan to open it, then print the one you need.</p>
+  <script>document.currentScript.parentNode.classList.add('js');</script>
+  <a class="backbtn" href="#all">&larr; All lesson plans</a>
+  <div class="lhead" id="all">
+    <h1>Free lesson plans</h1>
+    <p>Pick an episode. Each plan has a goal, questions to ask and one easy activity.</p>
+    <label class="topicpick">Topic <select><option value="">All topics</option><option>Animals</option><option>Art</option><option>Colors</option><option>Feelings</option><option>Food</option><option>Health</option><option>Holidays</option><option>Music</option><option>Numbers</option><option>Outdoors</option><option>Plants</option><option>Routines</option><option>Shapes</option><option>Toys</option><option>Vehicles</option><option>Weather</option></select></label>
   </div>
-  <div class="filters" role="group" aria-label="Show topic"><button type="button" data-f="all" aria-pressed="true">All</button><button type="button" data-f="Animals" aria-pressed="false">Animals</button><button type="button" data-f="Plants" aria-pressed="false">Plants</button><button type="button" data-f="Shapes" aria-pressed="false">Shapes</button><button type="button" data-f="Numbers" aria-pressed="false">Numbers</button><button type="button" data-f="Colors" aria-pressed="false">Colors</button><button type="button" data-f="Weather" aria-pressed="false">Weather</button><button type="button" data-f="Holidays" aria-pressed="false">Holidays</button><button type="button" data-f="Food" aria-pressed="false">Food</button><button type="button" data-f="Routines" aria-pressed="false">Routines</button><button type="button" data-f="Outdoors" aria-pressed="false">Outdoors</button><button type="button" data-f="Health" aria-pressed="false">Health</button><button type="button" data-f="Vehicles" aria-pressed="false">Vehicles</button><button type="button" data-f="Music" aria-pressed="false">Music</button><button type="button" data-f="Toys" aria-pressed="false">Toys</button><button type="button" data-f="Art" aria-pressed="false">Art</button><button type="button" data-f="Feelings" aria-pressed="false">Feelings</button></div>
-  <div class="llist">
-      <details class="plan lplan" id="plan-35" data-topic="Routines">
-        <summary><div class="plan-top"><img src="https://i.ytimg.com/vi/jqRGZhAB45o/mqdefault.jpg" alt="Warm at Home for Toddlers: Ian&#x27;s Cozy Day – free cartoon for ages 2 to 6" loading="lazy" width="320" height="180"><div><h3>Ian&#x27;s Cozy Day</h3><p class="plan-meta">Episode 35 · ages 3 to 6 · Routines</p></div></div><span class="open"><span class="o1">Open plan</span><span class="o2">Close plan</span></span></summary>
-          <p><b>Goal:</b> Children name the warm-at-home words (blanket, slippers, pajamas, soup, mug, fireplace) and pretend to get warm with a cozy self-hug and by rubbing their hands together.</p>
-          <h4>Before you press play</h4>
-          <ul><li>Show a blanket or a pair of slippers. Ask: what do we put on or wrap around us to feel warm at home when it is cold outside?</li></ul>
-          <h4>Pause and ask</h4>
-          <ul><li>What animal face is on the slippers?</li><li>What does Ian do with his arms to feel cozy?</li><li>What warm food is in the bowl next to the orange mug?</li></ul>
-          <h4>After the episode</h4>
-          <ul><li>Give yourselves a big cozy self-hug, then rub your hands together fast and say &quot;warm, warm, warm!&quot;</li></ul>
-          <h4>Activity</h4>
-          <p>Cozy corner. Spread a blanket on the floor and put a cup, a bowl and a pair of indoor shoes or slippers on it. Children take turns picking up one thing and saying its cozy word (mug, soup, slippers, blanket), then pretend to sip warm soup and blow on it. End with everyone sitting on the blanket for a big cozy self-hug.</p>
-          <p><a href="ep/ian-s-cozy-day.html" target="_blank" rel="noopener">Episode page: video, lesson plan &amp; worksheets</a> &middot; <a href="https://www.youtube.com/watch?v=jqRGZhAB45o">Open the episode on YouTube</a></p>
-          <button class="printbtn" type="button" data-plan="plan-35">Print this plan</button>
-      </details>
-      <details class="plan lplan" id="plan-34" data-topic="Outdoors">
-        <summary><div class="plan-top"><img src="https://i.ytimg.com/vi/WIVghGlFs24/mqdefault.jpg" alt="Camping for Toddlers: Ian&#x27;s Camping Day – free cartoon for ages 2 to 6" loading="lazy" width="320" height="180"><div><h3>Ian&#x27;s Camping Day</h3><p class="plan-meta">Episode 34 · ages 3 to 6 · Outdoors</p></div></div><span class="open"><span class="o1">Open plan</span><span class="o2">Close plan</span></span></summary>
-          <p><b>Goal:</b> Children name camping words (tent, backpack, lantern, sleeping bag, flashlight, pinecone) and play pretend camping by looking through binocular hands and snuggling down like sleepy campers.</p>
-          <h4>Before you press play</h4>
-          <ul><li>Show a backpack or draw a tent on the board. Ask: who has been camping? What do we take with us when we sleep outside?</li></ul>
-          <h4>Pause and ask</h4>
-          <ul><li>What orange thing do Ian and his family sleep in?</li><li>What red bag is next to the tent?</li><li>Which little brown thing from a pine tree is lying on the blanket?</li></ul>
-          <h4>After the episode</h4>
-          <ul><li>Make binocular hands and look around the room together, then snuggle down like sleepy campers and whisper good night.</li></ul>
-          <h4>Activity</h4>
-          <p>Pretend campsite. Drape a blanket over two chairs to make a tent. Put a backpack, a flashlight and a cushion for a sleeping bag next to it. Children take turns picking up one thing and saying its camping word, then look through binocular hands for a pinecone hidden in the room. When you say good night, everyone curls up like sleepy campers.</p>
-          <p><a href="ep/ian-s-camping-day.html" target="_blank" rel="noopener">Episode page: video, lesson plan &amp; worksheets</a> &middot; <a href="https://www.youtube.com/watch?v=WIVghGlFs24">Open the episode on YouTube</a></p>
-          <button class="printbtn" type="button" data-plan="plan-34">Print this plan</button>
-      </details>
-      <details class="plan lplan" id="plan-33" data-topic="Animals">
-        <summary><div class="plan-top"><img src="https://i.ytimg.com/vi/TunSM63M-mM/mqdefault.jpg" alt="Sea Animals for Toddlers: Ian&#x27;s Sea Day – free cartoon for ages 2 to 6" loading="lazy" width="320" height="180"><div><h3>Ian&#x27;s Sea Day</h3><p class="plan-meta">Episode 33 · ages 3 to 6 · Animals</p></div></div><span class="open"><span class="o1">Open plan</span><span class="o2">Close plan</span></span></summary>
-          <p><b>Goal:</b> Children name sea animals (whale, dolphin, octopus, starfish, seahorse, jellyfish) and play pretend sea animals by swimming like a fish and floating like a jellyfish.</p>
-          <h4>Before you press play</h4>
-          <ul><li>Show a picture of the sea or draw some waves on the board. Ask: who has seen the sea? What animals live in the sea?</li></ul>
-          <h4>Pause and ask</h4>
-          <ul><li>Which big gray animal swims next to the dolphin?</li><li>What animal with eight long arms sits on the rock?</li><li>Which little yellow animal swims next to the pink jellyfish?</li></ul>
-          <h4>After the episode</h4>
-          <ul><li>Swim like little fish back to your seats, then float slowly with soft wiggly arms like a jellyfish.</li></ul>
-          <h4>Activity</h4>
-          <p>Sea animal swim. Children swim around the room like little fish while you call out a sea animal: whale, dolphin, octopus, starfish, seahorse or jellyfish. They act it out: puff up big like a whale, jump like a dolphin, wave eight arms like an octopus, lie still with arms and legs spread like a starfish, bob up and down like a seahorse or float with wiggly arms like a jellyfish. When you say rest, everyone sits quietly on the sea floor.</p>
-          <p><a href="ep/ian-s-sea-day.html" target="_blank" rel="noopener">Episode page: video, lesson plan &amp; worksheets</a> &middot; <a href="https://www.youtube.com/watch?v=TunSM63M-mM">Open the episode on YouTube</a></p>
-          <button class="printbtn" type="button" data-plan="plan-33">Print this plan</button>
-      </details>
-      <details class="plan lplan" id="plan-32" data-topic="Animals">
-        <summary><div class="plan-top"><img src="https://i.ytimg.com/vi/vp-6ei9d1CA/mqdefault.jpg" alt="Forest Animals for Toddlers: Ian&#x27;s Forest Day – free cartoon for ages 2 to 6" loading="lazy" width="320" height="180"><div><h3>Ian&#x27;s Forest Day</h3><p class="plan-meta">Episode 32 · ages 3 to 6 · Animals</p></div></div><span class="open"><span class="o1">Open plan</span><span class="o2">Close plan</span></span></summary>
-          <p><b>Goal:</b> Children name forest animals (deer, fox, owl, squirrel, hedgehog, raccoon) and play pretend forest animals by flapping like an owl and nibbling like a squirrel.</p>
-          <h4>Before you press play</h4>
-          <ul><li>Show a picture of a forest or draw a few trees on the board. Ask: who has walked in a forest? What animals live there?</li></ul>
-          <h4>Pause and ask</h4>
-          <ul><li>Which bird with big round eyes sits on the tree stump?</li><li>What small animal with a big fluffy tail sits on the log?</li><li>Which little animal is round and covered in prickles?</li></ul>
-          <h4>After the episode</h4>
-          <ul><li>Flap your arms like an owl and say hoo-hoo, then hop back to your seats nibbling like little squirrels.</li></ul>
-          <h4>Activity</h4>
-          <p>Forest friends. Children walk around the room as if they are in a forest while you call out an animal: deer, fox, owl, squirrel, hedgehog or raccoon. They act it out: walk tall like a deer, tiptoe softly like a fox, flap like an owl, nibble like a squirrel, curl up small like a hedgehog or wash their hands like a raccoon. When you say sleep, everyone curls up quietly.</p>
-          <p><a href="ep/ian-s-forest-day.html" target="_blank" rel="noopener">Episode page: video, lesson plan &amp; worksheets</a> &middot; <a href="https://www.youtube.com/watch?v=vp-6ei9d1CA">Open the episode on YouTube</a></p>
-          <button class="printbtn" type="button" data-plan="plan-32">Print this plan</button>
-      </details>
-      <details class="plan lplan" id="plan-31" data-topic="Vehicles">
-        <summary><div class="plan-top"><img src="https://i.ytimg.com/vi/AE_4je1ixwE/mqdefault.jpg" alt="Vehicles for Toddlers: Ian&#x27;s Vehicle Day – free cartoon for ages 2 to 6" loading="lazy" width="320" height="180"><div><h3>Ian&#x27;s Vehicle Day</h3><p class="plan-meta">Episode 31 · ages 3 to 6 · Vehicles</p></div></div><span class="open"><span class="o1">Open plan</span><span class="o2">Close plan</span></span></summary>
-          <p><b>Goal:</b> Children name vehicle words (bicycle, scooter, ambulance, tractor, helicopter, airplane) and play pretend vehicles by riding a bicycle and flying like an airplane.</p>
-          <h4>Before you press play</h4>
-          <ul><li>Show a toy car or draw a bicycle on the board. Ask: how did you come to school today? What vehicles do you know?</li></ul>
-          <h4>Pause and ask</h4>
-          <ul><li>What red vehicle with two wheels is parked by the lamp post?</li><li>Which white vehicle helps people who are sick or hurt?</li><li>What big green vehicle works on the farm?</li></ul>
-          <h4>After the episode</h4>
-          <ul><li>Pedal a pretend bicycle with your feet in the air, then stretch your arms wide and fly like an airplane back to your seats.</li></ul>
-          <h4>Activity</h4>
-          <p>Vehicle parade. Children walk around the room while you call out a vehicle word: bicycle, scooter, ambulance, tractor, helicopter or airplane. They act it out: pedal a bicycle, push a scooter with one foot, say nee-naw like an ambulance, drive a slow tractor, spin their arms like helicopter blades or fly like an airplane. When you say stop, everyone parks and sits down.</p>
-          <p><a href="ep/ian-s-vehicle-day.html" target="_blank" rel="noopener">Episode page: video, lesson plan &amp; worksheets</a> &middot; <a href="https://www.youtube.com/watch?v=AE_4je1ixwE">Open the episode on YouTube</a></p>
-          <button class="printbtn" type="button" data-plan="plan-31">Print this plan</button>
-      </details>
-      <details class="plan lplan" id="plan-30" data-topic="Music">
-        <summary><div class="plan-top"><img src="https://i.ytimg.com/vi/pBCvOHEqBaw/mqdefault.jpg" alt="Musical Instruments for Toddlers: Ian&#x27;s Music Day – free cartoon for ages 2 to 6" loading="lazy" width="320" height="180"><div><h3>Ian&#x27;s Music Day</h3><p class="plan-meta">Episode 30 · ages 3 to 6 · Music</p></div></div><span class="open"><span class="o1">Open plan</span><span class="o2">Close plan</span></span></summary>
-          <p><b>Goal:</b> Children name musical instruments (trumpet, flute, violin, tambourine, maracas, harp) and play pretend music by blowing a pretend trumpet and shaking pretend maracas.</p>
-          <h4>Before you press play</h4>
-          <ul><li>Show a toy instrument or draw a trumpet on the board. Ask: who heard music today? What instruments do you know?</li></ul>
-          <h4>Pause and ask</h4>
-          <ul><li>What shiny gold instrument does Ian pretend to blow?</li><li>What do we shake to make a shh-shh sound?</li><li>Which big instrument has lots of long strings?</li></ul>
-          <h4>After the episode</h4>
-          <ul><li>Blow a pretend trumpet together, toot toot, then shake pretend maracas up high and down low.</li></ul>
-          <h4>Activity</h4>
-          <p>Instrument freeze. Children walk around the room while you call out an instrument: trumpet, flute, violin, tambourine, maracas or harp. They pretend to play it: blow the trumpet, hold the flute to the side, play the violin, tap the tambourine, shake the maracas or pluck the harp strings. When you clap twice, everyone freezes like a statue.</p>
-          <p><a href="ep/ian-s-music-day.html" target="_blank" rel="noopener">Episode page: video, lesson plan &amp; worksheets</a> &middot; <a href="https://www.youtube.com/watch?v=pBCvOHEqBaw">Open the episode on YouTube</a></p>
-          <button class="printbtn" type="button" data-plan="plan-30">Print this plan</button>
-      </details>
-      <details class="plan lplan" id="plan-29" data-topic="Animals">
-        <summary><div class="plan-top"><img src="https://i.ytimg.com/vi/UYnmVuKg530/mqdefault.jpg" alt="Pond Animals for Toddlers: Ian&#x27;s Pond Day – free cartoon for ages 2 to 6" loading="lazy" width="320" height="180"><div><h3>Ian&#x27;s Pond Day</h3><p class="plan-meta">Episode 29 · ages 3 to 6 · Animals</p></div></div><span class="open"><span class="o1">Open plan</span><span class="o2">Close plan</span></span></summary>
-          <p><b>Goal:</b> Children name pond words (frog, turtle, lily pad, swan, goose, nest) and play pretend pond animals by hopping like little frogs and flapping swan wings.</p>
-          <h4>Before you press play</h4>
-          <ul><li>Show a picture of a pond or draw one on the board. Ask: who has seen a pond? What animals live there?</li></ul>
-          <h4>Pause and ask</h4>
-          <ul><li>What little green animal sits on the rock?</li><li>Which big white bird swims on the water?</li><li>What do the birds keep their eggs in?</li></ul>
-          <h4>After the episode</h4>
-          <ul><li>Hop like little frogs back to your seats, then flap your arms slowly like swan wings.</li></ul>
-          <h4>Activity</h4>
-          <p>Frog hop. Lay a few sheets of paper on the floor as lily pads. Children take turns hopping like little frogs from pad to pad and say one pond word on each pad: frog, turtle, lily pad, swan, goose or nest. When you say swan, everyone stops and flaps their arms slowly like swan wings.</p>
-          <p><a href="ep/ian-s-pond-day.html" target="_blank" rel="noopener">Episode page: video, lesson plan &amp; worksheets</a> &middot; <a href="https://www.youtube.com/watch?v=UYnmVuKg530">Open the episode on YouTube</a></p>
-          <button class="printbtn" type="button" data-plan="plan-29">Print this plan</button>
-      </details>
-      <details class="plan lplan" id="plan-28" data-topic="Vehicles">
-        <summary><div class="plan-top"><img src="https://i.ytimg.com/vi/hAivue4_rrU/mqdefault.jpg" alt="Boat Words for Toddlers: Ian&#x27;s Boat Day – free cartoon for ages 2 to 6" loading="lazy" width="320" height="180"><div><h3>Ian&#x27;s Boat Day</h3><p class="plan-meta">Episode 28 · ages 3 to 6 · Vehicles</p></div></div><span class="open"><span class="o1">Open plan</span><span class="o2">Close plan</span></span></summary>
-          <p><b>Goal:</b> Children name boat words (boat, ship, sail, oar, anchor, lighthouse) and play pretend boats by rowing with oars and rocking gently on the waves.</p>
-          <h4>Before you press play</h4>
-          <ul><li>Show a toy boat or draw a boat on the board. Ask: who has been on a boat? Where do boats go?</li></ul>
-          <h4>Pause and ask</h4>
-          <ul><li>Which boat has a big white sail?</li><li>What do we use to row a little boat?</li><li>What tall red and white tower shines a light for the boats?</li></ul>
-          <h4>After the episode</h4>
-          <ul><li>Sit on the floor and row a pretend boat together, then rock gently from side to side like a boat on the waves.</li></ul>
-          <h4>Activity</h4>
-          <p>Row the boat. Children sit on the floor in pairs facing each other, hold hands and rock forward and back like rowing with oars. Call out a boat word: boat, ship, sail, oar, anchor or lighthouse. When you say anchor, everyone stops still; when you say lighthouse, everyone stands tall and makes a light with their hands.</p>
-          <p><a href="ep/ian-s-boat-day.html" target="_blank" rel="noopener">Episode page: video, lesson plan &amp; worksheets</a> &middot; <a href="https://www.youtube.com/watch?v=hAivue4_rrU">Open the episode on YouTube</a></p>
-          <button class="printbtn" type="button" data-plan="plan-28">Print this plan</button>
-      </details>
-      <details class="plan lplan" id="plan-27" data-topic="Food">
-        <summary><div class="plan-top"><img src="https://i.ytimg.com/vi/fZI3qGd8sCE/mqdefault.jpg" alt="Market Words for Toddlers: Ian&#x27;s Market Day – free cartoon for ages 2 to 6" loading="lazy" width="320" height="180"><div><h3>Ian&#x27;s Market Day</h3><p class="plan-meta">Episode 27 · ages 3 to 6 · Food</p></div></div><span class="open"><span class="o1">Open plan</span><span class="o2">Close plan</span></span></summary>
-          <p><b>Goal:</b> Children name market words (basket, carrot, pear, cheese, melon, coin) and act out shopping: picking food into a basket and paying with a coin.</p>
-          <h4>Before you press play</h4>
-          <ul><li>Show a basket or a shopping bag. Ask: who has been to a market? What can we buy there?</li></ul>
-          <h4>Pause and ask</h4>
-          <ul><li>What does Mommy put the food in?</li><li>What is orange with green leaves on top?</li><li>What does Ian use to pay?</li></ul>
-          <h4>After the episode</h4>
-          <ul><li>Pretend to pick a carrot and a pear into a basket together, then pay with a pretend coin and say &quot;thank you!&quot;</li></ul>
-          <h4>Activity</h4>
-          <p>Market stall. Set out play food or food pictures drawn on paper, a basket and a few paper coins. Children take turns as the shopper: they name two foods, put them in the basket, and pay the seller one coin for each, counting the coins out loud.</p>
-          <p><a href="ep/ian-s-market-day.html" target="_blank" rel="noopener">Episode page: video, lesson plan &amp; worksheets</a> &middot; <a href="https://www.youtube.com/watch?v=fZI3qGd8sCE">Open the episode on YouTube</a></p>
-          <button class="printbtn" type="button" data-plan="plan-27">Print this plan</button>
-      </details>
-      <details class="plan lplan" id="plan-26" data-topic="Feelings">
-        <summary><div class="plan-top"><img src="https://i.ytimg.com/vi/RHZgSYvPpjQ/mqdefault.jpg" alt="Feelings for Toddlers: Ian&#x27;s Feelings Day – free cartoon for ages 2 to 6" loading="lazy" width="320" height="180"><div><h3>Ian&#x27;s Feelings Day</h3><p class="plan-meta">Episode 26 · ages 3 to 6 · Feelings</p></div></div><span class="open"><span class="o1">Open plan</span><span class="o2">Close plan</span></span></summary>
-          <p><b>Goal:</b> Children name feelings words (happy, sad, angry, sleepy, scared, hungry), copy feeling faces and calm down with a slow breath.</p>
-          <h4>Before you press play</h4>
-          <ul><li>Make a happy face, then a sad face. Ask: how do you feel today?</li></ul>
-          <h4>Pause and ask</h4>
-          <ul><li>Which ball has a happy face?</li><li>What can we do when we feel angry?</li><li>Can you make a sleepy face like Ian?</li></ul>
-          <h4>After the episode</h4>
-          <ul><li>Take a slow breath together: smell the flower in, blow out the candle. Then everyone shows a calm, happy face.</li></ul>
-          <h4>Activity</h4>
-          <p>Feelings faces. Draw six simple faces on paper: happy, sad, angry, sleepy, scared and hungry. Hold one up; the children copy the face and say the feelings word. After angry or scared, everyone takes one slow breath together.</p>
-          <p><a href="ep/ian-s-feelings-day.html" target="_blank" rel="noopener">Episode page: video, lesson plan &amp; worksheets</a> &middot; <a href="https://www.youtube.com/watch?v=RHZgSYvPpjQ">Open the episode on YouTube</a></p>
-          <button class="printbtn" type="button" data-plan="plan-26">Print this plan</button>
-      </details>
-      <details class="plan lplan" id="plan-25" data-topic="Vehicles">
-        <summary><div class="plan-top"><img src="https://i.ytimg.com/vi/Lg2AEi45pQ0/mqdefault.jpg" alt="Trains for Toddlers: Ian&#x27;s Train Day – free cartoon for ages 2 to 6" loading="lazy" width="320" height="180"><div><h3>Ian&#x27;s Train Day</h3><p class="plan-meta">Episode 25 · ages 3 to 6 · Vehicles</p></div></div><span class="open"><span class="o1">Open plan</span><span class="o2">Close plan</span></span></summary>
-          <p><b>Goal:</b> Children name train words (train, track, tunnel, ticket, whistle, engine) and play pretend trains with chugging arms and a whistle pull.</p>
-          <h4>Before you press play</h4>
-          <ul><li>Show a toy train or draw a train on the board. Ask: who has been on a train? What sound does a train make?</li></ul>
-          <h4>Pause and ask</h4>
-          <ul><li>What does the train go through?</li><li>What do we need before we get on the train?</li><li>How does Ian pull the train whistle?</li></ul>
-          <h4>After the episode</h4>
-          <ul><li>Make a slow train together: chug your arms, pull the whistle and say &quot;choo choo!&quot;</li></ul>
-          <h4>Activity</h4>
-          <p>Chair train. Line up chairs in a row like train cars. One child is the engine at the front and gives each friend a paper ticket. Everyone chugs their arms, pulls the whistle and says one train word, then the train goes through a tunnel made by two children holding their hands up high.</p>
-          <p><a href="ep/ian-s-train-day.html" target="_blank" rel="noopener">Episode page: video, lesson plan &amp; worksheets</a> &middot; <a href="https://www.youtube.com/watch?v=Lg2AEi45pQ0">Open the episode on YouTube</a></p>
-          <button class="printbtn" type="button" data-plan="plan-25">Print this plan</button>
-      </details>
-      <details class="plan lplan" id="plan-24" data-topic="Routines">
-        <summary><div class="plan-top"><img src="https://i.ytimg.com/vi/McnghqB-83Y/mqdefault.jpg" alt="Cleaning Up for Toddlers: Ian&#x27;s Clean-Up Day – free cartoon for ages 2 to 6" loading="lazy" width="320" height="180"><div><h3>Ian&#x27;s Clean-Up Day</h3><p class="plan-meta">Episode 24 · ages 3 to 6 · Routines</p></div></div><span class="open"><span class="o1">Open plan</span><span class="o2">Close plan</span></span></summary>
-          <p><b>Goal:</b> Children name cleaning-up words (broom, mop, sponge, bin, cloth, dustpan) and help at home with pretend sweeping and wiping.</p>
-          <h4>Before you press play</h4>
-          <ul><li>Show a cloth or a sponge. Ask: what do we use this for? Who helps to clean up at home?</li></ul>
-          <h4>Pause and ask</h4>
-          <ul><li>What does Mommy use to sweep the floor?</li><li>What is yellow and helps us wipe?</li><li>Where do we put the trash: in the bin or on the floor?</li></ul>
-          <h4>After the episode</h4>
-          <ul><li>Pretend to sweep with a broom together, then wipe a table with a pretend cloth, and give each other a high five like Ian and his daddy.</li></ul>
-          <h4>Activity</h4>
-          <p>Tidy-up time. Put a few blocks, paper scraps and toys on the floor. Children take turns: one sweeps with a pretend broom, one puts the paper in the bin, one wipes the table with a dry cloth. Each child says the clean-up word for what they use, then everyone counts the things that went back in their place.</p>
-          <p><a href="ep/ian-s-clean-up-day.html" target="_blank" rel="noopener">Episode page: video, lesson plan &amp; worksheets</a> &middot; <a href="https://www.youtube.com/watch?v=McnghqB-83Y">Open the episode on YouTube</a></p>
-          <button class="printbtn" type="button" data-plan="plan-24">Print this plan</button>
-      </details>
-      <details class="plan lplan" id="plan-23" data-topic="Art">
-        <summary><div class="plan-top"><img src="https://i.ytimg.com/vi/9lnmmoGU95A/mqdefault.jpg" alt="Drawing for Toddlers: Ian&#x27;s Drawing Day – free cartoon for ages 2 to 6" loading="lazy" width="320" height="180"><div><h3>Ian&#x27;s Drawing Day</h3><p class="plan-meta">Episode 23 · ages 3 to 6 · Art</p></div></div><span class="open"><span class="o1">Open plan</span><span class="o2">Close plan</span></span></summary>
-          <p><b>Goal:</b> Children name drawing and art words (pencil, crayon, paper, paint, chalk, marker) and use pretend play to draw big circles in the air and paint big strokes.</p>
-          <h4>Before you press play</h4>
-          <ul><li>Hold up a crayon and a sheet of paper. Ask: what can we make with these?</li></ul>
-          <h4>Pause and ask</h4>
-          <ul><li>What does Ian draw with on the paper?</li><li>What colors are in the paint tray?</li><li>Can you draw a big circle in the air like Ian?</li></ul>
-          <h4>After the episode</h4>
-          <ul><li>Let the children draw a big circle in the air with one finger, then paint big pretend strokes with the whole arm.</li></ul>
-          <h4>Activity</h4>
-          <p>Art table. Put out paper, crayons, pencils and markers, and chalk if you have it. Each child picks one tool, says its art word and draws a big circle with it. At the end, hold up each tool together and say its name: pencil, crayon, paper, paint, chalk, marker.</p>
-          <p><a href="ep/ian-s-drawing-day.html" target="_blank" rel="noopener">Episode page: video, lesson plan &amp; worksheets</a> &middot; <a href="https://www.youtube.com/watch?v=9lnmmoGU95A">Open the episode on YouTube</a></p>
-          <button class="printbtn" type="button" data-plan="plan-23">Print this plan</button>
-      </details>
-      <details class="plan lplan" id="plan-22" data-topic="Toys">
-        <summary><div class="plan-top"><img src="https://i.ytimg.com/vi/wicknOB0D8U/mqdefault.jpg" alt="Toys for Toddlers: Ian&#x27;s Toy Day – free cartoon for ages 2 to 6" loading="lazy" width="320" height="180"><div><h3>Ian&#x27;s Toy Day</h3><p class="plan-meta">Episode 22 · ages 3 to 6 · Toys</p></div></div><span class="open"><span class="o1">Open plan</span><span class="o2">Close plan</span></span></summary>
-          <p><b>Goal:</b> Children name toy words (doll, teddy, blocks, truck, puzzle, robot) and play gently with pretend play, like rocking a dolly and moving like a robot.</p>
-          <h4>Before you press play</h4>
-          <ul><li>Hold up a soft toy from the classroom and ask: what is your favorite toy at home?</li></ul>
-          <h4>Pause and ask</h4>
-          <ul><li>Which toy has a red bow, the teddy or the doll?</li><li>How many blocks are in Ian&#x27;s tower?</li><li>Can you move your arms like a robot?</li></ul>
-          <h4>After the episode</h4>
-          <ul><li>Let the children rock a pretend dolly gently in their arms, then walk slowly like robots back to their seats.</li></ul>
-          <h4>Activity</h4>
-          <p>Toy box hunt. Put a few classroom toys in a box: a doll or teddy, some blocks, a toy car or truck and a puzzle. Each child takes one out, says its toy word and shows how to play with it gently. At the end, build one block tower together and count the blocks.</p>
-          <p><a href="ep/ian-s-toy-day.html" target="_blank" rel="noopener">Episode page: video, lesson plan &amp; worksheets</a> &middot; <a href="https://www.youtube.com/watch?v=wicknOB0D8U">Open the episode on YouTube</a></p>
-          <button class="printbtn" type="button" data-plan="plan-22">Print this plan</button>
-      </details>
-      <details class="plan lplan" id="plan-21" data-topic="Music">
-        <summary><div class="plan-top"><img src="https://i.ytimg.com/vi/-wZx-y71v1U/mqdefault.jpg" alt="Music for Toddlers: Ian&#x27;s Sing and Dance Day – free cartoon for ages 2 to 6" loading="lazy" width="320" height="180"><div><h3>Ian&#x27;s Music Day</h3><p class="plan-meta">Episode 21 · ages 3 to 6 · Music</p></div></div><span class="open"><span class="o1">Open plan</span><span class="o2">Close plan</span></span></summary>
-          <p><b>Goal:</b> Children name music words (drum, clap, sing, dance, piano, guitar) and clap or sway along to a steady beat.</p>
-          <h4>Before you press play</h4>
-          <ul><li>Clap a slow beat and ask the children to copy you. Ask: what makes music in your home?</li></ul>
-          <h4>Pause and ask</h4>
-          <ul><li>What is Ian playing with his two sticks?</li><li>Can you clap like Ian&#x27;s daddy?</li><li>Which one has black and white keys, the piano or the guitar?</li></ul>
-          <h4>After the episode</h4>
-          <ul><li>Play a short song and let the children clap to the beat, then sway gently from side to side.</li></ul>
-          <h4>Activity</h4>
-          <p>Clap and freeze. Sit in a circle. The teacher taps a steady beat on a table or a box like a drum and everyone claps along. When the tapping stops, everyone freezes. Then each child names one music word: drum, clap, sing, dance, piano or guitar.</p>
-          <p><a href="ep/ian-s-sing-and-dance-day.html" target="_blank" rel="noopener">Episode page: video, lesson plan &amp; worksheets</a> &middot; <a href="https://www.youtube.com/watch?v=-wZx-y71v1U">Open the episode on YouTube</a></p>
-          <button class="printbtn" type="button" data-plan="plan-21">Print this plan</button>
-      </details>
-      <details class="plan lplan" id="plan-20" data-topic="Vehicles">
-        <summary><div class="plan-top"><img src="https://i.ytimg.com/vi/69epOzd4xJ8/mqdefault.jpg" alt="Cars for Toddlers: Ian&#x27;s Car Day – free cartoon for ages 2 to 6" loading="lazy" width="320" height="180"><div><h3>Ian&#x27;s Car Day</h3><p class="plan-meta">Episode 20 · ages 3 to 6 · Vehicles</p></div></div><span class="open"><span class="o1">Open plan</span><span class="o2">Close plan</span></span></summary>
-          <p><b>Goal:</b> Children name car words (car, wheel, door, seat, horn, key) and know that a grown-up is always with them near a car.</p>
-          <h4>Before you press play</h4>
-          <ul><li>Show a key or a toy car. Ask: what is this? Who drives the car in your family?</li></ul>
-          <h4>Pause and ask</h4>
-          <ul><li>What is round and helps the car go?</li><li>What does Daddy hold to start the car?</li><li>Who must be with us when we are near a car?</li></ul>
-          <h4>After the episode</h4>
-          <ul><li>Ask each child to name one part of a car and point to it on a toy car or a picture.</li></ul>
-          <h4>Activity</h4>
-          <p>Pretend car ride. Put chairs in pairs like car seats. The teacher is the grown-up driver: children open a pretend door, sit in their seat, buckle up and beep the horn together, then name one car word before the ride ends.</p>
-          <p><a href="ep/ian-s-car-day.html" target="_blank" rel="noopener">Episode page: video, lesson plan &amp; worksheets</a> &middot; <a href="https://www.youtube.com/watch?v=69epOzd4xJ8">Open the episode on YouTube</a></p>
-          <button class="printbtn" type="button" data-plan="plan-20">Print this plan</button>
-      </details>
-      <details class="plan lplan" id="plan-19" data-topic="Animals">
-        <summary><div class="plan-top"><img src="https://i.ytimg.com/vi/v8cr7e2s3Es/mqdefault.jpg" alt="Farm Animals for Toddlers: Ian&#x27;s Farm Day – free cartoon for ages 2 to 6" loading="lazy" width="320" height="180"><div><h3>Ian&#x27;s Farm Day</h3><p class="plan-meta">Episode 19 · ages 3 to 6 · Animals</p></div></div><span class="open"><span class="o1">Open plan</span><span class="o2">Close plan</span></span></summary>
-          <p><b>Goal:</b> Children name farm animals (cow, sheep, horse, pig, hen) and the barn, and show how to be quiet and gentle around animals.</p>
-          <h4>Before you press play</h4>
-          <ul><li>Ask: who has been to a farm? Which animals live on a farm? Make a quiet &quot;shh&quot; together.</li></ul>
-          <h4>Pause and ask</h4>
-          <ul><li>Which animal is standing by the fence?</li><li>Where do the farm animals sleep?</li><li>How do we act near animals: loud, or quiet and gentle?</li></ul>
-          <h4>After the episode</h4>
-          <ul><li>Ask each child to name one farm animal from the episode and make its sound softly.</li></ul>
-          <h4>Activity</h4>
-          <p>Quiet farm walk. Children tiptoe around the room like visitors at a farm. Call out a farm animal; everyone stops, makes its sound softly and shows gentle petting hands, then tiptoes on.</p>
-          <p><a href="ep/ian-s-farm-day.html" target="_blank" rel="noopener">Episode page: video, lesson plan &amp; worksheets</a> &middot; <a href="https://www.youtube.com/watch?v=v8cr7e2s3Es">Open the episode on YouTube</a></p>
-          <button class="printbtn" type="button" data-plan="plan-19">Print this plan</button>
-      </details>
-      <details class="plan lplan" id="plan-18" data-topic="Routines">
-        <summary><div class="plan-top"><img src="https://i.ytimg.com/vi/xUOOslhgzFU/mqdefault.jpg" alt="Brushing Teeth for Toddlers: Ian&#x27;s Sparkly Teeth – free cartoon for ages 2 to 6" loading="lazy" width="320" height="180"><div><h3>Ian&#x27;s Sparkly Teeth</h3><p class="plan-meta">Episode 18 · 4 min · ages 3 to 6 · Routines</p></div></div><span class="open"><span class="o1">Open plan</span><span class="o2">Close plan</span></span></summary>
-          <p><b>Goal:</b> Children name tooth-brushing words (toothbrush, toothpaste, sink, teeth, mouth, smile) and tell the brushing routine: brush in the morning and at night.</p>
-          <h4>Before you press play</h4>
-          <ul><li>Show a toothbrush. Ask: what do we do with this? When do you brush your teeth?</li></ul>
-          <h4>Pause and ask</h4>
-          <ul><li>What does Ian put on his toothbrush?</li><li>Where do we rinse and spit?</li><li>When do we brush our teeth: in the morning, at night or both?</li></ul>
-          <h4>After the episode</h4>
-          <ul><li>Ask each child to show a big sparkly smile and name one thing we use to brush our teeth.</li></ul>
-          <h4>Activity</h4>
-          <p>Pretend brushing. Children hold a pretend toothbrush (a finger or a crayon) and brush along while everyone counts slowly to ten for the top teeth and ten for the bottom teeth, then they show a big smile.</p>
-          <p><a href="ep/ian-s-sparkly-teeth.html" target="_blank" rel="noopener">Episode page: video, lesson plan &amp; worksheets</a> &middot; <a href="https://www.youtube.com/watch?v=xUOOslhgzFU">Open the episode on YouTube</a></p>
-          <button class="printbtn" type="button" data-plan="plan-18">Print this plan</button>
-      </details>
-      <details class="plan lplan" id="plan-17" data-topic="Health">
-        <summary><div class="plan-top"><img src="https://i.ytimg.com/vi/ad_hWZdcL0M/mqdefault.jpg" alt="Going to the Doctor for Toddlers: Ian&#x27;s Doctor Visit – free cartoon for ages 2 to 6" loading="lazy" width="320" height="180"><div><h3>Ian&#x27;s Doctor Visit</h3><p class="plan-meta">Episode 17 · 3 min · ages 3 to 6 · Health</p></div></div><span class="open"><span class="o1">Open plan</span><span class="o2">Close plan</span></span></summary>
-          <p><b>Goal:</b> Children name doctor words (cough, sneeze, doctor, nurse, bandage, medicine), cover their coughs and sneezes, and feel brave at the doctor.</p>
-          <h4>Before you press play</h4>
-          <ul><li>Show a bandage or a tissue. Ask: who helps us when we feel sick?</li></ul>
-          <h4>Pause and ask</h4>
-          <ul><li>Who is wearing the white coat?</li><li>What do we do when we cough or sneeze?</li><li>How can we be brave at the doctor?</li></ul>
-          <h4>After the episode</h4>
-          <ul><li>Practice together: pretend to sneeze into your elbow, then give each other a high five for being brave.</li></ul>
-          <h4>Activity</h4>
-          <p>Doctor play. In pairs, one child is the doctor or nurse and one is the patient. The doctor listens to the heart with a pretend tool and puts a paper bandage on the hand, then they swap.</p>
-          <p><a href="ep/ian-s-doctor-visit.html" target="_blank" rel="noopener">Episode page: video, lesson plan &amp; worksheets</a> &middot; <a href="https://www.youtube.com/watch?v=ad_hWZdcL0M">Open the episode on YouTube</a></p>
-          <button class="printbtn" type="button" data-plan="plan-17">Print this plan</button>
-      </details>
-      <details class="plan lplan" id="plan-16" data-topic="Animals">
-        <summary><div class="plan-top"><img src="https://i.ytimg.com/vi/Gu9kLGbrAzA/mqdefault.jpg" alt="Pets for Toddlers: Ian&#x27;s Pet Friends – free cartoon for ages 2 to 6" loading="lazy" width="320" height="180"><div><h3>Ian&#x27;s Pet Friends</h3><p class="plan-meta">Episode 16 · 3 min · ages 3 to 6 · Animals</p></div></div><span class="open"><span class="o1">Open plan</span><span class="o2">Close plan</span></span></summary>
-          <p><b>Goal:</b> Children name pets and pet things (dog, cat, bone, fish, bunny, bird) and show gentle, kind hands with animals.</p>
-          <h4>Before you press play</h4>
-          <ul><li>Ask: who has a pet at home? What is its name? What does it like to eat?</li></ul>
-          <h4>Pause and ask</h4>
-          <ul><li>What pet is lying on the floor?</li><li>What lives in the water tank?</li><li>How do we touch a pet: gently or roughly?</li></ul>
-          <h4>After the episode</h4>
-          <ul><li>Practice gentle hands together: stroke your own arm softly, the way you would pet a dog or a cat.</li></ul>
-          <h4>Activity</h4>
-          <p>Pet moves. Say a pet word from the episode; children move like that pet (hop like a bunny, flap like a bird, swim like a fish, wag like a dog), then show gentle petting hands.</p>
-          <p><a href="ep/ian-s-pet-friends.html" target="_blank" rel="noopener">Episode page: video, lesson plan &amp; worksheets</a> &middot; <a href="https://www.youtube.com/watch?v=Gu9kLGbrAzA">Open the episode on YouTube</a></p>
-          <button class="printbtn" type="button" data-plan="plan-16">Print this plan</button>
-      </details>
-      <details class="plan lplan" id="plan-15" data-topic="Outdoors">
-        <summary><div class="plan-top"><img src="https://i.ytimg.com/vi/1PeJfRYY7AU/mqdefault.jpg" alt="Beach Day for Toddlers: Ian&#x27;s Beach Day – free cartoon for ages 2 to 6" loading="lazy" width="320" height="180"><div><h3>Ian&#x27;s Beach Day</h3><p class="plan-meta">Episode 15 · 3 min · ages 3 to 6 · Outdoors</p></div></div><span class="open"><span class="o1">Open plan</span><span class="o2">Close plan</span></span></summary>
-          <p><b>Goal:</b> Children name beach things (sand, wave, shell, bucket, spade, crab) and say what we do with them.</p>
-          <h4>Before you press play</h4>
-          <ul><li>Show a cup and a spoon. Ask: who has been to the beach? What can we play with in the sand?</li></ul>
-          <h4>Pause and ask</h4>
-          <ul><li>What did they find on the sand?</li><li>What little animal walks on the sand?</li><li>What does Ian use to dig?</li></ul>
-          <h4>After the episode</h4>
-          <ul><li>Ask each child to name one thing from the beach and show it with their hands: a wave, a crab or digging.</li></ul>
-          <h4>Activity</h4>
-          <p>Beach moves. Call out a beach word and everyone does the move: make waves with your arms, walk sideways like a crab, dig with a pretend spade, fill a pretend bucket.</p>
-          <p><a href="ep/ian-s-beach-day.html" target="_blank" rel="noopener">Episode page: video, lesson plan &amp; worksheets</a> &middot; <a href="https://www.youtube.com/watch?v=1PeJfRYY7AU">Open the episode on YouTube</a></p>
-          <button class="printbtn" type="button" data-plan="plan-15">Print this plan</button>
-      </details>
-      <details class="plan lplan" id="plan-14" data-topic="Weather">
-        <summary><div class="plan-top"><img src="https://i.ytimg.com/vi/HKLPnlWnh2M/mqdefault.jpg" alt="Rainy Day for Toddlers: Ian&#x27;s Puddle Day – free cartoon for ages 2 to 6" loading="lazy" width="320" height="180"><div><h3>Ian&#x27;s Puddle Day</h3><p class="plan-meta">Episode 14 · 4 min · ages 3 to 6 · Weather</p></div></div><span class="open"><span class="o1">Open plan</span><span class="o2">Close plan</span></span></summary>
-          <p><b>Goal:</b> Children name rainy-day words (rain, umbrella, cloud, puddle, drip, mud) and wash their hands after playing in mud.</p>
-          <h4>Before you press play</h4>
-          <ul><li>Show an umbrella or point out of the window. Ask: what do we need when it rains?</li></ul>
-          <h4>Pause and ask</h4>
-          <ul><li>What is falling from the cloud?</li><li>What keeps Ian dry in the rain?</li><li>What do we do after we play in the mud?</li></ul>
-          <h4>After the episode</h4>
-          <ul><li>Act out a rainy day together: open an umbrella, jump in a puddle, then wash your hands.</li></ul>
-          <h4>Activity</h4>
-          <p>Drip drop. Put a little water in a cup. Children take turns dripping water with a finger onto paper and counting the drips, then everyone washes and dries their hands.</p>
-          <p><a href="ep/ian-s-puddle-day.html" target="_blank" rel="noopener">Episode page: video, lesson plan &amp; worksheets</a> &middot; <a href="https://www.youtube.com/watch?v=HKLPnlWnh2M">Open the episode on YouTube</a></p>
-          <button class="printbtn" type="button" data-plan="plan-14">Print this plan</button>
-      </details>
-      <details class="plan lplan" id="plan-13" data-topic="Outdoors">
-        <summary><div class="plan-top"><img src="https://i.ytimg.com/vi/Vm6jFMi0Dik/mqdefault.jpg" alt="Park Day for Toddlers: Ian&#x27;s Kite Day – free cartoon for ages 2 to 6" loading="lazy" width="320" height="180"><div><h3>Ian&#x27;s Kite Day</h3><p class="plan-meta">Episode 13 · 4 min · ages 3 to 6 · Outdoors</p></div></div><span class="open"><span class="o1">Open plan</span><span class="o2">Close plan</span></span></summary>
-          <p><b>Goal:</b> Children name park things (slide, bench, grass, kite, ball) and practice taking turns when they play together.</p>
-          <h4>Before you press play</h4>
-          <ul><li>Show a ball. Ask: where do we play with a ball? What else can we do at the park?</li></ul>
-          <h4>Pause and ask</h4>
-          <ul><li>What toy goes up in the sky?</li><li>Where can Ian slide down?</li><li>How do we share the slide with friends?</li></ul>
-          <h4>After the episode</h4>
-          <ul><li>Ask each child to name one thing at the park they would like to play with and who they would share it with.</li></ul>
-          <h4>Activity</h4>
-          <p>Take turns. Sit in a circle and roll a ball to a friend. Each child says the friend&#x27;s name and one park word (slide, bench, grass, kite, ball, run) before rolling it on.</p>
-          <p><a href="ep/ian-s-kite-day.html" target="_blank" rel="noopener">Episode page: video, lesson plan &amp; worksheets</a> &middot; <a href="https://www.youtube.com/watch?v=Vm6jFMi0Dik">Open the episode on YouTube</a></p>
-          <button class="printbtn" type="button" data-plan="plan-13">Print this plan</button>
-      </details>
-      <details class="plan lplan" id="plan-12" data-topic="Food">
-        <summary><div class="plan-top"><img src="https://i.ytimg.com/vi/VOuUg2IRKrk/mqdefault.jpg" alt="Breakfast for Toddlers: Ian&#x27;s Toast and Jam – free cartoon for ages 2 to 6" loading="lazy" width="320" height="180"><div><h3>Ian&#x27;s Toast and Jam</h3><p class="plan-meta">Episode 12 · 4 min · ages 3 to 6 · Food</p></div></div><span class="open"><span class="o1">Open plan</span><span class="o2">Close plan</span></span></summary>
-          <p><b>Goal:</b> Children name breakfast things (toast, cereal, spoon, bowl, cup, jam) and say thank you for their food.</p>
-          <h4>Before you press play</h4>
-          <ul><li>Show a spoon and a bowl. Ask: what do we eat with these? What did you have for breakfast today?</li></ul>
-          <h4>Pause and ask</h4>
-          <ul><li>What does Ian eat for breakfast?</li><li>What do we put cereal in?</li><li>What do we say when someone gives us food?</li></ul>
-          <h4>After the episode</h4>
-          <ul><li>Ask each child to name one breakfast thing from the episode and say thank you to a friend for it.</li></ul>
-          <h4>Activity</h4>
-          <p>Breakfast table. Set out a cup, a bowl, a spoon and a plate (real or toy). Children take turns asking a friend for one thing by name, then say thank you when they get it.</p>
-          <p><a href="ep/ian-s-toast-and-jam.html" target="_blank" rel="noopener">Episode page: video, lesson plan &amp; worksheets</a> &middot; <a href="https://www.youtube.com/watch?v=VOuUg2IRKrk">Open the episode on YouTube</a></p>
-          <button class="printbtn" type="button" data-plan="plan-12">Print this plan</button>
-      </details>
-      <details class="plan lplan" id="plan-11" data-topic="Routines">
-        <summary><div class="plan-top"><img src="https://i.ytimg.com/vi/omAcwqbfriE/mqdefault.jpg" alt="Getting Dressed for Toddlers: Ian&#x27;s Red Shoes – free cartoon for ages 2 to 6" loading="lazy" width="320" height="180"><div><h3>Ian&#x27;s Red Shoes</h3><p class="plan-meta">Episode 11 · 3 min · ages 3 to 6 · Routines</p></div></div><span class="open"><span class="o1">Open plan</span><span class="o2">Close plan</span></span></summary>
-          <p><b>Goal:</b> Children name clothes (shirt, pants, socks, shoes, dress, button) and tell the order of getting dressed in the morning.</p>
-          <h4>Before you press play</h4>
-          <ul><li>Show a sock or a shoe. Ask: what is this? What do you put on in the morning?</li></ul>
-          <h4>Pause and ask</h4>
-          <ul><li>What color is Ian&#x27;s shirt?</li><li>What goes on Ian&#x27;s feet before his shoes?</li><li>What color are Ian&#x27;s shoes?</li></ul>
-          <h4>After the episode</h4>
-          <ul><li>Ask each child to name one thing they are wearing today and point to it.</li></ul>
-          <h4>Activity</h4>
-          <p>Getting-dressed order. Put a shirt, pants, a pair of socks and shoes from the dress-up box or lost-and-found in the middle. Children take turns picking one item, saying its name, and laying it on the floor in getting-dressed order: shirt, pants, socks, shoes.</p>
-          <p><a href="ep/ian-s-red-shoes.html" target="_blank" rel="noopener">Episode page: video, lesson plan &amp; worksheets</a> &middot; <a href="https://www.youtube.com/watch?v=omAcwqbfriE">Open the episode on YouTube</a></p>
-          <button class="printbtn" type="button" data-plan="plan-11">Print this plan</button>
-      </details>
-      <details class="plan lplan" id="plan-10" data-topic="Routines">
-        <summary><div class="plan-top"><img src="https://i.ytimg.com/vi/LZlH-ahGnH0/mqdefault.jpg" alt="Bath Time for Toddlers: Ian&#x27;s Bubble Bath – free cartoon for ages 2 to 6" loading="lazy" width="320" height="180"><div><h3>Ian&#x27;s Bubble Bath</h3><p class="plan-meta">Episode 10 · 4 min · ages 3 to 6 · Routines</p></div></div><span class="open"><span class="o1">Open plan</span><span class="o2">Close plan</span></span></summary>
-          <p><b>Goal:</b> Children name bath-time things (tub, bubbles, duck, soap, splash, towel) and tell the steps of a calm bath: wash, rinse, dry and get cozy.</p>
-          <h4>Before you press play</h4>
-          <ul><li>Show a towel or a bar of soap. Ask: where do we use this? What do you do at bath time?</li></ul>
-          <h4>Pause and ask</h4>
-          <ul><li>What is in the tub with Ian?</li><li>What do we use to get clean?</li><li>What does Ian wrap up in after the bath?</li></ul>
-          <h4>After the episode</h4>
-          <ul><li>Act out the bath steps together without water: get in the tub, wash with soap, splash, dry with a towel, then cuddle up.</li></ul>
-          <h4>Activity</h4>
-          <p>Bath-time order. Lay out a towel, a bar of soap, a cup and a toy duck or a duck drawn on paper. Children take turns picking one thing, naming it, and putting all four in bath order: get in, wash, play, dry.</p>
-          <p><a href="ep/ian-s-bubble-bath.html" target="_blank" rel="noopener">Episode page: video, lesson plan &amp; worksheets</a> &middot; <a href="https://www.youtube.com/watch?v=LZlH-ahGnH0">Open the episode on YouTube</a></p>
-          <button class="printbtn" type="button" data-plan="plan-10">Print this plan</button>
-      </details>
-      <details class="plan lplan" id="plan-9" data-topic="Food">
-        <summary><div class="plan-top"><img src="https://i.ytimg.com/vi/4j1E2-drJls/mqdefault.jpg" alt="Supermarket Words for Toddlers: Ian&#x27;s Supermarket Trip – free cartoon for ages 2 to 6" loading="lazy" width="320" height="180"><div><h3>Ian&#x27;s Supermarket Trip</h3><p class="plan-meta">Episode 9 · 9 min · ages 3 to 6 · Food</p></div></div><span class="open"><span class="o1">Open plan</span><span class="o2">Close plan</span></span></summary>
-          <p><b>Goal:</b> Children name supermarket foods like apple, banana, orange, bread, milk, egg and juice, and say where we put them: in the cart and in the bag.</p>
-          <h4>Before you press play</h4>
-          <ul><li>Show a shopping bag. Ask: what do we buy at the supermarket? What do we put the food in?</li></ul>
-          <h4>Pause and ask</h4>
-          <ul><li>What is Ian sitting in?</li><li>Can you name a fruit you see?</li><li>What do we put in the bag?</li></ul>
-          <h4>After the episode</h4>
-          <ul><li>Ask each child to name one food from the episode they would put in the cart.</li></ul>
-          <h4>Activity</h4>
-          <p>Pretend shop. Set out play food or food pictures drawn on paper, a basket and a bag. Children take turns as the shopper: they ask for two foods by name, put them in the basket, then pack the bag.</p>
-          <p><a href="ep/ian-s-supermarket-trip.html" target="_blank" rel="noopener">Episode page: video, lesson plan &amp; worksheets</a> &middot; <a href="https://www.youtube.com/watch?v=4j1E2-drJls">Open the episode on YouTube</a></p>
-          <button class="printbtn" type="button" data-plan="plan-9">Print this plan</button>
-      </details>
-      <details class="plan lplan" id="plan-8" data-topic="Numbers">
-        <summary><div class="plan-top"><img src="https://i.ytimg.com/vi/6GWbhQzhfSY/mqdefault.jpg" alt="Counting 6 to 10 for Toddlers: Ian&#x27;s New Year Countdown – free cartoon for ages 2 to 6" loading="lazy" width="320" height="180"><div><h3>Ian&#x27;s New Year Countdown</h3><p class="plan-meta">Episode 8 · 9 min · ages 3 to 6 · Numbers</p></div></div><span class="open"><span class="o1">Open plan</span><span class="o2">Close plan</span></span></summary>
-          <p><b>Goal:</b> Children count objects from 6 to 10 and count down together from 10 to 1.</p>
-          <h4>Before you press play</h4>
-          <ul><li>Hold up all ten fingers and count to ten together. Then ask: who can count backwards?</li></ul>
-          <h4>Pause and ask</h4>
-          <ul><li>How many stars can you see?</li><li>What number comes after 7?</li><li>Can you count down with Ian from 10?</li></ul>
-          <h4>After the episode</h4>
-          <ul><li>Count down from 10 to 1 together, then everyone jumps and says &quot;Happy New Year!&quot;</li></ul>
-          <h4>Activity</h4>
-          <p>Star count. Give each child ten blocks, buttons or paper stars. Call out a number from 6 to 10; children count out that many, then put them back one at a time while counting down to 1.</p>
-          <p><a href="ep/ian-s-new-year-countdown.html" target="_blank" rel="noopener">Episode page: video, lesson plan &amp; worksheets</a> &middot; <a href="https://www.youtube.com/watch?v=6GWbhQzhfSY">Open the episode on YouTube</a></p>
-          <button class="printbtn" type="button" data-plan="plan-8">Print this plan</button>
-      </details>
-      <details class="plan lplan" id="plan-7" data-topic="Holidays">
-        <summary><div class="plan-top"><img src="https://i.ytimg.com/vi/TAyFj_YT8KM/mqdefault.jpg" alt="Christmas for Toddlers: Ian&#x27;s Christmas Eve – free cartoon for ages 2 to 6" loading="lazy" width="320" height="180"><div><h3>Ian&#x27;s Christmas Eve</h3><p class="plan-meta">Episode 7 · 11 min · ages 3 to 6 · Holidays</p></div></div><span class="open"><span class="o1">Open plan</span><span class="o2">Close plan</span></span></summary>
-          <p><b>Goal:</b> Children name Christmas things like a tree, star, bell, lights, present, ribbon and bow, and say what we do with them.</p>
-          <h4>Before you press play</h4>
-          <ul><li>Show a small wrapped box or a piece of ribbon. Ask: what is this? When do people give presents?</li></ul>
-          <h4>Pause and ask</h4>
-          <ul><li>What is Ian putting on the tree?</li><li>Can you find a star or a bell?</li><li>What do we use to wrap a present?</li></ul>
-          <h4>After the episode</h4>
-          <ul><li>Ask each child to name one thing from the episode they would put on a Christmas tree.</li></ul>
-          <h4>Activity</h4>
-          <p>Wrap a present. Give each pair of children a small box or block, a sheet of scrap paper and a piece of string. They wrap it together, tie a bow, and say each step out loud: box, paper, string, bow.</p>
-          <p><a href="ep/ian-s-christmas-eve.html" target="_blank" rel="noopener">Episode page: video, lesson plan &amp; worksheets</a> &middot; <a href="https://www.youtube.com/watch?v=TAyFj_YT8KM">Open the episode on YouTube</a></p>
-          <button class="printbtn" type="button" data-plan="plan-7">Print this plan</button>
-      </details>
-      <details class="plan lplan" id="plan-6" data-topic="Weather">
-        <summary><div class="plan-top"><img src="https://i.ytimg.com/vi/g-E2RaXlU0s/mqdefault.jpg" alt="Snow for Toddlers: Ian&#x27;s Snowy Day – free cartoon for ages 2 to 6" loading="lazy" width="320" height="180"><div><h3>Ian&#x27;s Snowy Day</h3><p class="plan-meta">Episode 6 · ages 3 to 6 · Weather</p></div></div><span class="open"><span class="o1">Open plan</span><span class="o2">Close plan</span></span></summary>
-          <p><b>Goal:</b> Children name winter clothes (hat, scarf, gloves, boots, coat) and say why we wear them when it is cold.</p>
-          <h4>Before you press play</h4>
-          <ul><li>Show a hat, a scarf or a glove. Ask: when do we wear this? Is it for a hot day or a cold day?</li></ul>
-          <h4>Pause and ask</h4>
-          <ul><li>What is falling outside the window?</li><li>What does Ian put on to stay warm?</li><li>What did they make with the snow?</li></ul>
-          <h4>After the episode</h4>
-          <ul><li>Ask each child to name one thing Ian wore in the snow and point to where it goes on the body.</li></ul>
-          <h4>Activity</h4>
-          <p>Dress for snow. Put a pile of hats, scarves, gloves and coats from the dress-up box or lost-and-found in the middle. Children take turns putting on one item and saying its name, then the class counts how many items the child is wearing.</p>
-          <p><a href="ep/ian-s-snowy-day.html" target="_blank" rel="noopener">Episode page: video, lesson plan &amp; worksheets</a> &middot; <a href="https://www.youtube.com/watch?v=g-E2RaXlU0s">Open the episode on YouTube</a></p>
-          <button class="printbtn" type="button" data-plan="plan-6">Print this plan</button>
-      </details>
-      <details class="plan lplan" id="plan-5" data-topic="Colors">
-        <summary><div class="plan-top"><img src="https://i.ytimg.com/vi/5Cwxl4TWipE/mqdefault.jpg" alt="Colors for Toddlers: Ian&#x27;s Color Day – free cartoon for ages 2 to 6" loading="lazy" width="320" height="180"><div><h3>Ian&#x27;s Color Day</h3><p class="plan-meta">Episode 5 · ages 3 to 6 · Colors</p></div></div><span class="open"><span class="o1">Open plan</span><span class="o2">Close plan</span></span></summary>
-          <p><b>Goal:</b> Children name six colors: red, blue, yellow, orange, green and purple.</p>
-          <h4>Before you press play</h4>
-          <ul><li>Hold up a red, a blue and a yellow crayon. Ask: who knows these colors?</li></ul>
-          <h4>Pause and ask</h4>
-          <ul><li>What color is that?</li><li>Can you find something in our room that is the same color?</li><li>What is your favourite color so far?</li></ul>
-          <h4>After the episode</h4>
-          <ul><li>Ask each child to name one color from the episode and point to something that color.</li></ul>
-          <h4>Activity</h4>
-          <p>Color sort. Put a pile of crayons, blocks or paper scraps in the middle. Children sort them into six groups, one for each color, and name each group together.</p>
-          <p><a href="ep/ian-s-color-day.html" target="_blank" rel="noopener">Episode page: video, lesson plan &amp; worksheets</a> &middot; <a href="https://www.youtube.com/watch?v=5Cwxl4TWipE">Open the episode on YouTube</a></p>
-          <button class="printbtn" type="button" data-plan="plan-5">Print this plan</button>
-      </details>
-      <details class="plan lplan" id="plan-4" data-topic="Numbers">
-        <summary><div class="plan-top"><img src="https://i.ytimg.com/vi/_5Jwth51cnc/mqdefault.jpg" alt="Counting 1 to 5 for Toddlers: Ian&#x27;s Number Walk – free cartoon for ages 2 to 6" loading="lazy" width="320" height="180"><div><h3>Ian&#x27;s Number Walk</h3><p class="plan-meta">Episode 4 · 8 min · ages 3 to 6 · Numbers</p></div></div><span class="open"><span class="o1">Open plan</span><span class="o2">Close plan</span></span></summary>
-          <p><b>Goal:</b> Children count objects from 1 to 5, one number for each object.</p>
-          <h4>Before you press play</h4>
-          <ul><li>Hold up your fingers one at a time and count to five together.</li></ul>
-          <h4>Pause and ask</h4>
-          <ul><li>How many can you see?</li><li>Can you count with Ian on your fingers?</li><li>What number comes after 3?</li></ul>
-          <h4>After the episode</h4>
-          <ul><li>Line up five toys and count them together. Take one away and count again.</li></ul>
-          <h4>Activity</h4>
-          <p>Counting walk. Walk around the playground and collect five leaves, stones or sticks each. Sit in a circle and count them out loud together.</p>
-          <p><a href="ep/number-walk.html" target="_blank" rel="noopener">Episode page: video, lesson plan &amp; worksheets</a> &middot; <a href="https://www.youtube.com/watch?v=_5Jwth51cnc">Open the episode on YouTube</a></p>
-          <button class="printbtn" type="button" data-plan="plan-4">Print this plan</button>
-      </details>
-      <details class="plan lplan" id="plan-3" data-topic="Shapes">
-        <summary><div class="plan-top"><img src="https://i.ytimg.com/vi/E2k4atUZDsg/mqdefault.jpg" alt="Learn Shapes for Toddlers: Ian&#x27;s Shape Hunt – free cartoon for ages 2 to 6" loading="lazy" width="320" height="180"><div><h3>Ian&#x27;s Shape Hunt</h3><p class="plan-meta">Episode 3 · 9 min · ages 3 to 6 · Shapes</p></div></div><span class="open"><span class="o1">Open plan</span><span class="o2">Close plan</span></span></summary>
-          <p><b>Goal:</b> Children recognise and name a circle, a square and a triangle.</p>
-          <h4>Before you press play</h4>
-          <ul><li>Draw a circle, a square and a triangle on the board. Ask: do you know these shapes?</li></ul>
-          <h4>Pause and ask</h4>
-          <ul><li>What shape is that?</li><li>How many corners does a triangle have?</li><li>Can you see that shape in our room?</li></ul>
-          <h4>After the episode</h4>
-          <ul><li>Ask: which shape has no corners? Which one has four?</li></ul>
-          <h4>Activity</h4>
-          <p>Classroom shape hunt. Draw one big shape on each of three sheets of paper. Children find objects in the room and place them on the matching sheet.</p>
-          <p><a href="ep/shape-hunt.html" target="_blank" rel="noopener">Episode page: video, lesson plan &amp; worksheets</a> &middot; <a href="https://www.youtube.com/watch?v=E2k4atUZDsg">Open the episode on YouTube</a></p>
-          <button class="printbtn" type="button" data-plan="plan-3">Print this plan</button>
-      </details>
-      <details class="plan lplan" id="plan-2" data-topic="Plants">
-        <summary><div class="plan-top"><img src="https://i.ytimg.com/vi/oUq2iLSBxUU/mqdefault.jpg" alt="How Plants Grow for Kids: Ian&#x27;s Little Garden – free cartoon for ages 2 to 6" loading="lazy" width="320" height="180"><div><h3>Ian&#x27;s Little Garden</h3><p class="plan-meta">Episode 2 · 9 min · ages 3 to 6 · Plants</p></div></div><span class="open"><span class="o1">Open plan</span><span class="o2">Close plan</span></span></summary>
-          <p><b>Goal:</b> Children tell the order: seed, soil, water, sun, plant.</p>
-          <h4>Before you press play</h4>
-          <ul><li>Show a real seed. Ask: what do you think will grow from this?</li></ul>
-          <h4>Pause and ask</h4>
-          <ul><li>What does a plant need to grow?</li><li>What did Ian do to help?</li><li>What grows from a seed?</li></ul>
-          <h4>After the episode</h4>
-          <ul><li>Ask the children to tell the steps back in order, using their hands to show the plant growing.</li></ul>
-          <h4>Activity</h4>
-          <p>Cup garden. Each child puts a bean seed on wet cotton in a clear cup by the window. Check it every morning and talk about what changed.</p>
-          <p><a href="ep/little-garden.html" target="_blank" rel="noopener">Episode page: video, lesson plan &amp; worksheets</a> &middot; <a href="https://www.youtube.com/watch?v=oUq2iLSBxUU">Open the episode on YouTube</a></p>
-          <button class="printbtn" type="button" data-plan="plan-2">Print this plan</button>
-      </details>
-      <details class="plan lplan" id="plan-1" data-topic="Animals">
-        <summary><div class="plan-top"><img src="https://i.ytimg.com/vi/baG8fJsSXFg/mqdefault.jpg" alt="Zoo Animals for Toddlers: Ian&#x27;s Zoo Day – free cartoon for ages 2 to 6" loading="lazy" width="320" height="180"><div><h3>Ian&#x27;s Zoo Day</h3><p class="plan-meta">Episode 1 · 15 min · ages 3 to 6 · Animals</p></div></div><span class="open"><span class="o1">Open plan</span><span class="o2">Close plan</span></span></summary>
-          <p><b>Goal:</b> Children name common zoo animals and say one thing about each.</p>
-          <h4>Before you press play</h4>
-          <ul><li>Ask: who has been to a zoo? Which animals live there?</li></ul>
-          <h4>Pause and ask</h4>
-          <ul><li>Which animal is that?</li><li>What sound does it make?</li><li>Is it big or small?</li></ul>
-          <h4>After the episode</h4>
-          <ul><li>Ask each child: which animal was your favourite, and why?</li></ul>
-          <h4>Activity</h4>
-          <p>Animal walk. Call out an animal from the episode and let the children move like it: stomp, hop, waddle or swing. No materials needed.</p>
-          <p><a href="ep/zoo-day.html" target="_blank" rel="noopener">Episode page: video, lesson plan &amp; worksheets</a> &middot; <a href="https://www.youtube.com/watch?v=baG8fJsSXFg">Open the episode on YouTube</a></p>
-          <button class="printbtn" type="button" data-plan="plan-1">Print this plan</button>
-      </details>
+  <div class="picker">
+    <div class="pickgrid"><a class="pick" href="#plan-35" data-topic="Routines"><img src="https://i.ytimg.com/vi/jqRGZhAB45o/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><b>Cozy Day</b><span>Routines</span></a><a class="pick" href="#plan-34" data-topic="Outdoors"><img src="https://i.ytimg.com/vi/WIVghGlFs24/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><b>Camping Day</b><span>Outdoors</span></a><a class="pick" href="#plan-33" data-topic="Animals"><img src="https://i.ytimg.com/vi/TunSM63M-mM/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><b>Sea Day</b><span>Animals</span></a><a class="pick" href="#plan-32" data-topic="Animals"><img src="https://i.ytimg.com/vi/vp-6ei9d1CA/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><b>Forest Day</b><span>Animals</span></a><a class="pick" href="#plan-31" data-topic="Vehicles"><img src="https://i.ytimg.com/vi/AE_4je1ixwE/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><b>Vehicle Day</b><span>Vehicles</span></a><a class="pick" href="#plan-30" data-topic="Music"><img src="https://i.ytimg.com/vi/pBCvOHEqBaw/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><b>Music Day</b><span>Music</span></a><a class="pick" href="#plan-29" data-topic="Animals"><img src="https://i.ytimg.com/vi/UYnmVuKg530/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><b>Pond Day</b><span>Animals</span></a><a class="pick" href="#plan-28" data-topic="Vehicles"><img src="https://i.ytimg.com/vi/hAivue4_rrU/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><b>Boat Day</b><span>Vehicles</span></a><a class="pick" href="#plan-27" data-topic="Food"><img src="https://i.ytimg.com/vi/fZI3qGd8sCE/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><b>Market Day</b><span>Food</span></a><a class="pick" href="#plan-26" data-topic="Feelings"><img src="https://i.ytimg.com/vi/RHZgSYvPpjQ/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><b>Feelings Day</b><span>Feelings</span></a><a class="pick" href="#plan-25" data-topic="Vehicles"><img src="https://i.ytimg.com/vi/Lg2AEi45pQ0/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><b>Train Day</b><span>Vehicles</span></a><a class="pick" href="#plan-24" data-topic="Routines"><img src="https://i.ytimg.com/vi/McnghqB-83Y/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><b>Clean-Up Day</b><span>Routines</span></a><a class="pick" href="#plan-23" data-topic="Art"><img src="https://i.ytimg.com/vi/9lnmmoGU95A/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><b>Drawing Day</b><span>Art</span></a><a class="pick" href="#plan-22" data-topic="Toys"><img src="https://i.ytimg.com/vi/wicknOB0D8U/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><b>Toy Day</b><span>Toys</span></a><a class="pick" href="#plan-21" data-topic="Music"><img src="https://i.ytimg.com/vi/-wZx-y71v1U/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><b>Music Day</b><span>Music</span></a><a class="pick" href="#plan-20" data-topic="Vehicles"><img src="https://i.ytimg.com/vi/69epOzd4xJ8/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><b>Car Day</b><span>Vehicles</span></a><a class="pick" href="#plan-19" data-topic="Animals"><img src="https://i.ytimg.com/vi/v8cr7e2s3Es/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><b>Farm Day</b><span>Animals</span></a><a class="pick" href="#plan-18" data-topic="Routines"><img src="https://i.ytimg.com/vi/xUOOslhgzFU/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><b>Sparkly Teeth</b><span>Routines</span></a><a class="pick" href="#plan-17" data-topic="Health"><img src="https://i.ytimg.com/vi/ad_hWZdcL0M/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><b>Doctor Visit</b><span>Health</span></a><a class="pick" href="#plan-16" data-topic="Animals"><img src="https://i.ytimg.com/vi/Gu9kLGbrAzA/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><b>Pet Friends</b><span>Animals</span></a><a class="pick" href="#plan-15" data-topic="Outdoors"><img src="https://i.ytimg.com/vi/1PeJfRYY7AU/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><b>Beach Day</b><span>Outdoors</span></a><a class="pick" href="#plan-14" data-topic="Weather"><img src="https://i.ytimg.com/vi/HKLPnlWnh2M/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><b>Puddle Day</b><span>Weather</span></a><a class="pick" href="#plan-13" data-topic="Outdoors"><img src="https://i.ytimg.com/vi/Vm6jFMi0Dik/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><b>Kite Day</b><span>Outdoors</span></a><a class="pick" href="#plan-12" data-topic="Food"><img src="https://i.ytimg.com/vi/VOuUg2IRKrk/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><b>Toast and Jam</b><span>Food</span></a><a class="pick" href="#plan-11" data-topic="Routines"><img src="https://i.ytimg.com/vi/omAcwqbfriE/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><b>Red Shoes</b><span>Routines</span></a><a class="pick" href="#plan-10" data-topic="Routines"><img src="https://i.ytimg.com/vi/LZlH-ahGnH0/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><b>Bubble Bath</b><span>Routines</span></a><a class="pick" href="#plan-9" data-topic="Food"><img src="https://i.ytimg.com/vi/4j1E2-drJls/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><b>Supermarket Trip</b><span>Food</span></a><a class="pick" href="#plan-8" data-topic="Numbers"><img src="https://i.ytimg.com/vi/6GWbhQzhfSY/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><b>New Year Countdown</b><span>Numbers</span></a><a class="pick" href="#plan-7" data-topic="Holidays"><img src="https://i.ytimg.com/vi/TAyFj_YT8KM/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><b>Christmas Eve</b><span>Holidays</span></a><a class="pick" href="#plan-6" data-topic="Weather"><img src="https://i.ytimg.com/vi/g-E2RaXlU0s/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><b>Snowy Day</b><span>Weather</span></a><a class="pick" href="#plan-5" data-topic="Colors"><img src="https://i.ytimg.com/vi/5Cwxl4TWipE/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><b>Color Day</b><span>Colors</span></a><a class="pick" href="#plan-4" data-topic="Numbers"><img src="https://i.ytimg.com/vi/_5Jwth51cnc/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><b>Number Walk</b><span>Numbers</span></a><a class="pick" href="#plan-3" data-topic="Shapes"><img src="https://i.ytimg.com/vi/E2k4atUZDsg/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><b>Shape Hunt</b><span>Shapes</span></a><a class="pick" href="#plan-2" data-topic="Plants"><img src="https://i.ytimg.com/vi/oUq2iLSBxUU/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><b>Little Garden</b><span>Plants</span></a><a class="pick" href="#plan-1" data-topic="Animals"><img src="https://i.ytimg.com/vi/baG8fJsSXFg/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><b>Zoo Day</b><span>Animals</span></a></div>
+    <button type="button" class="morebtn">Show all 35 plans</button>
   </div>
+  
+    <section class="lview" id="plan-35">
+      <div class="lvhead">
+        <img src="https://i.ytimg.com/vi/jqRGZhAB45o/mqdefault.jpg" alt="" loading="lazy" width="320" height="180">
+        <div>
+          <span class="kicker">Lesson plan 35</span>
+          <h2>Ian&#x27;s Cozy Day</h2>
+          <p class="lvmeta">Routines &middot; ages 2 to 6</p>
+          <button class="printbtn" type="button">Print this plan</button>
+        </div>
+      </div>
+      <p class="lvgoal"><b>Goal</b> Children name the warm-at-home words (blanket, slippers, pajamas, soup, mug, fireplace) and pretend to get warm with a cozy self-hug and by rubbing their hands together.</p>
+      <ol class="lvsteps">
+        <li><h3>Before you press play</h3><ul><li>Show a blanket or a pair of slippers. Ask: what do we put on or wrap around us to feel warm at home when it is cold outside?</li></ul></li>
+        <li><h3>Pause and ask</h3><ul><li>What animal face is on the slippers?</li><li>What does Ian do with his arms to feel cozy?</li><li>What warm food is in the bowl next to the orange mug?</li></ul></li>
+        <li><h3>After the episode</h3><ul><li>Give yourselves a big cozy self-hug, then rub your hands together fast and say &quot;warm, warm, warm!&quot;</li></ul></li>
+        <li><h3>Activity</h3><p><b>Cozy corner.</b> Spread a blanket on the floor and put a cup, a bowl and a pair of indoor shoes or slippers on it. Children take turns picking up one thing and saying its cozy word (mug, soup, slippers, blanket), then pretend to sip warm soup and blow on it. End with everyone sitting on the blanket for a big cozy self-hug.</p></li>
+      </ol>
+      <p><a href="ep/ian-s-cozy-day.html" target="_blank" rel="noopener">Episode page: video, lesson plan &amp; worksheets</a> &middot; <a href="https://www.youtube.com/watch?v=jqRGZhAB45o">Open the episode on YouTube</a></p>
+    </section>
+    <section class="lview" id="plan-34">
+      <div class="lvhead">
+        <img src="https://i.ytimg.com/vi/WIVghGlFs24/mqdefault.jpg" alt="" loading="lazy" width="320" height="180">
+        <div>
+          <span class="kicker">Lesson plan 34</span>
+          <h2>Ian&#x27;s Camping Day</h2>
+          <p class="lvmeta">Outdoors &middot; ages 2 to 6</p>
+          <button class="printbtn" type="button">Print this plan</button>
+        </div>
+      </div>
+      <p class="lvgoal"><b>Goal</b> Children name camping words (tent, backpack, lantern, sleeping bag, flashlight, pinecone) and play pretend camping by looking through binocular hands and snuggling down like sleepy campers.</p>
+      <ol class="lvsteps">
+        <li><h3>Before you press play</h3><ul><li>Show a backpack or draw a tent on the board. Ask: who has been camping? What do we take with us when we sleep outside?</li></ul></li>
+        <li><h3>Pause and ask</h3><ul><li>What orange thing do Ian and his family sleep in?</li><li>What red bag is next to the tent?</li><li>Which little brown thing from a pine tree is lying on the blanket?</li></ul></li>
+        <li><h3>After the episode</h3><ul><li>Make binocular hands and look around the room together, then snuggle down like sleepy campers and whisper good night.</li></ul></li>
+        <li><h3>Activity</h3><p><b>Pretend campsite.</b> Drape a blanket over two chairs to make a tent. Put a backpack, a flashlight and a cushion for a sleeping bag next to it. Children take turns picking up one thing and saying its camping word, then look through binocular hands for a pinecone hidden in the room. When you say good night, everyone curls up like sleepy campers.</p></li>
+      </ol>
+      <p><a href="ep/ian-s-camping-day.html" target="_blank" rel="noopener">Episode page: video, lesson plan &amp; worksheets</a> &middot; <a href="https://www.youtube.com/watch?v=WIVghGlFs24">Open the episode on YouTube</a></p>
+    </section>
+    <section class="lview" id="plan-33">
+      <div class="lvhead">
+        <img src="https://i.ytimg.com/vi/TunSM63M-mM/mqdefault.jpg" alt="" loading="lazy" width="320" height="180">
+        <div>
+          <span class="kicker">Lesson plan 33</span>
+          <h2>Ian&#x27;s Sea Day</h2>
+          <p class="lvmeta">Animals &middot; ages 2 to 6</p>
+          <button class="printbtn" type="button">Print this plan</button>
+        </div>
+      </div>
+      <p class="lvgoal"><b>Goal</b> Children name sea animals (whale, dolphin, octopus, starfish, seahorse, jellyfish) and play pretend sea animals by swimming like a fish and floating like a jellyfish.</p>
+      <ol class="lvsteps">
+        <li><h3>Before you press play</h3><ul><li>Show a picture of the sea or draw some waves on the board. Ask: who has seen the sea? What animals live in the sea?</li></ul></li>
+        <li><h3>Pause and ask</h3><ul><li>Which big gray animal swims next to the dolphin?</li><li>What animal with eight long arms sits on the rock?</li><li>Which little yellow animal swims next to the pink jellyfish?</li></ul></li>
+        <li><h3>After the episode</h3><ul><li>Swim like little fish back to your seats, then float slowly with soft wiggly arms like a jellyfish.</li></ul></li>
+        <li><h3>Activity</h3><p><b>Sea animal swim.</b> Children swim around the room like little fish while you call out a sea animal: whale, dolphin, octopus, starfish, seahorse or jellyfish. They act it out: puff up big like a whale, jump like a dolphin, wave eight arms like an octopus, lie still with arms and legs spread like a starfish, bob up and down like a seahorse or float with wiggly arms like a jellyfish. When you say rest, everyone sits quietly on the sea floor.</p></li>
+      </ol>
+      <p><a href="ep/ian-s-sea-day.html" target="_blank" rel="noopener">Episode page: video, lesson plan &amp; worksheets</a> &middot; <a href="https://www.youtube.com/watch?v=TunSM63M-mM">Open the episode on YouTube</a></p>
+    </section>
+    <section class="lview" id="plan-32">
+      <div class="lvhead">
+        <img src="https://i.ytimg.com/vi/vp-6ei9d1CA/mqdefault.jpg" alt="" loading="lazy" width="320" height="180">
+        <div>
+          <span class="kicker">Lesson plan 32</span>
+          <h2>Ian&#x27;s Forest Day</h2>
+          <p class="lvmeta">Animals &middot; ages 2 to 6</p>
+          <button class="printbtn" type="button">Print this plan</button>
+        </div>
+      </div>
+      <p class="lvgoal"><b>Goal</b> Children name forest animals (deer, fox, owl, squirrel, hedgehog, raccoon) and play pretend forest animals by flapping like an owl and nibbling like a squirrel.</p>
+      <ol class="lvsteps">
+        <li><h3>Before you press play</h3><ul><li>Show a picture of a forest or draw a few trees on the board. Ask: who has walked in a forest? What animals live there?</li></ul></li>
+        <li><h3>Pause and ask</h3><ul><li>Which bird with big round eyes sits on the tree stump?</li><li>What small animal with a big fluffy tail sits on the log?</li><li>Which little animal is round and covered in prickles?</li></ul></li>
+        <li><h3>After the episode</h3><ul><li>Flap your arms like an owl and say hoo-hoo, then hop back to your seats nibbling like little squirrels.</li></ul></li>
+        <li><h3>Activity</h3><p><b>Forest friends.</b> Children walk around the room as if they are in a forest while you call out an animal: deer, fox, owl, squirrel, hedgehog or raccoon. They act it out: walk tall like a deer, tiptoe softly like a fox, flap like an owl, nibble like a squirrel, curl up small like a hedgehog or wash their hands like a raccoon. When you say sleep, everyone curls up quietly.</p></li>
+      </ol>
+      <p><a href="ep/ian-s-forest-day.html" target="_blank" rel="noopener">Episode page: video, lesson plan &amp; worksheets</a> &middot; <a href="https://www.youtube.com/watch?v=vp-6ei9d1CA">Open the episode on YouTube</a></p>
+    </section>
+    <section class="lview" id="plan-31">
+      <div class="lvhead">
+        <img src="https://i.ytimg.com/vi/AE_4je1ixwE/mqdefault.jpg" alt="" loading="lazy" width="320" height="180">
+        <div>
+          <span class="kicker">Lesson plan 31</span>
+          <h2>Ian&#x27;s Vehicle Day</h2>
+          <p class="lvmeta">Vehicles &middot; ages 2 to 6</p>
+          <button class="printbtn" type="button">Print this plan</button>
+        </div>
+      </div>
+      <p class="lvgoal"><b>Goal</b> Children name vehicle words (bicycle, scooter, ambulance, tractor, helicopter, airplane) and play pretend vehicles by riding a bicycle and flying like an airplane.</p>
+      <ol class="lvsteps">
+        <li><h3>Before you press play</h3><ul><li>Show a toy car or draw a bicycle on the board. Ask: how did you come to school today? What vehicles do you know?</li></ul></li>
+        <li><h3>Pause and ask</h3><ul><li>What red vehicle with two wheels is parked by the lamp post?</li><li>Which white vehicle helps people who are sick or hurt?</li><li>What big green vehicle works on the farm?</li></ul></li>
+        <li><h3>After the episode</h3><ul><li>Pedal a pretend bicycle with your feet in the air, then stretch your arms wide and fly like an airplane back to your seats.</li></ul></li>
+        <li><h3>Activity</h3><p><b>Vehicle parade.</b> Children walk around the room while you call out a vehicle word: bicycle, scooter, ambulance, tractor, helicopter or airplane. They act it out: pedal a bicycle, push a scooter with one foot, say nee-naw like an ambulance, drive a slow tractor, spin their arms like helicopter blades or fly like an airplane. When you say stop, everyone parks and sits down.</p></li>
+      </ol>
+      <p><a href="ep/ian-s-vehicle-day.html" target="_blank" rel="noopener">Episode page: video, lesson plan &amp; worksheets</a> &middot; <a href="https://www.youtube.com/watch?v=AE_4je1ixwE">Open the episode on YouTube</a></p>
+    </section>
+    <section class="lview" id="plan-30">
+      <div class="lvhead">
+        <img src="https://i.ytimg.com/vi/pBCvOHEqBaw/mqdefault.jpg" alt="" loading="lazy" width="320" height="180">
+        <div>
+          <span class="kicker">Lesson plan 30</span>
+          <h2>Ian&#x27;s Music Day</h2>
+          <p class="lvmeta">Music &middot; ages 2 to 6</p>
+          <button class="printbtn" type="button">Print this plan</button>
+        </div>
+      </div>
+      <p class="lvgoal"><b>Goal</b> Children name musical instruments (trumpet, flute, violin, tambourine, maracas, harp) and play pretend music by blowing a pretend trumpet and shaking pretend maracas.</p>
+      <ol class="lvsteps">
+        <li><h3>Before you press play</h3><ul><li>Show a toy instrument or draw a trumpet on the board. Ask: who heard music today? What instruments do you know?</li></ul></li>
+        <li><h3>Pause and ask</h3><ul><li>What shiny gold instrument does Ian pretend to blow?</li><li>What do we shake to make a shh-shh sound?</li><li>Which big instrument has lots of long strings?</li></ul></li>
+        <li><h3>After the episode</h3><ul><li>Blow a pretend trumpet together, toot toot, then shake pretend maracas up high and down low.</li></ul></li>
+        <li><h3>Activity</h3><p><b>Instrument freeze.</b> Children walk around the room while you call out an instrument: trumpet, flute, violin, tambourine, maracas or harp. They pretend to play it: blow the trumpet, hold the flute to the side, play the violin, tap the tambourine, shake the maracas or pluck the harp strings. When you clap twice, everyone freezes like a statue.</p></li>
+      </ol>
+      <p><a href="ep/ian-s-music-day.html" target="_blank" rel="noopener">Episode page: video, lesson plan &amp; worksheets</a> &middot; <a href="https://www.youtube.com/watch?v=pBCvOHEqBaw">Open the episode on YouTube</a></p>
+    </section>
+    <section class="lview" id="plan-29">
+      <div class="lvhead">
+        <img src="https://i.ytimg.com/vi/UYnmVuKg530/mqdefault.jpg" alt="" loading="lazy" width="320" height="180">
+        <div>
+          <span class="kicker">Lesson plan 29</span>
+          <h2>Ian&#x27;s Pond Day</h2>
+          <p class="lvmeta">Animals &middot; ages 2 to 6</p>
+          <button class="printbtn" type="button">Print this plan</button>
+        </div>
+      </div>
+      <p class="lvgoal"><b>Goal</b> Children name pond words (frog, turtle, lily pad, swan, goose, nest) and play pretend pond animals by hopping like little frogs and flapping swan wings.</p>
+      <ol class="lvsteps">
+        <li><h3>Before you press play</h3><ul><li>Show a picture of a pond or draw one on the board. Ask: who has seen a pond? What animals live there?</li></ul></li>
+        <li><h3>Pause and ask</h3><ul><li>What little green animal sits on the rock?</li><li>Which big white bird swims on the water?</li><li>What do the birds keep their eggs in?</li></ul></li>
+        <li><h3>After the episode</h3><ul><li>Hop like little frogs back to your seats, then flap your arms slowly like swan wings.</li></ul></li>
+        <li><h3>Activity</h3><p><b>Frog hop.</b> Lay a few sheets of paper on the floor as lily pads. Children take turns hopping like little frogs from pad to pad and say one pond word on each pad: frog, turtle, lily pad, swan, goose or nest. When you say swan, everyone stops and flaps their arms slowly like swan wings.</p></li>
+      </ol>
+      <p><a href="ep/ian-s-pond-day.html" target="_blank" rel="noopener">Episode page: video, lesson plan &amp; worksheets</a> &middot; <a href="https://www.youtube.com/watch?v=UYnmVuKg530">Open the episode on YouTube</a></p>
+    </section>
+    <section class="lview" id="plan-28">
+      <div class="lvhead">
+        <img src="https://i.ytimg.com/vi/hAivue4_rrU/mqdefault.jpg" alt="" loading="lazy" width="320" height="180">
+        <div>
+          <span class="kicker">Lesson plan 28</span>
+          <h2>Ian&#x27;s Boat Day</h2>
+          <p class="lvmeta">Vehicles &middot; ages 2 to 6</p>
+          <button class="printbtn" type="button">Print this plan</button>
+        </div>
+      </div>
+      <p class="lvgoal"><b>Goal</b> Children name boat words (boat, ship, sail, oar, anchor, lighthouse) and play pretend boats by rowing with oars and rocking gently on the waves.</p>
+      <ol class="lvsteps">
+        <li><h3>Before you press play</h3><ul><li>Show a toy boat or draw a boat on the board. Ask: who has been on a boat? Where do boats go?</li></ul></li>
+        <li><h3>Pause and ask</h3><ul><li>Which boat has a big white sail?</li><li>What do we use to row a little boat?</li><li>What tall red and white tower shines a light for the boats?</li></ul></li>
+        <li><h3>After the episode</h3><ul><li>Sit on the floor and row a pretend boat together, then rock gently from side to side like a boat on the waves.</li></ul></li>
+        <li><h3>Activity</h3><p><b>Row the boat.</b> Children sit on the floor in pairs facing each other, hold hands and rock forward and back like rowing with oars. Call out a boat word: boat, ship, sail, oar, anchor or lighthouse. When you say anchor, everyone stops still; when you say lighthouse, everyone stands tall and makes a light with their hands.</p></li>
+      </ol>
+      <p><a href="ep/ian-s-boat-day.html" target="_blank" rel="noopener">Episode page: video, lesson plan &amp; worksheets</a> &middot; <a href="https://www.youtube.com/watch?v=hAivue4_rrU">Open the episode on YouTube</a></p>
+    </section>
+    <section class="lview" id="plan-27">
+      <div class="lvhead">
+        <img src="https://i.ytimg.com/vi/fZI3qGd8sCE/mqdefault.jpg" alt="" loading="lazy" width="320" height="180">
+        <div>
+          <span class="kicker">Lesson plan 27</span>
+          <h2>Ian&#x27;s Market Day</h2>
+          <p class="lvmeta">Food &middot; ages 2 to 6</p>
+          <button class="printbtn" type="button">Print this plan</button>
+        </div>
+      </div>
+      <p class="lvgoal"><b>Goal</b> Children name market words (basket, carrot, pear, cheese, melon, coin) and act out shopping: picking food into a basket and paying with a coin.</p>
+      <ol class="lvsteps">
+        <li><h3>Before you press play</h3><ul><li>Show a basket or a shopping bag. Ask: who has been to a market? What can we buy there?</li></ul></li>
+        <li><h3>Pause and ask</h3><ul><li>What does Mommy put the food in?</li><li>What is orange with green leaves on top?</li><li>What does Ian use to pay?</li></ul></li>
+        <li><h3>After the episode</h3><ul><li>Pretend to pick a carrot and a pear into a basket together, then pay with a pretend coin and say &quot;thank you!&quot;</li></ul></li>
+        <li><h3>Activity</h3><p><b>Market stall.</b> Set out play food or food pictures drawn on paper, a basket and a few paper coins. Children take turns as the shopper: they name two foods, put them in the basket, and pay the seller one coin for each, counting the coins out loud.</p></li>
+      </ol>
+      <p><a href="ep/ian-s-market-day.html" target="_blank" rel="noopener">Episode page: video, lesson plan &amp; worksheets</a> &middot; <a href="https://www.youtube.com/watch?v=fZI3qGd8sCE">Open the episode on YouTube</a></p>
+    </section>
+    <section class="lview" id="plan-26">
+      <div class="lvhead">
+        <img src="https://i.ytimg.com/vi/RHZgSYvPpjQ/mqdefault.jpg" alt="" loading="lazy" width="320" height="180">
+        <div>
+          <span class="kicker">Lesson plan 26</span>
+          <h2>Ian&#x27;s Feelings Day</h2>
+          <p class="lvmeta">Feelings &middot; ages 2 to 6</p>
+          <button class="printbtn" type="button">Print this plan</button>
+        </div>
+      </div>
+      <p class="lvgoal"><b>Goal</b> Children name feelings words (happy, sad, angry, sleepy, scared, hungry), copy feeling faces and calm down with a slow breath.</p>
+      <ol class="lvsteps">
+        <li><h3>Before you press play</h3><ul><li>Make a happy face, then a sad face. Ask: how do you feel today?</li></ul></li>
+        <li><h3>Pause and ask</h3><ul><li>Which ball has a happy face?</li><li>What can we do when we feel angry?</li><li>Can you make a sleepy face like Ian?</li></ul></li>
+        <li><h3>After the episode</h3><ul><li>Take a slow breath together: smell the flower in, blow out the candle. Then everyone shows a calm, happy face.</li></ul></li>
+        <li><h3>Activity</h3><p><b>Feelings faces.</b> Draw six simple faces on paper: happy, sad, angry, sleepy, scared and hungry. Hold one up; the children copy the face and say the feelings word. After angry or scared, everyone takes one slow breath together.</p></li>
+      </ol>
+      <p><a href="ep/ian-s-feelings-day.html" target="_blank" rel="noopener">Episode page: video, lesson plan &amp; worksheets</a> &middot; <a href="https://www.youtube.com/watch?v=RHZgSYvPpjQ">Open the episode on YouTube</a></p>
+    </section>
+    <section class="lview" id="plan-25">
+      <div class="lvhead">
+        <img src="https://i.ytimg.com/vi/Lg2AEi45pQ0/mqdefault.jpg" alt="" loading="lazy" width="320" height="180">
+        <div>
+          <span class="kicker">Lesson plan 25</span>
+          <h2>Ian&#x27;s Train Day</h2>
+          <p class="lvmeta">Vehicles &middot; ages 2 to 6</p>
+          <button class="printbtn" type="button">Print this plan</button>
+        </div>
+      </div>
+      <p class="lvgoal"><b>Goal</b> Children name train words (train, track, tunnel, ticket, whistle, engine) and play pretend trains with chugging arms and a whistle pull.</p>
+      <ol class="lvsteps">
+        <li><h3>Before you press play</h3><ul><li>Show a toy train or draw a train on the board. Ask: who has been on a train? What sound does a train make?</li></ul></li>
+        <li><h3>Pause and ask</h3><ul><li>What does the train go through?</li><li>What do we need before we get on the train?</li><li>How does Ian pull the train whistle?</li></ul></li>
+        <li><h3>After the episode</h3><ul><li>Make a slow train together: chug your arms, pull the whistle and say &quot;choo choo!&quot;</li></ul></li>
+        <li><h3>Activity</h3><p><b>Chair train.</b> Line up chairs in a row like train cars. One child is the engine at the front and gives each friend a paper ticket. Everyone chugs their arms, pulls the whistle and says one train word, then the train goes through a tunnel made by two children holding their hands up high.</p></li>
+      </ol>
+      <p><a href="ep/ian-s-train-day.html" target="_blank" rel="noopener">Episode page: video, lesson plan &amp; worksheets</a> &middot; <a href="https://www.youtube.com/watch?v=Lg2AEi45pQ0">Open the episode on YouTube</a></p>
+    </section>
+    <section class="lview" id="plan-24">
+      <div class="lvhead">
+        <img src="https://i.ytimg.com/vi/McnghqB-83Y/mqdefault.jpg" alt="" loading="lazy" width="320" height="180">
+        <div>
+          <span class="kicker">Lesson plan 24</span>
+          <h2>Ian&#x27;s Clean-Up Day</h2>
+          <p class="lvmeta">Routines &middot; ages 2 to 6</p>
+          <button class="printbtn" type="button">Print this plan</button>
+        </div>
+      </div>
+      <p class="lvgoal"><b>Goal</b> Children name cleaning-up words (broom, mop, sponge, bin, cloth, dustpan) and help at home with pretend sweeping and wiping.</p>
+      <ol class="lvsteps">
+        <li><h3>Before you press play</h3><ul><li>Show a cloth or a sponge. Ask: what do we use this for? Who helps to clean up at home?</li></ul></li>
+        <li><h3>Pause and ask</h3><ul><li>What does Mommy use to sweep the floor?</li><li>What is yellow and helps us wipe?</li><li>Where do we put the trash: in the bin or on the floor?</li></ul></li>
+        <li><h3>After the episode</h3><ul><li>Pretend to sweep with a broom together, then wipe a table with a pretend cloth, and give each other a high five like Ian and his daddy.</li></ul></li>
+        <li><h3>Activity</h3><p><b>Tidy-up time.</b> Put a few blocks, paper scraps and toys on the floor. Children take turns: one sweeps with a pretend broom, one puts the paper in the bin, one wipes the table with a dry cloth. Each child says the clean-up word for what they use, then everyone counts the things that went back in their place.</p></li>
+      </ol>
+      <p><a href="ep/ian-s-clean-up-day.html" target="_blank" rel="noopener">Episode page: video, lesson plan &amp; worksheets</a> &middot; <a href="https://www.youtube.com/watch?v=McnghqB-83Y">Open the episode on YouTube</a></p>
+    </section>
+    <section class="lview" id="plan-23">
+      <div class="lvhead">
+        <img src="https://i.ytimg.com/vi/9lnmmoGU95A/mqdefault.jpg" alt="" loading="lazy" width="320" height="180">
+        <div>
+          <span class="kicker">Lesson plan 23</span>
+          <h2>Ian&#x27;s Drawing Day</h2>
+          <p class="lvmeta">Art &middot; ages 2 to 6</p>
+          <button class="printbtn" type="button">Print this plan</button>
+        </div>
+      </div>
+      <p class="lvgoal"><b>Goal</b> Children name drawing and art words (pencil, crayon, paper, paint, chalk, marker) and use pretend play to draw big circles in the air and paint big strokes.</p>
+      <ol class="lvsteps">
+        <li><h3>Before you press play</h3><ul><li>Hold up a crayon and a sheet of paper. Ask: what can we make with these?</li></ul></li>
+        <li><h3>Pause and ask</h3><ul><li>What does Ian draw with on the paper?</li><li>What colors are in the paint tray?</li><li>Can you draw a big circle in the air like Ian?</li></ul></li>
+        <li><h3>After the episode</h3><ul><li>Let the children draw a big circle in the air with one finger, then paint big pretend strokes with the whole arm.</li></ul></li>
+        <li><h3>Activity</h3><p><b>Art table.</b> Put out paper, crayons, pencils and markers, and chalk if you have it. Each child picks one tool, says its art word and draws a big circle with it. At the end, hold up each tool together and say its name: pencil, crayon, paper, paint, chalk, marker.</p></li>
+      </ol>
+      <p><a href="ep/ian-s-drawing-day.html" target="_blank" rel="noopener">Episode page: video, lesson plan &amp; worksheets</a> &middot; <a href="https://www.youtube.com/watch?v=9lnmmoGU95A">Open the episode on YouTube</a></p>
+    </section>
+    <section class="lview" id="plan-22">
+      <div class="lvhead">
+        <img src="https://i.ytimg.com/vi/wicknOB0D8U/mqdefault.jpg" alt="" loading="lazy" width="320" height="180">
+        <div>
+          <span class="kicker">Lesson plan 22</span>
+          <h2>Ian&#x27;s Toy Day</h2>
+          <p class="lvmeta">Toys &middot; ages 2 to 6</p>
+          <button class="printbtn" type="button">Print this plan</button>
+        </div>
+      </div>
+      <p class="lvgoal"><b>Goal</b> Children name toy words (doll, teddy, blocks, truck, puzzle, robot) and play gently with pretend play, like rocking a dolly and moving like a robot.</p>
+      <ol class="lvsteps">
+        <li><h3>Before you press play</h3><ul><li>Hold up a soft toy from the classroom and ask: what is your favorite toy at home?</li></ul></li>
+        <li><h3>Pause and ask</h3><ul><li>Which toy has a red bow, the teddy or the doll?</li><li>How many blocks are in Ian&#x27;s tower?</li><li>Can you move your arms like a robot?</li></ul></li>
+        <li><h3>After the episode</h3><ul><li>Let the children rock a pretend dolly gently in their arms, then walk slowly like robots back to their seats.</li></ul></li>
+        <li><h3>Activity</h3><p><b>Toy box hunt.</b> Put a few classroom toys in a box: a doll or teddy, some blocks, a toy car or truck and a puzzle. Each child takes one out, says its toy word and shows how to play with it gently. At the end, build one block tower together and count the blocks.</p></li>
+      </ol>
+      <p><a href="ep/ian-s-toy-day.html" target="_blank" rel="noopener">Episode page: video, lesson plan &amp; worksheets</a> &middot; <a href="https://www.youtube.com/watch?v=wicknOB0D8U">Open the episode on YouTube</a></p>
+    </section>
+    <section class="lview" id="plan-21">
+      <div class="lvhead">
+        <img src="https://i.ytimg.com/vi/-wZx-y71v1U/mqdefault.jpg" alt="" loading="lazy" width="320" height="180">
+        <div>
+          <span class="kicker">Lesson plan 21</span>
+          <h2>Ian&#x27;s Music Day</h2>
+          <p class="lvmeta">Music &middot; ages 2 to 6</p>
+          <button class="printbtn" type="button">Print this plan</button>
+        </div>
+      </div>
+      <p class="lvgoal"><b>Goal</b> Children name music words (drum, clap, sing, dance, piano, guitar) and clap or sway along to a steady beat.</p>
+      <ol class="lvsteps">
+        <li><h3>Before you press play</h3><ul><li>Clap a slow beat and ask the children to copy you. Ask: what makes music in your home?</li></ul></li>
+        <li><h3>Pause and ask</h3><ul><li>What is Ian playing with his two sticks?</li><li>Can you clap like Ian&#x27;s daddy?</li><li>Which one has black and white keys, the piano or the guitar?</li></ul></li>
+        <li><h3>After the episode</h3><ul><li>Play a short song and let the children clap to the beat, then sway gently from side to side.</li></ul></li>
+        <li><h3>Activity</h3><p><b>Clap and freeze.</b> Sit in a circle. The teacher taps a steady beat on a table or a box like a drum and everyone claps along. When the tapping stops, everyone freezes. Then each child names one music word: drum, clap, sing, dance, piano or guitar.</p></li>
+      </ol>
+      <p><a href="ep/ian-s-sing-and-dance-day.html" target="_blank" rel="noopener">Episode page: video, lesson plan &amp; worksheets</a> &middot; <a href="https://www.youtube.com/watch?v=-wZx-y71v1U">Open the episode on YouTube</a></p>
+    </section>
+    <section class="lview" id="plan-20">
+      <div class="lvhead">
+        <img src="https://i.ytimg.com/vi/69epOzd4xJ8/mqdefault.jpg" alt="" loading="lazy" width="320" height="180">
+        <div>
+          <span class="kicker">Lesson plan 20</span>
+          <h2>Ian&#x27;s Car Day</h2>
+          <p class="lvmeta">Vehicles &middot; ages 2 to 6</p>
+          <button class="printbtn" type="button">Print this plan</button>
+        </div>
+      </div>
+      <p class="lvgoal"><b>Goal</b> Children name car words (car, wheel, door, seat, horn, key) and know that a grown-up is always with them near a car.</p>
+      <ol class="lvsteps">
+        <li><h3>Before you press play</h3><ul><li>Show a key or a toy car. Ask: what is this? Who drives the car in your family?</li></ul></li>
+        <li><h3>Pause and ask</h3><ul><li>What is round and helps the car go?</li><li>What does Daddy hold to start the car?</li><li>Who must be with us when we are near a car?</li></ul></li>
+        <li><h3>After the episode</h3><ul><li>Ask each child to name one part of a car and point to it on a toy car or a picture.</li></ul></li>
+        <li><h3>Activity</h3><p><b>Pretend car ride.</b> Put chairs in pairs like car seats. The teacher is the grown-up driver: children open a pretend door, sit in their seat, buckle up and beep the horn together, then name one car word before the ride ends.</p></li>
+      </ol>
+      <p><a href="ep/ian-s-car-day.html" target="_blank" rel="noopener">Episode page: video, lesson plan &amp; worksheets</a> &middot; <a href="https://www.youtube.com/watch?v=69epOzd4xJ8">Open the episode on YouTube</a></p>
+    </section>
+    <section class="lview" id="plan-19">
+      <div class="lvhead">
+        <img src="https://i.ytimg.com/vi/v8cr7e2s3Es/mqdefault.jpg" alt="" loading="lazy" width="320" height="180">
+        <div>
+          <span class="kicker">Lesson plan 19</span>
+          <h2>Ian&#x27;s Farm Day</h2>
+          <p class="lvmeta">Animals &middot; ages 2 to 6</p>
+          <button class="printbtn" type="button">Print this plan</button>
+        </div>
+      </div>
+      <p class="lvgoal"><b>Goal</b> Children name farm animals (cow, sheep, horse, pig, hen) and the barn, and show how to be quiet and gentle around animals.</p>
+      <ol class="lvsteps">
+        <li><h3>Before you press play</h3><ul><li>Ask: who has been to a farm? Which animals live on a farm? Make a quiet &quot;shh&quot; together.</li></ul></li>
+        <li><h3>Pause and ask</h3><ul><li>Which animal is standing by the fence?</li><li>Where do the farm animals sleep?</li><li>How do we act near animals: loud, or quiet and gentle?</li></ul></li>
+        <li><h3>After the episode</h3><ul><li>Ask each child to name one farm animal from the episode and make its sound softly.</li></ul></li>
+        <li><h3>Activity</h3><p><b>Quiet farm walk.</b> Children tiptoe around the room like visitors at a farm. Call out a farm animal; everyone stops, makes its sound softly and shows gentle petting hands, then tiptoes on.</p></li>
+      </ol>
+      <p><a href="ep/ian-s-farm-day.html" target="_blank" rel="noopener">Episode page: video, lesson plan &amp; worksheets</a> &middot; <a href="https://www.youtube.com/watch?v=v8cr7e2s3Es">Open the episode on YouTube</a></p>
+    </section>
+    <section class="lview" id="plan-18">
+      <div class="lvhead">
+        <img src="https://i.ytimg.com/vi/xUOOslhgzFU/mqdefault.jpg" alt="" loading="lazy" width="320" height="180">
+        <div>
+          <span class="kicker">Lesson plan 18</span>
+          <h2>Ian&#x27;s Sparkly Teeth</h2>
+          <p class="lvmeta">Routines &middot; 4 min &middot; ages 2 to 6</p>
+          <button class="printbtn" type="button">Print this plan</button>
+        </div>
+      </div>
+      <p class="lvgoal"><b>Goal</b> Children name tooth-brushing words (toothbrush, toothpaste, sink, teeth, mouth, smile) and tell the brushing routine: brush in the morning and at night.</p>
+      <ol class="lvsteps">
+        <li><h3>Before you press play</h3><ul><li>Show a toothbrush. Ask: what do we do with this? When do you brush your teeth?</li></ul></li>
+        <li><h3>Pause and ask</h3><ul><li>What does Ian put on his toothbrush?</li><li>Where do we rinse and spit?</li><li>When do we brush our teeth: in the morning, at night or both?</li></ul></li>
+        <li><h3>After the episode</h3><ul><li>Ask each child to show a big sparkly smile and name one thing we use to brush our teeth.</li></ul></li>
+        <li><h3>Activity</h3><p><b>Pretend brushing.</b> Children hold a pretend toothbrush (a finger or a crayon) and brush along while everyone counts slowly to ten for the top teeth and ten for the bottom teeth, then they show a big smile.</p></li>
+      </ol>
+      <p><a href="ep/ian-s-sparkly-teeth.html" target="_blank" rel="noopener">Episode page: video, lesson plan &amp; worksheets</a> &middot; <a href="https://www.youtube.com/watch?v=xUOOslhgzFU">Open the episode on YouTube</a></p>
+    </section>
+    <section class="lview" id="plan-17">
+      <div class="lvhead">
+        <img src="https://i.ytimg.com/vi/ad_hWZdcL0M/mqdefault.jpg" alt="" loading="lazy" width="320" height="180">
+        <div>
+          <span class="kicker">Lesson plan 17</span>
+          <h2>Ian&#x27;s Doctor Visit</h2>
+          <p class="lvmeta">Health &middot; 3 min &middot; ages 2 to 6</p>
+          <button class="printbtn" type="button">Print this plan</button>
+        </div>
+      </div>
+      <p class="lvgoal"><b>Goal</b> Children name doctor words (cough, sneeze, doctor, nurse, bandage, medicine), cover their coughs and sneezes, and feel brave at the doctor.</p>
+      <ol class="lvsteps">
+        <li><h3>Before you press play</h3><ul><li>Show a bandage or a tissue. Ask: who helps us when we feel sick?</li></ul></li>
+        <li><h3>Pause and ask</h3><ul><li>Who is wearing the white coat?</li><li>What do we do when we cough or sneeze?</li><li>How can we be brave at the doctor?</li></ul></li>
+        <li><h3>After the episode</h3><ul><li>Practice together: pretend to sneeze into your elbow, then give each other a high five for being brave.</li></ul></li>
+        <li><h3>Activity</h3><p><b>Doctor play.</b> In pairs, one child is the doctor or nurse and one is the patient. The doctor listens to the heart with a pretend tool and puts a paper bandage on the hand, then they swap.</p></li>
+      </ol>
+      <p><a href="ep/ian-s-doctor-visit.html" target="_blank" rel="noopener">Episode page: video, lesson plan &amp; worksheets</a> &middot; <a href="https://www.youtube.com/watch?v=ad_hWZdcL0M">Open the episode on YouTube</a></p>
+    </section>
+    <section class="lview" id="plan-16">
+      <div class="lvhead">
+        <img src="https://i.ytimg.com/vi/Gu9kLGbrAzA/mqdefault.jpg" alt="" loading="lazy" width="320" height="180">
+        <div>
+          <span class="kicker">Lesson plan 16</span>
+          <h2>Ian&#x27;s Pet Friends</h2>
+          <p class="lvmeta">Animals &middot; 3 min &middot; ages 2 to 6</p>
+          <button class="printbtn" type="button">Print this plan</button>
+        </div>
+      </div>
+      <p class="lvgoal"><b>Goal</b> Children name pets and pet things (dog, cat, bone, fish, bunny, bird) and show gentle, kind hands with animals.</p>
+      <ol class="lvsteps">
+        <li><h3>Before you press play</h3><ul><li>Ask: who has a pet at home? What is its name? What does it like to eat?</li></ul></li>
+        <li><h3>Pause and ask</h3><ul><li>What pet is lying on the floor?</li><li>What lives in the water tank?</li><li>How do we touch a pet: gently or roughly?</li></ul></li>
+        <li><h3>After the episode</h3><ul><li>Practice gentle hands together: stroke your own arm softly, the way you would pet a dog or a cat.</li></ul></li>
+        <li><h3>Activity</h3><p><b>Pet moves.</b> Say a pet word from the episode; children move like that pet (hop like a bunny, flap like a bird, swim like a fish, wag like a dog), then show gentle petting hands.</p></li>
+      </ol>
+      <p><a href="ep/ian-s-pet-friends.html" target="_blank" rel="noopener">Episode page: video, lesson plan &amp; worksheets</a> &middot; <a href="https://www.youtube.com/watch?v=Gu9kLGbrAzA">Open the episode on YouTube</a></p>
+    </section>
+    <section class="lview" id="plan-15">
+      <div class="lvhead">
+        <img src="https://i.ytimg.com/vi/1PeJfRYY7AU/mqdefault.jpg" alt="" loading="lazy" width="320" height="180">
+        <div>
+          <span class="kicker">Lesson plan 15</span>
+          <h2>Ian&#x27;s Beach Day</h2>
+          <p class="lvmeta">Outdoors &middot; 3 min &middot; ages 2 to 6</p>
+          <button class="printbtn" type="button">Print this plan</button>
+        </div>
+      </div>
+      <p class="lvgoal"><b>Goal</b> Children name beach things (sand, wave, shell, bucket, spade, crab) and say what we do with them.</p>
+      <ol class="lvsteps">
+        <li><h3>Before you press play</h3><ul><li>Show a cup and a spoon. Ask: who has been to the beach? What can we play with in the sand?</li></ul></li>
+        <li><h3>Pause and ask</h3><ul><li>What did they find on the sand?</li><li>What little animal walks on the sand?</li><li>What does Ian use to dig?</li></ul></li>
+        <li><h3>After the episode</h3><ul><li>Ask each child to name one thing from the beach and show it with their hands: a wave, a crab or digging.</li></ul></li>
+        <li><h3>Activity</h3><p><b>Beach moves.</b> Call out a beach word and everyone does the move: make waves with your arms, walk sideways like a crab, dig with a pretend spade, fill a pretend bucket.</p></li>
+      </ol>
+      <p><a href="ep/ian-s-beach-day.html" target="_blank" rel="noopener">Episode page: video, lesson plan &amp; worksheets</a> &middot; <a href="https://www.youtube.com/watch?v=1PeJfRYY7AU">Open the episode on YouTube</a></p>
+    </section>
+    <section class="lview" id="plan-14">
+      <div class="lvhead">
+        <img src="https://i.ytimg.com/vi/HKLPnlWnh2M/mqdefault.jpg" alt="" loading="lazy" width="320" height="180">
+        <div>
+          <span class="kicker">Lesson plan 14</span>
+          <h2>Ian&#x27;s Puddle Day</h2>
+          <p class="lvmeta">Weather &middot; 4 min &middot; ages 2 to 6</p>
+          <button class="printbtn" type="button">Print this plan</button>
+        </div>
+      </div>
+      <p class="lvgoal"><b>Goal</b> Children name rainy-day words (rain, umbrella, cloud, puddle, drip, mud) and wash their hands after playing in mud.</p>
+      <ol class="lvsteps">
+        <li><h3>Before you press play</h3><ul><li>Show an umbrella or point out of the window. Ask: what do we need when it rains?</li></ul></li>
+        <li><h3>Pause and ask</h3><ul><li>What is falling from the cloud?</li><li>What keeps Ian dry in the rain?</li><li>What do we do after we play in the mud?</li></ul></li>
+        <li><h3>After the episode</h3><ul><li>Act out a rainy day together: open an umbrella, jump in a puddle, then wash your hands.</li></ul></li>
+        <li><h3>Activity</h3><p><b>Drip drop.</b> Put a little water in a cup. Children take turns dripping water with a finger onto paper and counting the drips, then everyone washes and dries their hands.</p></li>
+      </ol>
+      <p><a href="ep/ian-s-puddle-day.html" target="_blank" rel="noopener">Episode page: video, lesson plan &amp; worksheets</a> &middot; <a href="https://www.youtube.com/watch?v=HKLPnlWnh2M">Open the episode on YouTube</a></p>
+    </section>
+    <section class="lview" id="plan-13">
+      <div class="lvhead">
+        <img src="https://i.ytimg.com/vi/Vm6jFMi0Dik/mqdefault.jpg" alt="" loading="lazy" width="320" height="180">
+        <div>
+          <span class="kicker">Lesson plan 13</span>
+          <h2>Ian&#x27;s Kite Day</h2>
+          <p class="lvmeta">Outdoors &middot; 4 min &middot; ages 2 to 6</p>
+          <button class="printbtn" type="button">Print this plan</button>
+        </div>
+      </div>
+      <p class="lvgoal"><b>Goal</b> Children name park things (slide, bench, grass, kite, ball) and practice taking turns when they play together.</p>
+      <ol class="lvsteps">
+        <li><h3>Before you press play</h3><ul><li>Show a ball. Ask: where do we play with a ball? What else can we do at the park?</li></ul></li>
+        <li><h3>Pause and ask</h3><ul><li>What toy goes up in the sky?</li><li>Where can Ian slide down?</li><li>How do we share the slide with friends?</li></ul></li>
+        <li><h3>After the episode</h3><ul><li>Ask each child to name one thing at the park they would like to play with and who they would share it with.</li></ul></li>
+        <li><h3>Activity</h3><p><b>Take turns.</b> Sit in a circle and roll a ball to a friend. Each child says the friend&#x27;s name and one park word (slide, bench, grass, kite, ball, run) before rolling it on.</p></li>
+      </ol>
+      <p><a href="ep/ian-s-kite-day.html" target="_blank" rel="noopener">Episode page: video, lesson plan &amp; worksheets</a> &middot; <a href="https://www.youtube.com/watch?v=Vm6jFMi0Dik">Open the episode on YouTube</a></p>
+    </section>
+    <section class="lview" id="plan-12">
+      <div class="lvhead">
+        <img src="https://i.ytimg.com/vi/VOuUg2IRKrk/mqdefault.jpg" alt="" loading="lazy" width="320" height="180">
+        <div>
+          <span class="kicker">Lesson plan 12</span>
+          <h2>Ian&#x27;s Toast and Jam</h2>
+          <p class="lvmeta">Food &middot; 4 min &middot; ages 2 to 6</p>
+          <button class="printbtn" type="button">Print this plan</button>
+        </div>
+      </div>
+      <p class="lvgoal"><b>Goal</b> Children name breakfast things (toast, cereal, spoon, bowl, cup, jam) and say thank you for their food.</p>
+      <ol class="lvsteps">
+        <li><h3>Before you press play</h3><ul><li>Show a spoon and a bowl. Ask: what do we eat with these? What did you have for breakfast today?</li></ul></li>
+        <li><h3>Pause and ask</h3><ul><li>What does Ian eat for breakfast?</li><li>What do we put cereal in?</li><li>What do we say when someone gives us food?</li></ul></li>
+        <li><h3>After the episode</h3><ul><li>Ask each child to name one breakfast thing from the episode and say thank you to a friend for it.</li></ul></li>
+        <li><h3>Activity</h3><p><b>Breakfast table.</b> Set out a cup, a bowl, a spoon and a plate (real or toy). Children take turns asking a friend for one thing by name, then say thank you when they get it.</p></li>
+      </ol>
+      <p><a href="ep/ian-s-toast-and-jam.html" target="_blank" rel="noopener">Episode page: video, lesson plan &amp; worksheets</a> &middot; <a href="https://www.youtube.com/watch?v=VOuUg2IRKrk">Open the episode on YouTube</a></p>
+    </section>
+    <section class="lview" id="plan-11">
+      <div class="lvhead">
+        <img src="https://i.ytimg.com/vi/omAcwqbfriE/mqdefault.jpg" alt="" loading="lazy" width="320" height="180">
+        <div>
+          <span class="kicker">Lesson plan 11</span>
+          <h2>Ian&#x27;s Red Shoes</h2>
+          <p class="lvmeta">Routines &middot; 3 min &middot; ages 2 to 6</p>
+          <button class="printbtn" type="button">Print this plan</button>
+        </div>
+      </div>
+      <p class="lvgoal"><b>Goal</b> Children name clothes (shirt, pants, socks, shoes, dress, button) and tell the order of getting dressed in the morning.</p>
+      <ol class="lvsteps">
+        <li><h3>Before you press play</h3><ul><li>Show a sock or a shoe. Ask: what is this? What do you put on in the morning?</li></ul></li>
+        <li><h3>Pause and ask</h3><ul><li>What color is Ian&#x27;s shirt?</li><li>What goes on Ian&#x27;s feet before his shoes?</li><li>What color are Ian&#x27;s shoes?</li></ul></li>
+        <li><h3>After the episode</h3><ul><li>Ask each child to name one thing they are wearing today and point to it.</li></ul></li>
+        <li><h3>Activity</h3><p><b>Getting-dressed order.</b> Put a shirt, pants, a pair of socks and shoes from the dress-up box or lost-and-found in the middle. Children take turns picking one item, saying its name, and laying it on the floor in getting-dressed order: shirt, pants, socks, shoes.</p></li>
+      </ol>
+      <p><a href="ep/ian-s-red-shoes.html" target="_blank" rel="noopener">Episode page: video, lesson plan &amp; worksheets</a> &middot; <a href="https://www.youtube.com/watch?v=omAcwqbfriE">Open the episode on YouTube</a></p>
+    </section>
+    <section class="lview" id="plan-10">
+      <div class="lvhead">
+        <img src="https://i.ytimg.com/vi/LZlH-ahGnH0/mqdefault.jpg" alt="" loading="lazy" width="320" height="180">
+        <div>
+          <span class="kicker">Lesson plan 10</span>
+          <h2>Ian&#x27;s Bubble Bath</h2>
+          <p class="lvmeta">Routines &middot; 4 min &middot; ages 2 to 6</p>
+          <button class="printbtn" type="button">Print this plan</button>
+        </div>
+      </div>
+      <p class="lvgoal"><b>Goal</b> Children name bath-time things (tub, bubbles, duck, soap, splash, towel) and tell the steps of a calm bath: wash, rinse, dry and get cozy.</p>
+      <ol class="lvsteps">
+        <li><h3>Before you press play</h3><ul><li>Show a towel or a bar of soap. Ask: where do we use this? What do you do at bath time?</li></ul></li>
+        <li><h3>Pause and ask</h3><ul><li>What is in the tub with Ian?</li><li>What do we use to get clean?</li><li>What does Ian wrap up in after the bath?</li></ul></li>
+        <li><h3>After the episode</h3><ul><li>Act out the bath steps together without water: get in the tub, wash with soap, splash, dry with a towel, then cuddle up.</li></ul></li>
+        <li><h3>Activity</h3><p><b>Bath-time order.</b> Lay out a towel, a bar of soap, a cup and a toy duck or a duck drawn on paper. Children take turns picking one thing, naming it, and putting all four in bath order: get in, wash, play, dry.</p></li>
+      </ol>
+      <p><a href="ep/ian-s-bubble-bath.html" target="_blank" rel="noopener">Episode page: video, lesson plan &amp; worksheets</a> &middot; <a href="https://www.youtube.com/watch?v=LZlH-ahGnH0">Open the episode on YouTube</a></p>
+    </section>
+    <section class="lview" id="plan-9">
+      <div class="lvhead">
+        <img src="https://i.ytimg.com/vi/4j1E2-drJls/mqdefault.jpg" alt="" loading="lazy" width="320" height="180">
+        <div>
+          <span class="kicker">Lesson plan 9</span>
+          <h2>Ian&#x27;s Supermarket Trip</h2>
+          <p class="lvmeta">Food &middot; 9 min &middot; ages 2 to 6</p>
+          <button class="printbtn" type="button">Print this plan</button>
+        </div>
+      </div>
+      <p class="lvgoal"><b>Goal</b> Children name supermarket foods like apple, banana, orange, bread, milk, egg and juice, and say where we put them: in the cart and in the bag.</p>
+      <ol class="lvsteps">
+        <li><h3>Before you press play</h3><ul><li>Show a shopping bag. Ask: what do we buy at the supermarket? What do we put the food in?</li></ul></li>
+        <li><h3>Pause and ask</h3><ul><li>What is Ian sitting in?</li><li>Can you name a fruit you see?</li><li>What do we put in the bag?</li></ul></li>
+        <li><h3>After the episode</h3><ul><li>Ask each child to name one food from the episode they would put in the cart.</li></ul></li>
+        <li><h3>Activity</h3><p><b>Pretend shop.</b> Set out play food or food pictures drawn on paper, a basket and a bag. Children take turns as the shopper: they ask for two foods by name, put them in the basket, then pack the bag.</p></li>
+      </ol>
+      <p><a href="ep/ian-s-supermarket-trip.html" target="_blank" rel="noopener">Episode page: video, lesson plan &amp; worksheets</a> &middot; <a href="https://www.youtube.com/watch?v=4j1E2-drJls">Open the episode on YouTube</a></p>
+    </section>
+    <section class="lview" id="plan-8">
+      <div class="lvhead">
+        <img src="https://i.ytimg.com/vi/6GWbhQzhfSY/mqdefault.jpg" alt="" loading="lazy" width="320" height="180">
+        <div>
+          <span class="kicker">Lesson plan 8</span>
+          <h2>Ian&#x27;s New Year Countdown</h2>
+          <p class="lvmeta">Numbers &middot; 9 min &middot; ages 2 to 6</p>
+          <button class="printbtn" type="button">Print this plan</button>
+        </div>
+      </div>
+      <p class="lvgoal"><b>Goal</b> Children count objects from 6 to 10 and count down together from 10 to 1.</p>
+      <ol class="lvsteps">
+        <li><h3>Before you press play</h3><ul><li>Hold up all ten fingers and count to ten together. Then ask: who can count backwards?</li></ul></li>
+        <li><h3>Pause and ask</h3><ul><li>How many stars can you see?</li><li>What number comes after 7?</li><li>Can you count down with Ian from 10?</li></ul></li>
+        <li><h3>After the episode</h3><ul><li>Count down from 10 to 1 together, then everyone jumps and says &quot;Happy New Year!&quot;</li></ul></li>
+        <li><h3>Activity</h3><p><b>Star count.</b> Give each child ten blocks, buttons or paper stars. Call out a number from 6 to 10; children count out that many, then put them back one at a time while counting down to 1.</p></li>
+      </ol>
+      <p><a href="ep/ian-s-new-year-countdown.html" target="_blank" rel="noopener">Episode page: video, lesson plan &amp; worksheets</a> &middot; <a href="https://www.youtube.com/watch?v=6GWbhQzhfSY">Open the episode on YouTube</a></p>
+    </section>
+    <section class="lview" id="plan-7">
+      <div class="lvhead">
+        <img src="https://i.ytimg.com/vi/TAyFj_YT8KM/mqdefault.jpg" alt="" loading="lazy" width="320" height="180">
+        <div>
+          <span class="kicker">Lesson plan 7</span>
+          <h2>Ian&#x27;s Christmas Eve</h2>
+          <p class="lvmeta">Holidays &middot; 11 min &middot; ages 2 to 6</p>
+          <button class="printbtn" type="button">Print this plan</button>
+        </div>
+      </div>
+      <p class="lvgoal"><b>Goal</b> Children name Christmas things like a tree, star, bell, lights, present, ribbon and bow, and say what we do with them.</p>
+      <ol class="lvsteps">
+        <li><h3>Before you press play</h3><ul><li>Show a small wrapped box or a piece of ribbon. Ask: what is this? When do people give presents?</li></ul></li>
+        <li><h3>Pause and ask</h3><ul><li>What is Ian putting on the tree?</li><li>Can you find a star or a bell?</li><li>What do we use to wrap a present?</li></ul></li>
+        <li><h3>After the episode</h3><ul><li>Ask each child to name one thing from the episode they would put on a Christmas tree.</li></ul></li>
+        <li><h3>Activity</h3><p><b>Wrap a present.</b> Give each pair of children a small box or block, a sheet of scrap paper and a piece of string. They wrap it together, tie a bow, and say each step out loud: box, paper, string, bow.</p></li>
+      </ol>
+      <p><a href="ep/ian-s-christmas-eve.html" target="_blank" rel="noopener">Episode page: video, lesson plan &amp; worksheets</a> &middot; <a href="https://www.youtube.com/watch?v=TAyFj_YT8KM">Open the episode on YouTube</a></p>
+    </section>
+    <section class="lview" id="plan-6">
+      <div class="lvhead">
+        <img src="https://i.ytimg.com/vi/g-E2RaXlU0s/mqdefault.jpg" alt="" loading="lazy" width="320" height="180">
+        <div>
+          <span class="kicker">Lesson plan 6</span>
+          <h2>Ian&#x27;s Snowy Day</h2>
+          <p class="lvmeta">Weather &middot; ages 2 to 6</p>
+          <button class="printbtn" type="button">Print this plan</button>
+        </div>
+      </div>
+      <p class="lvgoal"><b>Goal</b> Children name winter clothes (hat, scarf, gloves, boots, coat) and say why we wear them when it is cold.</p>
+      <ol class="lvsteps">
+        <li><h3>Before you press play</h3><ul><li>Show a hat, a scarf or a glove. Ask: when do we wear this? Is it for a hot day or a cold day?</li></ul></li>
+        <li><h3>Pause and ask</h3><ul><li>What is falling outside the window?</li><li>What does Ian put on to stay warm?</li><li>What did they make with the snow?</li></ul></li>
+        <li><h3>After the episode</h3><ul><li>Ask each child to name one thing Ian wore in the snow and point to where it goes on the body.</li></ul></li>
+        <li><h3>Activity</h3><p><b>Dress for snow.</b> Put a pile of hats, scarves, gloves and coats from the dress-up box or lost-and-found in the middle. Children take turns putting on one item and saying its name, then the class counts how many items the child is wearing.</p></li>
+      </ol>
+      <p><a href="ep/ian-s-snowy-day.html" target="_blank" rel="noopener">Episode page: video, lesson plan &amp; worksheets</a> &middot; <a href="https://www.youtube.com/watch?v=g-E2RaXlU0s">Open the episode on YouTube</a></p>
+    </section>
+    <section class="lview" id="plan-5">
+      <div class="lvhead">
+        <img src="https://i.ytimg.com/vi/5Cwxl4TWipE/mqdefault.jpg" alt="" loading="lazy" width="320" height="180">
+        <div>
+          <span class="kicker">Lesson plan 5</span>
+          <h2>Ian&#x27;s Color Day</h2>
+          <p class="lvmeta">Colors &middot; ages 2 to 6</p>
+          <button class="printbtn" type="button">Print this plan</button>
+        </div>
+      </div>
+      <p class="lvgoal"><b>Goal</b> Children name six colors: red, blue, yellow, orange, green and purple.</p>
+      <ol class="lvsteps">
+        <li><h3>Before you press play</h3><ul><li>Hold up a red, a blue and a yellow crayon. Ask: who knows these colors?</li></ul></li>
+        <li><h3>Pause and ask</h3><ul><li>What color is that?</li><li>Can you find something in our room that is the same color?</li><li>What is your favourite color so far?</li></ul></li>
+        <li><h3>After the episode</h3><ul><li>Ask each child to name one color from the episode and point to something that color.</li></ul></li>
+        <li><h3>Activity</h3><p><b>Color sort.</b> Put a pile of crayons, blocks or paper scraps in the middle. Children sort them into six groups, one for each color, and name each group together.</p></li>
+      </ol>
+      <p><a href="ep/ian-s-color-day.html" target="_blank" rel="noopener">Episode page: video, lesson plan &amp; worksheets</a> &middot; <a href="https://www.youtube.com/watch?v=5Cwxl4TWipE">Open the episode on YouTube</a></p>
+    </section>
+    <section class="lview" id="plan-4">
+      <div class="lvhead">
+        <img src="https://i.ytimg.com/vi/_5Jwth51cnc/mqdefault.jpg" alt="" loading="lazy" width="320" height="180">
+        <div>
+          <span class="kicker">Lesson plan 4</span>
+          <h2>Ian&#x27;s Number Walk</h2>
+          <p class="lvmeta">Numbers &middot; 8 min &middot; ages 2 to 6</p>
+          <button class="printbtn" type="button">Print this plan</button>
+        </div>
+      </div>
+      <p class="lvgoal"><b>Goal</b> Children count objects from 1 to 5, one number for each object.</p>
+      <ol class="lvsteps">
+        <li><h3>Before you press play</h3><ul><li>Hold up your fingers one at a time and count to five together.</li></ul></li>
+        <li><h3>Pause and ask</h3><ul><li>How many can you see?</li><li>Can you count with Ian on your fingers?</li><li>What number comes after 3?</li></ul></li>
+        <li><h3>After the episode</h3><ul><li>Line up five toys and count them together. Take one away and count again.</li></ul></li>
+        <li><h3>Activity</h3><p><b>Counting walk.</b> Walk around the playground and collect five leaves, stones or sticks each. Sit in a circle and count them out loud together.</p></li>
+      </ol>
+      <p><a href="ep/number-walk.html" target="_blank" rel="noopener">Episode page: video, lesson plan &amp; worksheets</a> &middot; <a href="https://www.youtube.com/watch?v=_5Jwth51cnc">Open the episode on YouTube</a></p>
+    </section>
+    <section class="lview" id="plan-3">
+      <div class="lvhead">
+        <img src="https://i.ytimg.com/vi/E2k4atUZDsg/mqdefault.jpg" alt="" loading="lazy" width="320" height="180">
+        <div>
+          <span class="kicker">Lesson plan 3</span>
+          <h2>Ian&#x27;s Shape Hunt</h2>
+          <p class="lvmeta">Shapes &middot; 9 min &middot; ages 2 to 6</p>
+          <button class="printbtn" type="button">Print this plan</button>
+        </div>
+      </div>
+      <p class="lvgoal"><b>Goal</b> Children recognise and name a circle, a square and a triangle.</p>
+      <ol class="lvsteps">
+        <li><h3>Before you press play</h3><ul><li>Draw a circle, a square and a triangle on the board. Ask: do you know these shapes?</li></ul></li>
+        <li><h3>Pause and ask</h3><ul><li>What shape is that?</li><li>How many corners does a triangle have?</li><li>Can you see that shape in our room?</li></ul></li>
+        <li><h3>After the episode</h3><ul><li>Ask: which shape has no corners? Which one has four?</li></ul></li>
+        <li><h3>Activity</h3><p><b>Classroom shape hunt.</b> Draw one big shape on each of three sheets of paper. Children find objects in the room and place them on the matching sheet.</p></li>
+      </ol>
+      <p><a href="ep/shape-hunt.html" target="_blank" rel="noopener">Episode page: video, lesson plan &amp; worksheets</a> &middot; <a href="https://www.youtube.com/watch?v=E2k4atUZDsg">Open the episode on YouTube</a></p>
+    </section>
+    <section class="lview" id="plan-2">
+      <div class="lvhead">
+        <img src="https://i.ytimg.com/vi/oUq2iLSBxUU/mqdefault.jpg" alt="" loading="lazy" width="320" height="180">
+        <div>
+          <span class="kicker">Lesson plan 2</span>
+          <h2>Ian&#x27;s Little Garden</h2>
+          <p class="lvmeta">Plants &middot; 9 min &middot; ages 2 to 6</p>
+          <button class="printbtn" type="button">Print this plan</button>
+        </div>
+      </div>
+      <p class="lvgoal"><b>Goal</b> Children tell the order: seed, soil, water, sun, plant.</p>
+      <ol class="lvsteps">
+        <li><h3>Before you press play</h3><ul><li>Show a real seed. Ask: what do you think will grow from this?</li></ul></li>
+        <li><h3>Pause and ask</h3><ul><li>What does a plant need to grow?</li><li>What did Ian do to help?</li><li>What grows from a seed?</li></ul></li>
+        <li><h3>After the episode</h3><ul><li>Ask the children to tell the steps back in order, using their hands to show the plant growing.</li></ul></li>
+        <li><h3>Activity</h3><p><b>Cup garden.</b> Each child puts a bean seed on wet cotton in a clear cup by the window. Check it every morning and talk about what changed.</p></li>
+      </ol>
+      <p><a href="ep/little-garden.html" target="_blank" rel="noopener">Episode page: video, lesson plan &amp; worksheets</a> &middot; <a href="https://www.youtube.com/watch?v=oUq2iLSBxUU">Open the episode on YouTube</a></p>
+    </section>
+    <section class="lview" id="plan-1">
+      <div class="lvhead">
+        <img src="https://i.ytimg.com/vi/baG8fJsSXFg/mqdefault.jpg" alt="" loading="lazy" width="320" height="180">
+        <div>
+          <span class="kicker">Lesson plan 1</span>
+          <h2>Ian&#x27;s Zoo Day</h2>
+          <p class="lvmeta">Animals &middot; 15 min &middot; ages 2 to 6</p>
+          <button class="printbtn" type="button">Print this plan</button>
+        </div>
+      </div>
+      <p class="lvgoal"><b>Goal</b> Children name common zoo animals and say one thing about each.</p>
+      <ol class="lvsteps">
+        <li><h3>Before you press play</h3><ul><li>Ask: who has been to a zoo? Which animals live there?</li></ul></li>
+        <li><h3>Pause and ask</h3><ul><li>Which animal is that?</li><li>What sound does it make?</li><li>Is it big or small?</li></ul></li>
+        <li><h3>After the episode</h3><ul><li>Ask each child: which animal was your favourite, and why?</li></ul></li>
+        <li><h3>Activity</h3><p><b>Animal walk.</b> Call out an animal from the episode and let the children move like it: stomp, hop, waddle or swing. No materials needed.</p></li>
+      </ol>
+      <p><a href="ep/zoo-day.html" target="_blank" rel="noopener">Episode page: video, lesson plan &amp; worksheets</a> &middot; <a href="https://www.youtube.com/watch?v=baG8fJsSXFg">Open the episode on YouTube</a></p>
+    </section>
 </main>
 <footer>
   <div class="wrap">
@@ -837,20 +1057,29 @@ html { scroll-padding-top: 7.5rem; }
 
 <script>
 (() => {
-  const btns = document.querySelectorAll('.filters button');
-  btns.forEach((b) => b.addEventListener('click', () => {
-    btns.forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
-    document.querySelectorAll('.lplan').forEach((p) => { p.hidden = b.dataset.f !== 'all' && p.dataset.topic !== b.dataset.f; });
-  }));
-  if (location.hash) { const p = document.querySelector(location.hash); if (p && p.tagName === 'DETAILS') p.open = true; }
-  document.querySelectorAll('.printbtn').forEach((b) => b.addEventListener('click', () => {
-    const plan = document.getElementById(b.dataset.plan);
-    plan.open = true;
-    document.body.classList.add('print-one'); plan.classList.add('printing');
-    const done = () => { document.body.classList.remove('print-one'); plan.classList.remove('printing'); window.removeEventListener('afterprint', done); };
-    window.addEventListener('afterprint', done);
-    window.print();
-  }));
+  const main = document.querySelector('.lwrap');
+  const grid = document.querySelector('.pickgrid');
+  const topic = document.querySelector('.topicpick select');
+  const route = (first) => {
+    const id = decodeURIComponent(location.hash.slice(1));
+    const el = id && document.getElementById(id);
+    const plan = el && el.closest('.lview');
+    document.querySelectorAll('.lview.open').forEach((s) => s.classList.remove('open'));
+    main.classList.toggle('one', !!plan);
+    if (plan) plan.classList.add('open');
+    if (plan || !first) window.scrollTo({ top: 0, behavior: 'instant' });
+  };
+  document.querySelector('.morebtn').addEventListener('click', () => {
+    grid.classList.add('all');
+    grid.querySelectorAll('.pick')[8].focus();
+  });
+  topic.addEventListener('change', () => {
+    grid.classList.toggle('all', !!topic.value);
+    grid.querySelectorAll('.pick').forEach((p) => { p.hidden = !!topic.value && p.dataset.topic !== topic.value; });
+  });
+  document.querySelectorAll('.printbtn').forEach((b) => b.addEventListener('click', () => window.print()));
+  window.addEventListener('hashchange', () => route(false));
+  route(true);
   document.querySelectorAll('a[href^="http"]').forEach((a) => { if (a.host !== location.host) { a.target = '_blank'; a.rel = 'noopener'; } });
 })();
 </script>
