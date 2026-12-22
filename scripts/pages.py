@@ -59,6 +59,11 @@ def avail(topic):
                                   and (ROOT / f"{PREFIX[l]}ep/{topic['episode']}.html").exists()]
 
 
+def esc(s):
+    """Some texts already hold codes such as &rsquo;: never escape them twice."""
+    return html.escape(html.unescape(s))
+
+
 def rd(p):
     return (ROOT / p).read_text(encoding="utf-8")
 
@@ -95,13 +100,13 @@ def build_page(topic, lang):
     base = rd(base_file)
     head, rest = base.split("<main", 1)
     after = rest.split("</main>", 1)[1]
-    head = re.sub(r"<title>.*?</title>", f"<title>{html.escape(d['title'])}</title>", head, flags=re.S)
-    head = re.sub(r'<meta name="description"[^>]*>', f'<meta name="description" content="{html.escape(d["desc"])}">', head)
+    head = re.sub(r"<title>.*?</title>", f"<title>{esc(d['title'])}</title>", head, flags=re.S)
+    head = re.sub(r'<meta name="description"[^>]*>', f'<meta name="description" content="{esc(d["desc"])}">', head)
     me = url(lang, d["slug"])
     head = re.sub(r'<link rel="canonical"[^>]*>', f'<link rel="canonical" href="{me}">', head)
     head = re.sub(r'<meta property="og:url"[^>]*>', f'<meta property="og:url" content="{me}">', head)
-    head = re.sub(r'<meta property="og:title"[^>]*>', f'<meta property="og:title" content="{html.escape(d["title"])}">', head)
-    head = re.sub(r'<meta property="og:description"[^>]*>', f'<meta property="og:description" content="{html.escape(d["desc"])}">', head)
+    head = re.sub(r'<meta property="og:title"[^>]*>', f'<meta property="og:title" content="{esc(d["title"])}">', head)
+    head = re.sub(r'<meta property="og:description"[^>]*>', f'<meta property="og:description" content="{esc(d["desc"])}">', head)
     head = re.sub(r'<meta property="og:type"[^>]*>', '<meta property="og:type" content="article">', head)
     head = re.sub(r'<link rel="alternate" hreflang[^>]*>\s*', "", head)
     alts = "".join(f'<link rel="alternate" hreflang="{l}" href="{url(l, topic[l]["slug"])}">' for l in avail(topic))
@@ -151,21 +156,21 @@ def build_page(topic, lang):
     li = lambda xs: "<ul>" + "".join(f"<li>{x}</li>" for x in xs) + "</ul>"
     ol = lambda xs: "<ol>" + "".join(f"<li>{x}</li>" for x in xs) + "</ol>"
     home = f"/{PREFIX[lang]}"
-    answer = f'<p class="lead">{html.escape(d["answer"])}</p>\n  ' if d.get("answer") else ""
+    answer = f'<p class="lead">{esc(d["answer"])}</p>\n  ' if d.get("answer") else ""
     fact = ""
     if d.get("fact") and d.get("fact_src"):
-        fact = (f'\n  <p style="margin-top:8px">{html.escape(d["fact"])} '
-                f'({t["src"]}: <a href="{html.escape(d["fact_src"]["url"])}" rel="noopener">{html.escape(d["fact_src"]["name"])}</a>)</p>')
+        fact = (f'\n  <p style="margin-top:8px">{esc(d["fact"])} '
+                f'({t["src"]}: <a href="{esc(d["fact_src"]["url"])}" rel="noopener">{esc(d["fact_src"]["name"])}</a>)</p>')
     upd = topic.get("geo") or topic.get("live_from", "")
     fact += f'\n  <p style="margin-top:6px;font-size:.85em;opacity:.75">{t["upd"]}: {upd}</p>' if upd else ""
     faq = ""
     if d.get("faq"):
         faq = (f'<section class="sbox"><h2>{t["faq"]}</h2>' +
-               "".join(f"<h3>{html.escape(q)}</h3><p>{html.escape(a)}</p>" for q, a in d["faq"]) + "</section>")
+               "".join(f"<h3>{esc(q)}</h3><p>{esc(a)}</p>" for q, a in d["faq"]) + "</section>")
     main = f'''<main class="wrap xpage">
-  <p class="crumbs"><a href="{home}">{t["home"]}</a> › {html.escape(d["topic"])}</p>
+  <p class="crumbs"><a href="{home}">{t["home"]}</a> › {esc(d["topic"])}</p>
   <span class="badge-free">{t["free"]}</span>
-  <h1>{html.escape(d["h1"])}</h1>
+  <h1>{esc(d["h1"])}</h1>
   {answer}<p class="lead"><b>{t["learns"]}</b> {d["learns"]}</p>{fact}
   <p style="margin-top:10px"><span class="badge-free">{t["age"]}</span> <span class="badge-free" style="background:var(--sun);color:var(--ink)">{t["mins"]}</span></p>
   <section class="sbox"><span class="kicker">{t["kicker"]}</span><h2><a href="{FW[lang]}">{t["words"]}</a></h2>{li(d["words"])}</section>
@@ -173,7 +178,7 @@ def build_page(topic, lang):
   <section class="sbox"><h2>{t["play"]}</h2>{ol(d["steps"])}</section>
   <section class="sbox"><h2>{t["ease"]}</h2>{li(d["easy"])}</section>
   <section class="sbox"><h2>{t["watch"]}</h2>
-    <div class="player"><iframe src="https://www.youtube-nocookie.com/embed/{topic["ytid"]}?rel=0" title="{html.escape(topic["ep_title"])}" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+    <div class="player"><iframe src="https://www.youtube-nocookie.com/embed/{topic["ytid"]}?rel=0" title="{esc(topic["ep_title"])}" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
     <p style="margin-top:10px"><a href="https://www.youtube.com/watch?v={topic["ytid"]}">{t["watchlink"]}</a></p></section>
   {acts}
   {faq}

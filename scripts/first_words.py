@@ -79,7 +79,7 @@ T = langs.ui("first_words", T)
 
 
 def esc(s):
-    return html.escape(s, quote=True)
+    return html.escape(html.unescape(s), quote=True)
 
 
 def clean(w):

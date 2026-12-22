@@ -60,7 +60,7 @@ for _l in langs.SHOWN:  # the translated languages: the same words, from the fil
 
 
 def esc(s):
-    return html.escape(s, quote=True)
+    return html.escape(html.unescape(s), quote=True)
 
 
 def today():
@@ -119,6 +119,168 @@ def guides_for():
     return [g for g in gs if (ROOT / "guides" / (g["en"]["slug"] + ".html")).exists()]
 
 
+# The 16 topics of the lesson plans, in every language of the site (list page, 22 Dec 2026)
+GROUPS = {
+ "en": {
+  "Animals": "Animals",
+  "Art": "Art",
+  "Colors": "Colors",
+  "Feelings": "Feelings",
+  "Food": "Food",
+  "Health": "Health",
+  "Holidays": "Holidays",
+  "Music": "Music",
+  "Numbers": "Numbers",
+  "Outdoors": "Outdoors",
+  "Plants": "Plants",
+  "Routines": "Routines",
+  "Shapes": "Shapes",
+  "Toys": "Toys",
+  "Vehicles": "Vehicles",
+  "Weather": "Weather"
+ },
+ "es": {
+  "Animals": "Animales",
+  "Art": "Dibujo",
+  "Colors": "Colores",
+  "Feelings": "Emociones",
+  "Food": "Comida",
+  "Health": "Salud",
+  "Holidays": "Fiestas",
+  "Music": "Música",
+  "Numbers": "Números",
+  "Outdoors": "Al aire libre",
+  "Plants": "Plantas",
+  "Routines": "Rutinas",
+  "Shapes": "Formas",
+  "Toys": "Juguetes",
+  "Vehicles": "Vehículos",
+  "Weather": "El tiempo"
+ },
+ "pt": {
+  "Animals": "Animais",
+  "Art": "Desenho",
+  "Colors": "Cores",
+  "Feelings": "Emoções",
+  "Food": "Comida",
+  "Health": "Saúde",
+  "Holidays": "Festas",
+  "Music": "Música",
+  "Numbers": "Números",
+  "Outdoors": "Ao ar livre",
+  "Plants": "Plantas",
+  "Routines": "Rotinas",
+  "Shapes": "Formas",
+  "Toys": "Brinquedos",
+  "Vehicles": "Veículos",
+  "Weather": "O tempo"
+ },
+ "fr": {
+  "Animals": "Animaux",
+  "Art": "Dessin",
+  "Colors": "Couleurs",
+  "Feelings": "Émotions",
+  "Food": "Nourriture",
+  "Health": "Santé",
+  "Holidays": "Fêtes",
+  "Music": "Musique",
+  "Numbers": "Nombres",
+  "Outdoors": "En plein air",
+  "Plants": "Plantes",
+  "Routines": "Routines",
+  "Shapes": "Formes",
+  "Toys": "Jouets",
+  "Vehicles": "Véhicules",
+  "Weather": "Météo"
+ },
+ "de": {
+  "Animals": "Tiere",
+  "Art": "Malen",
+  "Colors": "Farben",
+  "Feelings": "Gefühle",
+  "Food": "Essen",
+  "Health": "Gesundheit",
+  "Holidays": "Feste",
+  "Music": "Musik",
+  "Numbers": "Zahlen",
+  "Outdoors": "Draußen",
+  "Plants": "Pflanzen",
+  "Routines": "Alltag",
+  "Shapes": "Formen",
+  "Toys": "Spielzeug",
+  "Vehicles": "Fahrzeuge",
+  "Weather": "Wetter"
+ },
+ "it": {
+  "Animals": "Animali",
+  "Art": "Disegno",
+  "Colors": "Colori",
+  "Feelings": "Emozioni",
+  "Food": "Cibo",
+  "Health": "Salute",
+  "Holidays": "Feste",
+  "Music": "Musica",
+  "Numbers": "Numeri",
+  "Outdoors": "All'aperto",
+  "Plants": "Piante",
+  "Routines": "Routine",
+  "Shapes": "Forme",
+  "Toys": "Giocattoli",
+  "Vehicles": "Veicoli",
+  "Weather": "Il tempo"
+ }
+}
+QUESTIONS = {"en": "Questions parents ask", "es": "Preguntas de los padres", "pt": "Perguntas dos pais", "fr": "Questions de parents", "de": "Fragen von Eltern", "it": "Domande dei genitori"}
+HUB_CSS = """<!--X:HUBCSS--><style>
+.hub { background: #fff; border: 2px solid var(--line); border-radius: 18px; margin-top: 10px; padding: 0 18px; }
+.hub > summary { cursor: pointer; font-family: var(--display); font-weight: 800; font-size: 21px; min-height: 58px; padding: 8px 0; display: flex; align-items: center; justify-content: space-between; gap: 12px; list-style: none; }
+.hub > summary::-webkit-details-marker { display: none; }
+.hub > summary span { margin-left: auto; font-family: var(--body, inherit); font-weight: 400; font-size: 15px; color: var(--ink-soft); }
+.hub > summary::after { content: "+"; font-size: 26px; line-height: 1; }
+.hub[open] > summary::after { content: "\\2212"; }
+.lead + .hub { margin-top: 22px; }
+.hub ul { list-style: none; margin: 0 0 14px; padding: 0; }
+.hub li a { display: block; padding: 10px 0; border-top: 2px solid var(--line); color: var(--ink); font-weight: 700; text-decoration: none; }
+.hub li a:hover { text-decoration: underline; }
+</style><!--/X:HUBCSS-->"""
+
+
+# Activities made from a long mix of episodes: a mix has no lesson plan of its own
+MIX = {"teddy-bear-hospital-activity-for-preschoolers": "Health", "daily-routines-activities-for-kids": "Routines",
+       "cleaning-up-vocabulary-activity-for-toddlers": "Routines"}
+
+
+def lesson_topics():
+    """YouTube id -> topic of its lesson plan."""
+    import lessons
+    try:
+        return {l["youtube_id"]: l["topic"] for l in lessons.parse((ROOT / "data" / "lessons.csv").read_text(encoding="utf-8"))}
+    except Exception:
+        return {}
+
+
+def hub_boxes(lang, topics):
+    """Closed boxes: one per topic, then the word lists, then the questions parents ask (guides)."""
+    names, by, groups = GROUPS.get(lang) or GROUPS["en"], lesson_topics(), {}
+    for tp in topics:
+        k = by.get(tp["ytid"]) or MIX.get(tp["id"])
+        groups.setdefault(names.get(k) or tp[lang]["topic"], []).append((play_path(lang, tp), tp[lang]["h1"]))
+    gdir, eps = langs.guides_dir(lang), {tp["episode"] for tp in topics}
+    gds = [(f"/{gdir}/{g[lang]['slug']}.html", g[lang]["h1"]) for g in guides_for()
+           if isinstance(g.get(lang), dict) and g.get("episode") in eps and (ROOT / gdir / (g[lang]["slug"] + ".html")).exists()]
+
+    def box(name, links, first=""):
+        li = first + "".join(f'<li><a href="{path}">{esc(h1)}</a></li>' for path, h1 in links)
+        return f'<details class="hub"><summary>{esc(name)}<span>{li.count("<li>")}</span></summary><ul>{li}</ul></details>\n  '
+    out = "".join(box(n, groups[n]) for n in sorted(groups))
+    words = [(path, h1) for _, path, h1 in word_pages(lang)]
+    if words:
+        out += box(WORDS_H[lang], words, FW_LI.get(lang, ""))
+    if gds:
+        out += box(QUESTIONS.get(lang) or QUESTIONS["en"], gds)
+    return out
+
+
 def build_hub(lang, topics):
     """The list page, made from a real activity page so it looks like the rest of the site."""
     t = T[lang]
@@ -148,22 +310,8 @@ def build_hub(lang, topics):
         for l in LIVE) + "</div><!--/X:LANG-->"
     head = re.sub(r"<!--X:LANG-->.*?<!--/X:LANG-->", lambda m: bar, head, flags=re.S)
     head = head.replace(' aria-current="page"', "")  # this page is not in the top menu
-    groups = {}
-    for tp in topics:
-        groups.setdefault(tp[lang]["topic"], []).append(tp)
-    gds = guides_for()
-    gdir = langs.guides_dir(lang)
-    gds = [g for g in gds if isinstance(g.get(lang), dict) and (ROOT / gdir / (g[lang]["slug"] + ".html")).exists()]
-    boxes = "".join(
-        f'<section class="sbox"><h2>{esc(name)}</h2><ul>' + "".join(
-            f'<li><a href="{play_path(lang, tp)}">{esc(tp[lang]["h1"])}</a></li>' for tp in tps) + "".join(
-            f'<li><a href="/{gdir}/{g[lang]["slug"]}.html">{esc(g[lang]["h1"])}</a></li>'
-            for g in gds if g.get("episode") and g["episode"] in {tp["episode"] for tp in tps}) + "</ul></section>\n  "
-        for name, tps in groups.items())
-    words = word_pages(lang)
-    if words:
-        boxes = (f'<section class="sbox"><h2>{WORDS_H[lang]}</h2><ul>'
-                 + FW_LI.get(lang, "") + "".join(f'<li><a href="{path}">{esc(h1)}</a></li>' for _, path, h1 in words) + "</ul></section>\n  ") + boxes
+    boxes = hub_boxes(lang, topics)
+    head = re.sub(r"<!--X:HUBCSS-->.*?<!--/X:HUBCSS-->", "", head, flags=re.S).replace("</head>", HUB_CSS + "</head>", 1)
     sm = re.search(r'<section class="signup noprint">.*?</section>', base, re.S)
     main = f'''<main class="wrap xpage">
   <p class="crumbs"><a href="/{PREFIX[lang]}">{t["home"]}</a> › {t["hub"]}</p>

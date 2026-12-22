@@ -66,14 +66,14 @@ L10N = {
 NAV = {"en": dict(eps="Episodes", plans="Lesson plans", shop="Shop", free="Free printables", free_s="Free", contact="Contact"),
        "es": dict(eps="Episodios", plans="Planes de clase", shop="Tienda", free="Hojas gratis", free_s="Gratis", contact="Contacto"),
        "pt": dict(eps="Episódios", plans="Planos de aula", shop="Loja", free="Folhas grátis", free_s="Grátis", contact="Contato")}
-SIGNUP_T = {"en": dict(h="Get a free printable page every week", ph="Your email", btn="Send me free pages",
-                       small="Free. One short email a week with a new episode and a printable page. Unsubscribe anytime.",
+SIGNUP_T = {"en": dict(h="Get our new free printables", ph="Your email", btn="Send me free pages",
+                       small="Free. A short email when there is something new. Unsubscribe anytime.",
                        ok="Thank you! You are on the list. Here is the free teacher pack to start:"),
-            "es": dict(h="Recibe una hoja gratis cada semana", ph="Tu email", btn="Quiero hojas gratis",
-                       small="Gratis. Un email corto por semana. Puedes darte de baja cuando quieras.",
+            "es": dict(h="Recibe nuestras hojas gratis nuevas", ph="Tu email", btn="Quiero hojas gratis",
+                       small="Gratis. Un email corto cuando haya algo nuevo. Puedes darte de baja cuando quieras.",
                        ok="¡Gracias! Ya estás en la lista. Aquí tienes el pack gratis para empezar:"),
-            "pt": dict(h="Receba uma folha grátis toda semana", ph="Seu email", btn="Quero folhas grátis",
-                       small="Grátis. Um email curto por semana. Cancele quando quiser.",
+            "pt": dict(h="Receba nossas novas folhas grátis", ph="Seu email", btn="Quero folhas grátis",
+                       small="Grátis. Um email curto quando houver novidade. Cancele quando quiser.",
                        ok="Obrigado! Você está na lista. Aqui está o pacote grátis para começar:")}
 L10N = langs.ui("extras", L10N)
 NAV = langs.ui("extras_nav", NAV)
@@ -130,7 +130,7 @@ CSS = """
 .xpage .sbox { background: #fff; border: 3px solid var(--line); border-radius: 20px; padding: 20px 22px; margin-top: 22px; }
 .xpage .sbox h2 { font-size: clamp(22px, 4vw, 30px); font-weight: 800; margin: 4px 0 10px; }
 .xpage .sbox h3 { font-size: 19px; margin: 14px 0 4px; }
-.xpage .sbox a, .freebox a:not(.btn), .langs a, .signup a { color: var(--sky); font-weight: 700; }
+.xpage .sbox a:not(.btn), .freebox a:not(.btn), .langs a, .signup a { color: var(--sky); font-weight: 700; }
 .xpage .crumbs, .xpage .small { font-size: 15px; color: var(--ink-soft); }
 .xpage .player { margin: 12px 0 6px; }
 .enbox { background: #fff6dc; border: 3px solid var(--sun); border-radius: 20px; padding: 16px 20px; margin: 16px 0; }
@@ -239,6 +239,24 @@ TITLE_FIX = {
 }
 
 
+TPLAN_CSS = """<style>
+.tplan { background: #fff; border: 2px solid var(--line); border-radius: 18px; margin-top: 10px; padding: 0 18px; }
+.tplan > summary { cursor: pointer; font-weight: 700; font-size: 18px; min-height: 54px; padding: 8px 0; display: flex; align-items: center; justify-content: space-between; gap: 12px; list-style: none; }
+.tplan > summary::-webkit-details-marker { display: none; }
+.tplan > summary::after { content: "+"; font-size: 26px; line-height: 1; }
+.tplan[open] > summary::after { content: "\\2212"; }
+.tplan > summary span { color: var(--ink-soft); font-weight: 400; font-size: 15px; margin-left: auto; }
+.tplan h3 { font-size: 18px; margin: 14px 0 2px; }
+.tplan > :last-child { margin-bottom: 18px; }
+.tplans { padding: 0; margin-top: 34px; }
+.tplans > h2 { font-size: clamp(24px, 4vw, 34px); font-weight: 800; }
+@media print { .tplan { break-inside: avoid; } .tplan > summary::after { content: none; } }
+</style>"""
+TPLAN_JS = """<script>
+window.addEventListener('beforeprint', () => document.querySelectorAll('.tplan').forEach((d) => { d.open = true; }));
+</script>"""
+
+
 def disambiguate_titles(rows):
     for vid, titles in TITLE_FIX.items():
         row = rows.get(vid)
@@ -262,7 +280,7 @@ def signup(lang="en", mini=False):
     k = SIGNUP_T.get(lang) or SIGNUP_T["en"]
     t = (k["h"], k["ph"], k["btn"], k["small"], k["ok"])
     if mini:
-        t = (t[0].replace("Get a free printable page every week", "Free printable page every week"), t[1], "Send me pages") + t[3:]
+        t = (t[0].replace("Get our new free printables", "New free printables by email"), t[1], "Send me pages") + t[3:]
     head = f'<h2>{t[0]}</h2>' if mini else f'<span class="badge-free">FREE</span>\n    <h2>{t[0]}</h2>'
     return f'''<section class="signup noprint{' signup-mini' if mini else ''}">{head}
     <form class="signupform" action="{FORM}" method="post">
@@ -436,10 +454,10 @@ def build_pages(eps, plans, xt, style):
         p = plan(e)
         if not p:
             continue
-        plan_html += (f'<section class="sbox"><span class="badge-free">FREE</span> <b>Episode {e["num"]}</b>'
-                      f'<h2><a href="/ep/{esc(e["slug"])}.html">{esc(ep_title(e))}</a></h2><p><b>Goal:</b> {esc(p["goal"])}</p>'
+        plan_html += (f'<details class="tplan"><summary>{esc(ep_title(e))}<span>{esc(p.get("topic", ""))}</span></summary>'
+                      f'<p><a href="/ep/{esc(e["slug"])}.html">Watch the episode</a></p><p><b>Goal:</b> {esc(p["goal"])}</p>'
                       f'<h3>Before you press play</h3><ul>{items(p["before"])}</ul><h3>Pause and ask</h3><ul>{items(p["pause"])}</ul>'
-                      f'<h3>After the episode</h3><ul>{items(p["after"])}</ul><h3>Activity</h3><p>{esc(p["activity"])}</p></section>')
+                      f'<h3>After the episode</h3><ul>{items(p["after"])}</ul><h3>Activity</h3><p>{esc(p["activity"])}</p></details>')
     body = f'''<span class="badge-free">FREE</span>
   <h1>Circle Time with Ian: free resources for teachers</h1>
   <p class="lead">Short, calm cartoon lessons for nurseries, preschools, church schools and children's homes. Every episode comes with a free lesson plan and a free printable page.</p>
@@ -450,7 +468,9 @@ def build_pages(eps, plans, xt, style):
     <p>{'<a class="btn btn-green" href="' + dl.local(PACK_ID) + '">Download the free Teacher Pack</a>' if dl.local(PACK_ID) else ''}
     <a class="btn btn-white" href="/free.html">All free printables</a>
     <button class="btn btn-white" type="button" onclick="window.print()">Print all lesson plans</button></p></section>
-  {plan_html}
+  {TPLAN_CSS}<section class="tplans"><h2>Lesson plans, one for every episode</h2>
+  {plan_html}</section>
+  {TPLAN_JS}
   {signup()}
   {SIGNUP_JS}'''
     (ROOT / "teachers.html").write_text(shell("Circle Time with Ian – Free Preschool Lesson Plans & Printables for Teachers",

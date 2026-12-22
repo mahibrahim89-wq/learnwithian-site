@@ -181,7 +181,7 @@ def page(e, v, l, others, style):
     <span class="kicker">More episodes</span>
     <h2>Watch next</h2>
     <ul>{more}</ul>
-    <p><a href="{CHANNEL}?sub_confirmation=1">Subscribe on YouTube for a new episode every week</a></p>
+    <p><a href="{CHANNEL}?sub_confirmation=1">Subscribe on YouTube for new episodes</a></p>
   </section>
 </main>
 <footer>

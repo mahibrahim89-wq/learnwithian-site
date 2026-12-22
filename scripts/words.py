@@ -63,7 +63,7 @@ CSS = """<!--X:WORDCSS--><style>
 
 
 def esc(s):
-    return html.escape(str(s), quote=True)
+    return html.escape(html.unescape(str(s)), quote=True)
 
 
 def today():

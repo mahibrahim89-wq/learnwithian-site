@@ -198,6 +198,14 @@ def main():
         s = between(s, "ACTS", box, anchor_before='<div class="freegrid">')
         s = between(s, "ACTCSS", CSS, anchor_before="</head>")
         s = set_head(s, FREE_TITLE, FREE_DESC)
+        try:  # one calm view per episode (scripts/free_layout.py)
+            import free_layout
+            import update
+            allv = json.loads((ROOT / "data" / "episodes.json").read_text())
+            order = [(e["slug"], e["id"], esc(e["title"])) for e in reversed(update.episode_entries(allv))]
+            s = free_layout.apply(s, order)
+        except Exception as e:
+            print("free page layout skipped:", repr(e)[:120])
         fp.write_text(s)
 
     # RSS feed for Pinterest (newest first; each activity once)
