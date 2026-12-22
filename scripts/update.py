@@ -395,7 +395,7 @@ def render_shop(eps, style):
                 f'<img src="{esc(thumb)}" alt="" width="320" height="180" loading="lazy">'
                 f'<b>{esc(shop_short_name(e["title"]))}</b><span>Watch free &rarr;</span></a>')
             continue
-        jump_items.append((e["slug"], shop_short_name(e["title"])))
+        jump_items.append((e["slug"], shop_short_name(e["title"]), thumb, len(e["products"])))
         prods = "".join(product_html(p, thumb) for p in e["products"])
         ep_blocks.append(f'''
     <section class="shopep" id="{esc(e["slug"])}">
@@ -409,14 +409,18 @@ def render_shop(eps, style):
       </div>
       <div class="pgrid">{prods}</div>
     </section>''')
-    jump = "".join(f'<a href="#{esc(slug)}">{esc(name)}</a>' for slug, name in jump_items)
+    # newest episode first; the page shows six and a button opens the rest
+    picks = "".join(
+        f'<a class="pick" href="#{esc(slug)}"><img src="{esc(img)}" alt="" width="320" height="180" loading="lazy">'
+        f'<b>{esc(name)}</b><span>{n} item{"s" if n != 1 else ""}</span></a>'
+        for slug, name, img, n in reversed(jump_items))
     soon_html = (f'''
+  <details class="fold"><summary>More episodes: printables coming soon</summary>
   <section class="shopgen" id="coming-soon">
-    <span class="kicker">Printables coming soon</span>
-    <h2>More episodes</h2>
     <p class="note-buy">Books and printables for these episodes are on the way. Watch them free on YouTube now.</p>
     <div class="soongrid">{"".join(soon)}</div>
-  </section>''' if soon else "")
+  </section>
+  </details>''' if soon else "")
     general = "".join(product_html(p) for p in SHOP["general"])
     stores = "".join(f'<a class="shopcard" href="{esc(s["url"])}"><b>{esc(s["name"])}</b><span>{esc(s["what"])}</span></a>'
                      for s in SHOP["stores"])
@@ -424,15 +428,27 @@ def render_shop(eps, style):
 .shopwrap { padding: 20px 0 44px; }
 .shopintro h1 { font-size: clamp(32px, 6vw, 52px); font-weight: 800; }
 .shopintro p { margin-top: 8px; color: var(--ink-soft); font-size: 18px; }
-.filters { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 18px; }
-.filters .flabel { grid-column: 1 / -1; font-weight: 700; }
-.filters button { font: inherit; font-weight: 700; font-size: 16px; min-height: 48px; padding: 10px 14px; border-radius: 16px; border: 3px solid var(--ink); background: #fff; color: var(--ink); cursor: pointer; }
-.filters button[aria-pressed="true"] { background: var(--ink); color: #fff; }
-.jumpbox { margin-top: 12px; background: #fff; border: 2px solid var(--line); border-radius: 16px; padding: 0; }
-.jumpbox summary { cursor: pointer; font-weight: 700; color: var(--ink); min-height: 48px; display: flex; align-items: center; padding: 10px 14px; }
-.jumpline { margin: 0; padding: 0 14px 14px; font-size: 15px; color: var(--ink-soft); display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
-.jumpline a { font-weight: 700; color: var(--ink); text-decoration: none; background: #fff9ef; border: 2px solid #ecdcbc; border-radius: 999px; padding: 8px 12px; line-height: 1.2; min-height: 40px; display: inline-flex; align-items: center; }
-.jumpline a:hover { border-color: var(--ink); }
+.pickgrid { margin-top: 14px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.pick { display: flex; flex-direction: column; gap: 4px; background: #fff; border: 2px solid var(--line); border-radius: 18px; padding: 8px 8px 12px; text-decoration: none; color: var(--ink); }
+.pick:hover { border-color: var(--ink); }
+.pick img { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 12px; background: #f3e8d2; }
+.pick b { font-size: 17px; line-height: 1.25; padding: 4px 4px 0; }
+.pick span { font-size: 14px; color: var(--ink-soft); padding: 0 4px; }
+.picker h2 { font-size: clamp(22px, 3.2vw, 30px); margin-top: 22px; }
+.morebtn, .backbtn { font: inherit; font-weight: 700; font-size: 17px; min-height: 48px; padding: 10px 20px; border-radius: 999px; border: 3px solid var(--ink); background: #fff; color: var(--ink); cursor: pointer; text-decoration: none; }
+.morebtn { display: none; margin: 16px auto 0; }
+.backbtn { display: none; width: fit-content; align-items: center; }
+.js .pickgrid:not(.all) .pick:nth-child(n+7) { display: none; }
+.js .pickgrid:not(.all) + .morebtn { display: block; }
+.js .shopep { display: none; }
+.js.one > * { display: none; }
+.js.one > .backbtn { display: inline-flex; }
+.js.one > .shopep.open { display: block; border-bottom: 0; }
+.fold { margin-top: 14px; background: #fff; border: 2px solid var(--line); border-radius: 18px; padding: 0 16px; }
+.fold > summary { cursor: pointer; font-weight: 700; font-size: 18px; min-height: 56px; display: flex; align-items: center; justify-content: space-between; }
+.fold > summary::after { content: "+"; font-size: 26px; }
+.fold[open] > summary::after { content: "\\2212"; }
+.fold > .shopgen { padding: 0 0 18px; border-bottom: 0; }
 .soongrid { margin-top: 16px; display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
 .soonep { display: flex; flex-direction: column; gap: 4px; background: #fff; border: 2px solid #ecdcbc; border-radius: 16px; padding: 8px 8px 10px; text-decoration: none; color: var(--ink); scroll-margin-top: 110px; }
 .soonep:hover { border-color: var(--ink); }
@@ -478,9 +494,7 @@ def render_shop(eps, style):
 .shops { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
 .shopcard { min-height: 72px; }
 @media (min-width: 720px) {
-  .filters { display: flex; flex-wrap: wrap; align-items: center; }
-  .filters .flabel { grid-column: auto; margin-right: 4px; }
-  .filters button { border-radius: 999px; min-height: 44px; padding: 9px 18px; font-size: 17px; }
+  .pickgrid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
   .bundle { grid-template-columns: 280px 1fr; gap: 24px; padding: 22px 26px; box-shadow: 8px 8px 0 var(--sun); }
   .bbtn { max-width: 340px; }
   .shophead { grid-template-columns: 168px 1fr; gap: 16px; }
@@ -499,16 +513,31 @@ def render_shop(eps, style):
     script = """
 <script>
 (() => {
-  const btns = document.querySelectorAll('.filters button');
-  const show = (f) => {
-    btns.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.f === f)));
-    document.querySelectorAll('.pcard').forEach((c) => { c.hidden = f !== 'all' && !c.dataset.f.split(' ').includes(f); });
-    document.querySelectorAll('.shopep, .shopgen.prods').forEach((s) => {
-      const cards = s.querySelectorAll('.pcard');
-      s.hidden = cards.length > 0 && [...cards].every((c) => c.hidden);
-    });
+  const main = document.querySelector('.shopwrap');
+  const grid = document.querySelector('.pickgrid');
+  const route = (first) => {
+    const id = decodeURIComponent(location.hash.slice(1));
+    const el = id && document.getElementById(id);
+    const ep = el && el.closest('.shopep');
+    document.querySelectorAll('.shopep.open').forEach((s) => s.classList.remove('open'));
+    main.classList.toggle('one', !!ep);
+    if (ep) {
+      ep.classList.add('open');
+      if (el === ep) window.scrollTo({ top: 0, behavior: 'instant' }); else el.scrollIntoView({ behavior: 'instant' });
+    } else if (el) {
+      const fold = el.closest('.fold');
+      if (fold) fold.open = true;
+      el.scrollIntoView({ behavior: 'instant' });
+    } else if (!first) {
+      window.scrollTo({ top: 0, behavior: 'instant' });
+    }
   };
-  btns.forEach((b) => b.addEventListener('click', () => show(b.dataset.f)));
+  document.querySelector('.morebtn').addEventListener('click', () => {
+    grid.classList.add('all');
+    grid.querySelectorAll('.pick')[6].focus();
+  });
+  window.addEventListener('hashchange', () => route(false));
+  route(true);
   document.querySelectorAll('a[href^="http"]').forEach((a) => { if (a.host !== location.host) { a.target = '_blank'; a.rel = 'noopener'; } });
 })();
 </script>"""
@@ -546,35 +575,32 @@ def render_shop(eps, style):
   </div>
 </header>
 <main class="wrap shopwrap">
+  <script>document.currentScript.parentNode.classList.add('js');</script>
+  <a class="backbtn" href="#all">&larr; All episodes</a>
   <div class="shopintro">
     <h1>Shop Learn with Ian</h1>
-    <p>Books and printables from the episodes your child loves. You pay on a store you trust, and the price is shown there.</p>
-    <div class="filters" role="group" aria-label="Show">
-      <span class="flabel">Show</span>
-      <button type="button" data-f="all" aria-pressed="true">Everything</button>
-      <button type="button" data-f="printable" aria-pressed="false">Print at home</button>
-      <button type="button" data-f="book" aria-pressed="false">Books</button>
-      <button type="button" data-f="tshirt" aria-pressed="false">T-shirts</button>
-    </div>
-    <details class="jumpbox">
-      <summary>Jump to an episode</summary>
-      <nav class="jumpline" aria-label="Jump to an episode">{jump}<a href="#for-every-child">ABC &amp; T-shirts</a></nav>
-    </details>
+    <p>Pick an episode to see its books and printables.</p>
   </div>
+  <section class="picker" id="all">
+    <h2>Pick an episode</h2>
+    <div class="pickgrid">{picks}</div>
+    <button type="button" class="morebtn">Show all episodes</button>
+  </section>
   {bundle_html(SHOP.get("bundle"))}
 {"".join(ep_blocks)}
-{soon_html}
   <section class="shopgen prods" id="for-every-child">
     <span class="kicker">For every child</span>
     <h2>ABC and T-shirts</h2>
     <div class="pgrid" style="margin-top:18px">{general}</div>
   </section>
+{soon_html}
+  <details class="fold"><summary>All our stores</summary>
   <section class="shopgen" id="stores">
-    <span class="kicker">All stores</span>
     <h2>Find Ian on your favourite store</h2>
     <div class="shops" style="margin-top:18px">{stores}</div>
     <p class="note-buy">Payments, delivery and downloads are handled by each store.</p>
   </section>
+  </details>
 </main>
 <footer>
   <div class="wrap">
