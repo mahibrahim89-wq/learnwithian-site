@@ -325,24 +325,11 @@ html { scroll-padding-top: 7.5rem; }
     <h3>Dopo l'episodio</h3><ul><li>Fate insieme un treno lento: muovete le braccia come ruote, tirate il fischio e dite &quot;ciuf ciuf!&quot;</li></ul><h3>Attività</h3><p>Il treno di sedie. Metti le sedie in fila come i vagoni di un treno. Un bambino è la locomotiva davanti e dà a ogni compagno un biglietto di carta. Tutti muovono le braccia, tirano il fischio e dicono una parola del treno; poi il treno passa in una galleria, che fanno due bambini tenendosi per mano con le braccia in alto.</p></section>
   <section class="sbox"><h2>Giochi per casa</h2><ul><li>Giocate al treno a casa: il tuo bambino ti tiene per la vita, muovete le braccia e dite: ciuf ciuf!</li><li>Fate una galleria con una coperta sopra due sedie e fate passare sotto una macchinina o un blocchetto.</li><li>Disegnate insieme un biglietto di carta e lascia che il tuo bambino te lo dia prima che parta il &quot;treno&quot;.</li></ul></section>
   <section class="signup noprint"><span class="badge-free">FREE</span>
-    <h2>Ricevi le nostre nuove schede gratis</h2>
-    <form class="signupform" action="https://script.google.com/macros/s/AKfycbwjGNFh65Ps70_1M2Zb3xj_B87JFUUIV2fqu1QFeRZDQcku1mBjtV3TP4QFbYIVLMg/exec" method="post">
-      <input type="email" name="email" required placeholder="La tua email" aria-label="La tua email">
-      <input type="hidden" name="lang" value="it"><input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
-      <input type="hidden" name="page" value="">
-      <button class="btn btn-green" type="submit">Voglio le schede gratis</button>
-    </form>
-    <p class="ok" hidden>Grazie! Ora sei nella lista. Ecco il pack gratis per iniziare: <a href="/dl/free-preschool-teacher-pack-counting-tracing-worksheets.pdf">Teacher Pack (PDF)</a></p>
-    <p class="small">Gratis. Una breve email quando c'è qualcosa di nuovo. Puoi annullare l'iscrizione quando vuoi.</p>
+    <h2>Pack gratuito per insegnanti — scaricalo ora</h2>
+    <p><a class="btn btn-green" href="/dl/free-preschool-teacher-pack-counting-tracing-worksheets.pdf">Scarica il pack gratuito (PDF)</a></p>
+    <p class="small">Gratis. Nessuna iscrizione — il file è tuo subito.</p>
   </section>
-  <script>
-document.querySelectorAll('form.signupform').forEach((f) => f.addEventListener('submit', (ev) => {
-  ev.preventDefault();
-  const box = f.closest('.signup'); const btn = f.querySelector('button'); btn.disabled = true;
-  fetch(f.action, { method: 'POST', mode: 'no-cors', body: new URLSearchParams(new FormData(f)) })
-    .finally(() => { box.querySelector('.ok').hidden = false; f.hidden = true; });
-}));
-</script>
+  
 </main>
 <footer>
   <div class="wrap">

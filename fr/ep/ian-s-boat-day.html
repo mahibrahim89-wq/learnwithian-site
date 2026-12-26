@@ -325,24 +325,11 @@ html { scroll-padding-top: 7.5rem; }
     <h3>Après l'épisode</h3><ul><li>Asseyez-vous par terre et ramez ensemble dans un bateau imaginaire. Ensuite, balancez-vous doucement d&#x27;un côté à l&#x27;autre, comme un bateau sur les vagues.</li></ul><h3>Activité</h3><p>Ramez le bateau. Les enfants s&#x27;assoient par terre deux par deux, face à face, se tiennent les mains et se balancent vers l&#x27;avant et vers l&#x27;arrière comme s&#x27;ils ramaient. Dites un mot de bateau : boat, ship, sail, oar, anchor ou lighthouse. Quand vous dites anchor, tous les enfants restent immobiles. Quand vous dites lighthouse, tous se lèvent bien droits et font une lumière avec les mains.</p></section>
   <section class="sbox"><h2>Jeux à faire à la maison</h2><ul><li>Faites flotter un bouchon en plastique ou un bateau en papier dans la baignoire ou dans un bol d&#x27;eau, et dites : boat !</li><li>Asseyez-vous par terre face à votre enfant, tenez-vous les mains et balancez-vous vers l&#x27;avant et vers l&#x27;arrière pendant que vous ramez ensemble.</li><li>Fabriquez une voile avec un triangle de papier et une paille, puis soufflez pour la faire bouger.</li></ul></section>
   <section class="signup noprint"><span class="badge-free">FREE</span>
-    <h2>Recevez nos nouvelles fiches gratuites à imprimer</h2>
-    <form class="signupform" action="https://script.google.com/macros/s/AKfycbwjGNFh65Ps70_1M2Zb3xj_B87JFUUIV2fqu1QFeRZDQcku1mBjtV3TP4QFbYIVLMg/exec" method="post">
-      <input type="email" name="email" required placeholder="Votre e-mail" aria-label="Votre e-mail">
-      <input type="hidden" name="lang" value="fr"><input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
-      <input type="hidden" name="page" value="">
-      <button class="btn btn-green" type="submit">Je veux des fiches gratuites</button>
-    </form>
-    <p class="ok" hidden>Merci ! Vous êtes sur la liste. Voici le pack gratuit pour commencer : <a href="/dl/free-preschool-teacher-pack-counting-tracing-worksheets.pdf">Teacher Pack (PDF)</a></p>
-    <p class="small">Gratuit. Un court e-mail quand il y a du nouveau. Vous pouvez vous désabonner à tout moment.</p>
+    <h2>Pack enseignant gratuit — téléchargez-le maintenant</h2>
+    <p><a class="btn btn-green" href="/dl/free-preschool-teacher-pack-counting-tracing-worksheets.pdf">Télécharger le pack gratuit (PDF)</a></p>
+    <p class="small">Gratuit. Aucune inscription — le fichier est à vous tout de suite.</p>
   </section>
-  <script>
-document.querySelectorAll('form.signupform').forEach((f) => f.addEventListener('submit', (ev) => {
-  ev.preventDefault();
-  const box = f.closest('.signup'); const btn = f.querySelector('button'); btn.disabled = true;
-  fetch(f.action, { method: 'POST', mode: 'no-cors', body: new URLSearchParams(new FormData(f)) })
-    .finally(() => { box.querySelector('.ok').hidden = false; f.hidden = true; });
-}));
-</script>
+  
 </main>
 <footer>
   <div class="wrap">

@@ -352,15 +352,9 @@ body > footer .wrap { display: flex; justify-content: space-between; gap: 12px; 
   <!--X:ACTS--><section class="actbox noprint" id="free-activities"><h2>Free printable Supermarket Trip activities</h2><p>For preschool and toddlers, made from the episode pictures. Watch the episode, then print and play.</p><div class="actgrid"><div class="actcard" id="free-story"><img src="/img/activities/ian-s-supermarket-trip-story.png" alt="Supermarket Trip Sequencing Cards for Preschool – Free Printable" loading="lazy" width="200" height="300"><b>Story sequencing cards</b><span class="how">4 pictures to put in order</span><span class="dl">Free PDF: <a href="/dl/supermarket-trip-sequencing-cards-for-preschool-free-printable-letter.pdf">Letter</a> · <a href="/dl/supermarket-trip-sequencing-cards-for-preschool-free-printable-a4.pdf">A4</a></span></div><div class="actcard" id="free-puzzle"><img src="/img/activities/ian-s-supermarket-trip-puzzle.png" alt="Supermarket Trip Picture Puzzle for Toddlers – Free Printable" loading="lazy" width="200" height="300"><b>Picture puzzle</b><span class="how">6 pieces to cut and build</span><span class="dl">Free PDF: <a href="/dl/supermarket-trip-picture-puzzle-for-toddlers-free-printable-letter.pdf">Letter</a> · <a href="/dl/supermarket-trip-picture-puzzle-for-toddlers-free-printable-a4.pdf">A4</a></span></div><div class="actcard" id="free-memory"><img src="/img/activities/ian-s-supermarket-trip-memory.png" alt="Supermarket Trip Memory Match Game for Toddlers – Free Printable" loading="lazy" width="200" height="300"><b>Memory match game</b><span class="how">12 cards, find the pairs</span><span class="dl">Free PDF: <a href="/dl/supermarket-trip-memory-match-game-for-toddlers-free-printable-letter.pdf">Letter</a> · <a href="/dl/supermarket-trip-memory-match-game-for-toddlers-free-printable-a4.pdf">A4</a></span></div></div></section><!--/X:ACTS-->
   <section class="sbox"><h2>Questions parents ask</h2><h3>Can a 2-year-old do this pretend shop?</h3><p>Yes. A 2-year-old can simply point to an apple or banana, say the word, and drop it in the cart or bag. Saying one word at a time is plenty.</p><h3>What if my child does not speak English yet?</h3><p>That is fine. The episode and games use simple repeated words like apple, milk, cart and bag. Your child can listen, point and copy, and speak when ready.</p><h3>How can I use it in a class or at home?</h3><p>Watch the free episode, then set up a small shop with real or toy foods, a cart and a bag. Children take turns choosing a food and saying where it goes.</p></section>
   <section class="signup noprint"><span class="badge-free">FREE</span>
-    <h2>Get our new free printables</h2>
-    <form class="signupform" action="https://script.google.com/macros/s/AKfycbwjGNFh65Ps70_1M2Zb3xj_B87JFUUIV2fqu1QFeRZDQcku1mBjtV3TP4QFbYIVLMg/exec" method="post">
-      <input type="email" name="email" required placeholder="Your email" aria-label="Your email">
-      <input type="hidden" name="lang" value="en"><input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
-      <input type="hidden" name="page" value="">
-      <button class="btn btn-green" type="submit">Send me free pages</button>
-    </form>
-    <p class="ok" hidden>Thank you! You are on the list. Here is the free teacher pack to start: <a href="/dl/free-preschool-teacher-pack-counting-tracing-worksheets.pdf">Teacher Pack (PDF)</a></p>
-    <p class="small">Free. A short email when there is something new. Unsubscribe anytime.</p>
+    <h2>Free Teacher Pack — download it now</h2>
+    <p><a class="btn btn-green" href="/dl/free-preschool-teacher-pack-counting-tracing-worksheets.pdf">Download the Free Teacher Pack (PDF)</a></p>
+    <p class="small">Free. No sign-up needed — the file is yours right away.</p>
   </section>
 </main>
 <footer>
@@ -383,12 +377,5 @@ body > footer .wrap { display: flex; justify-content: space-between; gap: 12px; 
 <script>
 document.querySelectorAll('a[href^="http"]').forEach((a) => { if (a.host !== location.host) { a.target = '_blank'; a.rel = 'noopener'; } });
 </script>
-<!--X:JS--><script>
-document.querySelectorAll('form.signupform').forEach((f) => f.addEventListener('submit', (ev) => {
-  ev.preventDefault();
-  const box = f.closest('.signup'); const btn = f.querySelector('button'); btn.disabled = true;
-  fetch(f.action, { method: 'POST', mode: 'no-cors', body: new URLSearchParams(new FormData(f)) })
-    .finally(() => { box.querySelector('.ok').hidden = false; f.hidden = true; });
-}));
-</script><!--/X:JS--></body>
+</body>
 </html>

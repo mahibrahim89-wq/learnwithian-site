@@ -325,24 +325,11 @@ html { scroll-padding-top: 7.5rem; }
     <h3>Après l'épisode</h3><ul><li>Laissez les enfants bercer doucement une poupée imaginaire dans leurs bras, puis marcher lentement comme des robots jusqu&#x27;à leur place.</li></ul><h3>Activité</h3><p>Boîte à jouets. Mettez quelques jouets de la classe dans une boîte : une poupée ou un ourson, des blocs, une petite voiture ou un camion et un puzzle. Chaque enfant en sort un, dit le mot du jouet et montre comment jouer avec soin. À la fin, construisez ensemble une tour de blocs et comptez les blocs.</p></section>
   <section class="sbox"><h2>Jeux à faire à la maison</h2><ul><li>Construisez ensemble une tour avec des gobelets, des boîtes ou des blocs, et comptez chacun en l&#x27;empilant.</li><li>Bercez un ourson ou une serviette roulée pour l&#x27;endormir, et chantez-lui une chanson douce.</li><li>Jouez au robot : marchez et parlez comme un robot, puis changez en ourson endormi qui se couche.</li></ul></section>
   <section class="signup noprint"><span class="badge-free">FREE</span>
-    <h2>Recevez nos nouvelles fiches gratuites à imprimer</h2>
-    <form class="signupform" action="https://script.google.com/macros/s/AKfycbwjGNFh65Ps70_1M2Zb3xj_B87JFUUIV2fqu1QFeRZDQcku1mBjtV3TP4QFbYIVLMg/exec" method="post">
-      <input type="email" name="email" required placeholder="Votre e-mail" aria-label="Votre e-mail">
-      <input type="hidden" name="lang" value="fr"><input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
-      <input type="hidden" name="page" value="">
-      <button class="btn btn-green" type="submit">Je veux des fiches gratuites</button>
-    </form>
-    <p class="ok" hidden>Merci ! Vous êtes sur la liste. Voici le pack gratuit pour commencer : <a href="/dl/free-preschool-teacher-pack-counting-tracing-worksheets.pdf">Teacher Pack (PDF)</a></p>
-    <p class="small">Gratuit. Un court e-mail quand il y a du nouveau. Vous pouvez vous désabonner à tout moment.</p>
+    <h2>Pack enseignant gratuit — téléchargez-le maintenant</h2>
+    <p><a class="btn btn-green" href="/dl/free-preschool-teacher-pack-counting-tracing-worksheets.pdf">Télécharger le pack gratuit (PDF)</a></p>
+    <p class="small">Gratuit. Aucune inscription — le fichier est à vous tout de suite.</p>
   </section>
-  <script>
-document.querySelectorAll('form.signupform').forEach((f) => f.addEventListener('submit', (ev) => {
-  ev.preventDefault();
-  const box = f.closest('.signup'); const btn = f.querySelector('button'); btn.disabled = true;
-  fetch(f.action, { method: 'POST', mode: 'no-cors', body: new URLSearchParams(new FormData(f)) })
-    .finally(() => { box.querySelector('.ok').hidden = false; f.hidden = true; });
-}));
-</script>
+  
 </main>
 <footer>
   <div class="wrap">

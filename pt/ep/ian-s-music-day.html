@@ -325,24 +325,11 @@ html { scroll-padding-top: 7.5rem; }
     <h3>Depois do episódio</h3><ul><li>Soprem juntos um trompete de mentirinha, tu-tu, e depois chacoalhem maracas de mentirinha lá no alto e lá embaixo.</li></ul><h3>Atividade</h3><p>Estátua musical. As crianças andam pela sala enquanto você fala um instrumento: trumpet, flute, violin, tambourine, maracas ou harp. Elas fingem que tocam: sopram o trompete, seguram a flauta de lado, tocam o violino, batem no pandeiro, chacoalham as maracas ou dedilham as cordas da harpa. Quando você bater palmas duas vezes, todo mundo vira estátua.</p></section>
   <section class="sbox"><h2>Brincadeiras para casa</h2><ul><li>Coloquem uma colher de arroz cru numa garrafinha de plástico, fechem bem a tampa e chacoalhem juntos como uma maraca.</li><li>Batam com a mão na tampa de uma panela ou num prato de plástico como num pandeiro e contem as batidas em voz alta.</li><li>Brinquem de banda: um sopra um trompete de mentirinha, outro toca um violino de mentirinha, depois troquem e digam o nome de cada instrumento.</li></ul></section>
   <section class="signup noprint"><span class="badge-free">FREE</span>
-    <h2>Receba nossas novas folhas grátis</h2>
-    <form class="signupform" action="https://script.google.com/macros/s/AKfycbwjGNFh65Ps70_1M2Zb3xj_B87JFUUIV2fqu1QFeRZDQcku1mBjtV3TP4QFbYIVLMg/exec" method="post">
-      <input type="email" name="email" required placeholder="Seu email" aria-label="Seu email">
-      <input type="hidden" name="lang" value="pt"><input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
-      <input type="hidden" name="page" value="">
-      <button class="btn btn-green" type="submit">Quero folhas grátis</button>
-    </form>
-    <p class="ok" hidden>Obrigado! Você está na lista. Aqui está o pacote grátis para começar: <a href="/dl/free-preschool-teacher-pack-counting-tracing-worksheets.pdf">Teacher Pack (PDF)</a></p>
-    <p class="small">Grátis. Um email curto quando houver novidade. Cancele quando quiser.</p>
+    <h2>Pacote grátis para professores — baixe agora</h2>
+    <p><a class="btn btn-green" href="/dl/free-preschool-teacher-pack-counting-tracing-worksheets.pdf">Baixar o pacote grátis (PDF)</a></p>
+    <p class="small">Grátis. Sem cadastro — o arquivo é seu na hora.</p>
   </section>
-  <script>
-document.querySelectorAll('form.signupform').forEach((f) => f.addEventListener('submit', (ev) => {
-  ev.preventDefault();
-  const box = f.closest('.signup'); const btn = f.querySelector('button'); btn.disabled = true;
-  fetch(f.action, { method: 'POST', mode: 'no-cors', body: new URLSearchParams(new FormData(f)) })
-    .finally(() => { box.querySelector('.ok').hidden = false; f.hidden = true; });
-}));
-</script>
+  
 </main>
 <footer>
   <div class="wrap">

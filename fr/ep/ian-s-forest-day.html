@@ -325,24 +325,11 @@ html { scroll-padding-top: 7.5rem; }
     <h3>Après l'épisode</h3><ul><li>Battez des bras comme un hibou en disant uh-uh, puis retournez à vos places en sautillant et en grignotant comme de petits écureuils.</li></ul><h3>Activité</h3><p>Les amis de la forêt. Les enfants se promènent dans la salle comme dans une forêt pendant que vous dites le nom d&#x27;un animal : deer, fox, owl, squirrel, hedgehog ou raccoon. Ils l&#x27;imitent : ils marchent bien droits comme un cerf, avancent sur la pointe des pieds comme un renard, battent des bras comme un hibou, grignotent comme un écureuil, se mettent en boule comme un hérisson ou se lavent les mains comme un raton laveur. Quand vous dites « au dodo », tous se blottissent en silence.</p></section>
   <section class="sbox"><h2>Jeux à faire à la maison</h2><ul><li>Allez chercher des feuilles dans un parc ou un jardin, ramassez-en quelques-unes et comptez-les ensemble.</li><li>Battez des bras comme un hibou en disant uh-uh, puis prenez une collation en croquant de toutes petites bouchées comme un écureuil.</li><li>Mettez-vous en boule comme un hérisson sous une couverture, puis sortez et dites le nom d&#x27;un animal de la forêt : cerf, renard, hibou, écureuil, hérisson ou raton laveur.</li></ul></section>
   <section class="signup noprint"><span class="badge-free">FREE</span>
-    <h2>Recevez nos nouvelles fiches gratuites à imprimer</h2>
-    <form class="signupform" action="https://script.google.com/macros/s/AKfycbwjGNFh65Ps70_1M2Zb3xj_B87JFUUIV2fqu1QFeRZDQcku1mBjtV3TP4QFbYIVLMg/exec" method="post">
-      <input type="email" name="email" required placeholder="Votre e-mail" aria-label="Votre e-mail">
-      <input type="hidden" name="lang" value="fr"><input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
-      <input type="hidden" name="page" value="">
-      <button class="btn btn-green" type="submit">Je veux des fiches gratuites</button>
-    </form>
-    <p class="ok" hidden>Merci ! Vous êtes sur la liste. Voici le pack gratuit pour commencer : <a href="/dl/free-preschool-teacher-pack-counting-tracing-worksheets.pdf">Teacher Pack (PDF)</a></p>
-    <p class="small">Gratuit. Un court e-mail quand il y a du nouveau. Vous pouvez vous désabonner à tout moment.</p>
+    <h2>Pack enseignant gratuit — téléchargez-le maintenant</h2>
+    <p><a class="btn btn-green" href="/dl/free-preschool-teacher-pack-counting-tracing-worksheets.pdf">Télécharger le pack gratuit (PDF)</a></p>
+    <p class="small">Gratuit. Aucune inscription — le fichier est à vous tout de suite.</p>
   </section>
-  <script>
-document.querySelectorAll('form.signupform').forEach((f) => f.addEventListener('submit', (ev) => {
-  ev.preventDefault();
-  const box = f.closest('.signup'); const btn = f.querySelector('button'); btn.disabled = true;
-  fetch(f.action, { method: 'POST', mode: 'no-cors', body: new URLSearchParams(new FormData(f)) })
-    .finally(() => { box.querySelector('.ok').hidden = false; f.hidden = true; });
-}));
-</script>
+  
 </main>
 <footer>
   <div class="wrap">

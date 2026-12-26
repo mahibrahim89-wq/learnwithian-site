@@ -29,7 +29,7 @@ CHANNEL = "https://www.youtube.com/@LearnWithIanKids"
 EXTRAS_ID = "1oxDQWj9UmokHvhHp05L9GPgZxyOlyMZ3ctli8nORgsc"
 EXTRAS_CSV = f"https://docs.google.com/spreadsheets/d/{EXTRAS_ID}/export?format=csv"
 CACHE = ROOT / "data" / "extras.csv"
-FORM = "https://script.google.com/macros/s/AKfycbwjGNFh65Ps70_1M2Zb3xj_B87JFUUIV2fqu1QFeRZDQcku1mBjtV3TP4QFbYIVLMg/exec"
+FORM = ""  # newsletter Apps Script retired — newsletter cancelled for good 2026-12-26
 PACK_ID = "1v_QMRmjt9kUwq4TWjq3l_vBXLdii6hn5"
 TOPIC_WORDS = {
     "Animals": ("Animals for Toddlers", "Learn animal names with cartoons, sounds and printable pages."),
@@ -66,15 +66,12 @@ L10N = {
 NAV = {"en": dict(eps="Episodes", plans="Lesson plans", shop="Shop", free="Free printables", free_s="Free", contact="Contact"),
        "es": dict(eps="Episodios", plans="Planes de clase", shop="Tienda", free="Hojas gratis", free_s="Gratis", contact="Contacto"),
        "pt": dict(eps="Episódios", plans="Planos de aula", shop="Loja", free="Folhas grátis", free_s="Grátis", contact="Contato")}
-SIGNUP_T = {"en": dict(h="Get our new free printables", ph="Your email", btn="Send me free pages",
-                       small="Free. A short email when there is something new. Unsubscribe anytime.",
-                       ok="Thank you! You are on the list. Here is the free teacher pack to start:"),
-            "es": dict(h="Recibe nuestras hojas gratis nuevas", ph="Tu email", btn="Quiero hojas gratis",
-                       small="Gratis. Un email corto cuando haya algo nuevo. Puedes darte de baja cuando quieras.",
-                       ok="¡Gracias! Ya estás en la lista. Aquí tienes el pack gratis para empezar:"),
-            "pt": dict(h="Receba nossas novas folhas grátis", ph="Seu email", btn="Quero folhas grátis",
-                       small="Grátis. Um email curto quando houver novidade. Cancele quando quiser.",
-                       ok="Obrigado! Você está na lista. Aqui está o pacote grátis para começar:")}
+SIGNUP_T = {"en": dict(h="Free Teacher Pack — download it now", btn="Download the Free Teacher Pack (PDF)",
+                       small="Free. No sign-up needed — the file is yours right away."),
+            "es": dict(h="Pack gratis para maestros — descárgalo ahora", btn="Descargar el pack gratis (PDF)",
+                       small="Gratis. Sin registro — el archivo es tuyo al instante."),
+            "pt": dict(h="Pacote grátis para professores — baixe agora", btn="Baixar o pacote grátis (PDF)",
+                       small="Grátis. Sem cadastro — o arquivo é seu na hora.")}
 L10N = langs.ui("extras", L10N)
 NAV = langs.ui("extras_nav", NAV)
 SIGNUP_T = langs.ui("extras_signup", SIGNUP_T)
@@ -157,14 +154,7 @@ html { scroll-padding-top: 7.5rem; }
 @media print { .noprint, header, footer, .signup { display: none !important; } }
 """
 NAVFREE = '<a class="navfree" href="/free.html">Free<span class="nf-x"> printables</span></a>'
-SIGNUP_JS = """<script>
-document.querySelectorAll('form.signupform').forEach((f) => f.addEventListener('submit', (ev) => {
-  ev.preventDefault();
-  const box = f.closest('.signup'); const btn = f.querySelector('button'); btn.disabled = true;
-  fetch(f.action, { method: 'POST', mode: 'no-cors', body: new URLSearchParams(new FormData(f)) })
-    .finally(() => { box.querySelector('.ok').hidden = false; f.hidden = true; });
-}));
-</script>"""
+SIGNUP_JS = ""  # newsletter cancelled 2026-12-26 — no form, no submit handler
 
 
 def esc(s):
@@ -277,20 +267,14 @@ def enbox(lang, words=""):
 
 
 def signup(lang="en", mini=False):
+    """Direct-download block for the Free Teacher Pack. The newsletter was
+    CANCELLED for good (Mahmoud, 2026-12-26): no email capture anywhere."""
     k = SIGNUP_T.get(lang) or SIGNUP_T["en"]
-    t = (k["h"], k["ph"], k["btn"], k["small"], k["ok"])
-    if mini:
-        t = (t[0].replace("Get our new free printables", "New free printables by email"), t[1], "Send me pages") + t[3:]
-    head = f'<h2>{t[0]}</h2>' if mini else f'<span class="badge-free">FREE</span>\n    <h2>{t[0]}</h2>'
+    head = f'<h2>{k["h"]}</h2>' if mini else f'<span class="badge-free">FREE</span>\n    <h2>{k["h"]}</h2>'
+    link = dl.local(PACK_ID) if dl.local(PACK_ID) else "/dl/free-preschool-teacher-pack-counting-tracing-worksheets.pdf"
     return f'''<section class="signup noprint{' signup-mini' if mini else ''}">{head}
-    <form class="signupform" action="{FORM}" method="post">
-      <input type="email" name="email" required placeholder="{t[1]}" aria-label="{t[1]}">
-      <input type="hidden" name="lang" value="{lang}"><input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
-      <input type="hidden" name="page" value="">
-      <button class="btn btn-green" type="submit">{t[2]}</button>
-    </form>
-    <p class="ok" hidden>{t[4]}{' <a href="' + dl.local(PACK_ID) + '">Teacher Pack (PDF)</a>' if dl.local(PACK_ID) else ''}</p>
-    <p class="small">{t[3]}</p>
+    <p><a class="btn btn-green" href="{link}">{k["btn"]}</a></p>
+    <p class="small">{k["small"]}</p>
   </section>'''
 
 

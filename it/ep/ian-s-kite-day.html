@@ -325,24 +325,11 @@ html { scroll-padding-top: 7.5rem; }
     <h3>Dopo l'episodio</h3><ul><li>Chiedi a ogni bambino di dire una cosa del parco con cui gli piacerebbe giocare e con chi la condividerebbe.</li></ul><h3>Attività</h3><p>A turno. Fai sedere i bambini in cerchio: a turno fanno rotolare una palla verso un compagno. Ogni bambino dice il nome del compagno e una parola del parco (slide, bench, grass, kite, ball, run) prima di passare la palla.</p></section>
   <section class="sbox"><h2>Giochi per casa</h2><ul><li>Al parco, nomina insieme al tuo bambino ogni cosa che vedete: scivolo, panchina, erba, palla.</li><li>A casa fate rotolare una palla avanti e indietro e dite: tocca a me, tocca a te.</li><li>Costruisci un aquilone con un foglio di carta e un filo e correte fuori insieme.</li></ul></section>
   <section class="signup noprint"><span class="badge-free">FREE</span>
-    <h2>Ricevi le nostre nuove schede gratis</h2>
-    <form class="signupform" action="https://script.google.com/macros/s/AKfycbwjGNFh65Ps70_1M2Zb3xj_B87JFUUIV2fqu1QFeRZDQcku1mBjtV3TP4QFbYIVLMg/exec" method="post">
-      <input type="email" name="email" required placeholder="La tua email" aria-label="La tua email">
-      <input type="hidden" name="lang" value="it"><input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
-      <input type="hidden" name="page" value="">
-      <button class="btn btn-green" type="submit">Voglio le schede gratis</button>
-    </form>
-    <p class="ok" hidden>Grazie! Ora sei nella lista. Ecco il pack gratis per iniziare: <a href="/dl/free-preschool-teacher-pack-counting-tracing-worksheets.pdf">Teacher Pack (PDF)</a></p>
-    <p class="small">Gratis. Una breve email quando c'è qualcosa di nuovo. Puoi annullare l'iscrizione quando vuoi.</p>
+    <h2>Pack gratuito per insegnanti — scaricalo ora</h2>
+    <p><a class="btn btn-green" href="/dl/free-preschool-teacher-pack-counting-tracing-worksheets.pdf">Scarica il pack gratuito (PDF)</a></p>
+    <p class="small">Gratis. Nessuna iscrizione — il file è tuo subito.</p>
   </section>
-  <script>
-document.querySelectorAll('form.signupform').forEach((f) => f.addEventListener('submit', (ev) => {
-  ev.preventDefault();
-  const box = f.closest('.signup'); const btn = f.querySelector('button'); btn.disabled = true;
-  fetch(f.action, { method: 'POST', mode: 'no-cors', body: new URLSearchParams(new FormData(f)) })
-    .finally(() => { box.querySelector('.ok').hidden = false; f.hidden = true; });
-}));
-</script>
+  
 </main>
 <footer>
   <div class="wrap">

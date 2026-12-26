@@ -345,15 +345,9 @@ body > footer .wrap { display: flex; justify-content: space-between; gap: 12px; 
   <section class="sbox"><h2>Watch the free episode</h2><div class="player"><iframe src="https://www.youtube-nocookie.com/embed/E2k4atUZDsg?rel=0" title="Ian&#x27;s Shape Hunt" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div><p style="margin-top:10px"><a href="/ep/shape-hunt.html">Ian&#x27;s Shape Hunt</a></p></section>
   <section class="sbox"><h2>Questions parents ask</h2><h3>What shapes should toddlers learn first?</h3><p>Start with <b>circle</b>, <b>square</b> and <b>triangle</b>. They are easy to see around the home. Add <b>rectangle</b> when your child is happy with the first three.</p><h3>How long should a shape hunt last?</h3><p>About 15 minutes is plenty. If your child loses interest sooner, stop and try again another day. Short, happy sessions work better than long ones.</p><h3>Do I need to speak English well?</h3><p>No. Simple words said clearly are enough. Say “circle” and point to it, and your child will learn along with you.</p></section>
   <section class="signup noprint"><span class="badge-free">FREE</span>
-    <h2>Get our new free printables</h2>
-    <form class="signupform" action="https://script.google.com/macros/s/AKfycbwjGNFh65Ps70_1M2Zb3xj_B87JFUUIV2fqu1QFeRZDQcku1mBjtV3TP4QFbYIVLMg/exec" method="post">
-      <input type="email" name="email" required placeholder="Your email" aria-label="Your email">
-      <input type="hidden" name="lang" value="en"><input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
-      <input type="hidden" name="page" value="">
-      <button class="btn btn-green" type="submit">Send me free pages</button>
-    </form>
-    <p class="ok" hidden>Thank you! You are on the list. Here is the free teacher pack to start: <a href="/dl/free-preschool-teacher-pack-counting-tracing-worksheets.pdf">Teacher Pack (PDF)</a></p>
-    <p class="small">Free. A short email when there is something new. Unsubscribe anytime.</p>
+    <h2>Free Teacher Pack — download it now</h2>
+    <p><a class="btn btn-green" href="/dl/free-preschool-teacher-pack-counting-tracing-worksheets.pdf">Download the Free Teacher Pack (PDF)</a></p>
+    <p class="small">Free. No sign-up needed — the file is yours right away.</p>
   </section>
 </main>
 <footer>
@@ -376,12 +370,5 @@ body > footer .wrap { display: flex; justify-content: space-between; gap: 12px; 
 <script>
 document.querySelectorAll('a[href^="http"]').forEach((a) => { if (a.host !== location.host) { a.target = '_blank'; a.rel = 'noopener'; } });
 </script>
-<!--X:JS--><script>
-document.querySelectorAll('form.signupform').forEach((f) => f.addEventListener('submit', (ev) => {
-  ev.preventDefault();
-  const box = f.closest('.signup'); const btn = f.querySelector('button'); btn.disabled = true;
-  fetch(f.action, { method: 'POST', mode: 'no-cors', body: new URLSearchParams(new FormData(f)) })
-    .finally(() => { box.querySelector('.ok').hidden = false; f.hidden = true; });
-}));
-</script><!--/X:JS--></body>
+</body>
 </html>

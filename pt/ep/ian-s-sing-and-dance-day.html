@@ -325,24 +325,11 @@ html { scroll-padding-top: 7.5rem; }
     <h3>Depois do episódio</h3><ul><li>Coloque uma música curta e deixe as crianças baterem palmas no ritmo; depois balancem devagar de um lado para o outro.</li></ul><h3>Atividade</h3><p>Palmas e estátua. Sentem em roda. A professora bate um ritmo constante numa mesa ou numa caixa como se fosse um tambor e todos batem palmas junto. Quando o som para, todos ficam parados como estátua. Depois cada criança diz uma palavra de música: tambor, bater palmas, cantar, dançar, piano ou violão.</p></section>
   <section class="sbox"><h2>Brincadeiras para casa</h2><ul><li>Vire uma panela de cabeça para baixo, dê uma colher de pau para seu filho e toquem juntos um ritmo lento de tambor.</li><li>Batam palmas no ritmo da música favorita do seu filho, primeiro devagar e depois rápido.</li><li>Façam uma festinha de dança na sala: cantem, balancem devagar e fiquem parados quando a música parar.</li></ul></section>
   <section class="signup noprint"><span class="badge-free">FREE</span>
-    <h2>Receba nossas novas folhas grátis</h2>
-    <form class="signupform" action="https://script.google.com/macros/s/AKfycbwjGNFh65Ps70_1M2Zb3xj_B87JFUUIV2fqu1QFeRZDQcku1mBjtV3TP4QFbYIVLMg/exec" method="post">
-      <input type="email" name="email" required placeholder="Seu email" aria-label="Seu email">
-      <input type="hidden" name="lang" value="pt"><input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
-      <input type="hidden" name="page" value="">
-      <button class="btn btn-green" type="submit">Quero folhas grátis</button>
-    </form>
-    <p class="ok" hidden>Obrigado! Você está na lista. Aqui está o pacote grátis para começar: <a href="/dl/free-preschool-teacher-pack-counting-tracing-worksheets.pdf">Teacher Pack (PDF)</a></p>
-    <p class="small">Grátis. Um email curto quando houver novidade. Cancele quando quiser.</p>
+    <h2>Pacote grátis para professores — baixe agora</h2>
+    <p><a class="btn btn-green" href="/dl/free-preschool-teacher-pack-counting-tracing-worksheets.pdf">Baixar o pacote grátis (PDF)</a></p>
+    <p class="small">Grátis. Sem cadastro — o arquivo é seu na hora.</p>
   </section>
-  <script>
-document.querySelectorAll('form.signupform').forEach((f) => f.addEventListener('submit', (ev) => {
-  ev.preventDefault();
-  const box = f.closest('.signup'); const btn = f.querySelector('button'); btn.disabled = true;
-  fetch(f.action, { method: 'POST', mode: 'no-cors', body: new URLSearchParams(new FormData(f)) })
-    .finally(() => { box.querySelector('.ok').hidden = false; f.hidden = true; });
-}));
-</script>
+  
 </main>
 <footer>
   <div class="wrap">

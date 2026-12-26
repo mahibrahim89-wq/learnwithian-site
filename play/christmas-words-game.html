@@ -351,15 +351,9 @@ body > footer .wrap { display: flex; justify-content: space-between; gap: 12px; 
   <!--X:ACTS--><section class="actbox noprint" id="free-activities"><h2>Free printable Christmas Eve activities</h2><p>For preschool and toddlers, made from the episode pictures. Watch the episode, then print and play.</p><div class="actgrid"><div class="actcard" id="free-story"><img src="/img/activities/ian-s-christmas-eve-story.png" alt="Christmas Eve Sequencing Cards for Preschool – Free Printable" loading="lazy" width="200" height="300"><b>Story sequencing cards</b><span class="how">4 pictures to put in order</span><span class="dl">Free PDF: <a href="/dl/christmas-eve-sequencing-cards-for-preschool-free-printable-letter.pdf">Letter</a> · <a href="/dl/christmas-eve-sequencing-cards-for-preschool-free-printable-a4.pdf">A4</a></span></div><div class="actcard" id="free-puzzle"><img src="/img/activities/ian-s-christmas-eve-puzzle.png" alt="Christmas Eve Picture Puzzle for Toddlers – Free Printable" loading="lazy" width="200" height="300"><b>Picture puzzle</b><span class="how">6 pieces to cut and build</span><span class="dl">Free PDF: <a href="/dl/christmas-eve-picture-puzzle-for-toddlers-free-printable-letter.pdf">Letter</a> · <a href="/dl/christmas-eve-picture-puzzle-for-toddlers-free-printable-a4.pdf">A4</a></span></div><div class="actcard" id="free-memory"><img src="/img/activities/ian-s-christmas-eve-memory.png" alt="Christmas Eve Memory Match Game for Toddlers – Free Printable" loading="lazy" width="200" height="300"><b>Memory match game</b><span class="how">12 cards, find the pairs</span><span class="dl">Free PDF: <a href="/dl/christmas-eve-memory-match-game-for-toddlers-free-printable-letter.pdf">Letter</a> · <a href="/dl/christmas-eve-memory-match-game-for-toddlers-free-printable-a4.pdf">A4</a></span></div></div></section><!--/X:ACTS-->
   <section class="sbox"><h2>Questions parents ask</h2><h3>Can a 2-year-old do this Christmas words game?</h3><p>Yes, with help. A 2-year-old can point to or repeat one or two words, like star or bell, while you do the rest. Older children can name all six items and say which is missing.</p><h3>What if my child does not speak English yet?</h3><p>That is fine, because the game starts with listening. Say each word, point to the picture, and let your child point or copy you. Naming the missing item will come with repeated play.</p><h3>How can I use it in a class or at home?</h3><p>Show the six Christmas pictures and name them together. Then hide one and ask what is missing. It works with a whole class, a small group, or one child at the kitchen table.</p></section>
   <section class="signup noprint"><span class="badge-free">FREE</span>
-    <h2>Get our new free printables</h2>
-    <form class="signupform" action="https://script.google.com/macros/s/AKfycbwjGNFh65Ps70_1M2Zb3xj_B87JFUUIV2fqu1QFeRZDQcku1mBjtV3TP4QFbYIVLMg/exec" method="post">
-      <input type="email" name="email" required placeholder="Your email" aria-label="Your email">
-      <input type="hidden" name="lang" value="en"><input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
-      <input type="hidden" name="page" value="">
-      <button class="btn btn-green" type="submit">Send me free pages</button>
-    </form>
-    <p class="ok" hidden>Thank you! You are on the list. Here is the free teacher pack to start: <a href="/dl/free-preschool-teacher-pack-counting-tracing-worksheets.pdf">Teacher Pack (PDF)</a></p>
-    <p class="small">Free. A short email when there is something new. Unsubscribe anytime.</p>
+    <h2>Free Teacher Pack — download it now</h2>
+    <p><a class="btn btn-green" href="/dl/free-preschool-teacher-pack-counting-tracing-worksheets.pdf">Download the Free Teacher Pack (PDF)</a></p>
+    <p class="small">Free. No sign-up needed — the file is yours right away.</p>
   </section>
 </main>
 <footer>
@@ -382,12 +376,5 @@ body > footer .wrap { display: flex; justify-content: space-between; gap: 12px; 
 <script>
 document.querySelectorAll('a[href^="http"]').forEach((a) => { if (a.host !== location.host) { a.target = '_blank'; a.rel = 'noopener'; } });
 </script>
-<!--X:JS--><script>
-document.querySelectorAll('form.signupform').forEach((f) => f.addEventListener('submit', (ev) => {
-  ev.preventDefault();
-  const box = f.closest('.signup'); const btn = f.querySelector('button'); btn.disabled = true;
-  fetch(f.action, { method: 'POST', mode: 'no-cors', body: new URLSearchParams(new FormData(f)) })
-    .finally(() => { box.querySelector('.ok').hidden = false; f.hidden = true; });
-}));
-</script><!--/X:JS--></body>
+</body>
 </html>

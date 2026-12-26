@@ -325,24 +325,11 @@ html { scroll-padding-top: 7.5rem; }
     <h3>Depois do episódio</h3><ul><li>Pedalem uma bicicleta de mentirinha com os pés para o alto e depois abram bem os braços e voltem para os lugares voando como um avião.</li></ul><h3>Atividade</h3><p>Desfile de veículos. As crianças andam pela sala enquanto você fala um veículo: bicycle, scooter, ambulance, tractor, helicopter ou airplane. Elas imitam: pedalam uma bicicleta, empurram um patinete com um pé, fazem uó-uó como uma ambulância, dirigem um trator bem devagar, giram os braços como as hélices de um helicóptero ou voam como um avião. Quando você disser pare, todo mundo estaciona e senta.</p></section>
   <section class="sbox"><h2>Brincadeiras para casa</h2><ul><li>Façam uma fila de carrinhos, blocos ou sapatos como se fosse o trânsito, contem juntos e deem a cada um o nome de um veículo: bicicleta, trator, avião.</li><li>Dobrem uma folha de papel num aviãozinho simples, joguem pela sala e contem em passos até onde ele foi.</li><li>Deitados de barriga para cima, pedalem uma bicicleta de mentirinha com as pernas para o alto e depois voem como um avião pela sala com os braços bem abertos.</li></ul></section>
   <section class="signup noprint"><span class="badge-free">FREE</span>
-    <h2>Receba nossas novas folhas grátis</h2>
-    <form class="signupform" action="https://script.google.com/macros/s/AKfycbwjGNFh65Ps70_1M2Zb3xj_B87JFUUIV2fqu1QFeRZDQcku1mBjtV3TP4QFbYIVLMg/exec" method="post">
-      <input type="email" name="email" required placeholder="Seu email" aria-label="Seu email">
-      <input type="hidden" name="lang" value="pt"><input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
-      <input type="hidden" name="page" value="">
-      <button class="btn btn-green" type="submit">Quero folhas grátis</button>
-    </form>
-    <p class="ok" hidden>Obrigado! Você está na lista. Aqui está o pacote grátis para começar: <a href="/dl/free-preschool-teacher-pack-counting-tracing-worksheets.pdf">Teacher Pack (PDF)</a></p>
-    <p class="small">Grátis. Um email curto quando houver novidade. Cancele quando quiser.</p>
+    <h2>Pacote grátis para professores — baixe agora</h2>
+    <p><a class="btn btn-green" href="/dl/free-preschool-teacher-pack-counting-tracing-worksheets.pdf">Baixar o pacote grátis (PDF)</a></p>
+    <p class="small">Grátis. Sem cadastro — o arquivo é seu na hora.</p>
   </section>
-  <script>
-document.querySelectorAll('form.signupform').forEach((f) => f.addEventListener('submit', (ev) => {
-  ev.preventDefault();
-  const box = f.closest('.signup'); const btn = f.querySelector('button'); btn.disabled = true;
-  fetch(f.action, { method: 'POST', mode: 'no-cors', body: new URLSearchParams(new FormData(f)) })
-    .finally(() => { box.querySelector('.ok').hidden = false; f.hidden = true; });
-}));
-</script>
+  
 </main>
 <footer>
   <div class="wrap">

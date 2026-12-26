@@ -325,24 +325,11 @@ html { scroll-padding-top: 7.5rem; }
     <h3>Nach der Folge</h3><ul><li>Forme mit den Händen ein Fernglas und schau mit den Kindern durch das ganze Zimmer. Kuschelt euch dann wie müde Camper zusammen und sagt ganz leise gute Nacht.</li></ul><h3>Aktivität</h3><p>Camping zum Spielen. Lege eine Decke über zwei Stühle, das ist das Zelt. Stell einen Rucksack, eine Taschenlampe und ein Kissen als Schlafsack daneben. Die Kinder nehmen der Reihe nach einen Gegenstand und sagen sein Campingwort auf Englisch. Danach suchen sie mit Fernglas-Händen einen versteckten Kiefernzapfen im Zimmer. Wenn du gute Nacht sagst, kuscheln sich alle wie müde Camper zusammen.</p></section>
   <section class="sbox"><h2>Spiele für zu Hause</h2><ul><li>Spanne ein Laken über zwei Stühle und lies darin mit einer Taschenlampe eine Geschichte vor.</li><li>Packe zusammen mit deinem Kind einen Rucksack mit drei Campingsachen und nennt jede auf Englisch.</li><li>Forme mit den Händen ein Fernglas und suche drei grüne Dinge im Haus oder im Garten.</li></ul></section>
   <section class="signup noprint"><span class="badge-free">FREE</span>
-    <h2>Bekomme unsere neuen kostenlosen Arbeitsblätter</h2>
-    <form class="signupform" action="https://script.google.com/macros/s/AKfycbwjGNFh65Ps70_1M2Zb3xj_B87JFUUIV2fqu1QFeRZDQcku1mBjtV3TP4QFbYIVLMg/exec" method="post">
-      <input type="email" name="email" required placeholder="Deine E-Mail" aria-label="Deine E-Mail">
-      <input type="hidden" name="lang" value="de"><input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
-      <input type="hidden" name="page" value="">
-      <button class="btn btn-green" type="submit">Ich möchte kostenlose Blätter</button>
-    </form>
-    <p class="ok" hidden>Danke! Du bist jetzt auf der Liste. Hier ist das kostenlose Paket für den Start: <a href="/dl/free-preschool-teacher-pack-counting-tracing-worksheets.pdf">Teacher Pack (PDF)</a></p>
-    <p class="small">Kostenlos. Eine kurze E-Mail, wenn es etwas Neues gibt. Du kannst dich jederzeit abmelden.</p>
+    <h2>Kostenloses Lehrer-Paket — jetzt herunterladen</h2>
+    <p><a class="btn btn-green" href="/dl/free-preschool-teacher-pack-counting-tracing-worksheets.pdf">Kostenloses Paket herunterladen (PDF)</a></p>
+    <p class="small">Kostenlos. Keine Anmeldung nötig — die Datei gehört dir sofort.</p>
   </section>
-  <script>
-document.querySelectorAll('form.signupform').forEach((f) => f.addEventListener('submit', (ev) => {
-  ev.preventDefault();
-  const box = f.closest('.signup'); const btn = f.querySelector('button'); btn.disabled = true;
-  fetch(f.action, { method: 'POST', mode: 'no-cors', body: new URLSearchParams(new FormData(f)) })
-    .finally(() => { box.querySelector('.ok').hidden = false; f.hidden = true; });
-}));
-</script>
+  
 </main>
 <footer>
   <div class="wrap">

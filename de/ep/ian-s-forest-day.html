@@ -325,24 +325,11 @@ html { scroll-padding-top: 7.5rem; }
     <h3>Nach der Folge</h3><ul><li>Bewegt die Arme wie eine Eule und sagt uh-uh. Dann hüpft ihr zurück auf eure Plätze und knabbert dabei wie kleine Eichhörnchen.</li></ul><h3>Aktivität</h3><p>Waldfreunde. Die Kinder gehen durch den Raum, als wären sie in einem Wald, während du ein Tier nennst: deer, fox, owl, squirrel, hedgehog oder raccoon. Sie machen es nach: Sie gehen aufrecht wie ein Hirsch, schleichen auf Zehenspitzen wie ein Fuchs, flattern wie eine Eule, knabbern wie ein Eichhörnchen, rollen sich wie ein Igel zusammen oder waschen sich die Hände wie ein Waschbär. Wenn du sagst, dass es Zeit zum Schlafen ist, kuscheln sich alle leise zusammen.</p></section>
   <section class="sbox"><h2>Spiele für zu Hause</h2><ul><li>Geht in einem Park oder Garten Blätter suchen, sammelt ein paar und zählt sie gemeinsam.</li><li>Bewegt die Arme wie eine Eule und sagt uh-uh. Esst dann einen Snack und nehmt kleine Bissen wie ein Eichhörnchen.</li><li>Rollt euch unter einer Decke wie ein Igel zusammen, kommt dann hervor und sagt den Namen eines Waldtieres: Hirsch, Fuchs, Eule, Eichhörnchen, Igel oder Waschbär.</li></ul></section>
   <section class="signup noprint"><span class="badge-free">FREE</span>
-    <h2>Bekomme unsere neuen kostenlosen Arbeitsblätter</h2>
-    <form class="signupform" action="https://script.google.com/macros/s/AKfycbwjGNFh65Ps70_1M2Zb3xj_B87JFUUIV2fqu1QFeRZDQcku1mBjtV3TP4QFbYIVLMg/exec" method="post">
-      <input type="email" name="email" required placeholder="Deine E-Mail" aria-label="Deine E-Mail">
-      <input type="hidden" name="lang" value="de"><input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
-      <input type="hidden" name="page" value="">
-      <button class="btn btn-green" type="submit">Ich möchte kostenlose Blätter</button>
-    </form>
-    <p class="ok" hidden>Danke! Du bist jetzt auf der Liste. Hier ist das kostenlose Paket für den Start: <a href="/dl/free-preschool-teacher-pack-counting-tracing-worksheets.pdf">Teacher Pack (PDF)</a></p>
-    <p class="small">Kostenlos. Eine kurze E-Mail, wenn es etwas Neues gibt. Du kannst dich jederzeit abmelden.</p>
+    <h2>Kostenloses Lehrer-Paket — jetzt herunterladen</h2>
+    <p><a class="btn btn-green" href="/dl/free-preschool-teacher-pack-counting-tracing-worksheets.pdf">Kostenloses Paket herunterladen (PDF)</a></p>
+    <p class="small">Kostenlos. Keine Anmeldung nötig — die Datei gehört dir sofort.</p>
   </section>
-  <script>
-document.querySelectorAll('form.signupform').forEach((f) => f.addEventListener('submit', (ev) => {
-  ev.preventDefault();
-  const box = f.closest('.signup'); const btn = f.querySelector('button'); btn.disabled = true;
-  fetch(f.action, { method: 'POST', mode: 'no-cors', body: new URLSearchParams(new FormData(f)) })
-    .finally(() => { box.querySelector('.ok').hidden = false; f.hidden = true; });
-}));
-</script>
+  
 </main>
 <footer>
   <div class="wrap">

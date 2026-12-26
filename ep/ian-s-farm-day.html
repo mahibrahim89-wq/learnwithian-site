@@ -367,15 +367,9 @@ html { scroll-padding-top: 7.5rem; }
     <ul><li><a href="/dl/free-preschool-teacher-pack-counting-tracing-worksheets.pdf">Free printable teacher pack</a> <span>Counting, tracing and shapes. Free for every class.</span></li></ul>
     
   </section><!--X:TIPS--><section class="sbox" id="play-at-home"><span class="kicker">For parents</span><h2>Play at home</h2><ul><li>Play a sound game: you make a farm animal sound, your child names the animal.</li><li>Look at a picture book or food labels together and find a cow, a pig or a hen.</li><li>Practice quiet, gentle hands: pet a soft toy slowly while you whisper its animal name.</li></ul></section><section class="signup noprint"><span class="badge-free">FREE</span>
-    <h2>Get our new free printables</h2>
-    <form class="signupform" action="https://script.google.com/macros/s/AKfycbwjGNFh65Ps70_1M2Zb3xj_B87JFUUIV2fqu1QFeRZDQcku1mBjtV3TP4QFbYIVLMg/exec" method="post">
-      <input type="email" name="email" required placeholder="Your email" aria-label="Your email">
-      <input type="hidden" name="lang" value="en"><input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
-      <input type="hidden" name="page" value="">
-      <button class="btn btn-green" type="submit">Send me free pages</button>
-    </form>
-    <p class="ok" hidden>Thank you! You are on the list. Here is the free teacher pack to start: <a href="/dl/free-preschool-teacher-pack-counting-tracing-worksheets.pdf">Teacher Pack (PDF)</a></p>
-    <p class="small">Free. A short email when there is something new. Unsubscribe anytime.</p>
+    <h2>Free Teacher Pack — download it now</h2>
+    <p><a class="btn btn-green" href="/dl/free-preschool-teacher-pack-counting-tracing-worksheets.pdf">Download the Free Teacher Pack (PDF)</a></p>
+    <p class="small">Free. No sign-up needed — the file is yours right away.</p>
   </section><!--/X:TIPS-->
   <section class="sbox" id="more">
     <span class="kicker">More episodes</span>
@@ -393,12 +387,5 @@ html { scroll-padding-top: 7.5rem; }
 <script>
 document.querySelectorAll('a[href^="http"]').forEach((a) => { if (a.host !== location.host) { a.target = '_blank'; a.rel = 'noopener'; } });
 </script>
-<!--X:JS--><script>
-document.querySelectorAll('form.signupform').forEach((f) => f.addEventListener('submit', (ev) => {
-  ev.preventDefault();
-  const box = f.closest('.signup'); const btn = f.querySelector('button'); btn.disabled = true;
-  fetch(f.action, { method: 'POST', mode: 'no-cors', body: new URLSearchParams(new FormData(f)) })
-    .finally(() => { box.querySelector('.ok').hidden = false; f.hidden = true; });
-}));
-</script><!--/X:JS--></body>
+</body>
 </html>

@@ -345,15 +345,9 @@ body > footer .wrap { display: flex; justify-content: space-between; gap: 12px; 
   <section class="sbox"><h2>Watch the free episode</h2><div class="player"><iframe src="https://www.youtube-nocookie.com/embed/5Cwxl4TWipE?rel=0" title="Ian&#x27;s Color Day" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div><p style="margin-top:10px"><a href="/ep/ian-s-color-day.html">Ian&#x27;s Color Day</a></p></section>
   <section class="sbox"><h2>Questions parents ask</h2><h3>Do I need a printer?</h3><p>No. Draw big color circles on plain paper and use things from home. The free PDF is a bonus if you want it.</p><h3>Which colors should I start with?</h3><p>Start with two bright, different colors, like red and blue. Add a new one only when your child names the first ones happily.</p><h3>My 3 year old only says the color in their own language. Is that okay?</h3><p>Yes. Keep saying the English word calmly and let your child join in when ready. Listening comes first, and speaking follows later.</p></section>
   <section class="signup noprint"><span class="badge-free">FREE</span>
-    <h2>Get our new free printables</h2>
-    <form class="signupform" action="https://script.google.com/macros/s/AKfycbwjGNFh65Ps70_1M2Zb3xj_B87JFUUIV2fqu1QFeRZDQcku1mBjtV3TP4QFbYIVLMg/exec" method="post">
-      <input type="email" name="email" required placeholder="Your email" aria-label="Your email">
-      <input type="hidden" name="lang" value="en"><input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
-      <input type="hidden" name="page" value="">
-      <button class="btn btn-green" type="submit">Send me free pages</button>
-    </form>
-    <p class="ok" hidden>Thank you! You are on the list. Here is the free teacher pack to start: <a href="/dl/free-preschool-teacher-pack-counting-tracing-worksheets.pdf">Teacher Pack (PDF)</a></p>
-    <p class="small">Free. A short email when there is something new. Unsubscribe anytime.</p>
+    <h2>Free Teacher Pack — download it now</h2>
+    <p><a class="btn btn-green" href="/dl/free-preschool-teacher-pack-counting-tracing-worksheets.pdf">Download the Free Teacher Pack (PDF)</a></p>
+    <p class="small">Free. No sign-up needed — the file is yours right away.</p>
   </section>
 </main>
 <footer>
@@ -376,12 +370,5 @@ body > footer .wrap { display: flex; justify-content: space-between; gap: 12px; 
 <script>
 document.querySelectorAll('a[href^="http"]').forEach((a) => { if (a.host !== location.host) { a.target = '_blank'; a.rel = 'noopener'; } });
 </script>
-<!--X:JS--><script>
-document.querySelectorAll('form.signupform').forEach((f) => f.addEventListener('submit', (ev) => {
-  ev.preventDefault();
-  const box = f.closest('.signup'); const btn = f.querySelector('button'); btn.disabled = true;
-  fetch(f.action, { method: 'POST', mode: 'no-cors', body: new URLSearchParams(new FormData(f)) })
-    .finally(() => { box.querySelector('.ok').hidden = false; f.hidden = true; });
-}));
-</script><!--/X:JS--></body>
+</body>
 </html>

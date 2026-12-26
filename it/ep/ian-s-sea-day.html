@@ -325,24 +325,11 @@ html { scroll-padding-top: 7.5rem; }
     <h3>Dopo l'episodio</h3><ul><li>Tornate ai vostri posti nuotando come pesciolini, poi galleggiate lentamente muovendo le braccia piano piano come una medusa.</li></ul><h3>Attività</h3><p>Nuotiamo con gli animali del mare. I bambini nuotano per l&#x27;aula come pesciolini mentre tu dici il nome di un animale del mare: whale, dolphin, octopus, starfish, seahorse o jellyfish. Lo imitano: si gonfiano come una balena, saltano come un delfino, muovono otto braccia come un polpo, restano fermi con braccia e gambe aperte come una stella marina, salgono e scendono come un cavalluccio marino o galleggiano muovendo le braccia come una medusa. Quando dici di riposare, tutti si siedono in silenzio in fondo al mare.</p></section>
   <section class="sbox"><h2>Giochi per casa</h2><ul><li>All&#x27;ora del bagnetto o con una ciotola d&#x27;acqua, soffiate delle bolle con una cannuccia e contatele insieme.</li><li>Nuotate come un pesce per casa e poi galleggiate lentamente muovendo le braccia piano piano come una medusa.</li><li>Sdraiatevi sul pavimento come una stella marina con braccia e gambe aperte; poi alzatevi e dite il nome di un animale del mare: balena, delfino, polpo, stella marina, cavalluccio marino o medusa.</li></ul></section>
   <section class="signup noprint"><span class="badge-free">FREE</span>
-    <h2>Ricevi le nostre nuove schede gratis</h2>
-    <form class="signupform" action="https://script.google.com/macros/s/AKfycbwjGNFh65Ps70_1M2Zb3xj_B87JFUUIV2fqu1QFeRZDQcku1mBjtV3TP4QFbYIVLMg/exec" method="post">
-      <input type="email" name="email" required placeholder="La tua email" aria-label="La tua email">
-      <input type="hidden" name="lang" value="it"><input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
-      <input type="hidden" name="page" value="">
-      <button class="btn btn-green" type="submit">Voglio le schede gratis</button>
-    </form>
-    <p class="ok" hidden>Grazie! Ora sei nella lista. Ecco il pack gratis per iniziare: <a href="/dl/free-preschool-teacher-pack-counting-tracing-worksheets.pdf">Teacher Pack (PDF)</a></p>
-    <p class="small">Gratis. Una breve email quando c'è qualcosa di nuovo. Puoi annullare l'iscrizione quando vuoi.</p>
+    <h2>Pack gratuito per insegnanti — scaricalo ora</h2>
+    <p><a class="btn btn-green" href="/dl/free-preschool-teacher-pack-counting-tracing-worksheets.pdf">Scarica il pack gratuito (PDF)</a></p>
+    <p class="small">Gratis. Nessuna iscrizione — il file è tuo subito.</p>
   </section>
-  <script>
-document.querySelectorAll('form.signupform').forEach((f) => f.addEventListener('submit', (ev) => {
-  ev.preventDefault();
-  const box = f.closest('.signup'); const btn = f.querySelector('button'); btn.disabled = true;
-  fetch(f.action, { method: 'POST', mode: 'no-cors', body: new URLSearchParams(new FormData(f)) })
-    .finally(() => { box.querySelector('.ok').hidden = false; f.hidden = true; });
-}));
-</script>
+  
 </main>
 <footer>
   <div class="wrap">

@@ -325,24 +325,11 @@ html { scroll-padding-top: 7.5rem; }
     <h3>Después del episodio</h3><ul><li>Practiquen manos suaves juntos: acaricien su propio brazo con cuidado, como si acariciaran a un perro o un gato.</li></ul><h3>Actividad</h3><p>Movimientos de mascotas. Di una palabra del episodio; los niños se mueven como esa mascota (saltar como un conejito, aletear como un pájaro, nadar como un pez, mover la cola como un perro) y luego muestran manos suaves para acariciar.</p></section>
   <section class="sbox"><h2>Juegos para casa</h2><ul><li>Enséñale a tu hijo a acariciar un peluche con la mano abierta y con suavidad.</li><li>Jueguen a los sonidos: tú dices una mascota y tu hijo hace su sonido.</li><li>En un paseo, miren mascotas y hablen de cómo tratarlas con cariño.</li></ul></section>
   <section class="signup noprint"><span class="badge-free">FREE</span>
-    <h2>Recibe nuestras hojas gratis nuevas</h2>
-    <form class="signupform" action="https://script.google.com/macros/s/AKfycbwjGNFh65Ps70_1M2Zb3xj_B87JFUUIV2fqu1QFeRZDQcku1mBjtV3TP4QFbYIVLMg/exec" method="post">
-      <input type="email" name="email" required placeholder="Tu email" aria-label="Tu email">
-      <input type="hidden" name="lang" value="es"><input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
-      <input type="hidden" name="page" value="">
-      <button class="btn btn-green" type="submit">Quiero hojas gratis</button>
-    </form>
-    <p class="ok" hidden>¡Gracias! Ya estás en la lista. Aquí tienes el pack gratis para empezar: <a href="/dl/free-preschool-teacher-pack-counting-tracing-worksheets.pdf">Teacher Pack (PDF)</a></p>
-    <p class="small">Gratis. Un email corto cuando haya algo nuevo. Puedes darte de baja cuando quieras.</p>
+    <h2>Pack gratis para maestros — descárgalo ahora</h2>
+    <p><a class="btn btn-green" href="/dl/free-preschool-teacher-pack-counting-tracing-worksheets.pdf">Descargar el pack gratis (PDF)</a></p>
+    <p class="small">Gratis. Sin registro — el archivo es tuyo al instante.</p>
   </section>
-  <script>
-document.querySelectorAll('form.signupform').forEach((f) => f.addEventListener('submit', (ev) => {
-  ev.preventDefault();
-  const box = f.closest('.signup'); const btn = f.querySelector('button'); btn.disabled = true;
-  fetch(f.action, { method: 'POST', mode: 'no-cors', body: new URLSearchParams(new FormData(f)) })
-    .finally(() => { box.querySelector('.ok').hidden = false; f.hidden = true; });
-}));
-</script>
+  
 </main>
 <footer>
   <div class="wrap">

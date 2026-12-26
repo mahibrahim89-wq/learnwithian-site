@@ -325,24 +325,11 @@ html { scroll-padding-top: 7.5rem; }
     <h3>Depois do episódio</h3><ul><li>Façam juntos um dia de chuva: abram o guarda-chuva, pulem numa poça e depois lavem as mãos.</li></ul><h3>Atividade</h3><p>Pingo a pingo. Coloque um pouco de água num copo. Cada criança, na sua vez, pinga água com o dedo num papel e conta os pingos; depois todos lavam e secam as mãos.</p></section>
   <section class="sbox"><h2>Brincadeiras para casa</h2><ul><li>Num dia de chuva, olhem pela janela e digam o que veem: chuva, nuvem, poça.</li><li>Calcem botas, pulem juntos numa poça e lavem as mãos ao entrar.</li><li>Escutem os pingos da chuva e batam o mesmo ritmo com os dedos na mesa.</li></ul></section>
   <section class="signup noprint"><span class="badge-free">FREE</span>
-    <h2>Receba nossas novas folhas grátis</h2>
-    <form class="signupform" action="https://script.google.com/macros/s/AKfycbwjGNFh65Ps70_1M2Zb3xj_B87JFUUIV2fqu1QFeRZDQcku1mBjtV3TP4QFbYIVLMg/exec" method="post">
-      <input type="email" name="email" required placeholder="Seu email" aria-label="Seu email">
-      <input type="hidden" name="lang" value="pt"><input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
-      <input type="hidden" name="page" value="">
-      <button class="btn btn-green" type="submit">Quero folhas grátis</button>
-    </form>
-    <p class="ok" hidden>Obrigado! Você está na lista. Aqui está o pacote grátis para começar: <a href="/dl/free-preschool-teacher-pack-counting-tracing-worksheets.pdf">Teacher Pack (PDF)</a></p>
-    <p class="small">Grátis. Um email curto quando houver novidade. Cancele quando quiser.</p>
+    <h2>Pacote grátis para professores — baixe agora</h2>
+    <p><a class="btn btn-green" href="/dl/free-preschool-teacher-pack-counting-tracing-worksheets.pdf">Baixar o pacote grátis (PDF)</a></p>
+    <p class="small">Grátis. Sem cadastro — o arquivo é seu na hora.</p>
   </section>
-  <script>
-document.querySelectorAll('form.signupform').forEach((f) => f.addEventListener('submit', (ev) => {
-  ev.preventDefault();
-  const box = f.closest('.signup'); const btn = f.querySelector('button'); btn.disabled = true;
-  fetch(f.action, { method: 'POST', mode: 'no-cors', body: new URLSearchParams(new FormData(f)) })
-    .finally(() => { box.querySelector('.ok').hidden = false; f.hidden = true; });
-}));
-</script>
+  
 </main>
 <footer>
   <div class="wrap">

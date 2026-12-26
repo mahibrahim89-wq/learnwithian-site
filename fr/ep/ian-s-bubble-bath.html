@@ -325,24 +325,11 @@ html { scroll-padding-top: 7.5rem; }
     <h3>Après l'épisode</h3><ul><li>Mimez ensemble les étapes du bain sans eau : entrer dans la baignoire, se laver avec du savon, éclabousser, se sécher avec la serviette et se blottir.</li></ul><h3>Activité</h3><p>L&#x27;ordre du bain. Posez une serviette, un savon, un verre et un petit canard en plastique, ou un canard dessiné sur du papier. À tour de rôle, chaque enfant choisit un objet et dit son nom. Ensuite, ensemble, ils placent les quatre objets dans l&#x27;ordre du bain : entrer, se laver, jouer, se sécher.</p></section>
   <section class="sbox"><h2>Jeux à faire à la maison</h2><ul><li>Laissez votre enfant nommer chaque objet de la salle de bain pendant que vous les utilisez : baignoire, savon, canard, serviette.</li><li>Faites des bulles avec de l&#x27;eau et du savon dans un verre, et comptez-les ensemble.</li><li>Après le bain, enveloppez-vous dans une serviette et dites les étapes : se laver, éclabousser, se sécher, se blottir.</li></ul></section>
   <section class="signup noprint"><span class="badge-free">FREE</span>
-    <h2>Recevez nos nouvelles fiches gratuites à imprimer</h2>
-    <form class="signupform" action="https://script.google.com/macros/s/AKfycbwjGNFh65Ps70_1M2Zb3xj_B87JFUUIV2fqu1QFeRZDQcku1mBjtV3TP4QFbYIVLMg/exec" method="post">
-      <input type="email" name="email" required placeholder="Votre e-mail" aria-label="Votre e-mail">
-      <input type="hidden" name="lang" value="fr"><input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
-      <input type="hidden" name="page" value="">
-      <button class="btn btn-green" type="submit">Je veux des fiches gratuites</button>
-    </form>
-    <p class="ok" hidden>Merci ! Vous êtes sur la liste. Voici le pack gratuit pour commencer : <a href="/dl/free-preschool-teacher-pack-counting-tracing-worksheets.pdf">Teacher Pack (PDF)</a></p>
-    <p class="small">Gratuit. Un court e-mail quand il y a du nouveau. Vous pouvez vous désabonner à tout moment.</p>
+    <h2>Pack enseignant gratuit — téléchargez-le maintenant</h2>
+    <p><a class="btn btn-green" href="/dl/free-preschool-teacher-pack-counting-tracing-worksheets.pdf">Télécharger le pack gratuit (PDF)</a></p>
+    <p class="small">Gratuit. Aucune inscription — le fichier est à vous tout de suite.</p>
   </section>
-  <script>
-document.querySelectorAll('form.signupform').forEach((f) => f.addEventListener('submit', (ev) => {
-  ev.preventDefault();
-  const box = f.closest('.signup'); const btn = f.querySelector('button'); btn.disabled = true;
-  fetch(f.action, { method: 'POST', mode: 'no-cors', body: new URLSearchParams(new FormData(f)) })
-    .finally(() => { box.querySelector('.ok').hidden = false; f.hidden = true; });
-}));
-</script>
+  
 </main>
 <footer>
   <div class="wrap">

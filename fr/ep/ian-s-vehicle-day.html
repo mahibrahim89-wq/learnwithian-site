@@ -325,24 +325,11 @@ html { scroll-padding-top: 7.5rem; }
     <h3>Après l'épisode</h3><ul><li>Pédalez sur un vélo imaginaire, les pieds en l&#x27;air, puis ouvrez grand les bras et volez comme un avion pour retourner à vos places.</li></ul><h3>Activité</h3><p>Défilé de véhicules. Les enfants marchent dans la salle pendant que vous dites un véhicule : bicycle, scooter, ambulance, tractor, helicopter ou airplane. Ils l&#x27;imitent : ils pédalent sur un vélo, poussent une trottinette avec un pied, font pin-pon comme une ambulance, conduisent lentement un tracteur, font tourner les bras comme les pales d&#x27;un hélicoptère ou volent comme un avion. Quand vous dites « stop », tous se garent et s&#x27;assoient.</p></section>
   <section class="sbox"><h2>Jeux à faire à la maison</h2><ul><li>Alignez des petites voitures, des cubes ou des chaussures comme s&#x27;il s&#x27;agissait de la circulation, comptez-les ensemble et donnez à chacun un nom de véhicule : vélo, tracteur, avion.</li><li>Pliez une feuille de papier pour faire un avion tout simple, lancez-le dans la pièce et comptez en pas jusqu&#x27;où il est arrivé.</li><li>Allongés sur le dos, pédalez sur un vélo imaginaire avec les jambes en l&#x27;air, puis volez comme un avion dans la pièce, les bras grands ouverts.</li></ul></section>
   <section class="signup noprint"><span class="badge-free">FREE</span>
-    <h2>Recevez nos nouvelles fiches gratuites à imprimer</h2>
-    <form class="signupform" action="https://script.google.com/macros/s/AKfycbwjGNFh65Ps70_1M2Zb3xj_B87JFUUIV2fqu1QFeRZDQcku1mBjtV3TP4QFbYIVLMg/exec" method="post">
-      <input type="email" name="email" required placeholder="Votre e-mail" aria-label="Votre e-mail">
-      <input type="hidden" name="lang" value="fr"><input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
-      <input type="hidden" name="page" value="">
-      <button class="btn btn-green" type="submit">Je veux des fiches gratuites</button>
-    </form>
-    <p class="ok" hidden>Merci ! Vous êtes sur la liste. Voici le pack gratuit pour commencer : <a href="/dl/free-preschool-teacher-pack-counting-tracing-worksheets.pdf">Teacher Pack (PDF)</a></p>
-    <p class="small">Gratuit. Un court e-mail quand il y a du nouveau. Vous pouvez vous désabonner à tout moment.</p>
+    <h2>Pack enseignant gratuit — téléchargez-le maintenant</h2>
+    <p><a class="btn btn-green" href="/dl/free-preschool-teacher-pack-counting-tracing-worksheets.pdf">Télécharger le pack gratuit (PDF)</a></p>
+    <p class="small">Gratuit. Aucune inscription — le fichier est à vous tout de suite.</p>
   </section>
-  <script>
-document.querySelectorAll('form.signupform').forEach((f) => f.addEventListener('submit', (ev) => {
-  ev.preventDefault();
-  const box = f.closest('.signup'); const btn = f.querySelector('button'); btn.disabled = true;
-  fetch(f.action, { method: 'POST', mode: 'no-cors', body: new URLSearchParams(new FormData(f)) })
-    .finally(() => { box.querySelector('.ok').hidden = false; f.hidden = true; });
-}));
-</script>
+  
 </main>
 <footer>
   <div class="wrap">

@@ -325,24 +325,11 @@ html { scroll-padding-top: 7.5rem; }
     <h3>Après l'épisode</h3><ul><li>Laissez les enfants dessiner un grand cercle dans l&#x27;air avec un doigt, puis peindre de grands traits pour de faux avec tout le bras.</li></ul><h3>Activité</h3><p>Table d&#x27;art. Mettez du papier, des crayons de cire, des crayons à papier et des feutres, et de la craie si vous en avez. Chaque enfant choisit un outil, dit son mot d&#x27;art et dessine un grand cercle avec. À la fin, levez ensemble chaque outil et dites son nom : crayon à papier, crayon de cire, papier, peinture, craie, feutre.</p></section>
   <section class="sbox"><h2>Jeux à faire à la maison</h2><ul><li>Donnez à votre enfant un crayon de cire et une feuille de papier, et dessinez ensemble de grands cercles en disant : « Tourne, tourne ! »</li><li>Posez un crayon à papier, un crayon de cire et un feutre, et demandez à votre enfant de vous donner chacun par son nom.</li><li>Peignez avec un pinceau et un verre d&#x27;eau sur le trottoir ou sur une clôture dehors, en faisant de grands traits.</li></ul></section>
   <section class="signup noprint"><span class="badge-free">FREE</span>
-    <h2>Recevez nos nouvelles fiches gratuites à imprimer</h2>
-    <form class="signupform" action="https://script.google.com/macros/s/AKfycbwjGNFh65Ps70_1M2Zb3xj_B87JFUUIV2fqu1QFeRZDQcku1mBjtV3TP4QFbYIVLMg/exec" method="post">
-      <input type="email" name="email" required placeholder="Votre e-mail" aria-label="Votre e-mail">
-      <input type="hidden" name="lang" value="fr"><input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
-      <input type="hidden" name="page" value="">
-      <button class="btn btn-green" type="submit">Je veux des fiches gratuites</button>
-    </form>
-    <p class="ok" hidden>Merci ! Vous êtes sur la liste. Voici le pack gratuit pour commencer : <a href="/dl/free-preschool-teacher-pack-counting-tracing-worksheets.pdf">Teacher Pack (PDF)</a></p>
-    <p class="small">Gratuit. Un court e-mail quand il y a du nouveau. Vous pouvez vous désabonner à tout moment.</p>
+    <h2>Pack enseignant gratuit — téléchargez-le maintenant</h2>
+    <p><a class="btn btn-green" href="/dl/free-preschool-teacher-pack-counting-tracing-worksheets.pdf">Télécharger le pack gratuit (PDF)</a></p>
+    <p class="small">Gratuit. Aucune inscription — le fichier est à vous tout de suite.</p>
   </section>
-  <script>
-document.querySelectorAll('form.signupform').forEach((f) => f.addEventListener('submit', (ev) => {
-  ev.preventDefault();
-  const box = f.closest('.signup'); const btn = f.querySelector('button'); btn.disabled = true;
-  fetch(f.action, { method: 'POST', mode: 'no-cors', body: new URLSearchParams(new FormData(f)) })
-    .finally(() => { box.querySelector('.ok').hidden = false; f.hidden = true; });
-}));
-</script>
+  
 </main>
 <footer>
   <div class="wrap">

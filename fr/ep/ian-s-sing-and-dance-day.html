@@ -325,24 +325,11 @@ html { scroll-padding-top: 7.5rem; }
     <h3>Après l'épisode</h3><ul><li>Mettez une chanson courte et laissez les enfants applaudir en rythme. Ensuite, ils se balancent doucement d&#x27;un côté à l&#x27;autre.</li></ul><h3>Activité</h3><p>Applaudir et se figer. Les enfants s&#x27;assoient en cercle. La maîtresse tape un rythme régulier sur une table ou sur une boîte, comme sur un tambour, et tout le monde applaudit. Quand le son s&#x27;arrête, tout le monde reste immobile comme une statue. Ensuite, chaque enfant dit un mot de musique en anglais : drum, clap, sing, dance, piano ou guitar.</p></section>
   <section class="sbox"><h2>Jeux à faire à la maison</h2><ul><li>Posez une casserole à l&#x27;envers, donnez à votre enfant une cuillère en bois et jouez ensemble un rythme lent de tambour.</li><li>Applaudissez en rythme la chanson préférée de votre enfant, d&#x27;abord lentement, puis plus vite.</li><li>Faites une petite fête dansante dans le salon : chantez, balancez-vous doucement et restez immobiles quand la musique s&#x27;arrête.</li></ul></section>
   <section class="signup noprint"><span class="badge-free">FREE</span>
-    <h2>Recevez nos nouvelles fiches gratuites à imprimer</h2>
-    <form class="signupform" action="https://script.google.com/macros/s/AKfycbwjGNFh65Ps70_1M2Zb3xj_B87JFUUIV2fqu1QFeRZDQcku1mBjtV3TP4QFbYIVLMg/exec" method="post">
-      <input type="email" name="email" required placeholder="Votre e-mail" aria-label="Votre e-mail">
-      <input type="hidden" name="lang" value="fr"><input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
-      <input type="hidden" name="page" value="">
-      <button class="btn btn-green" type="submit">Je veux des fiches gratuites</button>
-    </form>
-    <p class="ok" hidden>Merci ! Vous êtes sur la liste. Voici le pack gratuit pour commencer : <a href="/dl/free-preschool-teacher-pack-counting-tracing-worksheets.pdf">Teacher Pack (PDF)</a></p>
-    <p class="small">Gratuit. Un court e-mail quand il y a du nouveau. Vous pouvez vous désabonner à tout moment.</p>
+    <h2>Pack enseignant gratuit — téléchargez-le maintenant</h2>
+    <p><a class="btn btn-green" href="/dl/free-preschool-teacher-pack-counting-tracing-worksheets.pdf">Télécharger le pack gratuit (PDF)</a></p>
+    <p class="small">Gratuit. Aucune inscription — le fichier est à vous tout de suite.</p>
   </section>
-  <script>
-document.querySelectorAll('form.signupform').forEach((f) => f.addEventListener('submit', (ev) => {
-  ev.preventDefault();
-  const box = f.closest('.signup'); const btn = f.querySelector('button'); btn.disabled = true;
-  fetch(f.action, { method: 'POST', mode: 'no-cors', body: new URLSearchParams(new FormData(f)) })
-    .finally(() => { box.querySelector('.ok').hidden = false; f.hidden = true; });
-}));
-</script>
+  
 </main>
 <footer>
   <div class="wrap">

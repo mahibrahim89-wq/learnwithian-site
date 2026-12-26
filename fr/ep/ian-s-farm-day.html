@@ -325,24 +325,11 @@ html { scroll-padding-top: 7.5rem; }
     <h3>Après l'épisode</h3><ul><li>Demandez à chaque enfant de dire le nom d&#x27;un animal de la ferme de l&#x27;épisode et de faire son cri à voix basse.</li></ul><h3>Activité</h3><p>Promenade tranquille à la ferme. Les enfants marchent sur la pointe des pieds dans la salle, comme des visiteurs d&#x27;une ferme. Dites le nom d&#x27;un animal de la ferme ; tous s&#x27;arrêtent, font son cri à voix basse et montrent des mains douces pour le caresser, puis repartent sur la pointe des pieds.</p></section>
   <section class="sbox"><h2>Jeux à faire à la maison</h2><ul><li>Jouez aux sons : vous faites le cri d&#x27;un animal de la ferme et votre enfant dit lequel c&#x27;est.</li><li>Regardez ensemble un livre d&#x27;images ou les étiquettes des aliments et cherchez une vache, un cochon ou une poule.</li><li>Entraînez-vous à avoir des mains douces et calmes : caressez doucement une peluche en chuchotant le nom de l&#x27;animal.</li></ul></section>
   <section class="signup noprint"><span class="badge-free">FREE</span>
-    <h2>Recevez nos nouvelles fiches gratuites à imprimer</h2>
-    <form class="signupform" action="https://script.google.com/macros/s/AKfycbwjGNFh65Ps70_1M2Zb3xj_B87JFUUIV2fqu1QFeRZDQcku1mBjtV3TP4QFbYIVLMg/exec" method="post">
-      <input type="email" name="email" required placeholder="Votre e-mail" aria-label="Votre e-mail">
-      <input type="hidden" name="lang" value="fr"><input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
-      <input type="hidden" name="page" value="">
-      <button class="btn btn-green" type="submit">Je veux des fiches gratuites</button>
-    </form>
-    <p class="ok" hidden>Merci ! Vous êtes sur la liste. Voici le pack gratuit pour commencer : <a href="/dl/free-preschool-teacher-pack-counting-tracing-worksheets.pdf">Teacher Pack (PDF)</a></p>
-    <p class="small">Gratuit. Un court e-mail quand il y a du nouveau. Vous pouvez vous désabonner à tout moment.</p>
+    <h2>Pack enseignant gratuit — téléchargez-le maintenant</h2>
+    <p><a class="btn btn-green" href="/dl/free-preschool-teacher-pack-counting-tracing-worksheets.pdf">Télécharger le pack gratuit (PDF)</a></p>
+    <p class="small">Gratuit. Aucune inscription — le fichier est à vous tout de suite.</p>
   </section>
-  <script>
-document.querySelectorAll('form.signupform').forEach((f) => f.addEventListener('submit', (ev) => {
-  ev.preventDefault();
-  const box = f.closest('.signup'); const btn = f.querySelector('button'); btn.disabled = true;
-  fetch(f.action, { method: 'POST', mode: 'no-cors', body: new URLSearchParams(new FormData(f)) })
-    .finally(() => { box.querySelector('.ok').hidden = false; f.hidden = true; });
-}));
-</script>
+  
 </main>
 <footer>
   <div class="wrap">

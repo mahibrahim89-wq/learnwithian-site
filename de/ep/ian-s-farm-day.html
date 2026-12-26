@@ -325,24 +325,11 @@ html { scroll-padding-top: 7.5rem; }
     <h3>Nach der Folge</h3><ul><li>Bitte jedes Kind, ein Tier vom Bauernhof aus der Folge zu nennen und sein Geräusch leise zu machen.</li></ul><h3>Aktivität</h3><p>Leiser Spaziergang über den Bauernhof. Die Kinder gehen auf Zehenspitzen durch den Raum, wie Besucher auf einem Bauernhof. Sag ein Tier vom Bauernhof auf Englisch. Alle bleiben stehen, machen sein Geräusch leise und zeigen sanfte Hände zum Streicheln. Dann gehen sie weiter auf Zehenspitzen.</p></section>
   <section class="sbox"><h2>Spiele für zu Hause</h2><ul><li>Spielt das Geräusche-Spiel: Du machst das Geräusch eines Tieres vom Bauernhof, und dein Kind sagt, welches Tier es ist.</li><li>Schaut zusammen ein Bilderbuch oder die Etiketten auf Lebensmitteln an und sucht eine Kuh, ein Schwein oder ein Huhn.</li><li>Übt sanfte, ruhige Hände: Streichelt langsam ein Kuscheltier und flüstert dabei den Namen des Tieres.</li></ul></section>
   <section class="signup noprint"><span class="badge-free">FREE</span>
-    <h2>Bekomme unsere neuen kostenlosen Arbeitsblätter</h2>
-    <form class="signupform" action="https://script.google.com/macros/s/AKfycbwjGNFh65Ps70_1M2Zb3xj_B87JFUUIV2fqu1QFeRZDQcku1mBjtV3TP4QFbYIVLMg/exec" method="post">
-      <input type="email" name="email" required placeholder="Deine E-Mail" aria-label="Deine E-Mail">
-      <input type="hidden" name="lang" value="de"><input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
-      <input type="hidden" name="page" value="">
-      <button class="btn btn-green" type="submit">Ich möchte kostenlose Blätter</button>
-    </form>
-    <p class="ok" hidden>Danke! Du bist jetzt auf der Liste. Hier ist das kostenlose Paket für den Start: <a href="/dl/free-preschool-teacher-pack-counting-tracing-worksheets.pdf">Teacher Pack (PDF)</a></p>
-    <p class="small">Kostenlos. Eine kurze E-Mail, wenn es etwas Neues gibt. Du kannst dich jederzeit abmelden.</p>
+    <h2>Kostenloses Lehrer-Paket — jetzt herunterladen</h2>
+    <p><a class="btn btn-green" href="/dl/free-preschool-teacher-pack-counting-tracing-worksheets.pdf">Kostenloses Paket herunterladen (PDF)</a></p>
+    <p class="small">Kostenlos. Keine Anmeldung nötig — die Datei gehört dir sofort.</p>
   </section>
-  <script>
-document.querySelectorAll('form.signupform').forEach((f) => f.addEventListener('submit', (ev) => {
-  ev.preventDefault();
-  const box = f.closest('.signup'); const btn = f.querySelector('button'); btn.disabled = true;
-  fetch(f.action, { method: 'POST', mode: 'no-cors', body: new URLSearchParams(new FormData(f)) })
-    .finally(() => { box.querySelector('.ok').hidden = false; f.hidden = true; });
-}));
-</script>
+  
 </main>
 <footer>
   <div class="wrap">
