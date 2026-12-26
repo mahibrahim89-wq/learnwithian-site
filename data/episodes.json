@@ -1090,14 +1090,49 @@
   },
   {
     "id": "jqRGZhAB45o",
-    "title": "Warm at Home for Toddlers | Ian's Cozy Day | Learn with Ian",
+    "title": "Winter for Toddlers | Ian's Cozy Day | Learn with Ian",
     "published": "2026-12-18T08:19:40+00:00",
-    "links": []
+    "links": [
+      {
+        "label": "\n📘 Activity Pack for this episode ($4.99): Gumroad",
+        "url": "https://learnwithian.gumroad.com/l/ymvjoq",
+        "store": "Gumroad"
+      },
+      {
+        "label": "| Etsy",
+        "url": "https://www.etsy.com/listing/4643931929",
+        "store": "Etsy"
+      }
+    ]
   },
   {
     "id": "CrXXNNr-2Rw",
     "title": "The Enormous Turnip | Bedtime Story for Kids | Learn with Ian",
     "published": "2026-12-18T13:48:12+00:00",
     "links": []
+  },
+  {
+    "id": "QUMEsjX7tZo",
+    "title": "Getting Dressed for Toddlers | Ian's Dressing Day | Learn with Ian",
+    "published": "2026-12-26T13:58:17+00:00",
+    "links": [
+      {
+        "label": "Ian's Dressing Day printable pack & all Ian books",
+        "url": "https://learnwithian.gumroad.com/l/jwxgyp",
+        "store": "Gumroad"
+      }
+    ]
+  },
+  {
+    "id": "c3ZMeMRvcdE",
+    "title": "Bedtime Story for Kids | The Little Owl and the Moon | Learn with Ian",
+    "published": "2026-12-26T14:02:07+00:00",
+    "links": [
+      {
+        "label": "Ian's printable packs & books",
+        "url": "https://learnwithian.gumroad.com/l/jwxgyp",
+        "store": "Gumroad"
+      }
+    ]
   }
 ]

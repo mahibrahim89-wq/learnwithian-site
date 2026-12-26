@@ -38,7 +38,7 @@
   color-scheme: light;
 }
 * { box-sizing: border-box; }
-html { scroll-behavior: smooth; }
+html { scroll-behavior: smooth; scroll-padding-top: 7.5rem; }
 body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--body); font-size: 18px; line-height: 1.55; }
 img { max-width: 100%; display: block; }
 a { color: var(--sky); }
@@ -174,7 +174,7 @@ p { margin: 0; max-width: 62ch; }
 .jump a { background: #fff; border: 2px solid var(--ink); border-radius: 999px; padding: 6px 16px; font-weight: 700; font-size: 16px; color: var(--ink); text-decoration: none; }
 .jump a:nth-child(1) { background: #dff3e3; } .jump a:nth-child(2) { background: #e8f6d9; } .jump a:nth-child(3) { background: #e4f1fd; } .jump a:nth-child(4) { background: #fff1d6; }
 .jump a:hover { transform: translateY(-2px); }
-.plan, section { scroll-margin-top: 80px; }
+.plan, section, [id] { scroll-margin-top: 7.5rem; }
 .story { padding: 20px 0 40px; }
 .storybox blockquote { margin: 0; background: var(--sun); border: 3px solid var(--ink); border-radius: 26px; padding: 30px 32px; box-shadow: 8px 8px 0 var(--ink); }
 .storybox blockquote p { font-family: var(--display); font-weight: 800; font-size: clamp(24px, 3.4vw, 34px); line-height: 1.2; max-width: 40ch; }
@@ -182,7 +182,11 @@ p { margin: 0; max-width: 62ch; }
 .storybox blockquote footer { margin-top: 12px; font-weight: 700; font-size: 17px; }
 
 body > footer { padding: 36px 0 52px; border-top: 2px dashed var(--line); margin-top: 20px; color: var(--ink-soft); font-size: 15px; }
-body > footer .wrap { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+body > footer .wrap { display: flex; justify-content: space-between; gap: 12px 24px; flex-wrap: wrap; align-items: flex-start; }
+.foot-nav { display: flex; flex-wrap: wrap; gap: 8px 16px; }
+.foot-nav a { color: var(--ink); font-weight: 700; text-decoration: none; }
+.foot-nav a:hover { color: var(--sky); }
+.nav .en-note { display: inline-block; margin-left: 4px; font-size: 11px; font-weight: 800; letter-spacing: .04em; color: var(--ink-soft); }
 
 @media (max-width: 900px) {
   .hero, .teach { grid-template-columns: 1fr; }
@@ -293,6 +297,11 @@ body > footer .wrap { display: flex; justify-content: space-between; gap: 12px; 
 .langbar b { color: var(--sun); }
 @media (max-width: 640px) { .nav a.navfree::before, .nav .nf-x { display: none; } .freestrip .fs-links { font-size: 16px; } .signup.signup-mini form { flex-wrap: wrap; } .signup.signup-mini input[type=email] { flex-basis: 100%; } .signup.signup-mini .btn { width: 100%; } .topbar:not(.scrolled) .nav { gap: 4px 12px; } .topbar:not(.scrolled) .nav a { font-size: 14px; white-space: nowrap; } }
 .nav .nf-s { display: none; }
+.nav .en-note { display: inline-block; margin-left: 4px; font-size: 11px; font-weight: 800; letter-spacing: .04em; color: var(--ink-soft); }
+.foot-nav { display: flex; flex-wrap: wrap; gap: 8px 16px; }
+.foot-nav a { color: var(--ink); font-weight: 700; text-decoration: none; }
+html { scroll-padding-top: 7.5rem; }
+.plan, section, [id] { scroll-margin-top: 7.5rem; }
 @media (max-width: 640px) {
   .nav .nf-s { display: inline; }
   .topbar.inner .bar { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 2px 10px; }
@@ -300,23 +309,23 @@ body > footer .wrap { display: flex; justify-content: space-between; gap: 12px; 
   .topbar.inner .nav a { font-size: 12.5px; white-space: nowrap; padding: 3px 0; }
 }
 @media print { .noprint, header, footer, .signup { display: none !important; } }
-</style><!--/X:CSS--><!--X:ACTCSS--><style>
+</style><!--/X:CSS--><link rel="stylesheet" href="/design.css">
+<!--X:ACTCSS--><style>
 .actbox { background: #fff; border: 3px solid var(--line); border-radius: 20px; padding: 18px 20px; margin-top: 18px; }
 .actbox h2 { margin: 4px 0 4px; font-size: clamp(22px, 4vw, 28px); font-weight: 800; }
 .actbox > p { margin: 0 0 10px; color: var(--ink-soft); }
-.actgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 14px; }
-.actcard { display: flex; flex-direction: column; gap: 6px; }
+.actgrid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 18px; }
+.actcard { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
 .actcard img { width: 100%; aspect-ratio: 2/3; object-fit: cover; border-radius: 12px; border: 2px solid var(--line); background: #fff; }
-.actcard b { font-size: 16px; line-height: 1.25; }
+.actcard b { font-size: 17px; line-height: 1.25; }
 .actcard .dl { font-size: 15px; }
 .actcard .dl a { color: var(--sky); font-weight: 700; }
-.actcard .how { font-size: 14px; color: var(--ink-soft); line-height: 1.3; }
+.actcard .how { font-size: 15px; color: var(--ink-soft); line-height: 1.35; }
 .actep { margin: 14px 0 4px; font-size: 18px; }
 .actep a { color: var(--ink); }
 </style><!--/X:ACTCSS--><!--X:ACTLD--><!--/X:ACTLD--><link rel="alternate" hreflang="en" href="https://learnwithian.com/guides/drawing-craft-activities-learn-english-words.html"><link rel="alternate" hreflang="es" href="https://learnwithian.com/es/guias/dibujo-manualidades-aprender-palabras-ingles.html"><link rel="alternate" hreflang="pt" href="https://learnwithian.com/pt/guias/desenho-artesanato-aprender-palavras-ingles.html"><link rel="alternate" hreflang="fr" href="https://learnwithian.com/fr/guides/dessin-bricolage-apprendre-mots-anglais.html"><link rel="alternate" hreflang="de" href="https://learnwithian.com/de/ratgeber/zeichnen-basteln-englische-woerter-lernen.html"><link rel="alternate" hreflang="it" href="https://learnwithian.com/it/guide/disegno-e-lavoretti-per-imparare-parole-inglese.html"><link rel="alternate" hreflang="x-default" href="https://learnwithian.com/guides/drawing-craft-activities-learn-english-words.html"><meta name="robots" content="max-image-preview:large">
 <meta property="og:image:width" content="1280"><meta property="og:image:height" content="720">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="/design.css">
 </head>
 <body>
 <!--X:LANG--><div class="langbar noprint"><span aria-hidden="true">🌎</span> <b>English</b> · <a href="/es/guias/dibujo-manualidades-aprender-palabras-ingles.html" hreflang="es" lang="es">Español</a> · <a href="/pt/guias/desenho-artesanato-aprender-palavras-ingles.html" hreflang="pt" lang="pt">Português</a> · <a href="/fr/guides/dessin-bricolage-apprendre-mots-anglais.html" hreflang="fr" lang="fr">Français</a> · <a href="/de/ratgeber/zeichnen-basteln-englische-woerter-lernen.html" hreflang="de" lang="de">Deutsch</a> · <a href="/it/guide/disegno-e-lavoretti-per-imparare-parole-inglese.html" hreflang="it" lang="it">Italiano</a></div><!--/X:LANG--><header class="topbar scrolled inner" id="topbar">
@@ -332,7 +341,7 @@ body > footer .wrap { display: flex; justify-content: space-between; gap: 12px; 
     <a class="subnow" href="https://www.youtube.com/@LearnWithIanKids?sub_confirmation=1">Subscribe</a>
   </div>
 </header>
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "What easy drawing and craft activities can help my preschooler learn English words?", "description": "Easy drawing and craft ideas to teach English words to children aged 2 to 6. A free 15-minute activity with things you already have at home.", "inLanguage": "en", "url": "https://learnwithian.com/guides/drawing-craft-activities-learn-english-words.html", "datePublished": "2026-12-13", "dateModified": "2026-12-13", "author": {"@type": "Organization", "name": "Learn with Ian", "url": "https://learnwithian.com/about.html"}, "publisher": {"@type": "Organization", "name": "Learn with Ian", "url": "https://learnwithian.com/"}, "audience": {"@type": "Audience", "audienceType": "Parents and preschool teachers of children ages 2 to 6"}, "image": "https://i.ytimg.com/vi/VOuUg2IRKrk/maxresdefault.jpg"}, {"@type": "FAQPage", "inLanguage": "en", "mainEntity": [{"@type": "Question", "name": "Do I need to speak perfect English?", "acceptedAnswer": {"@type": "Answer", "text": "No. Say simple words slowly and clearly, and repeat them often. Your warm voice and your interest matter more than perfect accent."}}, {"@type": "Question", "name": "How many words should we practise in one session?", "acceptedAnswer": {"@type": "Answer", "text": "Three words are plenty for 15 minutes. Short, calm repetition works better than a long list, and you can come back to the same words another day."}}, {"@type": "Question", "name": "What if my child just wants to scribble?", "acceptedAnswer": {"@type": "Answer", "text": "That is fine. Scribbling is real drawing at this age. Say the word while they scribble and name the colours they use."}}]}, {"@type": "VideoObject", "name": "Toys, Drawing, Cleaning, Trains, Feelings & Market", "description": "Easy drawing and craft ideas to teach English words to children aged 2 to 6. A free 15-minute activity with things you already have at home.", "thumbnailUrl": "https://i.ytimg.com/vi/IHVtKpjbkgs/hqdefault.jpg", "uploadDate": "2026-12-13", "embedUrl": "https://www.youtube-nocookie.com/embed/IHVtKpjbkgs"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "What easy drawing and craft activities can help my preschooler learn English words?", "description": "Easy drawing and craft ideas to teach English words to children aged 2 to 6. A free 15-minute activity with things you already have at home.", "inLanguage": "en", "url": "https://learnwithian.com/guides/drawing-craft-activities-learn-english-words.html", "datePublished": "2026-12-13", "dateModified": "2026-12-13", "author": {"@type": "Organization", "name": "Learn with Ian", "url": "https://learnwithian.com/about.html"}, "publisher": {"@type": "Organization", "name": "Learn with Ian", "url": "https://learnwithian.com/"}, "audience": {"@type": "Audience", "audienceType": "Parents and preschool teachers of children ages 2 to 6"}, "image": "https://i.ytimg.com/vi/VOuUg2IRKrk/maxresdefault.jpg"}, {"@type": "FAQPage", "inLanguage": "en", "mainEntity": [{"@type": "Question", "name": "Do I need to speak perfect English?", "acceptedAnswer": {"@type": "Answer", "text": "No. Say simple words slowly and clearly, and repeat them often. Your warm voice and your interest matter more than perfect accent."}}, {"@type": "Question", "name": "How many words should we practise in one session?", "acceptedAnswer": {"@type": "Answer", "text": "Three words are plenty for 15 minutes. Short, calm repetition works better than a long list, and you can come back to the same words another day."}}, {"@type": "Question", "name": "What if my child just wants to scribble?", "acceptedAnswer": {"@type": "Answer", "text": "That is fine. Scribbling is real drawing at this age. Say the word while they scribble and name the colours they use."}}]}, {"@type": "VideoObject", "name": "Toddler Learning with Ian - Toys, Drawing, Cleaning, Trains, Feelings & Market - Toddler Videos", "description": "Easy drawing and craft ideas to teach English words to children aged 2 to 6. A free 15-minute activity with things you already have at home.", "thumbnailUrl": "https://i.ytimg.com/vi/IHVtKpjbkgs/hqdefault.jpg", "uploadDate": "2026-12-13", "embedUrl": "https://www.youtube-nocookie.com/embed/IHVtKpjbkgs"}]}</script>
 <main class="wrap xpage">
   <p class="crumbs"><a href="/">Home</a> › <a href="/play/">Activities</a></p>
   <span class="badge-free">FREE</span> <span class="badge-free" style="background:var(--sun);color:var(--ink)">Ages 2 to 6</span>
@@ -342,7 +351,7 @@ body > footer .wrap { display: flex; justify-content: space-between; gap: 12px; 
   <p style="margin-top:6px;font-size:.85em;opacity:.75">Updated: 2026-12-13</p>
   <section class="sbox"><h2>Step by step</h2><ol><li>Put out paper and crayons or pencils, then choose three easy words, for example <b>apple</b>, <b>sun</b> and <b>house</b>.</li><li>Draw the first picture together and say the word as you draw: “Round, round, <b>apple</b>!”</li><li>Let your child colour it and name the colour in English, for example “<b>red</b> apple”.</li><li>Make a simple collage: your child tears old paper into pieces and sticks them on the drawing with tape, while you say the word again. An adult handles any scissors.</li><li>Hang the pictures at child height. You may like to watch the episode first, then point to each picture and ask, “What is it?”</li></ol></section>
   <section class="sbox"><h2>Tips</h2><ul><li>For 2-year-olds: use big crayons, one word only, and do the drawing yourself while they scribble. Keep small pieces away from them.</li><li>For 5-6-year-olds: ask them to draw a picture and tell you a short sentence, such as “The sun is yellow.”</li><li>Common mistake: correcting the drawing or the pronunciation. Just say the word again clearly and enjoy the picture.</li></ul></section>
-  <section class="sbox"><h2>Watch the free episode</h2><div class="player"><iframe src="https://www.youtube-nocookie.com/embed/IHVtKpjbkgs?rel=0" title="Toys, Drawing, Cleaning, Trains, Feelings &amp; Market" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div><p style="margin-top:10px"><a href="/ep/toddler-learning-with-ian-toys-drawing-c.html">Toys, Drawing, Cleaning, Trains, Feelings &amp; Market</a></p></section>
+  <section class="sbox"><h2>Watch the free episode</h2><div class="player"><iframe src="https://www.youtube-nocookie.com/embed/IHVtKpjbkgs?rel=0" title="Toddler Learning with Ian - Toys, Drawing, Cleaning, Trains, Feelings &amp; Market - Toddler Videos" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div><p style="margin-top:10px"><a href="/ep/toddler-learning-with-ian-toys-drawing-c.html">Toddler Learning with Ian - Toys, Drawing, Cleaning, Trains, Feelings &amp; Market - Toddler Videos</a></p></section>
   <section class="sbox"><h2>Questions parents ask</h2><h3>Do I need to speak perfect English?</h3><p>No. Say simple words slowly and clearly, and repeat them often. Your warm voice and your interest matter more than perfect accent.</p><h3>How many words should we practise in one session?</h3><p>Three words are plenty for 15 minutes. Short, calm repetition works better than a long list, and you can come back to the same words another day.</p><h3>What if my child just wants to scribble?</h3><p>That is fine. Scribbling is real drawing at this age. Say the word while they scribble and name the colours they use.</p></section>
   <section class="signup noprint"><span class="badge-free">FREE</span>
     <h2>Free Teacher Pack — download it now</h2>
@@ -352,7 +361,7 @@ body > footer .wrap { display: flex; justify-content: space-between; gap: 12px; 
 </main>
 <footer>
   <div class="wrap">
-    <span>&copy; 2026 Learn with Ian &middot; <a href="https://www.youtube.com/@LearnWithIanKids">YouTube</a></span>
+    <span>&copy; 2026 <a class="wv" href="/about.html">Learn with Ian</a> &middot; <a href="https://www.youtube.com/@LearnWithIanKids">YouTube</a> &middot; <a class="wv" href="/play/">Activities</a></span>
     <nav class="foot-nav" aria-label="Footer">
       <a href="/free.html">Free printables</a>
       <a href="/lessons.html">Lesson plans</a>
@@ -370,5 +379,5 @@ body > footer .wrap { display: flex; justify-content: space-between; gap: 12px; 
 <script>
 document.querySelectorAll('a[href^="http"]').forEach((a) => { if (a.host !== location.host) { a.target = '_blank'; a.rel = 'noopener'; } });
 </script>
-</body>
+<!--X:JS--><!--/X:JS--></body>
 </html>

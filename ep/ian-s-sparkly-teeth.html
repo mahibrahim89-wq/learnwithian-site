@@ -38,7 +38,7 @@
   color-scheme: light;
 }
 * { box-sizing: border-box; }
-html { scroll-behavior: smooth; }
+html { scroll-behavior: smooth; scroll-padding-top: 7.5rem; }
 body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--body); font-size: 18px; line-height: 1.55; }
 img { max-width: 100%; display: block; }
 a { color: var(--sky); }
@@ -174,7 +174,7 @@ p { margin: 0; max-width: 62ch; }
 .jump a { background: #fff; border: 2px solid var(--ink); border-radius: 999px; padding: 6px 16px; font-weight: 700; font-size: 16px; color: var(--ink); text-decoration: none; }
 .jump a:nth-child(1) { background: #dff3e3; } .jump a:nth-child(2) { background: #e8f6d9; } .jump a:nth-child(3) { background: #e4f1fd; } .jump a:nth-child(4) { background: #fff1d6; }
 .jump a:hover { transform: translateY(-2px); }
-.plan, section { scroll-margin-top: 80px; }
+.plan, section, [id] { scroll-margin-top: 7.5rem; }
 .story { padding: 20px 0 40px; }
 .storybox blockquote { margin: 0; background: var(--sun); border: 3px solid var(--ink); border-radius: 26px; padding: 30px 32px; box-shadow: 8px 8px 0 var(--ink); }
 .storybox blockquote p { font-family: var(--display); font-weight: 800; font-size: clamp(24px, 3.4vw, 34px); line-height: 1.2; max-width: 40ch; }
@@ -182,7 +182,11 @@ p { margin: 0; max-width: 62ch; }
 .storybox blockquote footer { margin-top: 12px; font-weight: 700; font-size: 17px; }
 
 body > footer { padding: 36px 0 52px; border-top: 2px dashed var(--line); margin-top: 20px; color: var(--ink-soft); font-size: 15px; }
-body > footer .wrap { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+body > footer .wrap { display: flex; justify-content: space-between; gap: 12px 24px; flex-wrap: wrap; align-items: flex-start; }
+.foot-nav { display: flex; flex-wrap: wrap; gap: 8px 16px; }
+.foot-nav a { color: var(--ink); font-weight: 700; text-decoration: none; }
+.foot-nav a:hover { color: var(--sky); }
+.nav .en-note { display: inline-block; margin-left: 4px; font-size: 11px; font-weight: 800; letter-spacing: .04em; color: var(--ink-soft); }
 
 @media (max-width: 900px) {
   .hero, .teach { grid-template-columns: 1fr; }
@@ -305,7 +309,8 @@ html { scroll-padding-top: 7.5rem; }
   .topbar.inner .nav a { font-size: 12.5px; white-space: nowrap; padding: 3px 0; }
 }
 @media print { .noprint, header, footer, .signup { display: none !important; } }
-</style><!--/X:CSS--><!--X:ACTCSS--><style>
+</style><!--/X:CSS--><link rel="stylesheet" href="/design.css">
+<!--X:ACTCSS--><style>
 .actbox { background: #fff; border: 3px solid var(--line); border-radius: 20px; padding: 18px 20px; margin-top: 18px; }
 .actbox h2 { margin: 4px 0 4px; font-size: clamp(22px, 4vw, 28px); font-weight: 800; }
 .actbox > p { margin: 0 0 10px; color: var(--ink-soft); }
@@ -321,7 +326,6 @@ html { scroll-padding-top: 7.5rem; }
 </style><!--/X:ACTCSS--><!--X:ACTLD--><script type="application/ld+json">{"@context": "https://schema.org", "@type": "ItemList", "name": "Free printable Sparkly Teeth activities for preschool", "itemListElement": [{"@type": "ListItem", "position": 1, "item": {"@type": "LearningResource", "name": "Sparkly Teeth Sequencing Cards for Preschool – Free Printable", "description": "Free printable story sequencing cards for preschool and toddlers, made from the Learn with Ian episode Ian's Sparkly Teeth. Ages 2 to 6. PDF in US Letter and A4. Watch the episode together, then play. learnwithian.com", "url": "https://learnwithian.com/ep/ian-s-sparkly-teeth.html#free-story", "image": "https://learnwithian.com/img/activities/ian-s-sparkly-teeth-story.png", "learningResourceType": "Activity", "educationalLevel": "Preschool", "typicalAgeRange": "2-6", "isAccessibleForFree": true, "inLanguage": "en", "encodingFormat": "application/pdf", "publisher": {"@type": "Organization", "name": "Learn with Ian", "url": "https://learnwithian.com"}}}, {"@type": "ListItem", "position": 2, "item": {"@type": "LearningResource", "name": "Sparkly Teeth Picture Puzzle for Toddlers – Free Printable", "description": "Free printable picture puzzle for preschool and toddlers, made from the Learn with Ian episode Ian's Sparkly Teeth. Ages 2 to 6. PDF in US Letter and A4. Watch the episode together, then play. learnwithian.com", "url": "https://learnwithian.com/ep/ian-s-sparkly-teeth.html#free-puzzle", "image": "https://learnwithian.com/img/activities/ian-s-sparkly-teeth-puzzle.png", "learningResourceType": "Activity", "educationalLevel": "Preschool", "typicalAgeRange": "2-6", "isAccessibleForFree": true, "inLanguage": "en", "encodingFormat": "application/pdf", "publisher": {"@type": "Organization", "name": "Learn with Ian", "url": "https://learnwithian.com"}}}, {"@type": "ListItem", "position": 3, "item": {"@type": "LearningResource", "name": "Sparkly Teeth Memory Match Game for Toddlers – Free Printable", "description": "Free printable memory match game for preschool and toddlers, made from the Learn with Ian episode Ian's Sparkly Teeth. Ages 2 to 6. PDF in US Letter and A4. Watch the episode together, then play. learnwithian.com", "url": "https://learnwithian.com/ep/ian-s-sparkly-teeth.html#free-memory", "image": "https://learnwithian.com/img/activities/ian-s-sparkly-teeth-memory.png", "learningResourceType": "Activity", "educationalLevel": "Preschool", "typicalAgeRange": "2-6", "isAccessibleForFree": true, "inLanguage": "en", "encodingFormat": "application/pdf", "publisher": {"@type": "Organization", "name": "Learn with Ian", "url": "https://learnwithian.com"}}}]}</script><!--/X:ACTLD--><meta name="robots" content="max-image-preview:large">
 <meta property="og:image:width" content="1280"><meta property="og:image:height" content="720">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="/design.css">
 </head>
 <body>
 <!--X:LANG--><div class="langbar noprint"><span aria-hidden="true">🌎</span> <b>English</b> · <a href="/es/ep/ian-s-sparkly-teeth.html" hreflang="es" lang="es">Español</a> · <a href="/pt/ep/ian-s-sparkly-teeth.html" hreflang="pt" lang="pt">Português</a> · <a href="/fr/ep/ian-s-sparkly-teeth.html" hreflang="fr" lang="fr">Français</a> · <a href="/de/ep/ian-s-sparkly-teeth.html" hreflang="de" lang="de">Deutsch</a> · <a href="/it/ep/ian-s-sparkly-teeth.html" hreflang="it" lang="it">Italiano</a></div><!--/X:LANG--><header class="topbar scrolled inner" id="topbar">
@@ -345,7 +349,7 @@ html { scroll-padding-top: 7.5rem; }
     <iframe src="https://www.youtube-nocookie.com/embed/xUOOslhgzFU?rel=0" title="Ian&#x27;s Sparkly Teeth, a Learn with Ian episode" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
   </div>
   <p>Free to watch on <a href="https://www.youtube.com/watch?v=xUOOslhgzFU">YouTube</a>. Calm, simple and made for ages 2 to 6, at home or in class.</p>
-<!--X:FREEBOX--><section class="freebox"><img src="/img/free/brushing-teeth-for-toddlers-free-printable-worksheet.png" alt="Free printable worksheet – Brushing Teeth for Toddlers: Ian&#x27;s Sparkly Teeth (ages 2 to 6)" loading="lazy" width="120" height="160"><div><span class="badge-free">FREE</span><h2>Free printable page</h2><p>Print it after the episode. Free for home and class.</p><a class="btn btn-green" href="/dl/brushing-teeth-for-toddlers-free-printable-worksheet.pdf">Download free PDF</a></div></section><p class="langs">Also in · <a href="/es/ep/ian-s-sparkly-teeth.html" hreflang="es">Español</a> · <a href="/pt/ep/ian-s-sparkly-teeth.html" hreflang="pt">Português</a> · <a href="/fr/ep/ian-s-sparkly-teeth.html" hreflang="fr">Français</a> · <a href="/de/ep/ian-s-sparkly-teeth.html" hreflang="de">Deutsch</a> · <a href="/it/ep/ian-s-sparkly-teeth.html" hreflang="it">Italiano</a></p><!--/X:FREEBOX--><!--X:ACTS--><section class="actbox noprint" id="free-activities"><h2>Free printable Sparkly Teeth activities</h2><p>For preschool and toddlers, made from the episode pictures. Watch the episode, then print and play.</p><div class="actgrid"><div class="actcard" id="free-story"><img src="/img/activities/ian-s-sparkly-teeth-story.png" alt="Sparkly Teeth Sequencing Cards for Preschool – Free Printable" loading="lazy" width="200" height="300"><b>Story sequencing cards</b><span class="how">4 pictures to put in order</span><span class="dl">Free PDF: <a href="/dl/sparkly-teeth-sequencing-cards-for-preschool-free-printable-letter.pdf">Letter</a> · <a href="/dl/sparkly-teeth-sequencing-cards-for-preschool-free-printable-a4.pdf">A4</a></span></div><div class="actcard" id="free-puzzle"><img src="/img/activities/ian-s-sparkly-teeth-puzzle.png" alt="Sparkly Teeth Picture Puzzle for Toddlers – Free Printable" loading="lazy" width="200" height="300"><b>Picture puzzle</b><span class="how">6 pieces to cut and build</span><span class="dl">Free PDF: <a href="/dl/sparkly-teeth-picture-puzzle-for-toddlers-free-printable-letter.pdf">Letter</a> · <a href="/dl/sparkly-teeth-picture-puzzle-for-toddlers-free-printable-a4.pdf">A4</a></span></div><div class="actcard" id="free-memory"><img src="/img/activities/ian-s-sparkly-teeth-memory.png" alt="Sparkly Teeth Memory Match Game for Toddlers – Free Printable" loading="lazy" width="200" height="300"><b>Memory match game</b><span class="how">12 cards, find the pairs</span><span class="dl">Free PDF: <a href="/dl/sparkly-teeth-memory-match-game-for-toddlers-free-printable-letter.pdf">Letter</a> · <a href="/dl/sparkly-teeth-memory-match-game-for-toddlers-free-printable-a4.pdf">A4</a></span></div></div></section><!--/X:ACTS-->
+<!--X:FREEBOX--><section class="freebox"><img src="https://drive.google.com/thumbnail?id=1RYfidx056zwW-DmiIWa8UJXW67mZzD8t&sz=w300" alt="Free printable page preview" loading="lazy" width="120" height="160"><div><span class="badge-free">FREE</span><h2>Free printable page</h2><p>Print it after the episode. Free for home and class.</p><a class="btn btn-green" href="/dl/brushing-teeth-for-toddlers-free-printable-worksheet.pdf">Download free PDF</a></div></section><p class="langs">Also in · <a href="/es/ep/ian-s-sparkly-teeth.html" hreflang="es">Español</a> · <a href="/pt/ep/ian-s-sparkly-teeth.html" hreflang="pt">Português</a> · <a href="/fr/ep/ian-s-sparkly-teeth.html" hreflang="fr">Français</a> · <a href="/de/ep/ian-s-sparkly-teeth.html" hreflang="de">Deutsch</a> · <a href="/it/ep/ian-s-sparkly-teeth.html" hreflang="it">Italiano</a></p><!--/X:FREEBOX--><!--X:ACTS--><section class="actbox noprint" id="free-activities"><h2>Free printable Sparkly Teeth activities</h2><p>For preschool and toddlers, made from the episode pictures. Watch the episode, then print and play.</p><div class="actgrid"><div class="actcard" id="free-story"><img src="/img/activities/ian-s-sparkly-teeth-story.png" alt="Sparkly Teeth Sequencing Cards for Preschool – Free Printable" loading="lazy" width="200" height="300"><b>Story sequencing cards</b><span class="how">4 pictures to put in order</span><span class="dl">Free PDF: <a href="/dl/sparkly-teeth-sequencing-cards-for-preschool-free-printable-letter.pdf">Letter</a> · <a href="/dl/sparkly-teeth-sequencing-cards-for-preschool-free-printable-a4.pdf">A4</a></span></div><div class="actcard" id="free-puzzle"><img src="/img/activities/ian-s-sparkly-teeth-puzzle.png" alt="Sparkly Teeth Picture Puzzle for Toddlers – Free Printable" loading="lazy" width="200" height="300"><b>Picture puzzle</b><span class="how">6 pieces to cut and build</span><span class="dl">Free PDF: <a href="/dl/sparkly-teeth-picture-puzzle-for-toddlers-free-printable-letter.pdf">Letter</a> · <a href="/dl/sparkly-teeth-picture-puzzle-for-toddlers-free-printable-a4.pdf">A4</a></span></div><div class="actcard" id="free-memory"><img src="/img/activities/ian-s-sparkly-teeth-memory.png" alt="Sparkly Teeth Memory Match Game for Toddlers – Free Printable" loading="lazy" width="200" height="300"><b>Memory match game</b><span class="how">12 cards, find the pairs</span><span class="dl">Free PDF: <a href="/dl/sparkly-teeth-memory-match-game-for-toddlers-free-printable-letter.pdf">Letter</a> · <a href="/dl/sparkly-teeth-memory-match-game-for-toddlers-free-printable-a4.pdf">A4</a></span></div></div></section><!--/X:ACTS-->
   <section class="sbox" id="lesson-plan">
     <span class="kicker">Free lesson plan</span>
     <h2>Use this episode in class</h2>
@@ -366,7 +370,7 @@ html { scroll-padding-top: 7.5rem; }
     <h2>Worksheets for this episode</h2>
     <ul><li><a href="https://payhip.com/b/c6ly4">Free storybook</a></li><li><a href="https://payhip.com/b/FtshR">Free coloring book</a></li><li><a href="https://payhip.com/b/ljsX7">Free coloring sampler</a></li><li><a href="https://payhip.com/b/K5djf">Activity Pack</a></li><li><a href="https://payhip.com/b/EtqDv">Coloring Pack</a></li><li><a href="/dl/free-preschool-teacher-pack-counting-tracing-worksheets.pdf">Free printable teacher pack</a> <span>Counting, tracing and shapes. Free for every class.</span></li></ul>
     <p><a href="/shop.html#ian-s-sparkly-teeth">See every store for this episode</a></p>
-  </section><!--X:TIPS--><section class="sbox" id="play-at-home"><span class="kicker">For parents</span><h2>Play at home</h2><ul><li>Brush your teeth next to your child in the morning and at night and name each thing: toothbrush, toothpaste, sink.</li><li>Count slowly to ten together while brushing the top teeth, then again for the bottom teeth.</li><li>After brushing, look in the mirror together and show each other a big sparkly smile.</li></ul></section><section class="signup noprint"><span class="badge-free">FREE</span>
+  </section><!--X:TIPS--><section class="sbox" id="play-at-home"><span class="kicker">For parents</span><h2>Play at home</h2><ul><li>Brush your teeth next to your child in the morning and at night and name each thing: toothbrush, toothpaste, sink.</li><li>Count slowly to ten together while brushing the top teeth, then again for the bottom teeth.</li><li>After brushing, look in the mirror together and show each other a big sparkly smile.</li><li class="wv"><a href="/play/dental-health-activities-for-preschoolers.html">Dental Health Activities for Preschoolers: a Paper Plate Smile</a></li><li class="wv"><a href="/play/brushing-teeth-game-kids.html">Brushing Teeth Game for Kids: a 15-Minute Teddy Bedtime Activity</a></li></ul></section><section class="signup noprint"><span class="badge-free">FREE</span>
     <h2>Free Teacher Pack — download it now</h2>
     <p><a class="btn btn-green" href="/dl/free-preschool-teacher-pack-counting-tracing-worksheets.pdf">Download the Free Teacher Pack (PDF)</a></p>
     <p class="small">Free. No sign-up needed — the file is yours right away.</p>
@@ -374,18 +378,29 @@ html { scroll-padding-top: 7.5rem; }
   <section class="sbox" id="more">
     <span class="kicker">More episodes</span>
     <h2>Watch next</h2>
-    <ul><li><a href="/ep/ian-s-cozy-day.html">Ian&#x27;s Cozy Day</a></li><li><a href="/ep/ian-s-camping-day.html">Ian&#x27;s Camping Day</a></li><li><a href="/ep/ian-s-sea-day.html">Ian&#x27;s Sea Day</a></li><li><a href="/ep/ian-s-forest-day.html">Ian&#x27;s Forest Day</a></li></ul>
+    <ul><li><a href="/ep/ian-s-dressing-day.html">Ian&#x27;s Dressing Day</a></li><li><a href="/ep/ian-s-cozy-day.html">Ian&#x27;s Cozy Day</a></li><li><a href="/ep/ian-s-camping-day.html">Ian&#x27;s Camping Day</a></li><li><a href="/ep/ian-s-sea-day.html">Ian&#x27;s Sea Day</a></li></ul>
     <p><a href="https://www.youtube.com/@LearnWithIanKids?sub_confirmation=1">Subscribe on YouTube for new episodes</a></p>
   </section>
 </main>
 <footer>
   <div class="wrap">
     <span>&copy; 2026 <a class="wv" href="/about.html">Learn with Ian</a> &middot; <a href="https://www.youtube.com/@LearnWithIanKids">YouTube</a> &middot; <a class="wv" href="/play/">Activities</a></span>
+    <nav class="foot-nav" aria-label="Footer">
+      <a href="/free.html">Free printables</a>
+      <a href="/lessons.html">Lesson plans</a>
+      <a href="/shop.html">Shop</a>
+      <a href="/es/">Español</a>
+      <a href="/pt/">Português</a>
+      <a href="/fr/">Français</a>
+      <a href="/de/">Deutsch</a>
+      <a href="/it/">Italiano</a>
+      <a href="/#contact">Contact</a>
+    </nav>
     <span>hello@learnwithian.com</span>
   </div>
 </footer>
 <script>
 document.querySelectorAll('a[href^="http"]').forEach((a) => { if (a.host !== location.host) { a.target = '_blank'; a.rel = 'noopener'; } });
 </script>
-</body>
+<!--X:JS--><!--/X:JS--></body>
 </html>

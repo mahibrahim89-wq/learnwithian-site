@@ -13,6 +13,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/design.css">
 <style>
 
 /* Layout idea: the channel's own look (sunny thumbnails, rainbow rounded letters) on a warm page. The episode plays in the first screen; then real episode thumbnails, a teachers' band, the shops. */
@@ -34,7 +35,7 @@
   color-scheme: light;
 }
 * { box-sizing: border-box; }
-html { scroll-behavior: smooth; }
+html { scroll-behavior: smooth; scroll-padding-top: 7.5rem; }
 body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--body); font-size: 18px; line-height: 1.55; }
 img { max-width: 100%; display: block; }
 a { color: var(--sky); }
@@ -170,7 +171,7 @@ p { margin: 0; max-width: 62ch; }
 .jump a { background: #fff; border: 2px solid var(--ink); border-radius: 999px; padding: 6px 16px; font-weight: 700; font-size: 16px; color: var(--ink); text-decoration: none; }
 .jump a:nth-child(1) { background: #dff3e3; } .jump a:nth-child(2) { background: #e8f6d9; } .jump a:nth-child(3) { background: #e4f1fd; } .jump a:nth-child(4) { background: #fff1d6; }
 .jump a:hover { transform: translateY(-2px); }
-.plan, section { scroll-margin-top: 80px; }
+.plan, section, [id] { scroll-margin-top: 7.5rem; }
 .story { padding: 20px 0 40px; }
 .storybox blockquote { margin: 0; background: var(--sun); border: 3px solid var(--ink); border-radius: 26px; padding: 30px 32px; box-shadow: 8px 8px 0 var(--ink); }
 .storybox blockquote p { font-family: var(--display); font-weight: 800; font-size: clamp(24px, 3.4vw, 34px); line-height: 1.2; max-width: 40ch; }
@@ -178,7 +179,11 @@ p { margin: 0; max-width: 62ch; }
 .storybox blockquote footer { margin-top: 12px; font-weight: 700; font-size: 17px; }
 
 body > footer { padding: 36px 0 52px; border-top: 2px dashed var(--line); margin-top: 20px; color: var(--ink-soft); font-size: 15px; }
-body > footer .wrap { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+body > footer .wrap { display: flex; justify-content: space-between; gap: 12px 24px; flex-wrap: wrap; align-items: flex-start; }
+.foot-nav { display: flex; flex-wrap: wrap; gap: 8px 16px; }
+.foot-nav a { color: var(--ink); font-weight: 700; text-decoration: none; }
+.foot-nav a:hover { color: var(--sky); }
+.nav .en-note { display: inline-block; margin-left: 4px; font-size: 11px; font-weight: 800; letter-spacing: .04em; color: var(--ink-soft); }
 
 @media (max-width: 900px) {
   .hero, .teach { grid-template-columns: 1fr; }
@@ -290,36 +295,35 @@ html { scroll-padding-top: 7.5rem; }
 .actbox { background: #fff; border: 3px solid var(--line); border-radius: 20px; padding: 18px 20px; margin-top: 18px; }
 .actbox h2 { margin: 4px 0 4px; font-size: clamp(22px, 4vw, 28px); font-weight: 800; }
 .actbox > p { margin: 0 0 10px; color: var(--ink-soft); }
-.actgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 14px; }
-.actcard { display: flex; flex-direction: column; gap: 6px; }
+.actgrid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 18px; }
+.actcard { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
 .actcard img { width: 100%; aspect-ratio: 2/3; object-fit: cover; border-radius: 12px; border: 2px solid var(--line); background: #fff; }
-.actcard b { font-size: 16px; line-height: 1.25; }
+.actcard b { font-size: 17px; line-height: 1.25; }
 .actcard .dl { font-size: 15px; }
 .actcard .dl a { color: var(--sky); font-weight: 700; }
-.actcard .how { font-size: 14px; color: var(--ink-soft); line-height: 1.3; }
+.actcard .how { font-size: 15px; color: var(--ink-soft); line-height: 1.35; }
 .actep { margin: 14px 0 4px; font-size: 18px; }
 .actep a { color: var(--ink); }
 </style><!--/X:ACTCSS--><link rel="alternate" hreflang="en" href="https://learnwithian.com/guides/bilingual-child-one-parent-speaks-english.html"><link rel="alternate" hreflang="es" href="https://learnwithian.com/es/guias/criar-nino-bilingue-un-padre-habla-ingles.html"><link rel="alternate" hreflang="pt" href="https://learnwithian.com/pt/guias/criar-crianca-bilingue-um-pai-fala-ingles.html"><link rel="alternate" hreflang="fr" href="https://learnwithian.com/fr/guides/elever-enfant-bilingue-un-parent-parle-anglais.html"><link rel="alternate" hreflang="de" href="https://learnwithian.com/de/ratgeber/zweisprachig-erziehen-nur-ein-elternteil-spricht-englisch.html"><link rel="alternate" hreflang="it" href="https://learnwithian.com/it/guide/crescere-bambino-bilingue-un-genitore-parla-inglese.html"><link rel="alternate" hreflang="x-default" href="https://learnwithian.com/guides/bilingual-child-one-parent-speaks-english.html"><meta name="robots" content="max-image-preview:large">
 <meta property="og:image" content="https://i.ytimg.com/vi/TflwfJDSJMQ/maxresdefault.jpg">
 <meta property="og:image:width" content="1280"><meta property="og:image:height" content="720">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="/design.css">
 </head>
 <body>
 <!--X:LANG--><div class="langbar noprint"><span aria-hidden="true">🌎</span> <a href="/guides/bilingual-child-one-parent-speaks-english.html" hreflang="en" lang="en">English</a> · <a href="/es/guias/criar-nino-bilingue-un-padre-habla-ingles.html" hreflang="es" lang="es">Español</a> · <a href="/pt/guias/criar-crianca-bilingue-um-pai-fala-ingles.html" hreflang="pt" lang="pt">Português</a> · <a href="/fr/guides/elever-enfant-bilingue-un-parent-parle-anglais.html" hreflang="fr" lang="fr">Français</a> · <b>Deutsch</b> · <a href="/it/guide/crescere-bambino-bilingue-un-genitore-parla-inglese.html" hreflang="it" lang="it">Italiano</a></div><!--/X:LANG--><header class="topbar scrolled inner" id="topbar">
   <div class="wrap bar">
     <a class="logo rainbow" translate="no" href="/" aria-label="Learn with Ian, home"><span class="w"><span>L</span><span>E</span><span>A</span><span>R</span><span>N</span></span> <span class="w"><span>W</span><span>I</span><span>T</span><span>H</span></span> <span class="w"><span>I</span><span>A</span><span>N</span></span></a>
     <nav class="nav" aria-label="Main">
-      <a class="navfree" href="/free.html"><span class="nf-s">Kostenlos</span><span class="nf-x">Kostenlose Arbeitsblätter</span></a>
+      <a class="navfree" href="/free.html"><span class="nf-s">Kostenlos</span><span class="nf-x">Kostenlose Arbeitsblätter</span> <span class="en-note" lang="en">EN</span></a>
       <a href="/de/">Folgen</a>
-      <a href="/lessons.html">Unterrichtspläne</a>
-      <a href="/shop.html">Shop</a>
+      <a href="/lessons.html">Unterrichtspläne <span class="en-note" lang="en">EN</span></a>
+      <a href="/shop.html">Shop <span class="en-note" lang="en">EN</span></a>
       <a href="/#contact">Kontakt</a>
     </nav>
     <a class="subnow" href="https://www.youtube.com/@LearnWithIanKids?sub_confirmation=1">Subscribe</a>
   </div>
 </header>
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Wie ziehen wir ein Kind zweisprachig auf, wenn nur ein Elternteil Englisch spricht?", "description": "Kostenlose 15-Minuten-Routine für Kinder von 2 bis 6 Jahren: So erziehst du dein Kind zweisprachig, wenn nur ein Elternteil Englisch spricht.", "inLanguage": "de", "url": "https://learnwithian.com/de/ratgeber/zweisprachig-erziehen-nur-ein-elternteil-spricht-englisch.html", "datePublished": "2026-12-06", "dateModified": "2026-12-06", "author": {"@type": "Organization", "name": "Learn with Ian", "url": "https://learnwithian.com/about.html"}, "publisher": {"@type": "Organization", "name": "Learn with Ian", "url": "https://learnwithian.com/"}, "audience": {"@type": "Audience", "audienceType": "Parents and preschool teachers of children ages 2 to 6"}, "image": "https://i.ytimg.com/vi/TflwfJDSJMQ/maxresdefault.jpg"}, {"@type": "FAQPage", "inLanguage": "de", "mainEntity": [{"@type": "Question", "name": "Verwirren zwei Sprachen mein Kind?", "acceptedAnswer": {"@type": "Answer", "text": "Nein. Kleine Kinder können zwei Sprachen lernen. Wörter aus beiden Sprachen zu mischen ist in diesem Alter normal und wird weniger, wenn der Wortschatz wächst. Halte die Englischzeit klar und ruhig."}}, {"@type": "Question", "name": "Was ist, wenn mein Englisch nicht perfekt ist?", "acceptedAnswer": {"@type": "Answer", "text": "Benutze kurze, einfache Sätze, bei denen du dich sicher fühlst, und lerne neue Wörter zusammen mit deinem Kind. Für Kinder von 2 bis 6 Jahren zählt ein liebevolles Gespräch jeden Tag mehr als perfekte Grammatik."}}, {"@type": "Question", "name": "Muss der andere Elternteil Englisch sprechen?", "acceptedAnswer": {"@type": "Answer", "text": "Nein. Der andere Elternteil kann die Familiensprache pflegen, bei der Englischzeit dabei sein, Interesse zeigen und sich mitfreuen. Beide Sprachen können nebeneinander wachsen."}}]}, {"@type": "VideoObject", "name": "Bath, Clothes, Food, Park, Rain & Beach", "description": "Kostenlose 15-Minuten-Routine für Kinder von 2 bis 6 Jahren: So erziehst du dein Kind zweisprachig, wenn nur ein Elternteil Englisch spricht.", "thumbnailUrl": "https://i.ytimg.com/vi/TflwfJDSJMQ/hqdefault.jpg", "uploadDate": "2026-12-06", "embedUrl": "https://www.youtube-nocookie.com/embed/TflwfJDSJMQ"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Wie ziehen wir ein Kind zweisprachig auf, wenn nur ein Elternteil Englisch spricht?", "description": "Kostenlose 15-Minuten-Routine für Kinder von 2 bis 6 Jahren: So erziehst du dein Kind zweisprachig, wenn nur ein Elternteil Englisch spricht.", "inLanguage": "de", "url": "https://learnwithian.com/de/ratgeber/zweisprachig-erziehen-nur-ein-elternteil-spricht-englisch.html", "datePublished": "2026-12-06", "dateModified": "2026-12-06", "author": {"@type": "Organization", "name": "Learn with Ian", "url": "https://learnwithian.com/about.html"}, "publisher": {"@type": "Organization", "name": "Learn with Ian", "url": "https://learnwithian.com/"}, "audience": {"@type": "Audience", "audienceType": "Parents and preschool teachers of children ages 2 to 6"}, "image": "https://i.ytimg.com/vi/TflwfJDSJMQ/maxresdefault.jpg"}, {"@type": "FAQPage", "inLanguage": "de", "mainEntity": [{"@type": "Question", "name": "Verwirren zwei Sprachen mein Kind?", "acceptedAnswer": {"@type": "Answer", "text": "Nein. Kleine Kinder können zwei Sprachen lernen. Wörter aus beiden Sprachen zu mischen ist in diesem Alter normal und wird weniger, wenn der Wortschatz wächst. Halte die Englischzeit klar und ruhig."}}, {"@type": "Question", "name": "Was ist, wenn mein Englisch nicht perfekt ist?", "acceptedAnswer": {"@type": "Answer", "text": "Benutze kurze, einfache Sätze, bei denen du dich sicher fühlst, und lerne neue Wörter zusammen mit deinem Kind. Für Kinder von 2 bis 6 Jahren zählt ein liebevolles Gespräch jeden Tag mehr als perfekte Grammatik."}}, {"@type": "Question", "name": "Muss der andere Elternteil Englisch sprechen?", "acceptedAnswer": {"@type": "Answer", "text": "Nein. Der andere Elternteil kann die Familiensprache pflegen, bei der Englischzeit dabei sein, Interesse zeigen und sich mitfreuen. Beide Sprachen können nebeneinander wachsen."}}]}, {"@type": "VideoObject", "name": "Toddler Learning with Ian - Bath, Clothes, Food, Park, Rain & Beach - Learning Videos for Toddlers", "description": "Kostenlose 15-Minuten-Routine für Kinder von 2 bis 6 Jahren: So erziehst du dein Kind zweisprachig, wenn nur ein Elternteil Englisch spricht.", "thumbnailUrl": "https://i.ytimg.com/vi/TflwfJDSJMQ/hqdefault.jpg", "uploadDate": "2026-12-06", "embedUrl": "https://www.youtube-nocookie.com/embed/TflwfJDSJMQ"}]}</script>
 <main class="wrap xpage">
   <p class="crumbs"><a href="/de/">Startseite</a> › <a href="/de/play/">Aktivitäten</a></p>
   <span class="badge-free">KOSTENLOS</span> <span class="badge-free" style="background:var(--sun);color:var(--ink)">2 bis 6 Jahre</span>
@@ -329,7 +333,7 @@ html { scroll-padding-top: 7.5rem; }
   <p style="margin-top:6px;font-size:.85em;opacity:.75">Aktualisiert: 2026-12-06</p>
   <section class="sbox"><h2>Schritt für Schritt</h2><ol><li>Wähle jeden Tag einen festen Moment von 15 Minuten für Englisch, zum Beispiel beim Snack, beim Baden oder vor dem Schlafengehen.</li><li>In dieser Zeit spricht der Elternteil, der Englisch kann, nur kurze Sätze auf Englisch und zeigt auf echte Dinge, zum Beispiel <b>cup</b>, <b>spoon</b> und <b>sock</b>.</li><li>Schau dir die Folge von 3 Minuten zusammen mit deinem Kind an. Sie zeigt Dinge aus dem Alltag wie Baden, Kleidung, Essen, Park, Regen und Strand. Halte das Video an und sage auf Englisch, was ihr seht.</li><li>Spiele ein Versteckspiel: Lege eine Socke oder einen Löffel unter ein Tuch und frage “Where is the sock?” Dein Kind hebt das Tuch hoch und sagt das Wort.</li><li>Beende die Zeit mit einem fröhlichen Ritual, zum Beispiel gemeinsam “Goodnight” zu sagen. Der andere Elternteil lächelt dabei und freut sich über jedes englische Wort.</li></ol></section>
   <section class="sbox"><h2>Tipps</h2><ul><li>Für Kinder mit 2 Jahren: Nimm einzelne Wörter wie <b>ball</b> oder <b>water</b>, wiederhole sie oft und erwarte keine perfekten Antworten.</li><li>Für Kinder mit 5 und 6 Jahren: Bitte dein Kind, dem anderen Elternteil drei englische Wörter beizubringen oder einen kurzen Satz über seinen Tag zu sagen.</li><li>Häufiger Fehler: jeden Fehler verbessern oder Antworten auf Englisch verlangen. Sage das Wort liebevoll noch einmal richtig und halte den Moment fröhlich.</li></ul></section>
-  <section class="sbox"><h2>Sieh dir die kostenlose Folge an</h2><div class="player"><iframe src="https://www.youtube-nocookie.com/embed/TflwfJDSJMQ?rel=0" title="Bath, Clothes, Food, Park, Rain &amp; Beach" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div><p style="margin-top:10px"><a href="/ep/toddler-learning-with-ian-bath-clothes-f.html">Bath, Clothes, Food, Park, Rain &amp; Beach</a></p></section>
+  <section class="sbox"><h2>Sieh dir die kostenlose Folge an</h2><div class="player"><iframe src="https://www.youtube-nocookie.com/embed/TflwfJDSJMQ?rel=0" title="Toddler Learning with Ian - Bath, Clothes, Food, Park, Rain &amp; Beach - Learning Videos for Toddlers" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div><p style="margin-top:10px"><a href="/ep/toddler-learning-with-ian-bath-clothes-f.html">Toddler Learning with Ian - Bath, Clothes, Food, Park, Rain &amp; Beach - Learning Videos for Toddlers</a></p></section>
   <section class="sbox"><h2>Fragen, die Eltern oft stellen</h2><h3>Verwirren zwei Sprachen mein Kind?</h3><p>Nein. Kleine Kinder können zwei Sprachen lernen. Wörter aus beiden Sprachen zu mischen ist in diesem Alter normal und wird weniger, wenn der Wortschatz wächst. Halte die Englischzeit klar und ruhig.</p><h3>Was ist, wenn mein Englisch nicht perfekt ist?</h3><p>Benutze kurze, einfache Sätze, bei denen du dich sicher fühlst, und lerne neue Wörter zusammen mit deinem Kind. Für Kinder von 2 bis 6 Jahren zählt ein liebevolles Gespräch jeden Tag mehr als perfekte Grammatik.</p><h3>Muss der andere Elternteil Englisch sprechen?</h3><p>Nein. Der andere Elternteil kann die Familiensprache pflegen, bei der Englischzeit dabei sein, Interesse zeigen und sich mitfreuen. Beide Sprachen können nebeneinander wachsen.</p></section>
   <section class="signup noprint"><span class="badge-free">FREE</span>
     <h2>Kostenloses Lehrer-Paket — jetzt herunterladen</h2>
@@ -340,6 +344,17 @@ html { scroll-padding-top: 7.5rem; }
 <footer>
   <div class="wrap">
     <span>&copy; 2026 <a class="wv" href="/de/ueber-uns.html">Learn with Ian</a> &middot; <a href="https://www.youtube.com/@LearnWithIanKids">YouTube</a> &middot; <a class="wv" href="/de/play/">Aktivitäten</a></span>
+    <nav class="foot-nav" aria-label="Footer">
+      <a href="/free.html">Kostenlose Arbeitsblätter <span class="en-note" lang="en">EN</span></a>
+      <a href="/lessons.html">Unterrichtspläne <span class="en-note" lang="en">EN</span></a>
+      <a href="/shop.html">Shop <span class="en-note" lang="en">EN</span></a>
+      <a href="/es/" hreflang="es" lang="es">Español</a>
+      <a href="/pt/" hreflang="pt" lang="pt">Português</a>
+      <a href="/fr/" hreflang="fr" lang="fr">Français</a>
+      <a href="/de/" hreflang="de" lang="de">Deutsch</a>
+      <a href="/it/" hreflang="it" lang="it">Italiano</a>
+      <a href="/#contact">Kontakt</a>
+    </nav>
     <span>hello@learnwithian.com</span>
   </div>
 </footer>

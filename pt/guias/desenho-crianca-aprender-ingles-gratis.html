@@ -13,6 +13,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/design.css">
 <style>
 
 /* Layout idea: the channel's own look (sunny thumbnails, rainbow rounded letters) on a warm page. The episode plays in the first screen; then real episode thumbnails, a teachers' band, the shops. */
@@ -34,7 +35,7 @@
   color-scheme: light;
 }
 * { box-sizing: border-box; }
-html { scroll-behavior: smooth; }
+html { scroll-behavior: smooth; scroll-padding-top: 7.5rem; }
 body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--body); font-size: 18px; line-height: 1.55; }
 img { max-width: 100%; display: block; }
 a { color: var(--sky); }
@@ -170,7 +171,7 @@ p { margin: 0; max-width: 62ch; }
 .jump a { background: #fff; border: 2px solid var(--ink); border-radius: 999px; padding: 6px 16px; font-weight: 700; font-size: 16px; color: var(--ink); text-decoration: none; }
 .jump a:nth-child(1) { background: #dff3e3; } .jump a:nth-child(2) { background: #e8f6d9; } .jump a:nth-child(3) { background: #e4f1fd; } .jump a:nth-child(4) { background: #fff1d6; }
 .jump a:hover { transform: translateY(-2px); }
-.plan, section { scroll-margin-top: 80px; }
+.plan, section, [id] { scroll-margin-top: 7.5rem; }
 .story { padding: 20px 0 40px; }
 .storybox blockquote { margin: 0; background: var(--sun); border: 3px solid var(--ink); border-radius: 26px; padding: 30px 32px; box-shadow: 8px 8px 0 var(--ink); }
 .storybox blockquote p { font-family: var(--display); font-weight: 800; font-size: clamp(24px, 3.4vw, 34px); line-height: 1.2; max-width: 40ch; }
@@ -178,7 +179,11 @@ p { margin: 0; max-width: 62ch; }
 .storybox blockquote footer { margin-top: 12px; font-weight: 700; font-size: 17px; }
 
 body > footer { padding: 36px 0 52px; border-top: 2px dashed var(--line); margin-top: 20px; color: var(--ink-soft); font-size: 15px; }
-body > footer .wrap { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+body > footer .wrap { display: flex; justify-content: space-between; gap: 12px 24px; flex-wrap: wrap; align-items: flex-start; }
+.foot-nav { display: flex; flex-wrap: wrap; gap: 8px 16px; }
+.foot-nav a { color: var(--ink); font-weight: 700; text-decoration: none; }
+.foot-nav a:hover { color: var(--sky); }
+.nav .en-note { display: inline-block; margin-left: 4px; font-size: 11px; font-weight: 800; letter-spacing: .04em; color: var(--ink-soft); }
 
 @media (max-width: 900px) {
   .hero, .teach { grid-template-columns: 1fr; }
@@ -290,36 +295,35 @@ html { scroll-padding-top: 7.5rem; }
 .actbox { background: #fff; border: 3px solid var(--line); border-radius: 20px; padding: 18px 20px; margin-top: 18px; }
 .actbox h2 { margin: 4px 0 4px; font-size: clamp(22px, 4vw, 28px); font-weight: 800; }
 .actbox > p { margin: 0 0 10px; color: var(--ink-soft); }
-.actgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 14px; }
-.actcard { display: flex; flex-direction: column; gap: 6px; }
+.actgrid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 18px; }
+.actcard { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
 .actcard img { width: 100%; aspect-ratio: 2/3; object-fit: cover; border-radius: 12px; border: 2px solid var(--line); background: #fff; }
-.actcard b { font-size: 16px; line-height: 1.25; }
+.actcard b { font-size: 17px; line-height: 1.25; }
 .actcard .dl { font-size: 15px; }
 .actcard .dl a { color: var(--sky); font-weight: 700; }
-.actcard .how { font-size: 14px; color: var(--ink-soft); line-height: 1.3; }
+.actcard .how { font-size: 15px; color: var(--ink-soft); line-height: 1.35; }
 .actep { margin: 14px 0 4px; font-size: 18px; }
 .actep a { color: var(--ink); }
 </style><!--/X:ACTCSS--><link rel="alternate" hreflang="en" href="https://learnwithian.com/guides/free-cartoon-for-kids-to-learn-english.html"><link rel="alternate" hreflang="es" href="https://learnwithian.com/es/guias/dibujos-animados-gratis-para-aprender-ingles.html"><link rel="alternate" hreflang="pt" href="https://learnwithian.com/pt/guias/desenho-crianca-aprender-ingles-gratis.html"><link rel="alternate" hreflang="fr" href="https://learnwithian.com/fr/guides/dessin-anime-gratuit-apprendre-anglais-enfants.html"><link rel="alternate" hreflang="de" href="https://learnwithian.com/de/ratgeber/kostenloser-zeichentrickfilm-englisch-lernen-kinder.html"><link rel="alternate" hreflang="it" href="https://learnwithian.com/it/guide/cartoni-animati-gratis-per-imparare-inglese.html"><link rel="alternate" hreflang="x-default" href="https://learnwithian.com/guides/free-cartoon-for-kids-to-learn-english.html"><meta name="robots" content="max-image-preview:large">
 <meta property="og:image" content="https://i.ytimg.com/vi/TflwfJDSJMQ/maxresdefault.jpg">
 <meta property="og:image:width" content="1280"><meta property="og:image:height" content="720">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="/design.css">
 </head>
 <body>
 <!--X:LANG--><div class="langbar noprint"><span aria-hidden="true">🌎</span> <a href="/guides/free-cartoon-for-kids-to-learn-english.html" hreflang="en" lang="en">English</a> · <a href="/es/guias/dibujos-animados-gratis-para-aprender-ingles.html" hreflang="es" lang="es">Español</a> · <b>Português</b> · <a href="/fr/guides/dessin-anime-gratuit-apprendre-anglais-enfants.html" hreflang="fr" lang="fr">Français</a> · <a href="/de/ratgeber/kostenloser-zeichentrickfilm-englisch-lernen-kinder.html" hreflang="de" lang="de">Deutsch</a> · <a href="/it/guide/cartoni-animati-gratis-per-imparare-inglese.html" hreflang="it" lang="it">Italiano</a></div><!--/X:LANG--><header class="topbar scrolled inner" id="topbar">
   <div class="wrap bar">
     <a class="logo rainbow" translate="no" href="/" aria-label="Learn with Ian, home"><span class="w"><span>L</span><span>E</span><span>A</span><span>R</span><span>N</span></span> <span class="w"><span>W</span><span>I</span><span>T</span><span>H</span></span> <span class="w"><span>I</span><span>A</span><span>N</span></span></a>
     <nav class="nav" aria-label="Main">
-      <a class="navfree" href="/free.html"><span class="nf-s">Grátis</span><span class="nf-x">Folhas grátis</span></a>
+      <a class="navfree" href="/free.html"><span class="nf-s">Grátis</span><span class="nf-x">Folhas grátis</span> <span class="en-note" lang="en">EN</span></a>
       <a href="/pt/">Episódios</a>
-      <a href="/lessons.html">Planos de aula</a>
-      <a href="/shop.html">Loja</a>
+      <a href="/lessons.html">Planos de aula <span class="en-note" lang="en">EN</span></a>
+      <a href="/shop.html">Loja <span class="en-note" lang="en">EN</span></a>
       <a href="/#contact">Contato</a>
     </nav>
     <a class="subnow" href="https://www.youtube.com/@LearnWithIanKids?sub_confirmation=1">Subscribe</a>
   </div>
 </header>
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Desenho para criança aprender inglês grátis", "description": "Um desenho grátis e calmo e uma atividade de 15 minutos para crianças de 2 a 6 anos aprenderem inglês em casa ou na escola, com o que você já tem.", "inLanguage": "pt", "url": "https://learnwithian.com/pt/guias/desenho-crianca-aprender-ingles-gratis.html", "datePublished": "2026-12-07", "dateModified": "2026-12-07", "author": {"@type": "Organization", "name": "Learn with Ian", "url": "https://learnwithian.com/about.html"}, "publisher": {"@type": "Organization", "name": "Learn with Ian", "url": "https://learnwithian.com/"}, "audience": {"@type": "Audience", "audienceType": "Parents and preschool teachers of children ages 2 to 6"}, "image": "https://i.ytimg.com/vi/TflwfJDSJMQ/maxresdefault.jpg"}, {"@type": "FAQPage", "inLanguage": "pt", "mainEntity": [{"@type": "Question", "name": "Só assistir a desenhos ensina inglês?", "acceptedAnswer": {"@type": "Answer", "text": "Sozinho, não. O desenho apresenta sons e palavras novas. A criança aprende mais quando você repete as palavras com ela e usa nas brincadeiras e na rotina."}}, {"@type": "Question", "name": "Preciso falar inglês bem?", "acceptedAnswer": {"@type": "Answer", "text": "Não. Palavras simples ditas com carinho já bastam. Você pode aprender junto com seu filho; repetir as palavras juntos é o que mais ajuda."}}, {"@type": "Question", "name": "Quanto tempo por dia?", "acceptedAnswer": {"@type": "Answer", "text": "Um desenho curto e alguns minutos de brincadeira bastam para crianças de 2 a 6 anos. É melhor pouco e com frequência do que muito de vez em quando."}}]}, {"@type": "VideoObject", "name": "Bath, Clothes, Food, Park, Rain & Beach", "description": "Um desenho grátis e calmo e uma atividade de 15 minutos para crianças de 2 a 6 anos aprenderem inglês em casa ou na escola, com o que você já tem.", "thumbnailUrl": "https://i.ytimg.com/vi/TflwfJDSJMQ/hqdefault.jpg", "uploadDate": "2026-12-07", "embedUrl": "https://www.youtube-nocookie.com/embed/TflwfJDSJMQ"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Desenho para criança aprender inglês grátis", "description": "Um desenho grátis e calmo e uma atividade de 15 minutos para crianças de 2 a 6 anos aprenderem inglês em casa ou na escola, com o que você já tem.", "inLanguage": "pt", "url": "https://learnwithian.com/pt/guias/desenho-crianca-aprender-ingles-gratis.html", "datePublished": "2026-12-07", "dateModified": "2026-12-07", "author": {"@type": "Organization", "name": "Learn with Ian", "url": "https://learnwithian.com/about.html"}, "publisher": {"@type": "Organization", "name": "Learn with Ian", "url": "https://learnwithian.com/"}, "audience": {"@type": "Audience", "audienceType": "Parents and preschool teachers of children ages 2 to 6"}, "image": "https://i.ytimg.com/vi/TflwfJDSJMQ/maxresdefault.jpg"}, {"@type": "FAQPage", "inLanguage": "pt", "mainEntity": [{"@type": "Question", "name": "Só assistir a desenhos ensina inglês?", "acceptedAnswer": {"@type": "Answer", "text": "Sozinho, não. O desenho apresenta sons e palavras novas. A criança aprende mais quando você repete as palavras com ela e usa nas brincadeiras e na rotina."}}, {"@type": "Question", "name": "Preciso falar inglês bem?", "acceptedAnswer": {"@type": "Answer", "text": "Não. Palavras simples ditas com carinho já bastam. Você pode aprender junto com seu filho; repetir as palavras juntos é o que mais ajuda."}}, {"@type": "Question", "name": "Quanto tempo por dia?", "acceptedAnswer": {"@type": "Answer", "text": "Um desenho curto e alguns minutos de brincadeira bastam para crianças de 2 a 6 anos. É melhor pouco e com frequência do que muito de vez em quando."}}]}, {"@type": "VideoObject", "name": "Toddler Learning with Ian - Bath, Clothes, Food, Park, Rain & Beach - Learning Videos for Toddlers", "description": "Um desenho grátis e calmo e uma atividade de 15 minutos para crianças de 2 a 6 anos aprenderem inglês em casa ou na escola, com o que você já tem.", "thumbnailUrl": "https://i.ytimg.com/vi/TflwfJDSJMQ/hqdefault.jpg", "uploadDate": "2026-12-07", "embedUrl": "https://www.youtube-nocookie.com/embed/TflwfJDSJMQ"}]}</script>
 <main class="wrap xpage">
   <p class="crumbs"><a href="/pt/">Início</a> › <a href="/pt/play/">Atividades</a></p>
   <span class="badge-free">GRÁTIS</span> <span class="badge-free" style="background:var(--sun);color:var(--ink)">De 2 a 6 anos</span>
@@ -329,7 +333,7 @@ html { scroll-padding-top: 7.5rem; }
   <p style="margin-top:6px;font-size:.85em;opacity:.75">Atualizado: 2026-12-07</p>
   <section class="sbox"><h2>Passo a passo</h2><ol><li>Separe três coisas seguras de casa, por exemplo uma cup, um shoe e uma towel, e coloque numa cesta.</li><li>Sentem juntos e assistam uma vez ao desenho grátis de 3 minutos “Toddler Learning with Ian”, com o volume baixo.</li><li>Assistam de novo e pause quando aparecer algo conhecido; digam juntos o nome em inglês.</li><li>Mostre cada coisa da cesta, diga a palavra em inglês e deixe seu filho tocar, entregar a você ou esconder.</li><li>Brinquem de “Where is the shoe?” com as três coisas e terminem com um tchauzinho e “Bye-bye!”</li></ol></section>
   <section class="sbox"><h2>Dicas</h2><ul><li>Para os de 2 anos: diga uma palavra de cada vez, repita bastante e não peça resposta. Apontar ou sorrir já basta.</li><li>Para os de 5 a 6 anos: usem frases curtas como “I see a red shoe” e deixe a criança ser a professora.</li><li>Erro comum: deixar o desenho ligado sozinho. Assistam juntos, conversem e não corrija cada errinho.</li></ul></section>
-  <section class="sbox"><h2>Assista ao episódio grátis</h2><div class="player"><iframe src="https://www.youtube-nocookie.com/embed/TflwfJDSJMQ?rel=0" title="Bath, Clothes, Food, Park, Rain &amp; Beach" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div><p style="margin-top:10px"><a href="/ep/toddler-learning-with-ian-bath-clothes-f.html">Bath, Clothes, Food, Park, Rain &amp; Beach</a></p></section>
+  <section class="sbox"><h2>Assista ao episódio grátis</h2><div class="player"><iframe src="https://www.youtube-nocookie.com/embed/TflwfJDSJMQ?rel=0" title="Toddler Learning with Ian - Bath, Clothes, Food, Park, Rain &amp; Beach - Learning Videos for Toddlers" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div><p style="margin-top:10px"><a href="/ep/toddler-learning-with-ian-bath-clothes-f.html">Toddler Learning with Ian - Bath, Clothes, Food, Park, Rain &amp; Beach - Learning Videos for Toddlers</a></p></section>
   <section class="sbox"><h2>Perguntas frequentes</h2><h3>Só assistir a desenhos ensina inglês?</h3><p>Sozinho, não. O desenho apresenta sons e palavras novas. A criança aprende mais quando você repete as palavras com ela e usa nas brincadeiras e na rotina.</p><h3>Preciso falar inglês bem?</h3><p>Não. Palavras simples ditas com carinho já bastam. Você pode aprender junto com seu filho; repetir as palavras juntos é o que mais ajuda.</p><h3>Quanto tempo por dia?</h3><p>Um desenho curto e alguns minutos de brincadeira bastam para crianças de 2 a 6 anos. É melhor pouco e com frequência do que muito de vez em quando.</p></section>
   <section class="signup noprint"><span class="badge-free">FREE</span>
     <h2>Pacote grátis para professores — baixe agora</h2>
@@ -340,6 +344,17 @@ html { scroll-padding-top: 7.5rem; }
 <footer>
   <div class="wrap">
     <span>&copy; 2026 <a class="wv" href="/pt/sobre.html">Learn with Ian</a> &middot; <a href="https://www.youtube.com/@LearnWithIanKids">YouTube</a> &middot; <a class="wv" href="/pt/play/">Atividades</a></span>
+    <nav class="foot-nav" aria-label="Footer">
+      <a href="/free.html">Folhas grátis <span class="en-note" lang="en">EN</span></a>
+      <a href="/lessons.html">Planos de aula <span class="en-note" lang="en">EN</span></a>
+      <a href="/shop.html">Loja <span class="en-note" lang="en">EN</span></a>
+      <a href="/es/" hreflang="es" lang="es">Español</a>
+      <a href="/pt/" hreflang="pt" lang="pt">Português</a>
+      <a href="/fr/" hreflang="fr" lang="fr">Français</a>
+      <a href="/de/" hreflang="de" lang="de">Deutsch</a>
+      <a href="/it/" hreflang="it" lang="it">Italiano</a>
+      <a href="/#contact">Contato</a>
+    </nav>
     <span>hello@learnwithian.com</span>
   </div>
 </footer>

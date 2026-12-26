@@ -38,7 +38,7 @@
   color-scheme: light;
 }
 * { box-sizing: border-box; }
-html { scroll-behavior: smooth; }
+html { scroll-behavior: smooth; scroll-padding-top: 7.5rem; }
 body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--body); font-size: 18px; line-height: 1.55; }
 img { max-width: 100%; display: block; }
 a { color: var(--sky); }
@@ -174,7 +174,7 @@ p { margin: 0; max-width: 62ch; }
 .jump a { background: #fff; border: 2px solid var(--ink); border-radius: 999px; padding: 6px 16px; font-weight: 700; font-size: 16px; color: var(--ink); text-decoration: none; }
 .jump a:nth-child(1) { background: #dff3e3; } .jump a:nth-child(2) { background: #e8f6d9; } .jump a:nth-child(3) { background: #e4f1fd; } .jump a:nth-child(4) { background: #fff1d6; }
 .jump a:hover { transform: translateY(-2px); }
-.plan, section { scroll-margin-top: 80px; }
+.plan, section, [id] { scroll-margin-top: 7.5rem; }
 .story { padding: 20px 0 40px; }
 .storybox blockquote { margin: 0; background: var(--sun); border: 3px solid var(--ink); border-radius: 26px; padding: 30px 32px; box-shadow: 8px 8px 0 var(--ink); }
 .storybox blockquote p { font-family: var(--display); font-weight: 800; font-size: clamp(24px, 3.4vw, 34px); line-height: 1.2; max-width: 40ch; }
@@ -182,7 +182,11 @@ p { margin: 0; max-width: 62ch; }
 .storybox blockquote footer { margin-top: 12px; font-weight: 700; font-size: 17px; }
 
 body > footer { padding: 36px 0 52px; border-top: 2px dashed var(--line); margin-top: 20px; color: var(--ink-soft); font-size: 15px; }
-body > footer .wrap { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+body > footer .wrap { display: flex; justify-content: space-between; gap: 12px 24px; flex-wrap: wrap; align-items: flex-start; }
+.foot-nav { display: flex; flex-wrap: wrap; gap: 8px 16px; }
+.foot-nav a { color: var(--ink); font-weight: 700; text-decoration: none; }
+.foot-nav a:hover { color: var(--sky); }
+.nav .en-note { display: inline-block; margin-left: 4px; font-size: 11px; font-weight: 800; letter-spacing: .04em; color: var(--ink-soft); }
 
 @media (max-width: 900px) {
   .hero, .teach { grid-template-columns: 1fr; }
@@ -293,6 +297,11 @@ body > footer .wrap { display: flex; justify-content: space-between; gap: 12px; 
 .langbar b { color: var(--sun); }
 @media (max-width: 640px) { .nav a.navfree::before, .nav .nf-x { display: none; } .freestrip .fs-links { font-size: 16px; } .signup.signup-mini form { flex-wrap: wrap; } .signup.signup-mini input[type=email] { flex-basis: 100%; } .signup.signup-mini .btn { width: 100%; } .topbar:not(.scrolled) .nav { gap: 4px 12px; } .topbar:not(.scrolled) .nav a { font-size: 14px; white-space: nowrap; } }
 .nav .nf-s { display: none; }
+.nav .en-note { display: inline-block; margin-left: 4px; font-size: 11px; font-weight: 800; letter-spacing: .04em; color: var(--ink-soft); }
+.foot-nav { display: flex; flex-wrap: wrap; gap: 8px 16px; }
+.foot-nav a { color: var(--ink); font-weight: 700; text-decoration: none; }
+html { scroll-padding-top: 7.5rem; }
+.plan, section, [id] { scroll-margin-top: 7.5rem; }
 @media (max-width: 640px) {
   .nav .nf-s { display: inline; }
   .topbar.inner .bar { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 2px 10px; }
@@ -300,23 +309,23 @@ body > footer .wrap { display: flex; justify-content: space-between; gap: 12px; 
   .topbar.inner .nav a { font-size: 12.5px; white-space: nowrap; padding: 3px 0; }
 }
 @media print { .noprint, header, footer, .signup { display: none !important; } }
-</style><!--/X:CSS--><!--X:ACTCSS--><style>
+</style><!--/X:CSS--><link rel="stylesheet" href="/design.css">
+<!--X:ACTCSS--><style>
 .actbox { background: #fff; border: 3px solid var(--line); border-radius: 20px; padding: 18px 20px; margin-top: 18px; }
 .actbox h2 { margin: 4px 0 4px; font-size: clamp(22px, 4vw, 28px); font-weight: 800; }
 .actbox > p { margin: 0 0 10px; color: var(--ink-soft); }
-.actgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 14px; }
-.actcard { display: flex; flex-direction: column; gap: 6px; }
+.actgrid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 18px; }
+.actcard { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
 .actcard img { width: 100%; aspect-ratio: 2/3; object-fit: cover; border-radius: 12px; border: 2px solid var(--line); background: #fff; }
-.actcard b { font-size: 16px; line-height: 1.25; }
+.actcard b { font-size: 17px; line-height: 1.25; }
 .actcard .dl { font-size: 15px; }
 .actcard .dl a { color: var(--sky); font-weight: 700; }
-.actcard .how { font-size: 14px; color: var(--ink-soft); line-height: 1.3; }
+.actcard .how { font-size: 15px; color: var(--ink-soft); line-height: 1.35; }
 .actep { margin: 14px 0 4px; font-size: 18px; }
 .actep a { color: var(--ink); }
 </style><!--/X:ACTCSS--><!--X:ACTLD--><!--/X:ACTLD--><link rel="alternate" hreflang="en" href="https://learnwithian.com/guides/teach-english-bath-time-mealtime-toddlers.html"><link rel="alternate" hreflang="es" href="https://learnwithian.com/es/guias/ensenar-ingles-bano-comida-ninos-pequenos.html"><link rel="alternate" hreflang="pt" href="https://learnwithian.com/pt/guias/ensinar-ingles-banho-refeicao-criancas.html"><link rel="alternate" hreflang="fr" href="https://learnwithian.com/fr/guides/apprendre-anglais-bain-repas-jeune-enfant.html"><link rel="alternate" hreflang="de" href="https://learnwithian.com/de/ratgeber/englisch-beibringen-baden-essen-kleinkinder.html"><link rel="alternate" hreflang="it" href="https://learnwithian.com/it/guide/insegnare-inglese-bagnetto-pasti-bambini.html"><link rel="alternate" hreflang="x-default" href="https://learnwithian.com/guides/teach-english-bath-time-mealtime-toddlers.html"><meta name="robots" content="max-image-preview:large">
 <meta property="og:image:width" content="1280"><meta property="og:image:height" content="720">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="/design.css">
 </head>
 <body>
 <!--X:LANG--><div class="langbar noprint"><span aria-hidden="true">🌎</span> <b>English</b> · <a href="/es/guias/ensenar-ingles-bano-comida-ninos-pequenos.html" hreflang="es" lang="es">Español</a> · <a href="/pt/guias/ensinar-ingles-banho-refeicao-criancas.html" hreflang="pt" lang="pt">Português</a> · <a href="/fr/guides/apprendre-anglais-bain-repas-jeune-enfant.html" hreflang="fr" lang="fr">Français</a> · <a href="/de/ratgeber/englisch-beibringen-baden-essen-kleinkinder.html" hreflang="de" lang="de">Deutsch</a> · <a href="/it/guide/insegnare-inglese-bagnetto-pasti-bambini.html" hreflang="it" lang="it">Italiano</a></div><!--/X:LANG--><header class="topbar scrolled inner" id="topbar">
@@ -332,7 +341,7 @@ body > footer .wrap { display: flex; justify-content: space-between; gap: 12px; 
     <a class="subnow" href="https://www.youtube.com/@LearnWithIanKids?sub_confirmation=1">Subscribe</a>
   </div>
 </header>
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "How can I use bath time and mealtime to teach English to toddlers?", "description": "Free 15-minute guide for ages 2 to 6: easy English words and games for toddlers at bath time and mealtime, using only things you already have at home.", "inLanguage": "en", "url": "https://learnwithian.com/guides/teach-english-bath-time-mealtime-toddlers.html", "datePublished": "2026-12-07", "dateModified": "2026-12-07", "author": {"@type": "Organization", "name": "Learn with Ian", "url": "https://learnwithian.com/about.html"}, "publisher": {"@type": "Organization", "name": "Learn with Ian", "url": "https://learnwithian.com/"}, "audience": {"@type": "Audience", "audienceType": "Parents and preschool teachers of children ages 2 to 6"}, "image": "https://i.ytimg.com/vi/VOuUg2IRKrk/maxresdefault.jpg"}, {"@type": "FAQPage", "inLanguage": "en", "mainEntity": [{"@type": "Question", "name": "Do I need perfect English to do this?", "acceptedAnswer": {"@type": "Answer", "text": "No. Simple words said clearly and warmly are enough. Your child learns from the repetition and from your attention, not from a perfect accent."}}, {"@type": "Question", "name": "Can I mix English with my own language?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Keep talking in your home language and add the English word at the key moment. This feels natural and keeps your child comfortable."}}, {"@type": "Question", "name": "How long should it take each time?", "acceptedAnswer": {"@type": "Answer", "text": "Only a minute or two inside the routine you already have. Short, daily moments work better than one long lesson."}}]}, {"@type": "VideoObject", "name": "Bath, Clothes, Food, Park, Rain & Beach", "description": "Free 15-minute guide for ages 2 to 6: easy English words and games for toddlers at bath time and mealtime, using only things you already have at home.", "thumbnailUrl": "https://i.ytimg.com/vi/TflwfJDSJMQ/hqdefault.jpg", "uploadDate": "2026-12-07", "embedUrl": "https://www.youtube-nocookie.com/embed/TflwfJDSJMQ"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "How can I use bath time and mealtime to teach English to toddlers?", "description": "Free 15-minute guide for ages 2 to 6: easy English words and games for toddlers at bath time and mealtime, using only things you already have at home.", "inLanguage": "en", "url": "https://learnwithian.com/guides/teach-english-bath-time-mealtime-toddlers.html", "datePublished": "2026-12-07", "dateModified": "2026-12-07", "author": {"@type": "Organization", "name": "Learn with Ian", "url": "https://learnwithian.com/about.html"}, "publisher": {"@type": "Organization", "name": "Learn with Ian", "url": "https://learnwithian.com/"}, "audience": {"@type": "Audience", "audienceType": "Parents and preschool teachers of children ages 2 to 6"}, "image": "https://i.ytimg.com/vi/VOuUg2IRKrk/maxresdefault.jpg"}, {"@type": "FAQPage", "inLanguage": "en", "mainEntity": [{"@type": "Question", "name": "Do I need perfect English to do this?", "acceptedAnswer": {"@type": "Answer", "text": "No. Simple words said clearly and warmly are enough. Your child learns from the repetition and from your attention, not from a perfect accent."}}, {"@type": "Question", "name": "Can I mix English with my own language?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Keep talking in your home language and add the English word at the key moment. This feels natural and keeps your child comfortable."}}, {"@type": "Question", "name": "How long should it take each time?", "acceptedAnswer": {"@type": "Answer", "text": "Only a minute or two inside the routine you already have. Short, daily moments work better than one long lesson."}}]}, {"@type": "VideoObject", "name": "Toddler Learning with Ian - Bath, Clothes, Food, Park, Rain & Beach - Learning Videos for Toddlers", "description": "Free 15-minute guide for ages 2 to 6: easy English words and games for toddlers at bath time and mealtime, using only things you already have at home.", "thumbnailUrl": "https://i.ytimg.com/vi/TflwfJDSJMQ/hqdefault.jpg", "uploadDate": "2026-12-07", "embedUrl": "https://www.youtube-nocookie.com/embed/TflwfJDSJMQ"}]}</script>
 <main class="wrap xpage">
   <p class="crumbs"><a href="/">Home</a> › <a href="/play/">Activities</a></p>
   <span class="badge-free">FREE</span> <span class="badge-free" style="background:var(--sun);color:var(--ink)">Ages 2 to 6</span>
@@ -342,7 +351,7 @@ body > footer .wrap { display: flex; justify-content: space-between; gap: 12px; 
   <p style="margin-top:6px;font-size:.85em;opacity:.75">Updated: 2026-12-07</p>
   <section class="sbox"><h2>Step by step</h2><ol><li>Choose five words for the day, for example <b>water</b>, <b>soap</b>, <b>bubbles</b>, <b>more</b> and <b>all done</b>.</li><li>At bath time, say each word as you do it: “Splash! Water! Wash your hands.” Then pause so your child can copy you or point.</li><li>At mealtime, name the food and offer a choice: “Bread or apple? Do you want more?” Show <b>more</b> and <b>all done</b> with simple hand signs.</li><li>Play a quick game with a cup: pour water in the bath and say <b>full</b> and <b>empty</b>, or ask “Where is the cup?” at the table.</li><li>Watch the free episode together afterwards. Its title mentions bath and food, so listen for words you can use at your next bath or meal.</li></ol></section>
   <section class="sbox"><h2>Tips</h2><ul><li>For 2-year-olds: use just one or two words and add a gesture. A smile and a point are enough.</li><li>For 5-6-year-olds: ask little questions such as “Is it hot or cold?” and invite full sentences like “I want more water, please.”</li><li>Common mistake: turning the routine into a test. Do not make your child repeat words. Keep it relaxed, and never leave a young child alone in the bath.</li></ul></section>
-  <section class="sbox"><h2>Watch the free episode</h2><div class="player"><iframe src="https://www.youtube-nocookie.com/embed/TflwfJDSJMQ?rel=0" title="Bath, Clothes, Food, Park, Rain &amp; Beach" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div><p style="margin-top:10px"><a href="/ep/toddler-learning-with-ian-bath-clothes-f.html">Bath, Clothes, Food, Park, Rain &amp; Beach</a></p></section>
+  <section class="sbox"><h2>Watch the free episode</h2><div class="player"><iframe src="https://www.youtube-nocookie.com/embed/TflwfJDSJMQ?rel=0" title="Toddler Learning with Ian - Bath, Clothes, Food, Park, Rain &amp; Beach - Learning Videos for Toddlers" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div><p style="margin-top:10px"><a href="/ep/toddler-learning-with-ian-bath-clothes-f.html">Toddler Learning with Ian - Bath, Clothes, Food, Park, Rain &amp; Beach - Learning Videos for Toddlers</a></p></section>
   <section class="sbox"><h2>Questions parents ask</h2><h3>Do I need perfect English to do this?</h3><p>No. Simple words said clearly and warmly are enough. Your child learns from the repetition and from your attention, not from a perfect accent.</p><h3>Can I mix English with my own language?</h3><p>Yes. Keep talking in your home language and add the English word at the key moment. This feels natural and keeps your child comfortable.</p><h3>How long should it take each time?</h3><p>Only a minute or two inside the routine you already have. Short, daily moments work better than one long lesson.</p></section>
   <section class="signup noprint"><span class="badge-free">FREE</span>
     <h2>Free Teacher Pack — download it now</h2>
@@ -352,7 +361,7 @@ body > footer .wrap { display: flex; justify-content: space-between; gap: 12px; 
 </main>
 <footer>
   <div class="wrap">
-    <span>&copy; 2026 Learn with Ian &middot; <a href="https://www.youtube.com/@LearnWithIanKids">YouTube</a></span>
+    <span>&copy; 2026 <a class="wv" href="/about.html">Learn with Ian</a> &middot; <a href="https://www.youtube.com/@LearnWithIanKids">YouTube</a> &middot; <a class="wv" href="/play/">Activities</a></span>
     <nav class="foot-nav" aria-label="Footer">
       <a href="/free.html">Free printables</a>
       <a href="/lessons.html">Lesson plans</a>
@@ -370,5 +379,5 @@ body > footer .wrap { display: flex; justify-content: space-between; gap: 12px; 
 <script>
 document.querySelectorAll('a[href^="http"]').forEach((a) => { if (a.host !== location.host) { a.target = '_blank'; a.rel = 'noopener'; } });
 </script>
-</body>
+<!--X:JS--><!--/X:JS--></body>
 </html>
